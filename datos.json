@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:34:11.660Z",
+ "actualizado": "2026-11-29T22:39:14.224Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,16 +1783,28 @@
  ],
  "noticias": [
   {
-   "titulo": "Resultados elecciones generales 2026 en España, en directo: escrutinio y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 187 diputados a PP y Vox",
+   "titulo": "Elecciones generales 29N, en directo: resultados, quién ha ganado y escrutinio | Feijóo y Abascal suman mayoría absoluta",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T22:36:11.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Pedro Sánchez: “No es el resultado que esperábamos. Hoy es una noche triste para nuestro país”",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T22:34:11.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en España, en directo: resultados, escrutinio y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 187 diputados a PP y Vox",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzJsZVVHVTgtTUNCaU44TU10UHZSQXRaWWplNllaLUNZZ3lzSk9keENzMTBSRkFnQmlnY1g4RDI0NzBsS1ZPdkEteUs2c1dWbzBXWGppTkcxLWFfVU5Nc2ZnUldzc3BmaFdSbkRtMDBRbzRlNkxJd2Y4SFdxVnBMX2ZXNWlSNXFrZUh3dDgtQ0hOcWJVM3dIaHNmYkM2cWN2TUQ4TU5R0gGmAUFVX3lxTFA0elRUOUtpSUdxd1RQd1V0UmIyY3pweVNIVDlQdWFWb0F1MGZ4ZGJQRTN5Q1FjTEhMQWNCbHVZWHctc25sM0FHLURMakpjWVJBRWJBbVdUSHZRaGsyenR0bE5VaWVaemdVb01OZ3J5MllnOFNjdlVVaXVHVGdEQ1dtanhfMUJhU1lqeUxCcWs1dUxQWGQ0bnBFeDR2bW5MMGltREhaNVE?oc=5",
    "fuente": "El Mundo",
-   "fecha": "2026-11-29T22:31:37.000Z"
+   "fecha": "2026-11-29T22:33:19.000Z"
   },
   {
    "titulo": "Resultados elecciones generales 2026 en directo | Feijóo gana las elecciones y podrá gobernar junto a una ultraderecha disparada",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
    "fuente": "LaSexta",
-   "fecha": "2026-11-29T22:30:59.000Z"
+   "fecha": "2026-11-29T22:32:39.000Z"
   },
   {
    "titulo": "Resultados del Senado en las elecciones generales 2026",
@@ -1801,28 +1813,10 @@
    "fecha": "2026-11-29T22:30:05.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Pedro Sánchez: “No es el resultado que esperábamos. Hoy es una noche triste para nuestro país”",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fuente": "El País",
-   "fecha": "2026-11-29T22:29:10.000Z"
-  },
-  {
-   "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
-   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz0gGbAkFVX3lxTFBvTXNyTUc4ckFwZnJfSDcydklCaVprSEx0TUktLVdJYVA1WlNhVTR1bkkxX3dIQ216TjFOOGEtZ2JNTHg2VHlIZ1dmeXNjMW1aNHF4YlRReXRzcnhlaFJOd2swRDg1Zlcya2RIRVhnVjJ3UjJwQ2lVU3JQcHNyWFQzYkFONkJldEVtel9QNzlwM182QUItTzB2TGoyWHAya0tKdnpqb2wyRUtaaDVibl84OHVSb1VkNmc0SjI4VS1waDBzZDBiUUFCdG5fZzdBU3hwdl9hR3RrZWNGajdISW9wdmNYakM3WEJFSjdZRW1WSExDREJFamVsZGQxd3MxdXM2RzhRYVk4X2VqMU9JTEZJZXVrQW1QQWpFdlU?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-11-29T22:27:52.000Z"
-  },
-  {
    "titulo": "Frente Amplio sufre una debacle el 29N y se cierra con ciclo en la izquierda con el peor resultado en 15 años",
    "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-sufre-debacle-29n-cierra-ciclo-izquierda-peor-resultado-15-anos-20261129232402.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T22:24:02.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 2026 en España, en directo: resultados, ganador y escaños de PP, PSOE, Vox, Frente Amplio y últimas noticias del 29N hoy",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHotVFI4QUR5amlNNnM5aTZsOHc4RVNlcFVKU2FHY09ta2Y4SGdJdlZBbHowWmFUQndoV3l0T0VnU284b0Fjamk0eFZvbnY4bnVDZU5Gbm13M1Z0aThCZmxFbHhPY2RmU1l1ZmxZQ1dUUXB0cXpiR2puckw4WnFaR2xYa1BsSW4xaFJEdFdaSFI4akhoMFJTRzFWRHBYZEtROGxRbDRXeDhxVUtYQVhGdWZFYTlUVVBheHZLNlZnbGtYUHNWeWNWYXlkUzVJM3R5RWlMc1Rn?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:21:15.000Z"
   },
   {
    "titulo": "Irene Montero abandona la política tras quedarse fuera del Congreso: \"Asumiré el mandato de las urnas\"",
@@ -1877,6 +1871,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMW94MENkSUtPdFFGemdmVHdNb3VQQzMzQkZMS0JBcGEydGh1SGtCdXBjSlJMNXR2YTZUN1Fna0t4eWZoaGJ1RHhrNm1pWF8tM3BlMmM0QXIzbllPOXdVcnZxQUFWaTdHMlpWVjdBWmhrU3ZWemhtQ1FvOS1QbUx3UmZGVmFfOVBUUzd5a0Jhdy1INEk4TENxclNxMXhzQXJUSE55T2ZUQVlIdWRj?oc=5",
    "fuente": "El Confidencial",
    "fecha": "2026-11-29T22:04:00.000Z"
+  },
+  {
+   "titulo": "Podemos se hunde en las urnas y deja a Irene Montero sin escaño",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkFFT0drU2N6X1ZTWk90ajFnZ2F5bzNEbGhPR3BsYWQ4cmM2cUNyc3pISTdOX1poeGxXWTU0djFlenFKQzQybDJuSWJ6eXYxTk1tdUZ2eW5lMURzWUpKVWFZeWFhbFJFallieEwxa3Q0ekJFUDBobi05VU05QURwR3VmZGRMQVV6VTV2b2xCd0VNSW5MN0liMF9vbkRmRVdzV3pWS1RrZnpiUkZ1c1RUeHRXbE1RZHBSQ1N0YllJOGNERVM10gHYAUFVX3lxTE95XzJSSVEzbkJOdzVRZEhUbkVhVFdyVUVQSHVSMXpHYWVEX1FMeFdnc0pIV2hUeTd4TUJYcUViZTFXX3U5d0NuWll5ZWtsMXU3RHRzSUtnb1l5MWphc19EWGNWbXhIb1IxQnFlanJWOTdYZXpkNy1UT0l0bWhhcWhsWXlaV2Y3ZTNZcTd6cXAxemxrRXo3VWlvem53YWpzY0Y5SUh5VGcwUDlVMFNjN2t3Q2g5WEdVU1UzQVFYSUJ4UjBUQUJxOHdjMnBMWVRwWjVYOU9EQ2FKYw?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-29T22:03:37.000Z"
   },
   {
    "titulo": "Elecciones 2026, en directo hoy la última hora: PP y Vox logran una amplia mayoría con más del 92% escrutado",
