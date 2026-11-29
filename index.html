@@ -27,7 +27,7 @@
   @keyframes latido { 50% { opacity: .25; } }
 
   .grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; }
-  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } }
   .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
   .panel + .panel { margin-top: 18px; }
   h2 { font-size: 1.05rem; margin: 0 0 4px; }
@@ -50,6 +50,7 @@
   .barra .relleno { display: block; height: 100%; border-radius: 7px; }
   .barra .esc { font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
   .barra .pct { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+  @media (max-width: 480px) { .barra { grid-template-columns: 16px 100px minmax(0, 1fr) 30px 44px; gap: 6px; font-size: .85rem; } }
   .pacto { margin-top: 14px; padding: 12px; border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); font-size: .92rem; }
   .pacto strong.ok { color: var(--ok); } .pacto strong.no { color: var(--accent); }
   .boton { display: inline-block; margin-top: 14px; padding: 10px 14px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: .92rem; }
