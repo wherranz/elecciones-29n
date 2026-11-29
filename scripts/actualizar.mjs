@@ -375,7 +375,7 @@ async function main() {
     noticias: (await obtenerNoticias()),
     partidos: PARTIDOS,
     fuentes: {
-      resultadosOficiales: "https://resultados.29neleccionesgenerales.es/",
+      resultadosOficiales: "https://resultados.29neleccionesgenerales.es/escrutinio/congreso",
       interior: "https://www.interior.gob.es/",
       sondeos: `https://en.wikipedia.org/wiki/${WIKI_PAGE}`,
       cis: "https://www.cis.es/",

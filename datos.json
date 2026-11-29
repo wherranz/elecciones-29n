@@ -1961,7 +1961,7 @@
   }
  },
  "fuentes": {
-  "resultadosOficiales": "https://resultados.29neleccionesgenerales.es/",
+  "resultadosOficiales": "https://resultados.29neleccionesgenerales.es/escrutinio/congreso",
   "interior": "https://www.interior.gob.es/",
   "sondeos": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Spanish_general_election",
   "cis": "https://www.cis.es/"
