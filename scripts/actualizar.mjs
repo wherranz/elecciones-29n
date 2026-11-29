@@ -352,12 +352,14 @@ async function main() {
   // fila de la elección: cuando Wikipedia la rellena, pasamos a modo resultados
   const filaEleccion = sondeos.find((s) => s.eleccion && s.fecha >= "2026-01-01");
   const conResultados = filaEleccion && Object.values(filaEleccion.valores).filter((v) => v.escanos !== null).length >= 3;
+  // Carga manual (escrutinio.json): se usa mientras Wikipedia no tenga resultados
+  const manual = await readFile("escrutinio.json", "utf8").then(JSON.parse).catch(() => null);
   const resultados = conResultados ? {
     participacion: filaEleccion.participacion,
     partidos: Object.entries(filaEleccion.valores)
       .map(([id, v]) => ({ id, pct: v.pct, escanos: v.escanos ?? 0 }))
       .sort((a, b) => b.escanos - a.escanos || b.pct - a.pct),
-  } : null;
+  } : manual;
 
   const media = calcularMedia(sondeos) ?? anterior?.media ?? null;
   const lista = sondeos.length

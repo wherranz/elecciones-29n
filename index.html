@@ -198,7 +198,9 @@ function dibujarHemiciclo(partidos, total, mayoria) {
 }
 
 function dibujarBarras(partidos, mayoria) {
-  const maxPct = Math.max(...partidos.map((p) => p.pct || 0), 1);
+  // Sin % de voto (carga manual), las barras van por escaños
+  const valor = (p) => (partidos.some((q) => q.pct != null) ? p.pct || 0 : p.escanos);
+  const maxValor = Math.max(...partidos.map(valor), 1);
   // La lista va por % de voto (a igualdad, por escaños)
   const porPct = [...partidos].sort((a, b) => (b.pct || 0) - (a.pct || 0) || b.escanos - a.escanos);
   $("barras").innerHTML = porPct.map((p) => {
@@ -206,9 +208,9 @@ function dibujarBarras(partidos, mayoria) {
     return `<button class="barra" data-id="${esc(p.id)}" aria-pressed="${seleccion.has(p.id)}">
       <span class="check" aria-hidden="true"></span>
       <span class="nombre">${esc(nombre)}</span>
-      <span class="pista"><span class="relleno" style="width:${((p.pct || 0) / maxPct) * 100}%;background:${color}"></span></span>
+      <span class="pista"><span class="relleno" style="width:${(valor(p) / maxValor) * 100}%;background:${color}"></span></span>
       <span class="esc">${p.escanos}</span>
-      <span class="pct">${fmt(p.pct)}%</span>
+      <span class="pct">${p.pct == null ? "" : `${fmt(p.pct)}%`}</span>
     </button>`;
   }).join("");
   $("barras").querySelectorAll(".barra").forEach((b) => b.addEventListener("click", () => {
@@ -233,8 +235,11 @@ function pintarHero() {
   if (!fuente || !fuente.partidos.length) { $("hero-nota").textContent = "Sin datos todavía."; return; }
   const partidos = fuente.partidos;
   if (modo === "resultados") {
-    $("hero-t").textContent = "Resultados del 29N";
-    $("hero-nota").textContent = `Escrutinio provisional${resultados.participacion ? ` · participación ${resultados.participacion}%` : ""}. Para el dato oficial al minuto, usa el botón del Ministerio.`;
+    $("hero-t").textContent = resultados.manual ? "Escrutinio provisional" : "Resultados del 29N";
+    const faltan = eleccion.escanos - partidos.reduce((a, p) => a + p.escanos, 0);
+    $("hero-nota").textContent = resultados.manual
+      ? `Carga manual desde la web del Ministerio del Interior a las ${resultados.hora} (hora peninsular). No se actualiza sola.${faltan ? ` Faltan por incluir ${faltan} escaños.` : ""}`
+      : `Escrutinio provisional${resultados.participacion ? ` · participación ${resultados.participacion}%` : ""}. Para el dato oficial al minuto, usa el botón del Ministerio.`;
   } else {
     $("hero-t").textContent = "Media de sondeos";
     $("hero-nota").textContent = `${media.encuestas} encuestadoras · trabajos de campo hasta el ${new Date(media.hasta).toLocaleDateString("es-ES", { day: "numeric", month: "long", timeZone: "UTC" })}`;
@@ -242,7 +247,7 @@ function pintarHero() {
   const primero = partidos[0], segundo = partidos[1];
   $("resumen").textContent = primero.escanos >= eleccion.mayoria
     ? `${info(primero.id).nombre} lograría la mayoría absoluta con ${primero.escanos} escaños`
-    : `${info(primero.id).nombre} ${modo === "resultados" ? "gana" : "lidera"} con ${primero.escanos} escaños, ${primero.escanos - segundo.escanos} más que ${info(segundo.id).nombre}. Nadie llega a ${eleccion.mayoria}.`;
+    : `${info(primero.id).nombre} ${modo === "resultados" ? (resultados.manual ? "va primero" : "gana") : "lidera"} con ${primero.escanos} escaños, ${primero.escanos - segundo.escanos} más que ${info(segundo.id).nombre}. Nadie llega a ${eleccion.mayoria}.`;
   dibujarHemiciclo(partidos, eleccion.escanos, eleccion.mayoria);
   dibujarBarras(partidos, eleccion.mayoria);
 }
@@ -305,7 +310,7 @@ function pintarEstado() {
   const ahora = new Date();
   const dia = datos.eleccion.fecha === ahora.toISOString().slice(0, 10);
   let txt, vivo = false;
-  if (datos.modo === "resultados") { txt = "Escrutinio en directo"; vivo = true; }
+  if (datos.modo === "resultados") { txt = datos.resultados.manual ? `Escrutinio provisional · dato de las ${datos.resultados.hora}` : "Escrutinio en directo"; vivo = !datos.resultados.manual; }
   else if (dia && ahora < cierre) {
     const min = Math.round((cierre - ahora) / 60000);
     txt = `Jornada electoral · urnas cierran en ${Math.floor(min / 60)} h ${min % 60} min`; vivo = true;

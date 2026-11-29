@@ -1,0 +1,52 @@
+{
+ "manual": true,
+ "hora": "22:18",
+ "participacion": null,
+ "partidos": [
+  {
+   "id": "PP",
+   "pct": null,
+   "escanos": 134
+  },
+  {
+   "id": "PSOE",
+   "pct": null,
+   "escanos": 117
+  },
+  {
+   "id": "Vox",
+   "pct": null,
+   "escanos": 50
+  },
+  {
+   "id": "ERC",
+   "pct": null,
+   "escanos": 11
+  },
+  {
+   "id": "FA",
+   "pct": null,
+   "escanos": 10
+  },
+  {
+   "id": "EH Bildu",
+   "pct": null,
+   "escanos": 7
+  },
+  {
+   "id": "Junts",
+   "pct": null,
+   "escanos": 5
+  },
+  {
+   "id": "AA",
+   "pct": null,
+   "escanos": 4
+  },
+  {
+   "id": "PNV",
+   "pct": null,
+   "escanos": 3
+  }
+ ]
+}
