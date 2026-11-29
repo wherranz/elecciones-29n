@@ -10,44 +10,44 @@
  "modo": "resultados",
  "resultados": {
   "manual": true,
-  "hora": "22:54",
-  "escrutado": 91.7,
+  "hora": "23:06",
+  "escrutado": 94.51,
   "fuente": "Demócrata, con datos provisionales del Ministerio del Interior",
   "participacion": 79.59,
   "partidos": [
    {
     "id": "PP",
-    "pct": 32.92,
-    "escanos": 134
+    "pct": 32.97,
+    "escanos": 135
    },
    {
     "id": "PSOE",
-    "pct": 28.94,
+    "pct": 28.9,
     "escanos": 115
    },
    {
     "id": "Vox",
-    "pct": 16.02,
-    "escanos": 53
+    "pct": 16.05,
+    "escanos": 52
    },
    {
     "id": "FA",
-    "pct": 6.69,
-    "escanos": 14
+    "pct": 6.72,
+    "escanos": 13
    },
    {
     "id": "ERC",
-    "pct": 3.07,
+    "pct": 3.04,
     "escanos": 11
    },
    {
     "id": "EH Bildu",
-    "pct": 1.94,
+    "pct": 1.9,
     "escanos": 7
    },
    {
     "id": "Junts",
-    "pct": 1.55,
+    "pct": 1.54,
     "escanos": 5
    },
    {
@@ -56,18 +56,18 @@
     "escanos": 4
    },
    {
-    "id": "PNV",
-    "pct": 0.98,
+    "id": "BNG",
+    "pct": 1.01,
     "escanos": 3
    },
    {
-    "id": "BNG",
-    "pct": 1.01,
-    "escanos": 2
+    "id": "PNV",
+    "pct": 0.95,
+    "escanos": 3
    },
    {
     "id": "CCa",
-    "pct": 0.3,
+    "pct": 0.34,
     "escanos": 2
    },
    {
