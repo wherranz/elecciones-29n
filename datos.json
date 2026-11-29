@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:18:48.857Z",
+ "actualizado": "2026-11-29T22:19:05.079Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1843,6 +1843,12 @@
    "fecha": "2026-11-29T22:04:17.000Z"
   },
   {
+   "titulo": "Resultados de las elecciones generales 2026 en Alfarp y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0pidlJ2Q2NjZks2dE9rVDRXZXd6Tl9Ib2lWNWRQelhtZzRYeEpzMTFCSkM5YXNKcGNLN0lxNjYxZjdKZWQ1bDBGai1Ca2xBcXNlQ1VkUVk1S2VsT2lZcjQyZ21aNnZtVkcyckJMbVpKck9rOHVQY2Q5TGE1bE5YQTZWbF9wdUNsYzRCSy1FSW52cEtWMmlHLVNuUjg2YlRuWEHSAacBQVVfeXFMUGdvNEVzOW0zMGRyR1gydFBRRnZqMDd3alBCcFp4NEdDM1dhaEZ4LVo4WWduNXI1enA3enU0VnRsVXBubjdJUXhWSHJaTzQ1c1F6Q0tNczFqZkp3eS1lajJiR0ZCYW4yVHhFbll2Ym56VmowZ3h6MkFyVkJjaVlOYm01ak5GTDlXTnBhb2dCWGFDVTZDNmFlbVlhRHhYU1dnVVZkazFYbk0?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:04:16.000Z"
+  },
+  {
    "titulo": "Resultados de las elecciones generales 2026 en Almiserà y ganador",
    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGl2S1dvejZ3U3JQX1NxaWNkZFl6d2VGNEZfR2VCRUVuVWVheVlWcXRBaTkxTTlZcFh1b1hZRTFiYnRRQVlmejlvempIYTZPcHJKcTVxYUlMRExaTzdpOXhfY25pcmVKbzF6N1pWcWF6SVJDOHpwWmlfTWVPd2dIaGdSenRwbWxVTGQ0NnB5RktRSlZ0eTRkc01PQ19kY1VQSEFVbNIBqgFBVV95cUxOa3pRYkZvSEFRdXQ3b19nc05XQWpnWlJmdnV4NlRNck1GT3RWTlhHWjdBeFpGSlQ3S3ZMZ3pkUXRzb1lsaGJvV0tQRDkzMk5PZzNDbkx3V2d3b3Rya3M2NWsxazlEZzlGLUhaUVUxQkY1dzBuUGVOeTRHWmFXa1BGRlhadHBuV3drVGhBcTRaSGRaU2VBa2NGbkhuTU4xOTh1Nm12RGxHR0JDQQ?oc=5",
    "fuente": "ABC",
@@ -1851,12 +1857,6 @@
   {
    "titulo": "Resultados de las elecciones generales 2026 en Almàssera y ganador",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMU9rZVA3a3c1Mm9leENpQnZubDNQWGVRWkktM00wc3dBOTgtaDNEWnhUSjBrc1FmcnNHVk9RaVg3OTJKSHVoOVRQcWdZNTNoTkt3ZGMxb1YwVlAzQTV2OU4zWUhqNlZ0elVpVkRVam5EWkM2YjR2enhPYTlDYXNrOHpCSUU4ZEJjQWR5OXMyWklVWl92MHFUdTQ3NnZGNTZQNGd5REVR0gGrAUFVX3lxTFBfSElQeENDMFM3TjBzc0p6bzYzelJNd2xzblZhNUROcDc3aWJwc0RqbzVVdldocFJHSS1NSC13SGhoX0Z2Qkxqdno2YVdzRE9sOW5jQkptWE5YTThZVmNkdG9fTGxNX0lGd1Q0bEFMVi1Wb3ozR1JFWTBjbE1rMDNmak9JcDNrNjd3SkdhUTVCNFp2cEhNSnJCdTVKRm5tUV9JRGhIR2dqTnZjOA?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:04:16.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Alfarp y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0pidlJ2Q2NjZks2dE9rVDRXZXd6Tl9Ib2lWNWRQelhtZzRYeEpzMTFCSkM5YXNKcGNLN0lxNjYxZjdKZWQ1bDBGai1Ca2xBcXNlQ1VkUVk1S2VsT2lZcjQyZ21aNnZtVkcyckJMbVpKck9rOHVQY2Q5TGE1bE5YQTZWbF9wdUNsYzRCSy1FSW52cEtWMmlHLVNuUjg2YlRuWEHSAacBQVVfeXFMUGdvNEVzOW0zMGRyR1gydFBRRnZqMDd3alBCcFp4NEdDM1dhaEZ4LVo4WWduNXI1enA3enU0VnRsVXBubjdJUXhWSHJaTzQ1c1F6Q0tNczFqZkp3eS1lajJiR0ZCYW4yVHhFbll2Ym56VmowZ3h6MkFyVkJjaVlOYm01ak5GTDlXTnBhb2dCWGFDVTZDNmFlbVlhRHhYU1dnVVZkazFYbk0?oc=5",
    "fuente": "ABC",
    "fecha": "2026-11-29T22:04:16.000Z"
   },
@@ -1877,6 +1877,18 @@
    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSDYzamtseWx2azdKQlBDR0NFMTlyaWhtV3lFZzlaX3FtbWVuMDJqcldwVHJvcHFvdDBxeWR4bzNSZjExNGdNU2xLQTYyUzRIVEp5RERobzYwWjU0WkFBa01YX0hiWmxnenNXX0tKYzdueGNLWXpMQkgtanZRRDdBc2RPaWluS0c0X3pxMWQzeWVwRml4bWxEWVE0VDlMTWJQYTl2Q0FFY9IBrAFBVV95cUxPWTRGZ0k4Tno0YTdiaDNEc2ZPS09xbWVybVlaaWdwUkV3c01UVEk3ZTFLRzFPUGJJUUpSbGxhbThEQkppY2pUUlFpV3M3V2ZwNU53dDBzWG1QU0RZY05TUmlYSE5taFdKVjhvOW5veFdONm1oMEx1U29LUTFrcVppeFl0aEI3V0Z5bmZoNzdiWmlMU3pCSzdIZHlya2Izc0NmYkR0d1ZjMzF5Zk1Y?oc=5",
    "fuente": "ABC",
    "fecha": "2026-11-29T22:03:41.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Calamonte y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWpLX1RrOWpMeURiZkNJWjM1dm9kV2hYaDBUYXJrT09vdDFFNUIzbG1RZ3A1MndKT2t2MmM2d3Ywa05FSTVzalNzWmxVY2ZSVU5lQ01WT3B4UHd2M3FJY3dDSS1seWVwUE0yOFBFVUVHWFNWeGd3T0RzSTNBNTZCLXFfdElXSmNtUG1WMmJQTXR3OWlzeGFlTXpzLXR6M0JPdkIyaGJB0gGrAUFVX3lxTE1TUHlHVmFMMVhqVk1RVk1mTzZaYnRkOWRBWk4yNzVPLW1tTUhBMVlhYXBLM1FGaXdqMmpVUTFGdWpvWDJJVUhQTnlSbm5pbjRxaG5xejNhUXd1NnBCMG5OUkYzMXV6amVDbFpkZHR0QnFSTDlZS3F3M25zVGYtUHJPcmZaWXpQYzIxQmR6QlpLQ1k0UXotRk9kcWc0ZjhfZnU4ZUt4X1BfN2tOaw?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:03:39.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Olivenza y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVJGNklOaXQtdUk1TE44LWx1dGhaamtNNzZsZDlqVWhhTGJkTmRWcmxhWUYtSm1tSk5qQmR1RjJuUHdBOUNSWEJWYWtDeXdkZXR5Z2lfREFibk9XSWVvY09DYUlubWRUc0lIcXFCTXdtWU40bjRQbTZvNVBqM0NYRmNENnFjWUNjWkdjNTA5UzI4MUVfeWNfQjdNenF1Y2w2d05Bd9IBqgFBVV95cUxPaWhSZVZabFJqenlpZG9ReXhyRWdIcUt3QUpIbkFSVlg3WS1VZWE2R0MyN0lyMmptNW9VcDdrUDJNb3ViNGQ5YmZSQkhDREhzRnVwampaMVJvVEJnQjFJRVNuRi15MkRCblY3WVdjN2t2am9TLVNfWDhkcENob3lnZFpLZ0h2SmFWUDZvQ0lsNkFRR2JuMnNvWUE0bTgtOUt0dFJfRG50NHIyZw?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:03:39.000Z"
   },
   {
    "titulo": "Elecciones 2026, en directo hoy la última hora: PP y Vox logran una amplia mayoría con más del 92% escrutado",
@@ -1947,18 +1959,6 @@
   {
    "titulo": "Resultados de las elecciones generales 2026 en Valls y ganador",
    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQTdBMTd4ZWdfNjBrMzRNU2dRNkpCbzh1UktLUU5keGNxR1RTajV3RGJvd0RfSTRyWHN2TDByM2J0REEyandHamxFSnowOUZQOUhBQUtlbXZNWURLLWY5WHNJYmVZUkxFazB2LTB6VHN1b0dYRXdYU29LRHYtTG45OXBxVUxZakdha3NpcXdYcTBxOGhIdjA0aEM3TENsckp30gGmAUFVX3lxTE1SaW5wRFItZmd2dmg3YURTVGNael85VElSMmNWQUJ1M3g4a2J5SHB6dVY5X1psWTdoX3lsRVRQTEFhajJYT0NiQl9HR2FYcW1RN1V4WnpvN3JYSC16SGlia3pESGpXOG4wZ09ZalVSWEREUTAxVktmOXRGNUNDcUJzcDBLMWhnMnBpeEplT1lPejBjeXlsdG43Y0RpclVwdWtMcmR2MVE?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T21:43:24.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Vila-rodona y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQUJMSW5UQ256ZXhtc2JoQmhmTXhDVWVOQ2QwVUZITlRSZWVKbGxYQlRlQW0yRVQ5SDZ3cUpnelJOTERRTW9VMnRLYXBRVVI2S3JmTWVFQTM2dXotdkdtZDhpczM5V1M0WWRodVEzWFlSOFlnUk1ubUtFVndiLWpxSE9BQmZManpBTUpGQlBCbGFSUVl6ekRwenJxUnRlaVFoUFNlc2ZIVnHSAa4BQVVfeXFMT0poeUd3RGVEQktQQTR2c2VwbWNrbTdJR0psc3lFWTBzd0Q4TlBaWG5QNzU2QnpLNm5ZMGhXTkNMNWUxQW00NWFZV1FGcF96eklNNzFBODBUa1RRdzBUUXdfSWNKLWdWR3ZFZVYxVm9hREhTSjVwT0lCTzVWdGotdHN0d0pMZ283SXEtNlIwRmJQUVhlSzI4b1E5d0Q5R2JKa1VsT2tRRnFDemV4ME1n?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T21:43:24.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Vilallonga del Camp y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTdLY3dYbmF2MUZlX041Ti1HN2hnRnFTdTRCa2dHeURudU40QmRiWmFCbTA0OWdLZTNMdFE2dFdaYzRPUmdaQkVxbDh1Rk0tRGZuZ29reGdKLVJORE9oUXc5RnpLVVZNR05kalcxNTB2R25JQ1JPMXBBaXpLTHdPNkpuSkw4SWIzdXR0MmtqLW1WSHp2c3c3cHJkYy12SDFTTUlvZGZHeEhUMU5DdFFBdXlWb9IBuAFBVV95cUxNUXV2SFlkYVhhVTh1bmlwa3FGRF9wVFZJWmpOU3Jra3FTRXVseG9ST21NZHE1cHp5NUlodm5VcmJiOVc2ZU02UWVQNjgtR20xelV4YTRjUUd0ak1vTWdPYXJCU2llODkzYlRWNFY4bi13YjJtOU1DWGJqdDZjdEk5QmNyaFQzTmFiU1VjU3pzdHlIUkVsZzFTamVQbFBaWHRNVEJOUUZZMDBJX0VOYnRYUTJuNUZwSGEy?oc=5",
    "fuente": "ABC",
    "fecha": "2026-11-29T21:43:24.000Z"
   }
