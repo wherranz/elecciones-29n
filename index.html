@@ -198,7 +198,9 @@ function dibujarHemiciclo(partidos, total, mayoria) {
 
 function dibujarBarras(partidos, mayoria) {
   const maxPct = Math.max(...partidos.map((p) => p.pct || 0), 1);
-  $("barras").innerHTML = partidos.map((p) => {
+  // La lista va por % de voto (a igualdad, por escaños)
+  const porPct = [...partidos].sort((a, b) => (b.pct || 0) - (a.pct || 0) || b.escanos - a.escanos);
+  $("barras").innerHTML = porPct.map((p) => {
     const { nombre, color } = info(p.id);
     return `<button class="barra" data-id="${esc(p.id)}" aria-pressed="${seleccion.has(p.id)}">
       <span class="check" aria-hidden="true"></span>
