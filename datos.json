@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:45:46.559Z",
+ "actualizado": "2026-11-29T18:50:49.330Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1710,22 +1710,28 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién va ganando",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T18:45:21.000Z"
+  },
+  {
+   "titulo": "Quién va ganando las elecciones generales 2026 en España",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEx5dUN6QWljNzcySHMtdWN1TGxDRE1vQmt6dVFrT09zdFN6RDZDWTROWjdaay15QkFnZTdzaTY0X1dUSEhFNVZyc1A2R1g0aFJfOGRmU0NBVHNfaUxsTFdnRmM3ejBIandRODRfLWxucWtYdjkyS0ZvdDIwcTNrVmhBVGJHV0RwMG1hQ3hWblRFTWp1V3NoOUtRSzMyUkpEMEMweVlmTFRoeHJiMV9v0gG0AUFVX3lxTE8xUmlfMW5MeVBhZ2E4aVEyeGRPRTdoVUNEOFh1aFYtY2ltcjh6YTV3RU9iV3V5aTY0MjJ1NVBsQnZ2LXhaaHFJSVA0cGRlSER2ZHhxWWFoOXdIbmVpY2tBQ2RpcUExdW90ZmFidjVRZGl4TWx6RWtUWXZFOEs2bThpS1ZIMEtvOUluYW5LaHltSzhITEEyNnZiU0ltLXFrZDRraHdFdzFtVnoxb2hkYU5EYkNWYQ?oc=5",
+   "fuente": "Heraldo de Aragón",
+   "fecha": "2026-11-29T18:44:42.000Z"
+  },
+  {
    "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
    "fuente": "El País",
    "fecha": "2026-11-29T18:43:56.000Z"
   },
   {
-   "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién va ganando",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-29T18:43:41.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España, en directo: récord de participación a las 18:00",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzBlLUtVRE1RZ0FDRktEQ01wYlRpYkxLNmx5cE1VdGVfSTFGRWZtRC05VW5fVzRmb0VfUzZUalZFUnhZcnNLN2VEWXJWNzRGbnUyWi1YeTJ3cWo2YTZiTkJaQTdUOTRIOWd1MjNLNWVkX002RU9iRExwMFRMcFNsOEkxMzJTOHR1N0dLVVctRmg1d3V4djNhQ05oWmQzVHVGQ3JpbU5wVUxDYW96bUc4S3RkU21zMTdhbThlZ2ZUT0VDTFhpUDVOYlYzNVdSOTN5eUtJNnJGR09hZw?oc=5",
-   "fuente": "Cadena SER",
-   "fecha": "2026-11-29T18:42:25.000Z"
+   "titulo": "Elecciones generales 2026 hoy, en directo | Participación, votaciones, quién va ganando y última hora del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMndENFdnRG1EOEF3QVdTU1h1SEhlZzZuVjVGd1psdi1uQ1BiZWJKQ0h1M05VR0xqbExtSzAzWm1tdWRiNW5EZnhsVGlsTDFERDBlbjdsenBvYTk1clhtNWExMmlNanZxUTM3SGZnSlFTQmJzWld2VTUzUXhLSEJQTGNEQXhrM0F0aWRmVWZZdFpEcXpZZVM5dmRmYkxlWXRzU3lDbW1kSE92NVVDSm5MOFVtRjRsbDNybU80TjhET3FjYjVva3pyN0dULTFHVUE?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-29T18:43:02.000Z"
   },
   {
    "titulo": "Resultados elecciones generales 2026, en directo | La participación sube al 68,15%, 15 puntos más que en 2023",
@@ -1746,10 +1752,10 @@
    "fecha": "2026-11-29T18:38:57.000Z"
   },
   {
-   "titulo": "Elecciones generales 2026 hoy, en directo | Participación, votaciones, quién va ganando y última hora del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMndENFdnRG1EOEF3QVdTU1h1SEhlZzZuVjVGd1psdi1uQ1BiZWJKQ0h1M05VR0xqbExtSzAzWm1tdWRiNW5EZnhsVGlsTDFERDBlbjdsenBvYTk1clhtNWExMmlNanZxUTM3SGZnSlFTQmJzWld2VTUzUXhLSEJQTGNEQXhrM0F0aWRmVWZZdFpEcXpZZVM5dmRmYkxlWXRzU3lDbW1kSE92NVVDSm5MOFVtRjRsbDNybU80TjhET3FjYjVva3pyN0dULTFHVUE?oc=5",
-   "fuente": "20 Minutos",
-   "fecha": "2026-11-29T18:36:56.000Z"
+   "titulo": "Resultados Elecciones Generales 2026 en Ávila",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbk5SSTVaZnVvYUVCVklWcm1zR1dIbTlTLTRNZ18wXzd1RXVvUWxmbmlXZUVpZWd2LVdyU1B4WHhwUEdMTzgyMXNjT3cyMnpRdzdJRXRWWDlQZzFsRzBKNmZhamFLbFpmczFKVkI1V1k4Zl9oV25sOXlGNXFTS1BnQkptalZkVkMxa01zNktCQm5pMFRBdy12OTNxYmpHNXRXeDNLNXRwa2xuU19Kd2FLSlJHbzF3QWg0MGNvZdIBvAFBVV95cUxNRDJsSjJTNHRGYmE4M1NRcVIyVTE3NXk3QVNCbjJVZEtMNVZqelJ1QXE5d2IzVmdZdVhWRUFkUk91RmJsRlBKSlRFM0tNSjRub21rS0xsRVE2VW1WMXVCOTdLbHVqWjFwdlMzQm5RQ1JXbEV3Z0NOWlFmakRjQkppSVZFS3BBUGNFVE5KV3pHbXdTTEozVHhLWHFjd3AxdnA3Wm1EUmtRcVRjMUZLMTNGeUl3T2VCdjc3ZFpORg?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-11-29T18:24:19.000Z"
   },
   {
    "titulo": "¿A qué hora se sabrán los resultados definitivos de las elecciones generales del 29-N en España?",
@@ -1794,10 +1800,22 @@
    "fecha": "2026-11-29T17:55:46.000Z"
   },
   {
+   "titulo": "A quién beneficia una elevada participación en las elecciones generales: este ha sido el resultado cuando España ha superado el 70%",
+   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSldYakk3MjhxS3NPQUt1elZPNUJISkE1Ukw0ek9YQklVQTE5c1VtU0NzZ1dseXI2WDhqNjlnODBNMzFvOE1RVGV5TUJOcVZ3RlZORVR6OGpNeW5TSThpek1Sdi12d3djT2hjWW1oQlg0OFhET3FKX2VQbmpQUmxKZUlKN1RENlVxRTZOSC1lckRHd0tuRzhONmcyd1RuZFR3RC12a3NqTFhLd3ZwMVc1MTVScC1yR1hGWVVERWV5T3RDaldoaXo2cWszWm9Jem0ycktPa0szOHAtOF9Jb3lxR0VWNEdYNk9oTEV1RmdhWFREY0xfUEFVVi1TY29rU3lXc0HSAZwCQVVfeXFMTzFPWThuT0YxYUFYdEc4NmZWWmk5M0owYWIxWnJpWkQzQlA1Vy1zZklDWm5ZS1ZaeUtMV2V6TkRzS2c0cm5tYW1TOUVteDNlMzhSMU5iTWRBVVg2V2JHRVltc2tIQl90Xy1hc1dUelZreXRjU0ZxNnhXWDZUT3hFVEpqb2Q1b2oxR1YwT3lIQkJWN1V3Vy1KZFdzLUFiWEthb2dJQ3JVemtlb1o0bXhTVFhBUVo1NkR3bDlmemRZYmEyeDBPV0I1MmE1SDR2LTZzWU90bEx4dGpUZV9kOURmUjlub2R6ZFRoQ2x3UVpHOEpSY0N2c01wQlI3MzU3WEdaTFJrUC1mbWdxa083Nm1Bb3UwQTVGMkJjVjhWU00?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-11-29T17:51:50.000Z"
+  },
+  {
    "titulo": "Resultados Elecciones Generales 2026 en Huesca",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlR6aHh2c1gyT3VmV0Ywd1FZU0Z2NDhtS2ltb0RfcmFnUU5RVjllSXJobGFpbG5BYUprR0EtY3gtNHB0NlBWM0FwTWhOZkliRTRXSDRadDdiQnVnY0ZaQzM5X21rRVNqRHpvaXpWckRPUU5zdnF1eDRWWVFybFNibl82V21GTGFMZ1g1Z2pFb2VFZERTYTk3dTVvOTcwOGI1VEtLS2ZqdEg2SEZtU0VBSWVoRTFjeU9pcnY3ZzN30gG-AUFVX3lxTFBsRVp6bjFndGRFVGRST3MxajlCUktDTFlxVGRVLV83U1hnaWUxYTBwaE81UGNWZUlHa1B1dzJxLUM4V0djUm4wMzUtUkFxNWtfMXFlNGlkQnQyWVgwVWZOYTNydk9wSTBidzRGRzZHeDlEdlVSTDlIeUUwWFZZRlZ3dHVhVzNDS2JPYi00SmNscDRHZkx0blNvelJmSjlNU1VYSmVEaHRsc0VQRHVTalg1TkoyVExZaVp4WlliQ3c?oc=5",
    "fuente": "Antena 3 Noticias",
    "fecha": "2026-11-29T17:48:46.000Z"
+  },
+  {
+   "titulo": "¿Cómo van las elecciones generales del 29N? La participación en Madrid alcanza un 72,26%, 19 puntos más que en 2023",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcC1ZZ2NRSmlpYTRrWWNpVzZEVEtfUW5RVzBLYVpTRGM1MnI1V0N2V0wwQ1pkZXZQYjhnS3lIRzhEQ1V2dXpKLWhNVHVMY1l0d3NBNTB0aXdOS2NUbzlBSW9nZmpMR3RtTDNzdTJaWjRsd3RuMnNYMzFWNS1NbkNJMFBONnJmUVIxaWlZZkFKRGtRRDJycTJ5ZXJPWUJPbkN3Um5ITw?oc=5",
+   "fuente": "El Periódico de España",
+   "fecha": "2026-11-29T17:47:24.000Z"
   },
   {
    "titulo": "¿A quién beneficia la alta participación en estas elecciones generales del 29N?",
@@ -1816,12 +1834,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-hora-cierran-colegios-electorales-elecciones-generales-29n-20261129184447.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T17:44:47.000Z"
-  },
-  {
-   "titulo": "Resultados Elecciones Generales 2026 en La Rioja",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQWNfOEdWUWg4a1J3Z0lMamZ3X2hiQW5icE1od0lBVDU0ZFJWM3FfOWZTOWZBcTJGSjVnQnBBQ04wZEJsYVoxZnQ1Smx4Z1pOaEVUT2E3b1d0UUxyODRUNkw2UWVBQXhsRHE1R1dBeUt1ZVFxdndUUGNSbDFwZGhMVHhhVHpGbDk4TVFtaGpHU2hZTXhwVHBZeUVTQ3RtMHFOMFl2aU1Hc2RXdV9hQ1lkOW1FNU1JZnlEV29CTtIBvAFBVV95cUxQcThmUDRQd04yNWN2MjNqY0N3VVd2SUZDSXdLS1NyUXQ5OHRBUGZ6N092OHNRNkljSFpnMVczZ190UFJFSmFxS2g4bHRlV2I0dXh1WGNlVmtMWGpteUkzb1d0bmZIRDQxNktaMUxabEp6Nkh4R0x6LVRaeDR2VHJhNDJYNG8wNzdFUVY4LVdRTHBoZEdmX3RrWnZDTDBreXNHdXBOM2x2RUVBNFFRYmw0aFFOS3lEQ1czZ1lsNw?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-11-29T17:44:43.000Z"
   },
   {
    "titulo": "Resultados elecciones generales en España 2026: quién ha ganado las elecciones en Alcorcón este 29N",
@@ -1854,12 +1866,6 @@
    "fecha": "2026-11-29T17:31:06.000Z"
   },
   {
-   "titulo": "A quién beneficia una elevada participación en las elecciones generales: este ha sido el resultado cuando España ha superado el 70%",
-   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSldYakk3MjhxS3NPQUt1elZPNUJISkE1Ukw0ek9YQklVQTE5c1VtU0NzZ1dseXI2WDhqNjlnODBNMzFvOE1RVGV5TUJOcVZ3RlZORVR6OGpNeW5TSThpek1Sdi12d3djT2hjWW1oQlg0OFhET3FKX2VQbmpQUmxKZUlKN1RENlVxRTZOSC1lckRHd0tuRzhONmcyd1RuZFR3RC12a3NqTFhLd3ZwMVc1MTVScC1yR1hGWVVERWV5T3RDaldoaXo2cWszWm9Jem0ycktPa0szOHAtOF9Jb3lxR0VWNEdYNk9oTEV1RmdhWFREY0xfUEFVVi1TY29rU3lXc0HSAZwCQVVfeXFMTzFPWThuT0YxYUFYdEc4NmZWWmk5M0owYWIxWnJpWkQzQlA1Vy1zZklDWm5ZS1ZaeUtMV2V6TkRzS2c0cm5tYW1TOUVteDNlMzhSMU5iTWRBVVg2V2JHRVltc2tIQl90Xy1hc1dUelZreXRjU0ZxNnhXWDZUT3hFVEpqb2Q1b2oxR1YwT3lIQkJWN1V3Vy1KZFdzLUFiWEthb2dJQ3JVemtlb1o0bXhTVFhBUVo1NkR3bDlmemRZYmEyeDBPV0I1MmE1SDR2LTZzWU90bEx4dGpUZV9kOURmUjlub2R6ZFRoQ2x3UVpHOEpSY0N2c01wQlI3MzU3WEdaTFJrUC1mbWdxa083Nm1Bb3UwQTVGMkJjVjhWU00?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-29T17:28:35.000Z"
-  },
-  {
    "titulo": "Porcentaje de participación en las elecciones generales en España por provincias de hoy, domingo 29 de noviembre 2026",
    "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd2lRTWZuWXVGRldEMzFUd1B4ODhaTjVnbC1id3d1SHljLXdhVHd1aFRSUDB5MVprU1l2dGZ4X0x1UWVOeXByWEVkUWhCMmJsS3BoRHBONDV2Y3JybXNfMHN3N2R1X0JKOW5KYzFsY1dZVzFyVFVpQVpjSTlZdTAtUEJLSzF3aFlkckNzTFpoeUFuNmx5V2tPNFJ1SkJtZmZwZTNRdm5SN0RyVk5nUE1pOVBRYWthZklfUk1OWTJGbGFfeWw5XzVQRlltTVY0cERrQVRmc2tpWWdmaVJucXNjZDE5ZmpXMnp4Z1RMQnE4OW1Dc2FFNmVyaFl2S2ctQjRDYUFGMGtsNGtHRGtfSUlKR1ZB?oc=5",
    "fuente": "El Economista",
@@ -1876,12 +1882,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNG5zMl9rR3owdTJDenJiNFpnQjh4SUFiWVJTemo1Q1UycUR4TE5GMnRGRVdVUE80djFJUVB4SnA2UTAwVGhMdkpvQUNZd1F5Sk9TdHpMRk51Z2dIWmljbjV2OVhNZTVib0IxNHFaalZqU0c4dk5waXRubGN0aExpR29FLU5fYXpyRFhtM01FTWFudEhEd1I2dkxfSk8yQkJsUFlpd2QxbV9fM0k1THpBWjRvaEFOMnU0UFgzY3ZVdVBvREs0WF9DRXIwd0taRmh1cXlfdWdOamNmdndaYlZfbXFqT0ZhQ1VSeGJnTzExZ21kU09leWFOVzU2c1NFUdIBiwJBVV95cUxQazcwSkhMUXktRmk2Y3J4N1FEN2hEa1o1UW1qV2ZMT3RnUFB0M2xLOHp5MHNZSVU2LXNQbnlIR1pvNVRyclhBemRaYWNCa045QnBQemNlQlRaTnJvckdXV0pmNkFvdTZSdjgxcUZuT2E5aVBTWGJUN3NsaE42cWxXeDR0RktXRzhibVBjb3J5ellqNURzWFI0b0MwbGdrcjB6WDZpeFBHMXdZOHFtXzhWVGRBRlEzNklhYm1nN2tlNVFQaWRqQXJ5bmtDYzJUZEpsdGRtUS0tcVNobUtuRkE4eFZ3akhlYXZGRWdjUWNHcEJOOUNUVjloQkw3bkMteVE3ZlpUbkE5STYxSlU?oc=5",
    "fuente": "Mundo Deportivo",
    "fecha": "2026-11-29T17:19:47.000Z"
-  },
-  {
-   "titulo": "Elecciones en España: la participación a las 18h sigue como la más alta registrada",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMVI3VWF2U1NUdUtSMGpWMVBDN25GREUteWR0NTFzcXZtNGpoRUs5RmljcnY1N3FhRTZqWkNVNW9YSmtXc0RJZ0RwX25MVVUzYzV4RU43WWdMTXZuRUtYRTVCLWhKNWp3R1VfS0ZzeWIycmg4blJpejRKQ1J0Sm5YZkpRNzAxTmFfMVY5SV9GdU5uWFFQUGZYVFczZWlPVTg3NkhIZk51ZEszMzRhY0w3SEJnUGxrU0YxYV9QaDhialI4RFVSUkExN3o3dnFVLW9yTy0wTU9pNDVZeU9WUURLTFBLQjlEM3FJelVGNFJqbko?oc=5",
-   "fuente": "DW.com",
-   "fecha": "2026-11-29T17:19:09.000Z"
   },
   {
    "titulo": "La participación de Andalucía en las elecciones generales del 29N es del 66,82% a las 18:00 horas: últimos datos",
