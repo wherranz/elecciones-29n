@@ -238,7 +238,7 @@ function pintarHero() {
     $("hero-t").textContent = resultados.manual ? "Escrutinio provisional" : "Resultados del 29N";
     const faltan = eleccion.escanos - partidos.reduce((a, p) => a + p.escanos, 0);
     $("hero-nota").textContent = resultados.manual
-      ? `Carga manual desde la web del Ministerio del Interior a las ${resultados.hora} (hora peninsular). No se actualiza sola.${faltan ? ` Faltan por incluir ${faltan} escaños.` : ""}`
+      ? `Carga manual · ${resultados.escrutado ? `${fmt(resultados.escrutado)}% escrutado · participación ${fmt(resultados.participacion)}% · ` : ""}datos de las ${resultados.hora} (hora peninsular). Fuente: ${resultados.fuente}. No se actualiza sola.${faltan ? ` Faltan por incluir ${faltan} escaños.` : ""}`
       : `Escrutinio provisional${resultados.participacion ? ` · participación ${resultados.participacion}%` : ""}. Para el dato oficial al minuto, usa el botón del Ministerio.`;
   } else {
     $("hero-t").textContent = "Media de sondeos";
@@ -247,7 +247,7 @@ function pintarHero() {
   const primero = partidos[0], segundo = partidos[1];
   $("resumen").textContent = primero.escanos >= eleccion.mayoria
     ? `${info(primero.id).nombre} lograría la mayoría absoluta con ${primero.escanos} escaños`
-    : `${info(primero.id).nombre} ${modo === "resultados" ? (resultados.manual ? "va primero" : "gana") : "lidera"} con ${primero.escanos} escaños, ${primero.escanos - segundo.escanos} más que ${info(segundo.id).nombre}. Nadie llega a ${eleccion.mayoria}.`;
+    : `${info(primero.id).nombre} ${modo === "resultados" ? (resultados.manual ? "va primero" : "gana") : "lidera"} con ${primero.escanos} escaños, ${primero.escanos - segundo.escanos} más que ${info(segundo.id).nombre}. Ningún partido llega solo a ${eleccion.mayoria}.`;
   dibujarHemiciclo(partidos, eleccion.escanos, eleccion.mayoria);
   dibujarBarras(partidos, eleccion.mayoria);
 }
