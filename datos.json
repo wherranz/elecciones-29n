@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:54:21.021Z",
+ "actualizado": "2026-11-29T22:59:23.480Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,16 +1783,52 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados elecciones generales 2026 en directo | Feijóo gana las elecciones y podrá gobernar junto a una ultraderecha disparada",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-29T22:56:59.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Cadrete y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTY0TVRBM3VSVHlrTVVac25KM08wR0cyVVpCVHhhMTJEMzVfZEZaN3YxakNwb1ZFbkhOQ1Z0Rm11WElIRkhpOXZzNGs0UE93ck1XZi1uclNWYkJwM1hIZWZicGswMm1iek85WnhGcVROTUdTOV9PYUtPUENMVEV4eVlJc2p1dy1QdkVrWFo5MjZyUDFWdDRyMy1UMU1NeGxwQWNB0gGoAUFVX3lxTFA5Q2dpb1hYWlRSSHZyWmREc0hYai1YbVFxZkV6aWJzbzlSWlpWY092Ym9BdGFrTGFxRTdjdkhKYVhpTVQwVEgtdklDRkk2ZUYwZ3ZhZ0ZnNmlIVmVkQXVLTjhwYlUtVVdjck5PcHBYNFlrQzBxeXRWRnVjeWkyZ2tweDRoRC0xOFF6OTZpU05EVHZlNGY0VEREekxldWlkTEZXYXpWdlg5bQ?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:56:37.000Z"
+  },
+  {
    "titulo": "Elecciones generales 29N, en directo: resultados, quién ha ganado y escrutinio | Feijóo y Abascal suman mayoría absoluta",
    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
    "fuente": "Diario AS",
-   "fecha": "2026-11-29T22:51:08.000Z"
+   "fecha": "2026-11-29T22:54:28.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
    "fuente": "El País",
-   "fecha": "2026-11-29T22:49:15.000Z"
+   "fecha": "2026-11-29T22:53:22.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Sigüés y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0hGTGhlb01tZnM3QVRtaVRBQU5tb1AtczRGd2NiYzB2MHMzWkRadHJic0w4MFZjWVVGQk9KYTdzNEZsQkZKS1U5S1ZJNXdvNEIxV3g2eUs4NDd3TnBIeE1Wc3hzelFjRUx3UU1NZHZpT2hpNC1sckVab3lsc2ZHTkNSdUhpS3J2bUJBc1Z2NmtWQ0kzYzNhbUJBTEdHempRbHfSAacBQVVfeXFMUGlhaEE1Q0F1MUZUV3lWV3B2OWFuZnVnbFN0ekJoaVNHYURkRmUyMW1KN28xaUR4b25hcjk1ZDdOaW9XY1VMV041TUEwOVFodkNubHlhd19oaVZkcHk1djNiWXpKdDVuaGtTeFNCMjJ3ZTkteFEzcHBhZ1VRc3l4SFdBdUpCNTZ3U3R0ODlvYkYzdzNUN1ZuMzhaYUgtNGZiLVpESkJfeDg?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:46:15.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Quinto y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVM4bERxbkRVZjExWlhubFdCcmlaa184YXQxMlBOTVVUOXlOVjljVkFZSWxwa2pDTGtrd182N0xXU3NRdzAtTlByRjV0eEZtNkpiR2VrN0tDS1FnLW8ta3Nna196UmxPdnFHa0VYUU5SZGlSNXhUbS1od2V5S2ZBN1BrS2UydVQ0Q2pkNUZwaVpvNnJMLUpxZUZRQUpKOWJRcHfSAacBQVVfeXFMT3lpdGYyMWRrUUgtVFVUV09EMkNQdFlibFgwYl9MZ2N4SDVYNm5sR1QtVDVKNndPRk0xY0FpSkwzWEJNZnpzOHZCN3czMkc1TVVFVnI0WTAtOFM4NGpIWFg5SkpHcVBOanoyT19zOTZWYXNkTVpZUVpueHRQTDhKX0xvYURqYWFrZDdVdlFTRmpQeFV2S2JDbzlkU3VmeGRKaHdENDcxMlE?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:46:15.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Trabazos y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG5sNjZybG5XTnVfWEs4azAyQlE5clluaVJ2d3QyTXBqTUp6VzJ5NEtDbE9iYU9xdUZhQTkyclNzbW04S1k4VGhOVThvRlg0dEZEa050UW1IRDZDajcyYVE1aDJVRkhKa3hCUWlLQ0Z2QnBCdXJXY0FldWJ1QndIbWlMV0RGMWFkdDJkeFkyQmlzN2hXNHk4dDd5RTE1TTN1YnpaZNIBqgFBVV95cUxPUHVwWkJ4elZTekZubUZFRG9SMXBMRlluNzFyMXpILTc3dmF6WkVYOENqRnB0c2xqUF9wTHNGZFg4eVVHU08tS04ydWc0ak9ldlZEcnItYjFnUUdzYVBpZTdfem5VSWZJT3pqXzZLY1dOWkhKcmNXeTNpUzBqMzh2U1lFa2dVazctd1AtS1JSbDRPenVMb3pFeE1idm5WeUdRMkxJN1htTVdodw?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:46:13.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Barruelo del Valle y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeENsOXVYQ3J3bGN5cnVnTXNsSUlSd1BoWkN1cXVfQTYxTTZBTWFrakxfTjZETnItRHNucDZ3TnowQ0UwNmp1OHdjdHRNTFNQaWg2OEJDUjVsZFZGbXZFb1g5S1lRZFVDV0t2eHdtVkpmZW9jbkNUeTRyU3lPZVhCQk81eFBCdFdrYlhUZzgtN2UwYWoyT0ZydS1QVHFRSHhRRmpPWFNieXYxSDFic05TMXNB0gG3AUFVX3lxTE9UelJQeHNxek92ZE1mdUxlNjk5Z0MzSk1lQzRuM3RCSGZoSm1Scm03MFdYUkY0Q0pKb1NQTmJTRVI4S0cyQXBBZEJxNFNpUGdpNG5zRnpSUG1MaGRQSkduRXp5a0ZJSnlkWURaZGtvNE1TYkhzMFdmcGxORkZZVkw4Tmk0LU5GaGVsaTM2azlBU2gxbllCRk5rZWpXUFVwOWV0QUVCcjVaaEtIZkxmWV9WSGtObElkcw?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:46:09.000Z"
   },
   {
    "titulo": "Feijóo se cobra la revancha contra Sánchez en su segundo asalto pero necesitará a Vox para gobernar",
@@ -1819,16 +1855,64 @@
    "fecha": "2026-11-29T22:38:07.000Z"
   },
   {
+   "titulo": "La participación roza el 80%, sube 13 puntos respecto a 2023, supera la de 1996 y casi alcanza a la de 1982",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaHZncDctZ1p1dUhhdkM0M1hSaWdjUVZ4N0JjYTBoN0x0RHJ5eFhuc19kclhkU2xfXzN0M1MwQ0thZXEwVDVwSDJPMXFobGVmOVQ3bTBpZ3VjajY1bFl3OVZhOUw0SWctQVdlNmtHbGZUUTBFdWxrcl85YkNyTVlUV3JiU3M5OEJMNFBfVGhqN2p0REJrQU00Tzh0amdrczlRcjIyVmQxSUhIYkVXNjA1Z0xmRDRES3U2V2V6ZGtpcnByTU9tYUlXY0dZc251MGdxQUw3UmdlNUdBalljX0hoWFowVDLSAfgBQVVfeXFMTXNMSXpBQ3RENUhvd291S2xGa3NPdUttQ3E2d0hFS25QbFB5ZmZJOVhhY1l2U1lyZWpEbTNZWHhxSjJNNXlLdTZicUdaLUJILXY4TTFUS2NZSEQ3RnFXandYTEpHbnV5Q2toWmk3alQtZmlWVXF1X0twT2Y2Z3NQUE9veVRuOUZYaGFxWEFQZTJSUXJYczBiQnVrbEEzWXc5UXhGYnUxT21KaDJWa243NnV1VDZjVFhUQnRqSVZGWWtzbThmZVhwWmVvZmphUjFWRzEzWDBFRnA5S1IyeUc4cmtzUVQ3NzNUWnl6c3ZmaDhLZXRxZkFGSVI?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-29T22:37:30.000Z"
+  },
+  {
    "titulo": "Irene Montero abandona la política institucional y su escaño en Europa tras sus malos resultados electorales",
    "enlace": "https://www.europapress.es/nacional/noticia-irene-montero-deja-politica-institucional-escano-europarlamento-malos-resultados-29n-20261129233720.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T22:37:20.000Z"
   },
   {
+   "titulo": "Resultados del PSOE en las elecciones generales de España 2026: Sánchez felicita a Feijóo por su victoria",
+   "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWDY5YkllRFNkTUM1eU1tak9raEhGeENLOGtKSHdMLVlZRTd4UTdrbDNfLThiRThvYzZxWVcweExOd1J2bmVaZWtrWWRHVWgybkcwZExoNU54bHJUVnVvVjl6R1laNUhsa0w2UldWX3cwVWFPVkJNdTlkS0pUSVlqSHVmd3NHbDhOUVJVMml0SVM0VDRHSlBLaUhNM1hxVi02OHhfdG5QazVnZ08xUWJBd1ZvT0dwOFYyWFZVYnZsRXBHNkR5Wm9oZS1sZFdmS3ptbXMwU1RQZXNibHV5VTdCR1hwamlxOVpVSXVkQkpwTTFLMXJabnRrTFFKY1E5dVctOFE?oc=5",
+   "fuente": "El Economista",
+   "fecha": "2026-11-29T22:36:56.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Tarazona y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc1ZibEZEU3NKTFFUVVBvQTF6SC1lbmVlTW8zNDNPNG5zUmJFbGRuNlhLRFRtX1plR2NMWXp0SXY2S0dIcmRhdGdwZGhpQm1UdktodEdnSFc5LWhHd1lYc3FsTXAwWkZxdG5VYjNlbEtWQTRMdzdxQUpuRDBqOGVOYWhOY280UTBBX1FKeEhMR1dScU5WX0Nmc1ZQNU5kZjVHdW5jetIBqgFBVV95cUxNT2dRekt0NkRUNG9VbHR6bk9uSzMtWG5hXzlORElhSWE1amdhVTVkZHpnUkNyVTJzU2dpN1Q0NlZKUC02TC1yc3lQRlI4TnJobVNlYWhpQWtieXV2MDhaTlN5WlBWWG0zaGxWblZsWHo0YjZIdzZmb2NvN0pXNmpnX3NUSmxuOFJUX25rTElROXcxZk9jN2JaZFdFUnFCdV9VNzdKMHNOTXFQUQ?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:35:36.000Z"
+  },
+  {
    "titulo": "Resultados de las elecciones generales 2026 en Gelsa y ganador",
    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2ZHNHFoRUthSTlpaVVQR0F4NmE1M2NsdUJiYTE1QjU5clF1UWhjU1VkQ3FLMjlqOWhJQWl2VkJHSXI5LTl0STFHa0RiZVZyQVprMUJVeDhTd1NDd1Y5RThIRWNreDEzUC05LXJHRFRrblJqZ0NGdG1OeGpwQ09DTXNxRGs4N2FRUVU4Wm83emlmNjc4QU9iem5UMmdmLS1V0gGmAUFVX3lxTE00Q2M3cFJWeWlWcHZvYXlUb29QODNvUUJWbFc5dDZRTW0xcmRRR1I2RkpVNmlZZktDRmxVNnpRQUtBd2FNYVhZdjJXRUlhSlRZVjZWbjdMeXg0eV9yRll3T0E5OWxGUVVmdFdRQUg1MElIZ3lCX2gyLWdla19zdFp5UFZaSVlPc1pBeUNZbS1SaVZxa1JQbjBvTE9iclRSazEtaXhBSGc?oc=5",
    "fuente": "ABC",
    "fecha": "2026-11-29T22:35:35.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Grisel y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnRfQUs4V1JjRldHV0lQZDBWNzBDSURVZ3NvaEV1N0NTVEN6eUdTcVNUbnlZS0V5ZnA0emlpQXVFdHU4M2VUaXVGT0hkWEFyTkxfWFdCbkx1aHhwMGVMYV9BaFpld2tqNHFIR0RnTzlDQ2JNSmNYeTllT3NxdmRQZkFlanpmZ1EzZ0owTzJPLUd0RV9XWWZmcWw3QURMaEhpMmfSAacBQVVfeXFMTmVUYmpsbWJscUFQclNpRFctNTRPaDYyMGxxQUNBWlk0T3dnWHFETUw5bHlPdnJSUk1FSERiYllsVU1vYkRrR0F0WXNvNUItZEo1MUdlTHhKZkZqTlV5SThURFJWcHIxSWxjSE1ZRXJlQVVzOWYzZlRRcGZxWmFMSm5xeHhXdllwWG16VGxrQWVrckxmOUlXOU1wOGx2UWtZNXNKdHJ5c3M?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:35:35.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Illueca y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRXdFUTNwRllQaVpYclZTSjc4d2lXbjBYQmkydHdwMHpzSm5DNUhibmlqOUU1SF9vSmx1ZGFDOW5FVkZNX29wYWxxX2x4X0hGdjNmUkhfTDVleVd2SVg5MUxjaTBaYTM1TEV0TkFRZGp3eWZ5UzYzYVhFcnlMN1J3T0xhcmpuU0tMRUJQR3NNMXJJMUdsNnl3SEk3OVg2d1lTODZV0gGoAUFVX3lxTE1DWERzcGlrYWp0MkY2RGduZURfUXhoNVBxVjA1RDVZWjJBdko3aVh3RHNlU3NLX0xoekYxV3dVeFhjRE5DZDRWT29OZmVNSjhpSkp5VXdoa2FOT0RuUHh2YnpEVVExMTkwMW1GY3dNVGwxYlY2VERTZE9JSlBVZ2s3eGJpbDc0VUFVRWg5ZFE3N09YbXcyZ0tLVGJ0QzN3Um96cmJQSjdZTg?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:35:35.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Ibdes y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGJ3ZjhsdVJHMUN2M1JsUEphMnFYc0pEWjQ2bjl1aXZzWk4zNHR5R1RZUFVyTk5WdURfNTZ1VDhnTlZkak1XcnBkbGM5VXdjYm5CRDhtbEZzQVJIREM2bzhsTXVlWjUzb3VlZWFXV0RYcm9EaE5OVkZUTEJkdWpwckxGSmNsOEtrbUE3ZFpPSXhNTkQ1SFRXRWRSbGFJMEl40gGmAUFVX3lxTFBrc2VfWkpuREdWckhvaHhJVWNFc1JBZUtWaWdMam1wZG91aXZ2VlQ3ekFOMHJwak4tVDVzeWRqTVlhNGx4cXhTVVlSVC1WaU5HRTRlaVltS0JwbGxPX0F5bFN5LU83SmJNV0U0cFN3NTBnUTFlNkUyR1FWaDZyaVBDNVRwNnNOd09OMFRhTWRUOFZONWVkcm9zOGpTSkJzRUlLVEQ0a1E?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:35:35.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Grisén y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNenJIbFRUa21GNE45ZUpXOEI4ZjlqVjYtZndNY1JxWjlGTGoteVBUVWk0QzRVY05Jc1hETTl4MDNDbmRlTHlMcUFzRkJCODNmTXVYbW4wTUUyU0FDb0NMSXBEM0VvVGxZU25VengzUkw5QzRaSkxWck5McXpUWXVPZnVkSU1BQjRNWXNLVWs3VXo3ZGtPcy1WRmphNnhwSlMxYWfSAacBQVVfeXFMT3RHRGVxMmZ4Wng4NjVra2tORDBUN3FJLWJEczgxa2FGYkQ5azBvbS1GckdsVW9OSDJQOEtuMGhoaGFmM3lNWnJVTlp2RDl5WlFjRnRKVVJjc2NJZS1CQzFEczhTcUxJWFJZeU9RQ2ZOUlctNWpnbWlETm5pWEE5S3VoS0tpSW4yQk05NUpFQmxDVzJtNVBWSms5SU5JMzVidGpuM25ROWs?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:35:35.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Zamora y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNW5xQlBQUktKUUljYUhWSnJLR19HSkt5SzBZOVVHaUh6Ym9JZDdQc0N1MHRjSHRXam8xTVgyT3NkX1UxRkFMeTI2WHlfVkJWMUx2S2dmZHpOdUdHc0ZfVDJnNjNYQ3lUZkE3RVlDcWx2Qmg3ekZkVDNseEpqNFIyRHRQU3FkV05WdEhRMkFqZU9lMzU3LUtkTVhKbklibmxCbnfSAacBQVVfeXFMTWFpdm9xblBGX3lOdkdqVGtQcHFFVkVOQXBCZlB4d1M4VTY0emZrbmxPQWJBanJ3aEpSUFNqVFF6Tmk1dVZuaDAxOTZkQldjRG9tRDNDTGlIX2lJUVBKT3dsX2FaZENwekViQlYyR0licTB6ZjF6c2xqeDF3N20xUmxPX1FXUUVXMTVWRURiSmNUYUxXSVBRMFdDRlpQN0Z1aVIwM3RqN0k?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:35:34.000Z"
   },
   {
    "titulo": "Resultados del Senado en las elecciones generales 2026",
@@ -1849,118 +1933,34 @@
    "fecha": "2026-11-29T22:26:27.000Z"
   },
   {
+   "titulo": "Resultados de las elecciones generales 2026 en Murero y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM1gxY09tS3YxX3BxSE1iOVBubEQza3lETy1wZEpCQUNiNGFXbEViLXN1QUFaSEhRRk1nMzl1SjF0QmRzbTA5V1JfQ25xVlY5UE9zczFkd2FjNjZHUjVCS1BSU29pWEMtckxWNzgxWk1ZMVFBTHNHRzVvdFNoZjlGMmVfT1RBUXAtc2NWUUJFWTJVX1VqMUhvOVViVThZRDBiSFHSAacBQVVfeXFMTjBLMTN5anhtZjVSQmRETmtWYVZlU1RCU00wWmF4ZzBHU203MzZRLS0zSVdqeXpKcXEyNFFNRmtMb0xVMFNybHhiMlV6T1pZQ2JuMU8zYTRxaFp3N1pCVmEzX05pMjlabk15azdkNEZXTkRfdG5XVmhDWVB6ZUY5cHJmWjRJMHlXVjNKWFlZV2pwVGNnclJLakJqSklqNDdTcmlkei1sTlE?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:25:12.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Nonaspe y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWphS0QzMEo1Ujg2X3RGSlNTa21nUUg1RTFCYzZVUkxwRWt5eDM5MkNaV0IySWlDcnlncHFsSVdyVlhmTkFhZ3RWMEhZNjh4NTRNeElIcFAwUmlVT1B2ajBYblBGUkJ4T01NNnNvd2QycE9ZdWM3d0tURThXWEM3alN5RnpHV05WZ3BWdUlKeTRjdTRMTGJBS1phaXBqZWd4MDlJ0gGoAUFVX3lxTE92RmJmMnpsVVdhaFU4ZGhxdFhZN0RUdV95Tm16czlETm9OU0F3enNjQjFseDBMZHFoUzFsOUo5OWNHQXgySWhTTXZFcUdHV2REbjRYYTVUX0lfcUZHeXUwbUlBYTg0VWEwMFZ2YXd2bDAtX2FqSlVMZGROc2tTX0hINEliY3JvamVvVUNLaEFoX1cwUU04YnA4Q0JUQnVPZ21OaDNsbWl1OQ?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:25:12.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Nombrevilla y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzhQSjN1UFFOSzJYbVpFREM4UDVZcE1reWRHRzBFcFlsTnFiQThPcTNOQmxBOTQ0a1BVWER0eXRPdEhNYXAzbkNUcURfQWc5Y2R0SV9UNC1maFRYNlZiUFp0UE11X1EwT1ZPcTduNDFsWVJWeS15VXEzM1ZrR3dNWHBrZHBESEkxSEF4bVJiMUJ4NGltVGtJZEFfZUgwVzF0QlViMXBzMFjSAa4BQVVfeXFMT0RvRXNMcWRfeVczZXJycUVmeHRTa0NGSXV4Y0xmUkdRYzVYV2oyZW9pbS0tNERCVDJtNTA3OUhKeWpHNUc0c1ZZTDYtejFwUWpRUGtZYXpnQ2ZMeW5KWWlrZEVsQm5NenN5RUhIOUpDYzBZbmRQTFIxMW9iWW15b19hNWVCcl9OOU5mZVV6Y0FNNXZ6bkZmNVdSTmFoU3N6VjJpMHloSU5meVRpa1VB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:25:12.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 2026 en Novallas y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaWpJcWxQZkYtendTN3Y2YkdiRWRQX3RTREFWRVhVbWNGMmFaOVZSVjJrTHhaS19IZWlKVWc5LTRLV3VrazZsR1FhQ01EcnVTZTVyQlJlRGNpWU56c0pVWU9hcnBPeE1wQ3pSMHNfOVVRV0oydDVpOXowOUptcVh0ZTI0bGxaVGNXbFFJV0dnOHdUQ1JvMkNlZ3JzMVduRVdBQVpkaNIBqgFBVV95cUxNYnBZa3ktcGxFSS1tUy03SXhXN1M1bXE3bXBSMGFDNUp1QzR0Y0x1MDI0Z254OUVfR2ppRHlibkg1ZUliYjNTc2RodWdXZzVBcXV4QWlkNFpnX3cxTFZpeTFmcnhWdVpKMnR4VHh4WENzN183ZVFXN2piUDNZekg2dmJPVDZHVTMwNmh4TmF5MG1wWmJ1OGJSNmxJcGtHTzEyRXB5OEFCczl5dw?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T22:25:12.000Z"
+  },
+  {
    "titulo": "Frente Amplio sufre una debacle el 29N y se cierra ciclo en la izquierda con el peor resultado en 15 años",
    "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-sufre-debacle-29n-cierra-ciclo-izquierda-peor-resultado-15-anos-20261129232402.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T22:24:02.000Z"
-  },
-  {
-   "titulo": "Irene Montero abandona la política tras quedarse fuera del Congreso: \"Asumiré el mandato de las urnas\"",
-   "enlace": "https://www.eldiario.es/politica/irene-montero-queda-fuera-congreso-logra-escanos-confluencias_1_13703212.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T22:20:49.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en El Maderal y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWlMYzM0NmRKWjRXdlNXNEVnekY4QmhZY3Z6Zk5aZ09VMlg4LV90UnBzUjllUGsxdndYal9vZmdVT201azdlbFZRVmgxbzFiZnY5NVZiOHFXSTV5WHFlaHBfY1V5UERDTzBmZ0hKYmdLQ3pJSllvS1M5U2Z5XzlFS21zaGVVR1pwQ2l4aUNOdDlvRWM4cEdVTF93M2RvMHNmQ2xsLVFrSdIBrAFBVV95cUxQdklvT1hZMVJvV012QnR5X0liTlhKU1FiRFlfVTMxbjRPUm5BMUc5RzJxQmxHa200bG40dlJlRFJSenRHN2xheHI3d3VnNmFnNFFUVVNCT1lTMmJCbVVwbkZBWW04WEFKeW5FckFkTzlOWFpsbzRhbzZDYnktVWJwcWoxMUVEMTlJcDE4ZVo0UHQ2WElfNVN6NkZHZUxVREVfZ3JnbHJGV245VW1B?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:14:48.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Guarrate y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGttWDdWRTFKa3NReVY4Y1Q4QXhEV25lV3lfSXZnTVVuSW1vQk5vQ2liVTRBOGd4RTJ1MHJtV3hSMGVfSnQwaF9jUGpZWXZPTDlOY09zZGhxS2dpYktfNjNQLVZqTTBrbGxwV3dkMUpycXZrTWxBTmpIYWpQNG9HSWdlOXkwTFg0OVZPdmtnN3hiUUVMZGdsbDFmNHNHN0xLS2piN9IBqgFBVV95cUxQOXNLMGJRYkpWX1l4N1ZfSUN5MU92bHJrVkpwaGtXWWZHUDJYeTc3NXJ5V3ZfS3o2R2JQUDdCa2prbUlEeG5MMkNWTERJZTJqS3lXQkVLNXBaUS1vWDFKWmlvckZjd1EwOENRbjZiRjJUMk1RekdacGZjclQ1M0xtVEZ2RmhKSU9pYm5hUmk2c2dGR2huelFVUEltdjhqdVh0Y0VWQWV4OXRFQQ?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:14:48.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez pierde el Gobierno y evita aclarar si dimitirá: \"Este final también será un nuevo principio\"",
-   "enlace": "https://www.eldiario.es/politica/pedro-sanchez-pierde-ocho-anos-gobierno-queda-aire-liderazgo-psoe_1_13703562.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T22:09:48.000Z"
-  },
-  {
-   "titulo": "Quién ha ganado las elecciones generales 2026 en España",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXk2Z2lnOVVjZGdvbVlKc0FXQXdHQjBxRkxSWFMzaXd1cl92Q2FGOUUxWGhfVmVzZXBveUpVZE5WSlpRdEEyUHlJdWlUWkhHZEtVWHJHdm0wS0dyeE83WFBvd0RoN29NVGpKVV91VlVWRnFUTkYtWGtmQWtkSDd4MU0yd3BpR0JNRV9Bd0swZGhndml3MEZjMlU1SkI2VlBiVy1vOVhB?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-29T22:06:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Almàssera y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMU9rZVA3a3c1Mm9leENpQnZubDNQWGVRWkktM00wc3dBOTgtaDNEWnhUSjBrc1FmcnNHVk9RaVg3OTJKSHVoOVRQcWdZNTNoTkt3ZGMxb1YwVlAzQTV2OU4zWUhqNlZ0elVpVkRVam5EWkM2YjR2enhPYTlDYXNrOHpCSUU4ZEJjQWR5OXMyWklVWl92MHFUdTQ3NnZGNTZQNGd5REVR0gGrAUFVX3lxTFBfSElQeENDMFM3TjBzc0p6bzYzelJNd2xzblZhNUROcDc3aWJwc0RqbzVVdldocFJHSS1NSC13SGhoX0Z2Qkxqdno2YVdzRE9sOW5jQkptWE5YTThZVmNkdG9fTGxNX0lGd1Q0bEFMVi1Wb3ozR1JFWTBjbE1rMDNmak9JcDNrNjd3SkdhUTVCNFp2cEhNSnJCdTVKRm5tUV9JRGhIR2dqTnZjOA?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:04:16.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Alfafar y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEoybnlVb2cwVms3TWsyNjl1b2NEMHZneUpmMnZEaE5IVEJNWHo1b2RZbDZ0OGxNRXpkN0U1ejJtTmVXVXU2ckZHcmFvdUVEVG5XeUhMTW5EU0lRaU9HaldVbTNwcWpIRzRBVTBjVGVoRDd6OE9DcldzQnluOHM1WmF0WUFRLWttZHNSbjl4MTJLWHJESE0zbnBwNU1XLXhLTnJF0gGoAUFVX3lxTE1kRHhhYTlwYWpLR1Zfc2o5dHdMckdKQnpUY3ZpVlV0aDUtSlYyaEkwTWJSemk0RnJ5YkRidG5lMDlLRzd5ellmQmJES1BxdDBKZnhwZFIyYmlLMExSX0pxeTctZ01zcG1wbFp0Q01sN3E3cGMtMVN5RHpvaUtmSkFVZnNSV1prOVRqaTdqa3VIY3M1TWx4cjEyUm9mb0RMUkE0T0ExeGgzaw?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:04:16.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Ayora y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemM5MzdYazg2TjkzR3puQVdzVmRRWVlwMkRiTXdGVW5LOEZwRWVsRUZBWjR5R2JPQVZGYnhfaGJudE5hT0tSNTNjYjhRZjVxS1RQNzJTUlV3eTl1U0d5RFhxQ05QdWtxc2xsT2ZYOU94MFNPUlQ3c3Zmb21wemtDYzFuUlRkdXZ4amtrQVl5b0t0bTZpcjNwcUU4UFBsYXQ30gGmAUFVX3lxTE9JOWxuN1h3X0FnS1ZnZGIydHcwdEpsVWhzLXdYWTBXVzhCejk0R2xzZGdiZnE2bV9qaUhzdlNwT1dqbFRTWjNPSFM1aWMyQlZqd2FWVmVBX3kyb3I1T2tTb0JjTWhHbG5sQ3BIM0Yxc183b1Fsa0tOZldLZEJNRWhxMHFiWTM3V3NtY2cxQ0c4dzVfN0owNlUtQ1I1UkhJVjJnNHNwdlE?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T22:04:16.000Z"
-  },
-  {
-   "titulo": "Los resultados en tiempo real de las elecciones generales, municipio a municipio",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMW94MENkSUtPdFFGemdmVHdNb3VQQzMzQkZMS0JBcGEydGh1SGtCdXBjSlJMNXR2YTZUN1Fna0t4eWZoaGJ1RHhrNm1pWF8tM3BlMmM0QXIzbllPOXdVcnZxQUFWaTdHMlpWVjdBWmhrU3ZWemhtQ1FvOS1QbUx3UmZGVmFfOVBUUzd5a0Jhdy1INEk4TENxclNxMXhzQXJUSE55T2ZUQVlIdWRj?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-29T22:04:00.000Z"
-  },
-  {
-   "titulo": "Podemos se hunde en las urnas y deja a Irene Montero sin escaño",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkFFT0drU2N6X1ZTWk90ajFnZ2F5bzNEbGhPR3BsYWQ4cmM2cUNyc3pISTdOX1poeGxXWTU0djFlenFKQzQybDJuSWJ6eXYxTk1tdUZ2eW5lMURzWUpKVWFZeWFhbFJFallieEwxa3Q0ekJFUDBobi05VU05QURwR3VmZGRMQVV6VTV2b2xCd0VNSW5MN0liMF9vbkRmRVdzV3pWS1RrZnpiUkZ1c1RUeHRXbE1RZHBSQ1N0YllJOGNERVM10gHYAUFVX3lxTE95XzJSSVEzbkJOdzVRZEhUbkVhVFdyVUVQSHVSMXpHYWVEX1FMeFdnc0pIV2hUeTd4TUJYcUViZTFXX3U5d0NuWll5ZWtsMXU3RHRzSUtnb1l5MWphc19EWGNWbXhIb1IxQnFlanJWOTdYZXpkNy1UT0l0bWhhcWhsWXlaV2Y3ZTNZcTd6cXAxemxrRXo3VWlvem53YWpzY0Y5SUh5VGcwUDlVMFNjN2t3Q2g5WEdVU1UzQVFYSUJ4UjBUQUJxOHdjMnBMWVRwWjVYOU9EQ2FKYw?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-29T22:03:37.000Z"
-  },
-  {
-   "titulo": "Elecciones 2026, en directo hoy la última hora: PP y Vox logran una amplia mayoría con más del 92% escrutado",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFgwblQ1WjlBVV9COGlQRl9rVDFhSkZHdFdHLXVLbVJobHVaVDNfczRQbFctc3MzV01PV1pKMzlWWVg1dENQbHJsMmxIcjRSVHBVdFFHX0hlS1lwZGFFTTBtUTVPaWJHOVlYdThoSFBGOHJaUUYzVkRxWU9scWYyS3VCczJtSGdaT0dGLVVRVWtvdk1aVEhvRTRkWGVWTDhGd0VjU0tWWTJsMVU?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-11-29T22:01:00.000Z"
-  },
-  {
-   "titulo": "Un PP eufórico celebra el triunfo de Feijóo en las elecciones",
-   "enlace": "https://www.eldiario.es/politica/pp-euforico-celebra-triunfo-feijoo-elecciones_1_13703568.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T22:00:34.000Z"
-  },
-  {
-   "titulo": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox",
-   "enlace": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T22:00:08.000Z"
-  },
-  {
-   "titulo": "El PP gana las elecciones y suma mayoría absoluta con Vox, el PSOE retrocede y la izquierda estatal se desploma",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-gana-elecciones-suma-mayoria-absoluta-vox-psoe-retrocede-izquierda-estatal-desploma-20261129225713.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T21:57:13.000Z"
-  },
-  {
-   "titulo": "Sánchez llama a Feijóo para felicitarle por la victoria del PP en las generales",
-   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-llama-feijoo-felicitarle-victoria-pp-generales-20261129225509.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T21:55:09.000Z"
-  },
-  {
-   "titulo": "Alvise fracasa en sus primeras elecciones generales y se queda fuera del Congreso",
-   "enlace": "https://www.eldiario.es/politica/alvise-fracasa-primeras-elecciones-generales-queda-fuera-congreso_1_13688340.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T21:50:37.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026: los votos que gana y pierde cada partido respecto a las elecciones de 2023",
-   "enlace": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-votos-gana-pierde-cada-partido-respecto-elecciones-2023-20261129224651.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T21:46:51.000Z"
-  },
-  {
-   "titulo": "MAPA de escaños en España | Así se reparten los escaños de las elecciones generales en España de hoy, domingo 26 de noviembre 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0xzODFUdzlWUlFxWDhDT0ZmLW5UMjBhWl9wNlhRTHYtTWdIVU90VHh2TlRJUENaSmZwUEJZT191aHhlcGdrYk10MEpsTS0zUXZFem9MZ3dGRTN4alozeFViZ0R2a1FvX3Vna0pkVGJ3eGRabGN2cDE4MGhUYWc2WDNCODN6YUtfRGRnSnlJallRdWhzR3hJZl9QaW1SbU1rMTdCLWVXNVpsa0VJQUxfNVFVOC1TX1pPcUozdW0zVDlkR2d6bERLdzRmMXI0YUNvN0RyUFBMdTlib2w0X284a3lGR1o5bnc2WndBU2FEVjVLY3JvYWhUTWwxcVFScEl6UXlmdXN5aFh6ZEVyUzVXZzBiTUZxSWpYX1N6RGpKempZVFliMkVsdjlnSzd6VmNlYmxiTw?oc=5",
-   "fuente": "El Economista",
-   "fecha": "2026-11-29T21:38:08.000Z"
   }
  ],
  "partidos": {
