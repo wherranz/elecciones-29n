@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:30:37.727Z",
+ "actualizado": "2026-11-29T18:35:40.641Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1710,46 +1710,40 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales 2026, en directo | La participación sube al 68,15%, 15 puntos más que en 2023",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMljSAYQBQVVfeXFMUF9kY1R4cU16VDU0aEhxQS1NWnNnYkFWM2dQSHQxel9sNTd4TVpzRDd3RlFjcm01UjBEWWxmSWlTTlBJa003cUxrVTNGaWR4NkNUVjJseGlpZW9IN3F3eDlrQ3VMaTJ4NnNpNE5xd1R3MnJ3d2RIdWFDLU9zbGUyZ2pKN0tk?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-29T18:32:16.000Z"
+  },
+  {
+   "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
+   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-11-29T18:30:29.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T18:30:00.000Z"
+  },
+  {
    "titulo": "Elecciones generales en España, en directo: récord de participación a las 18:00",
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzBlLUtVRE1RZ0FDRktEQ01wYlRpYkxLNmx5cE1VdGVfSTFGRWZtRC05VW5fVzRmb0VfUzZUalZFUnhZcnNLN2VEWXJWNzRGbnUyWi1YeTJ3cWo2YTZiTkJaQTdUOTRIOWd1MjNLNWVkX002RU9iRExwMFRMcFNsOEkxMzJTOHR1N0dLVVctRmg1d3V4djNhQ05oWmQzVHVGQ3JpbU5wVUxDYW96bUc4S3RkU21zMTdhbThlZ2ZUT0VDTFhpUDVOYlYzNVdSOTN5eUtJNnJGR09hZw?oc=5",
    "fuente": "Cadena SER",
    "fecha": "2026-11-29T18:24:42.000Z"
   },
   {
-   "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
-   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz0gGbAkFVX3lxTFBvTXNyTUc4ckFwZnJfSDcydklCaVprSEx0TUktLVdJYVA1WlNhVTR1bkkxX3dIQ216TjFOOGEtZ2JNTHg2VHlIZ1dmeXNjMW1aNHF4YlRReXRzcnhlaFJOd2swRDg1Zlcya2RIRVhnVjJ3UjJwQ2lVU3JQcHNyWFQzYkFONkJldEVtel9QNzlwM182QUItTzB2TGoyWHAya0tKdnpqb2wyRUtaaDVibl84OHVSb1VkNmc0SjI4VS1waDBzZDBiUUFCdG5fZzdBU3hwdl9hR3RrZWNGajdISW9wdmNYakM3WEJFSjdZRW1WSExDREJFamVsZGQxd3MxdXM2RzhRYVk4X2VqMU9JTEZJZXVrQW1QQWpFdlU?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-11-29T18:23:22.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién va ganando",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-29T18:23:17.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026, en directo | La participación sube al 68,15%, 15 puntos más que en 2023",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMljSAYQBQVVfeXFMUF9kY1R4cU16VDU0aEhxQS1NWnNnYkFWM2dQSHQxel9sNTd4TVpzRDd3RlFjcm01UjBEWWxmSWlTTlBJa003cUxrVTNGaWR4NkNUVjJseGlpZW9IN3F3eDlrQ3VMaTJ4NnNpNE5xd1R3MnJ3d2RIdWFDLU9zbGUyZ2pKN0tk?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-29T18:21:56.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fuente": "El País",
-   "fecha": "2026-11-29T18:21:07.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026 en directo | La participación a las 18.00 horas se sitúa en un 67,71%, casi 15 puntos más que en 2023",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-29T18:20:21.000Z"
-  },
-  {
    "titulo": "¿A qué hora se sabrán los resultados definitivos de las elecciones generales del 29-N en España?",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT0c4UzItSEs3WlJiWV9nTzI5MUkxTW1pWE50NEtHeU4tY0tjS2I4QWFyWE1ENG1SWlgtdkhKZEJ2dnRxYkV6bVBVRTd2VXdvOEhLYU9NeTMxYjdWV0RQRC1HbnNUVnFfWVVjOXRjQzdrVWZaUEg0YjVVSi1wbnVlSW9WSTFabl9IaURQVWMyWTlXaU9vQnlMRjVwYnBoUURua01pTXNBdThCQ2FrbTN1dF9n0gG3AUFVX3lxTE1qdVBNYkMwQ2xkX2pYUTFJMmdLbmlzS09HSmYwVTRJY2ZmMy1sSVlXUWtzNEdKSUtWWm5aQ0czaWJrX3Vad0luTDJWQzRwUDFJck1oYkNHa3NnZTdPMkVJTW10REVDRWdNY3QwemFXTnE0VUNMeUlwY20tTXhBZDJUOVRFRWRzUXdISUNRakgzLXBabGlLSDRLdEV4UTMzNVNXWmZINW9mUVRpbXRMR0JGMkxiVXc3aw?oc=5",
    "fuente": "OkDiario",
    "fecha": "2026-11-29T18:12:00.000Z"
+  },
+  {
+   "titulo": "El Pactómetro de las elecciones generales 2026 (29N), la calculadora de pactos de unas elecciones generales clave",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSmNUN1lnTU8zTTBPaVRFZFhnSDFISDl1Y1MyLVpnS0FLcWdnME5wQ0ltMTlIMnpDRUpyR2xHU0NGUXZBYjMtTzd5ak9iQ01rTG1iWFVMVXVqMU9zRHh5WFRQTFhzM0ZFWHdNOXFTX2dhOTNpWTlVblk2QkpqdHYzNGtaWUNLYkVCbHJONjJaeWpuMWxrU0NQYXhXS1hYNVdqWjBlNHo2N0tlVnFiaGJRUXhHbWdpSUNRNmhjc3dHRnU2cWJnSFJ6UWkzY0xmUklieVdUSFFCc1N2XzZNQTIzY2RGajBTVV9oeEhpeVNCNXItckdWc3lCVEF6ajQ2eEnSAf8BQVVfeXFMUHRVN1dFWnk0cFBHWWtqWHQxMm9NSUpIRmlodm1md01vcG5WYXpZa1A0QzdiN0d2bXRNakNBTFZDYWFRaENWOE9jSWxHMVpiMnpINnJVYWt6NjZqWEw2TU1lbWxZdXJDY0o1THpMRmMwYTZmRllLeDhybDNkSjRaMHNkMkpTS1p5VEl5WlI5ZW9ld2xIV0lGdnA4U1hrYmNFXy05V1p4RWdIMFQyaVRxWHRCaWN1OFcwX1ZlSlZsS2o5Wjl6bnVNWHdzeTZHN0dGSHZKRU5QcVFpcXJmSHIxUDlJdm1LS0FUWi1DN01YeDdBajI3ZDJpUlk2bi1la21F?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-29T18:11:15.000Z"
   },
   {
    "titulo": "A qué hora salen los primeros sondeos electorales del 29N y cuándo se conocerán los resultados",
@@ -1888,6 +1882,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzRtY2xyMk1vLWZtUC1zakxhUTRGY0d1dmhUalFtNW02N3pyNDRWYXgwWi1zcjNqdm02M0c1U3RYcW5fSklnRHU4U01rdmZiMm1aZ3ZnUnp1MDc5S1Y1Uzg5LUpTRDVUR2RzaUEwMHVZbm8yM3dlUkZVTzZCMUFpZTlEUkhTbDNqQXY2bzRjUm9VcU9FOGFoQVRUWVBzTDRVNG53ZVptTXZUWFBYcS1lWE5jN29id9IBuwFBVV95cUxOS0ZNYjlMOU1wOXJQS1ZXNU9wbmIxX24tVVZBMC1SblpCMU5tQlVfTW5GeGVYYXh5eEJXRDlNR05hMnQwYVF1ekdGUkhhVThXT0V6T3VPUGJEUzREZ2FxSmoxbjVKU0JPSlFVSTdFLVhqSG9zdk1sN2w3SXZnSEI3ZWt0b1dUVUc2YlRFeVVQRU9jVFFKSGhlR2pYZ2x3Y3RVZFNUb0RIQ1UxQlBDX1pZcG9PandwbXNKMDFv?oc=5",
    "fuente": "El Debate",
    "fecha": "2026-11-29T17:06:12.000Z"
+  },
+  {
+   "titulo": "La participación en las elecciones se dispara hasta un récord histórico del 68% a las 18 horas, 15 puntos más que en 2023",
+   "enlace": "https://www.eldiario.es/politica/participacion-elecciones-dispara-record-historico-68-18-00-horas-15-puntos-2023_1_13702947.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-29T17:05:40.000Z"
   }
  ],
  "partidos": {
