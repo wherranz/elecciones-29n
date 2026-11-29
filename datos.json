@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T20:22:20.077Z",
+ "actualizado": "2026-11-29T20:27:22.878Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1710,10 +1710,28 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Con el 17,4% del voto el PP y Vox sumarían 177 escaños",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T20:24:08.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales 2026 en directo | El PP lidera el escrutinio con 131 escaños, el PSOE le sigue con 113, Vox suma 47 y Frente Amplio 13, con el 12,57% escrutado",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-29T20:23:11.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales en España, en directo: PP y Vox sumarían mayoría absoluta con el 14% escrutado",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzBlLUtVRE1RZ0FDRktEQ01wYlRpYkxLNmx5cE1VdGVfSTFGRWZtRC05VW5fVzRmb0VfUzZUalZFUnhZcnNLN2VEWXJWNzRGbnUyWi1YeTJ3cWo2YTZiTkJaQTdUOTRIOWd1MjNLNWVkX002RU9iRExwMFRMcFNsOEkxMzJTOHR1N0dLVVctRmg1d3V4djNhQ05oWmQzVHVGQ3JpbU5wVUxDYW96bUc4S3RkU21zMTdhbThlZ2ZUT0VDTFhpUDVOYlYzNVdSOTN5eUtJNnJGR09hZw?oc=5",
+   "fuente": "Cadena SER",
+   "fecha": "2026-11-29T20:21:21.000Z"
+  },
+  {
    "titulo": "Elecciones generales 29N, en directo: resultados, recuento de votos y escrutinio | PSOE, PP, Vox, Frente Amplio",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFE?oc=5",
    "fuente": "Diario AS",
-   "fecha": "2026-11-29T20:20:15.000Z"
+   "fecha": "2026-11-29T20:20:36.000Z"
   },
   {
    "titulo": "España: Llegan los resultados de las elecciones generales del 29N, el PP favorito",
@@ -1722,22 +1740,10 @@
    "fecha": "2026-11-29T20:18:56.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Con el 12,5% del voto el PP y Vox sumarían 178 escaños",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fuente": "El País",
-   "fecha": "2026-11-29T20:18:51.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales en España, en directo: PP y Vox sumarían mayoría absoluta con el 12% escrutado",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzBlLUtVRE1RZ0FDRktEQ01wYlRpYkxLNmx5cE1VdGVfSTFGRWZtRC05VW5fVzRmb0VfUzZUalZFUnhZcnNLN2VEWXJWNzRGbnUyWi1YeTJ3cWo2YTZiTkJaQTdUOTRIOWd1MjNLNWVkX002RU9iRExwMFRMcFNsOEkxMzJTOHR1N0dLVVctRmg1d3V4djNhQ05oWmQzVHVGQ3JpbU5wVUxDYW96bUc4S3RkU21zMTdhbThlZ2ZUT0VDTFhpUDVOYlYzNVdSOTN5eUtJNnJGR09hZw?oc=5",
-   "fuente": "Cadena SER",
-   "fecha": "2026-11-29T20:17:13.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | El PP lidera el escrutinio con 128 escaños, el PSOE le sigue con 113, Vox suma 47 y Frente Amplio 13, con el 10,47% escrutado",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-29T20:16:59.000Z"
+   "titulo": "Elecciones generales en España 2026, resultados y escrutinio del 29N en directo: última hora y reacciones de los candidatos del PP, PSOE, VOX y Frente Amplio",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0RURXU4dnpTRUlwWF9nZ2d0TlExaUE0Rl9kMTl1R3JUTi13OVJmU2Ztbkp6VEExZzg0eUx4enBtcmN0NHFoRzlyMTZaYm1SOTVlTm9QLTJzVmstbE9jamlvaUdiUWZHbl96dWpURENrTEhwX3lacEQ5b1BJZEk2Wk1HQkdyWDJVS25YOWxOaUNWTVpYTGhDQ1RsOWJjNXNKZmt0TzViZkRuWGFjWlRDV2FDMUVxSkhQZS03M0dRdWx6LWxS0gHEAUFVX3lxTE0yOVFaMV9JM2NLUjRPaUpyaEFFNlZrZXhkZDVxOXhkVGxzb3gtcXRKSXU2Sy1iR0VWUzZsMDFVYXFqS0QwUnRiLTJDTUE5eWVWOGcteDRKY242QVozTFZlSG11VXRPb3ZPWFY0a2ZMV3dUb2psckN0MlJwbkZNcWNLMi1zVG83bGMxdFh6UkJCWlNTaGJtNFdlQTlKU2RPLVN4TEJmS2xleUxHcExSWTNESGlyRTRGYUNzbGNEOG5kSTBYMUM?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-11-29T20:14:00.000Z"
   },
   {
    "titulo": "Resultados provisionales de las elecciones generales 29N en España",
@@ -1770,10 +1776,28 @@
    "fecha": "2026-11-29T20:01:38.000Z"
   },
   {
-   "titulo": "Elecciones generales 2026 hoy, en directo | Participación, votaciones, quién va ganando y última hora del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMndENFdnRG1EOEF3QVdTU1h1SEhlZzZuVjVGd1psdi1uQ1BiZWJKQ0h1M05VR0xqbExtSzAzWm1tdWRiNW5EZnhsVGlsTDFERDBlbjdsenBvYTk1clhtNWExMmlNanZxUTM3SGZnSlFTQmJzWld2VTUzUXhLSEJQTGNEQXhrM0F0aWRmVWZZdFpEcXpZZVM5dmRmYkxlWXRzU3lDbW1kSE92NVVDSm5MOFVtRjRsbDNybU80TjhET3FjYjVva3pyN0dULTFHVUE?oc=5",
+   "titulo": "Resultados en Establés y ganador de las elecciones generales 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDd3ZUJ1LWpmbzRJRkZsRU1KcHd5ZDFaNDBNdmdKbjJNMU5GUzhLZVVWVEVrLWdoYmR3b0szUzN0cDl1c0hud1p6aWN1d3B5Y2NiaWg1ajZMd1Q3ZXh0bEFPWW5hdTcxb3JWQVRVYmdGTEZYbnItTWlCWTFOczUwTHhHa1ZqRHN1d3JyLTNYb0ZIYjZpdnV3V2pVR2xucUtvV1dkbdIBqgFBVV95cUxNam5JMUNoalBGblk3Znl1VEpUaGlWZmhKRVNDUFRiM3B6MXRXRDl6ZTFXVzZVbXRuNGlfZXFpQm5rMEppWXFrSUczX1NpdVV6MWRXSm9nTHA2TmR5b0lfdkEwTENPanE5WjFMcGlsQlBCZmZtWC1JZ0swTHRmU1NlSzRReVBvby1JNTdoZHNvUjdjdG9YSmVuOWJra2tmMGM1RE9zQjVhUzZXUQ?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T20:00:00.000Z"
+  },
+  {
+   "titulo": "Quién ha ganado las elecciones generales 2026 en Ceuta, hoy, domingo 29 de noviembre 2026 en España",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSmdna28xeTVCSlphMF9LdWRZdGdxdUExbjZBeTdNSXVDZ05MYzlRLWxXcTNXQnhucXkzMFNJY0dqQVREY3BRNlB4QktmOUwyUFAwSmx5WG9qZmxkLUttRHJ6SDRGVWxjSDh2dWRmdjMwOEF2R01ONjMwdVI5MDZBQ0xseXFiTk1tMXZaRWhTUUZ4QXdpS1A0TDU0THhTMW5kRWpuNHhqYl9HVnplbTlqeGVKckp6VmN5dXIzMDNqaXNQU2tuR2Z1dWI0cEpmV0wzRldOb0FzREloNDhGMXlPaHBuNHI0d29hTjBJcThCYktfbWZEejF0MNIB4wFBVV95cUxQMFpDeTZIZ3JjQVZKRGZhSUp1TVRDVndsM1ZxMms1S2tmdHluaHBVS2NGd3ZuLXNHdm8zRTZnMTBUellpaFE2MTBKZmFzNjV5S2NvUDJNekRhZ1IwRVJtSDdLakRuR0R4eERCc1U1ZTY2WjR6ZHJwRG9BRG8xM2lSdFg2Y2FWLWh1R0JZVjBWazlKaDVHXzJwMHNuR2hQNmRWNjk1MDROcll0ZkxiZkgxVGJKZ25KSmlaMWlYSTdqMFY4OWpnRHZLQnQydFJGbFZJcXc1ZFlMaUE2c2I2Y3dHdzhQaw?oc=5",
+   "fuente": "El Economista",
+   "fecha": "2026-11-29T19:58:50.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026, resultados en directo: escrutinio del voto, ganador, participación, reacciones y última hora del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMmFSeHRnRXpLM2ZiZGQzZmJieFBjU0RfTUJmZTZFX003QTA4ZkNwcml1U1I2QjdpX18xWkQyRjRuMy0wSjdNWW01d0taQmpsb1hocWJjR0dWY2dmRkU5YURPZExHMnlQOGdtOWlqREdLSEdyLU5TOW5QLXpyWEx5X2xKalRGOVpPREVhU3JUQWtLMTRnQ3lZWHNqbFJ5Q0JwbmlXLTJUUnVjajNPSGlVcVM2OWozN3dZZDFQMmsxNXN0MWFSZ1lfdUU5bzh4ZXhGdGhiTFJtZlJLMnNLcklnbHBaVThnVDZ2MjZfWktmTQ?oc=5",
    "fuente": "20 Minutos",
-   "fecha": "2026-11-29T19:55:46.000Z"
+   "fecha": "2026-11-29T19:58:31.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales en España: escaños, votos y participación del 29-N",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEFMMDRjLWdhajFsVnd3QXVaX1Y0Nl9pMm02ZmJBbVZaQ3FhbWo1ekRERUwyNmxDUHp6OGYzM0RkU1UyNWc4Y1NlREZic202VHJNYWZCSkozaTVXSEM1LTY0eFk1MWE2Y0lLaGJhUmxhZGlMYVlpSG1PVXE2bC0wYVQwU19rN3R4WkJwT1JnLUh2b0xLRHo5VFJrWFhKU1hIN21sZExmelA4Sk9tRW0w0gG0AUFVX3lxTE9BMm9iMDRTQTIzdUkybW1YTlJpekpESHJId3YxUm5zb0FKRHhtVmIzWl9VQl9lcWZvQnFZYlo1Z3N0aXhkOGFfTkdTNk1Ta0UxSG1PTUNXeHF1bWxobl9Sa3ZXakUxelVLb2lvX3hvV1U0X2c5MkY2UzYxSlIzX19LcXRXVXhPRkNwZkE1UUhqSzlFVGl3Nm1hMk9MWF9qNmpRang5SXQ2MlZKTnVVdzVydDlhSA?oc=5",
+   "fuente": "The Objective",
+   "fecha": "2026-11-29T19:55:06.000Z"
   },
   {
    "titulo": "Sondeos del 29N: quién ganaría las elecciones generales según las encuestas",
@@ -1848,12 +1872,6 @@
    "fecha": "2026-11-29T19:23:49.000Z"
   },
   {
-   "titulo": "Empieza el escrutinio de las elecciones generales del 29N: a qué hora se sabrán los resultados",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWtORm4tMGZYa2R5VWJfSGpMc25hVld2cEpxVUdWSVVMVHZyTEphWUdBNlRNYkZOMjRTbG4xNlo2QVluYUJaY1BxZXpLT3kwTkJreXplbGgxU0pxUjU5NkRDNlV4cjU4cGtCRFF1QlBtb0hfQXM5aHpHcWdpSDh5VEdDQXRNZFZvcExsb012cU5KS2FMaFl4M0ZHQVAzRF9TQUZrZ2VmSS1OcVVNRDA5M1E0cnZXeURMcDg3cmx4ZERIZm44UnFGUGxwWmpPNml4Yzc1T29lMmbSAeYBQVVfeXFMTmx3LU4xUW9hWG5WSDBkaWoyUlB0VlRoUEFQeFI3SDAwTTdjenVhX0Q2Ujk0YnlrSDRNSUN2UGpBbFQ2LVMwWVlUa1hkOEtoUlBDZkNMNnZLWmFJQzhiZ0tRTXBMelJsdGhUWG1XWURhT1dSN2ltbVczT1RuV3l4TVdEUi1pV2Z5QlRILWRIRkFxWHdwTHp3bEhJeG9aUmxSSWYtY282MWNzVU5GYVIydzlsMkJWdFN2dFJNbVJBbVpxMDA1SWttTjQ3WkdCUURpanc1VHB3XzZZVXh3UklkdldoYS1ibXc?oc=5",
-   "fuente": "Mundo Deportivo",
-   "fecha": "2026-11-29T19:20:24.000Z"
-  },
-  {
    "titulo": "Colau celebra la alta participación en los comicios a su llegada a la sede de Frente Amplio: \"Muy buena noticia\"",
    "enlace": "https://www.europapress.es/nacional/noticia-colau-celebra-alta-participacion-comicios-llegada-sede-frente-amplio-muy-buena-noticia-20261129202015.html",
    "fuente": "Europa Press",
@@ -1870,24 +1888,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-abascal-llega-sede-nacional-vox-seguir-escrutinio-20261129201507.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T19:15:07.000Z"
-  },
-  {
-   "titulo": "La encuesta de La Séptima da al PSOE como ganador de las elecciones y deja la suma de PP y Vox por debajo de la mayoría absoluta",
-   "enlace": "https://www.eldiario.es/politica/encuesta-septima-da-psoe-ganador-elecciones-deja-suma-pp-vox-debajo-mayoria-absoluta_1_13703263.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T19:09:53.000Z"
-  },
-  {
-   "titulo": "Mapa de como ha votado España en las elecciones generales del 29N: consulta qué partido gana en cada comunidad",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdUlZLU5Nd3g2UXlRd0l2cndOeExlT2xPdnBpaDFuUUFiVG5XTkh0OEhUVEJ4S3Vjdk0wYm5aY2dGSjRzY1VOaXF3NzhvQ3Q4ckl3TEhPZkIzVHQyTWdsRnZVb1p1Rmk3MmZ4MWx0X0ZwajhXZWdZUm5JaUJhWk5EY05vQnFnX3ZzeU14Q2hJQmZTd3pLcHd2ZmtHLTVISU5nRF9fVG13cWphcW01TE9rLXRTdS1haUFVd2VlTHFOZ21uRkVDaGFKS190QUhjbXNrT25tVE5EWUxZZWM3akozOTFlQnhncy1IeTRVVXRR0gGCAkFVX3lxTE9HWEY3M2ZiaDIzLUpaVmJRLXE3QjB5MUtaTGVzY3d6Q29TRnIxRDJxNmZmdkFFQ054MVlMdWpOTURHV09VaDAyWGRVN2xMQzNCQngtXzJwREtSNWJWNlJzMEN5N0R0TndxYy1rcnBJakk0Y0dTNXI1b3pQVmlCYlBvM2I5X181Q2doYWxnZ2ZLU1NlZlhwdE1hNUozWjF0YW9CMnRzZFhvZHdSeExzZHAwVkIybTNTQ0VQU0NTXzBlVVBaNGJVMzhlSWRWbjB4cmRfQ1VPRDJrdWRsbnJTaTZqcFdudGYteHNnYUU2UUZJVkJLX0NGUUVMV0VCS2tjZGtPUQ?oc=5",
-   "fuente": "La Razón",
-   "fecha": "2026-11-29T19:06:10.000Z"
-  },
-  {
-   "titulo": "El PP gana las elecciones generales según el sondeo de las televisiones públicas",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSXdCX3dWcDBEeFVNbE5jaVZYdC05RXdxb0o5c2ZVNEQzeHU2c3F5ZTVOaVNJcEJ5aGVlbE1BNmZrRVB2X0I1WlphVGhSR3RzYTVWbUpnS1F4amhIVFQ3OXhXZXhCOU9NdEgzZVo0ZlJ2LUZaWDdDak1CczNJa19lYWFmMndfYnU0aURpZGwtdDhNQ0hlOEpwa1RHdzdSUWtCaW1nX1RYOGVqckF5VHV2cGN1NUxLcmNnSElOcTdHN3hjUG9aNXFaSDI4VDZaaWpBbEJ0MkJVVndxNVnSAe8BQVVfeXFMT3JHcVZOcFFDR2xzQy1iZGhTOHF6WjJiWGFlTUgyRVFnRWdkVEt3ZjkwVE5ySTVvVm4tWmQ2WjZzOF9aSk43c1NCcHcyUmFyb3BKSEJDbTRTS194VFprUjBuVkhiS3VVUGVyLWFaLVJKQkxBTnFQYUFlMkhacmx3YXh6M2ZhWDZMaU1pcnRTaWYtLTBfQkJETnk3dE5zQlg4RWhhSUsxOWRXSi12b29FcDhqSXh3MDFndjZ1azdxUVdlU29vc1JzMmtHX0Q0UUF1UmJjVFZhSzUyUUFMOWE1OTlWcXpMYzRPTHFHLThSSVU?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-29T19:04:12.000Z"
   }
  ],
  "partidos": {
