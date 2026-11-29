@@ -1,0 +1,38 @@
+name: Actualizar datos
+
+on:
+  schedule:
+    # Cada 10 minutos (GitHub puede retrasar unos minutos las ejecuciones programadas).
+    # Pasada la noche electoral, cambia a "0 */3 * * *" (cada 3 horas).
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Descargar sondeos y noticias
+        run: node scripts/actualizar.mjs
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Actualizar datos $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push
+          fi

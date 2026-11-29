@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elecciones generales 29N · Sondeos y resultados en directo</title>
+<meta name="description" content="Media de sondeos, resultados en directo y últimas noticias de las elecciones generales en España.">
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1b1b1f; --muted: #6b6b75; --line: #e4e2dc;
+    --accent: #b4232a; --ok: #1f7a3d; --radius: 14px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121216; --panel: #1b1b21; --ink: #ececf1; --muted: #9a9aa6; --line: #2c2c35; --accent: #ff5a5f; --ok: #4cc47a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.45; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 48px; }
+  header.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+  header.top h1 { font-size: clamp(1.3rem, 3vw, 1.9rem); margin: 0; letter-spacing: -0.01em; }
+  header.top .sub { color: var(--muted); font-size: .9rem; }
+  .estado { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line); font-size: .85rem; font-weight: 600; }
+  .estado .punto { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); }
+  .estado.vivo .punto { background: var(--accent); animation: latido 1.4s infinite; }
+  @keyframes latido { 50% { opacity: .25; } }
+
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+  .panel + .panel { margin-top: 18px; }
+  h2 { font-size: 1.05rem; margin: 0 0 4px; }
+  .nota { color: var(--muted); font-size: .82rem; margin: 0; }
+
+  /* Hero */
+  .hero h2 { font-size: clamp(1.2rem, 2.6vw, 1.6rem); }
+  .hemiciclo { width: 100%; max-width: 720px; display: block; margin: 8px auto 0; }
+  .hemiciclo text { fill: var(--ink); }
+  .cifra-central { font-size: 46px; font-weight: 800; }
+  .resumen { text-align: center; font-weight: 600; margin: 4px 0 14px; }
+  .barras { display: grid; gap: 6px; }
+  .barra { display: grid; grid-template-columns: 22px 120px 1fr 52px 46px; align-items: center; gap: 8px; font-size: .9rem; cursor: pointer; border-radius: 8px; padding: 3px 4px; border: 1px solid transparent; background: none; color: inherit; font: inherit; text-align: left; }
+  .barra:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+  .barra[aria-pressed="true"] { border-color: var(--ink); }
+  .barra .check { width: 16px; height: 16px; border-radius: 4px; border: 2px solid var(--muted); }
+  .barra[aria-pressed="true"] .check { background: var(--ink); border-color: var(--ink); }
+  .barra .nombre { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .barra .pista { display: block; height: 14px; background: color-mix(in srgb, var(--ink) 7%, transparent); border-radius: 7px; overflow: hidden; }
+  .barra .relleno { display: block; height: 100%; border-radius: 7px; }
+  .barra .esc { font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
+  .barra .pct { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+  .pacto { margin-top: 14px; padding: 12px; border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); font-size: .92rem; }
+  .pacto strong.ok { color: var(--ok); } .pacto strong.no { color: var(--accent); }
+  .boton { display: inline-block; margin-top: 14px; padding: 10px 14px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; font-size: .92rem; }
+  .boton.sec { background: transparent; color: var(--ink); border: 1px solid var(--line); margin-left: 6px; }
+
+  /* Tabla */
+  .tabla-scroll { overflow-x: auto; margin-top: 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: .85rem; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; position: sticky; top: 0; background: var(--panel); }
+  td .s { display: block; font-size: .72rem; color: var(--muted); }
+  td.lider { font-weight: 800; }
+
+  /* Evolución */
+  .evol { width: 100%; height: auto; margin-top: 10px; }
+  .evol text { fill: var(--muted); font-size: 11px; }
+  .leyenda { display: flex; flex-wrap: wrap; gap: 10px; font-size: .8rem; margin-top: 6px; }
+  .leyenda span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; background: var(--c); vertical-align: -1px; }
+
+  /* Noticias */
+  .noticias { list-style: none; margin: 10px 0 0; padding: 0; max-height: 1100px; overflow-y: auto; }
+  .noticias li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .noticias a { text-decoration: none; font-weight: 600; font-size: .92rem; }
+  .noticias a:hover { text-decoration: underline; }
+  .noticias .meta { font-size: .76rem; color: var(--muted); margin-top: 2px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .filtros button { font: inherit; font-size: .76rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
+  .filtros button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+  footer { margin-top: 28px; color: var(--muted); font-size: .8rem; }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1 id="titulo">Elecciones generales 29N</h1>
+      <div class="sub" id="subtitulo">Cargando datos…</div>
+    </div>
+    <div class="estado" id="estado"><span class="punto"></span><span id="estado-txt">—</span></div>
+  </header>
+
+  <div class="grid">
+    <main>
+      <section class="panel hero" aria-labelledby="hero-t">
+        <h2 id="hero-t">Media de sondeos</h2>
+        <p class="nota" id="hero-nota"></p>
+        <svg class="hemiciclo" id="hemiciclo" viewBox="0 0 720 390" role="img" aria-label="Reparto de escaños en el Congreso"></svg>
+        <p class="resumen" id="resumen"></p>
+        <div class="barras" id="barras"></div>
+        <div class="pacto" id="pacto">Toca partidos para sumar escaños y ver si llegan a la mayoría absoluta (176).</div>
+        <a class="boton" id="btn-oficial" href="#" target="_blank" rel="noopener">Resultados oficiales · Ministerio del Interior ↗</a>
+        <a class="boton sec" id="btn-wiki" href="#" target="_blank" rel="noopener">Todos los sondeos ↗</a>
+      </section>
+
+      <section class="panel" aria-labelledby="evol-t">
+        <h2 id="evol-t">Evolución (media mensual, % de voto)</h2>
+        <svg class="evol" id="evol" viewBox="0 0 760 260" role="img" aria-label="Evolución de la intención de voto"></svg>
+        <div class="leyenda" id="evol-leyenda"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="tabla-t">
+        <h2 id="tabla-t">Últimos sondeos</h2>
+        <p class="nota">% de voto y, debajo, escaños estimados. Haz clic en la empresa para ver la fuente.</p>
+        <div class="tabla-scroll"><table id="tabla"></table></div>
+      </section>
+    </main>
+
+    <aside>
+      <section class="panel" aria-labelledby="not-t">
+        <h2 id="not-t">Última hora</h2>
+        <p class="nota">Titulares de medios, con enlace a la noticia.</p>
+        <div class="filtros" id="filtros"></div>
+        <ul class="noticias" id="noticias"></ul>
+      </section>
+    </aside>
+  </div>
+
+  <footer>
+    <p id="metodo"></p>
+    <p>Fuentes: Ministerio del Interior (resultados oficiales), tablas de sondeos de Wikipedia (recopilación de todas las encuestadoras) y RSS de Europa Press, El País, elDiario.es y Google News.</p>
+    <p>La ley electoral (LOREG, art. 69.7) prohíbe publicar sondeos en los cinco días anteriores a la votación: esos sondeos no se muestran ni cuentan en la media.</p>
+  </footer>
+</div>
+
+<script>
+// Orden habitual izquierda → derecha para dibujar el hemiciclo
+const ORDEN = ["Podemos", "Sumar", "FA", "FV", "BNG", "EH Bildu", "ERC", "AA", "PSOE", "PNV", "CCa", "Junts", "UPN", "PP", "Cs", "SALF", "Vox"];
+const REFRESCO_MS = 2 * 60 * 1000;
+let datos = null, seleccion = new Set(), filtroFuente = "Todas";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const info = (id) => datos.partidos[id] || { nombre: id, color: "#9a9aa6" };
+const fmt = (n) => (n == null ? "–" : n.toLocaleString("es-ES", { maximumFractionDigits: 1 }));
+
+function haceCuanto(iso) {
+  if (!iso) return "";
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (min < 1) return "ahora";
+  if (min < 60) return `hace ${min} min`;
+  if (min < 1440) return `hace ${Math.round(min / 60)} h`;
+  return new Date(iso).toLocaleDateString("es-ES", { day: "numeric", month: "short" });
+}
+
+// ---------- hemiciclo ----------
+function puntosHemiciclo(total, filas = 12) {
+  const R = 330, r0 = 120, cx = 360, cy = 360;
+  const radios = Array.from({ length: filas }, (_, i) => r0 + (i * (R - r0)) / (filas - 1));
+  const sumaR = radios.reduce((a, b) => a + b, 0);
+  let porFila = radios.map((r) => Math.round((total * r) / sumaR));
+  porFila[filas - 1] += total - porFila.reduce((a, b) => a + b, 0);
+  const pts = [];
+  radios.forEach((r, f) => {
+    const n = porFila[f];
+    for (let i = 0; i < n; i++) {
+      const a = Math.PI - (Math.PI * i) / (n - 1);
+      pts.push({ x: cx + r * Math.cos(a), y: cy - r * Math.sin(a), a });
+    }
+  });
+  return pts.sort((p, q) => q.a - p.a);
+}
+
+function dibujarHemiciclo(partidos, total, mayoria) {
+  const orden = [...partidos].filter((p) => p.escanos > 0)
+    .sort((a, b) => (ORDEN.indexOf(a.id) + 1 || 99) - (ORDEN.indexOf(b.id) + 1 || 99));
+  const pts = puntosHemiciclo(total);
+  let i = 0, svg = "";
+  for (const p of orden) {
+    const { color } = info(p.id);
+    const sel = seleccion.size === 0 || seleccion.has(p.id);
+    for (let k = 0; k < p.escanos && i < pts.length; k++, i++) {
+      svg += `<circle cx="${pts[i].x.toFixed(1)}" cy="${pts[i].y.toFixed(1)}" r="7.2" fill="${color}" opacity="${sel ? 1 : 0.18}"><title>${esc(info(p.id).nombre)}: ${p.escanos}</title></circle>`;
+    }
+  }
+  for (; i < pts.length; i++) svg += `<circle cx="${pts[i].x.toFixed(1)}" cy="${pts[i].y.toFixed(1)}" r="7.2" fill="none" stroke="currentColor" opacity=".2"/>`;
+  const suma = seleccion.size ? partidos.filter((p) => seleccion.has(p.id)).reduce((a, p) => a + p.escanos, 0) : null;
+  svg += `<line x1="360" y1="20" x2="360" y2="250" stroke="currentColor" stroke-dasharray="4 4" opacity=".45"/>`;
+  svg += `<text x="360" y="14" text-anchor="middle" font-size="12" opacity=".7">Mayoría ${mayoria}</text>`;
+  svg += `<text class="cifra-central" x="360" y="350" text-anchor="middle">${suma ?? total}</text>`;
+  svg += `<text x="360" y="375" text-anchor="middle" font-size="13" opacity=".7">${suma != null ? "escaños seleccionados" : "escaños"}</text>`;
+  $("hemiciclo").innerHTML = svg;
+}
+
+function dibujarBarras(partidos, mayoria) {
+  const maxPct = Math.max(...partidos.map((p) => p.pct || 0), 1);
+  $("barras").innerHTML = partidos.map((p) => {
+    const { nombre, color } = info(p.id);
+    return `<button class="barra" data-id="${esc(p.id)}" aria-pressed="${seleccion.has(p.id)}">
+      <span class="check" aria-hidden="true"></span>
+      <span class="nombre">${esc(nombre)}</span>
+      <span class="pista"><span class="relleno" style="width:${((p.pct || 0) / maxPct) * 100}%;background:${color}"></span></span>
+      <span class="esc">${p.escanos}</span>
+      <span class="pct">${fmt(p.pct)}%</span>
+    </button>`;
+  }).join("");
+  $("barras").querySelectorAll(".barra").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.id;
+    seleccion.has(id) ? seleccion.delete(id) : seleccion.add(id);
+    pintarHero();
+  }));
+  if (seleccion.size) {
+    const elegidos = partidos.filter((p) => seleccion.has(p.id));
+    const suma = elegidos.reduce((a, p) => a + p.escanos, 0);
+    const falta = mayoria - suma;
+    $("pacto").innerHTML = `${elegidos.map((p) => esc(info(p.id).nombre)).join(" + ")} = <strong>${suma}</strong> escaños · ` +
+      (falta <= 0 ? `<strong class="ok">Mayoría absoluta (+${-falta})</strong>` : `<strong class="no">Faltan ${falta}</strong>`);
+  } else {
+    $("pacto").textContent = `Toca partidos para sumar escaños y ver si llegan a la mayoría absoluta (${mayoria}).`;
+  }
+}
+
+function pintarHero() {
+  const { eleccion, modo, resultados, media } = datos;
+  const fuente = modo === "resultados" ? resultados : media;
+  if (!fuente || !fuente.partidos.length) { $("hero-nota").textContent = "Sin datos todavía."; return; }
+  const partidos = fuente.partidos;
+  if (modo === "resultados") {
+    $("hero-t").textContent = "Resultados del 29N";
+    $("hero-nota").textContent = `Escrutinio provisional${resultados.participacion ? ` · participación ${resultados.participacion}%` : ""}. Para el dato oficial al minuto, usa el botón del Ministerio.`;
+  } else {
+    $("hero-t").textContent = "Media de sondeos";
+    $("hero-nota").textContent = `${media.encuestas} encuestadoras · trabajos de campo hasta el ${new Date(media.hasta).toLocaleDateString("es-ES", { day: "numeric", month: "long", timeZone: "UTC" })}`;
+  }
+  const primero = partidos[0], segundo = partidos[1];
+  $("resumen").textContent = primero.escanos >= eleccion.mayoria
+    ? `${info(primero.id).nombre} lograría la mayoría absoluta con ${primero.escanos} escaños`
+    : `${info(primero.id).nombre} ${modo === "resultados" ? "gana" : "lidera"} con ${primero.escanos} escaños, ${primero.escanos - segundo.escanos} más que ${info(segundo.id).nombre}. Nadie llega a ${eleccion.mayoria}.`;
+  dibujarHemiciclo(partidos, eleccion.escanos, eleccion.mayoria);
+  dibujarBarras(partidos, eleccion.mayoria);
+}
+
+// ---------- evolución ----------
+function pintarEvolucion() {
+  const ev = datos.evolucion;
+  if (!ev.length) return;
+  const top = (datos.media?.partidos || []).slice().sort((a, b) => b.pct - a.pct).slice(0, 6).map((p) => p.id);
+  const W = 760, H = 260, m = { l: 34, r: 12, t: 10, b: 26 };
+  const maxV = Math.ceil(Math.max(...ev.flatMap((e) => top.map((p) => e.valores[p] || 0))) / 5) * 5;
+  const x = (i) => m.l + (i * (W - m.l - m.r)) / Math.max(ev.length - 1, 1);
+  const y = (v) => H - m.b - (v / maxV) * (H - m.t - m.b);
+  let svg = "";
+  for (let v = 0; v <= maxV; v += 10) svg += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".1"/><text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  ev.forEach((e, i) => {
+    if (ev.length > 8 && i % 2) return;
+    const [a, mes] = e.mes.split("-");
+    svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${new Date(a, mes - 1).toLocaleDateString("es-ES", { month: "short" })}</text>`;
+  });
+  for (const p of top) {
+    const pts = ev.map((e, i) => (e.valores[p] != null ? `${x(i).toFixed(1)},${y(e.valores[p]).toFixed(1)}` : null)).filter(Boolean);
+    svg += `<polyline points="${pts.join(" ")}" fill="none" stroke="${info(p).color}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  }
+  $("evol").innerHTML = svg;
+  $("evol-leyenda").innerHTML = top.map((p) => `<span style="--c:${info(p).color}">${esc(info(p).nombre)}</span>`).join("");
+}
+
+// ---------- tabla ----------
+function pintarTabla() {
+  const ss = datos.sondeos;
+  if (!ss.length) return;
+  const cols = (datos.media?.partidos || []).slice().sort((a, b) => b.pct - a.pct).slice(0, 7).map((p) => p.id);
+  let h = `<thead><tr><th>Encuestadora</th><th>Fecha</th><th>Muestra</th>${cols.map((c) => `<th>${esc(info(c).nombre)}</th>`).join("")}</tr></thead><tbody>`;
+  for (const s of ss) {
+    const lider = cols.reduce((best, c) => ((s.valores[c]?.pct || 0) > (s.valores[best]?.pct || 0) ? c : best), cols[0]);
+    const nombre = s.enlace ? `<a href="${esc(s.enlace)}" target="_blank" rel="noopener">${esc(s.encuestadora)}</a>` : esc(s.encuestadora);
+    h += `<tr><td>${nombre}</td><td>${s.fecha ? new Date(s.fecha).toLocaleDateString("es-ES", { day: "numeric", month: "short", timeZone: "UTC" }) : "–"}</td><td>${s.muestra ? s.muestra.toLocaleString("es-ES") : "–"}</td>`;
+    for (const c of cols) {
+      const v = s.valores[c];
+      h += `<td class="${c === lider ? "lider" : ""}" style="${c === lider ? `color:${info(c).color}` : ""}">${v ? fmt(v.pct) : "–"}${v?.escanos != null ? `<span class="s">${fmt(v.escanos)}</span>` : ""}</td>`;
+    }
+    h += "</tr>";
+  }
+  $("tabla").innerHTML = h + "</tbody>";
+}
+
+// ---------- noticias ----------
+function pintarNoticias() {
+  const fuentes = ["Todas", ...new Set(datos.noticias.map((n) => n.fuente))].slice(0, 9);
+  $("filtros").innerHTML = fuentes.map((f) => `<button aria-pressed="${f === filtroFuente}">${esc(f)}</button>`).join("");
+  $("filtros").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { filtroFuente = b.textContent; pintarNoticias(); }));
+  const lista = datos.noticias.filter((n) => filtroFuente === "Todas" || n.fuente === filtroFuente);
+  $("noticias").innerHTML = lista.map((n) => `<li><a href="${esc(n.enlace)}" target="_blank" rel="noopener">${esc(n.titulo)}</a><div class="meta">${esc(n.fuente)} · ${haceCuanto(n.fecha)}</div></li>`).join("") || "<li class='nota'>Sin noticias por ahora.</li>";
+}
+
+// ---------- estado ----------
+function pintarEstado() {
+  const cierre = new Date(datos.eleccion.cierreUrnas);
+  const ahora = new Date();
+  const dia = datos.eleccion.fecha === ahora.toISOString().slice(0, 10);
+  let txt, vivo = false;
+  if (datos.modo === "resultados") { txt = "Escrutinio en directo"; vivo = true; }
+  else if (dia && ahora < cierre) {
+    const min = Math.round((cierre - ahora) / 60000);
+    txt = `Jornada electoral · urnas cierran en ${Math.floor(min / 60)} h ${min % 60} min`; vivo = true;
+  } else if (dia) { txt = "Urnas cerradas · esperando escrutinio"; vivo = true; }
+  else txt = "Media de sondeos";
+  $("estado").classList.toggle("vivo", vivo);
+  $("estado-txt").textContent = txt;
+  $("subtitulo").textContent = `Actualizado ${haceCuanto(datos.actualizado)} · se recarga solo`;
+}
+
+async function cargar() {
+  try {
+    const r = await fetch(`datos.json?t=${Date.now()}`, { cache: "no-store" });
+    datos = await r.json();
+  } catch (e) {
+    $("subtitulo").textContent = "No se pudieron cargar los datos. Reintentando…";
+    return;
+  }
+  $("btn-oficial").href = datos.fuentes.resultadosOficiales;
+  $("btn-wiki").href = datos.fuentes.sondeos;
+  $("metodo").textContent = datos.media ? `Cómo se calcula la media: ${datos.media.metodo}` : "";
+  pintarEstado(); pintarHero(); pintarEvolucion(); pintarTabla(); pintarNoticias();
+}
+
+cargar();
+setInterval(cargar, REFRESCO_MS);
+setInterval(() => datos && pintarEstado(), 30000);
+</script>
+</body>
+</html>

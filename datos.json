@@ -1,0 +1,1969 @@
+{
+ "actualizado": "2026-11-29T12:12:15.248Z",
+ "eleccion": {
+  "nombre": "Elecciones generales 29N",
+  "fecha": "2026-11-29",
+  "cierreUrnas": "2026-11-29T19:00:00Z",
+  "escanos": 350,
+  "mayoria": 176
+ },
+ "modo": "sondeos",
+ "resultados": null,
+ "media": {
+  "hasta": "2026-11-23",
+  "encuestas": 29,
+  "metodo": "Media ponderada (antigüedad y muestra) de la última encuesta de cada empresa en los 30 días previos. Excluye encuestas de partidos y las hechas durante la veda.",
+  "partidos": [
+   {
+    "id": "PP",
+    "pct": 31.2,
+    "escanos": 129
+   },
+   {
+    "id": "PSOE",
+    "pct": 29.2,
+    "escanos": 117
+   },
+   {
+    "id": "Vox",
+    "pct": 18,
+    "escanos": 60
+   },
+   {
+    "id": "ERC",
+    "pct": 2.6,
+    "escanos": 10
+   },
+   {
+    "id": "FA",
+    "pct": 6.2,
+    "escanos": 9
+   },
+   {
+    "id": "EH Bildu",
+    "pct": 1.5,
+    "escanos": 7
+   },
+   {
+    "id": "Junts",
+    "pct": 1.3,
+    "escanos": 5
+   },
+   {
+    "id": "FV",
+    "pct": 1.4,
+    "escanos": 4
+   },
+   {
+    "id": "AA",
+    "pct": 1.8,
+    "escanos": 3
+   },
+   {
+    "id": "PNV",
+    "pct": 0.8,
+    "escanos": 3
+   },
+   {
+    "id": "BNG",
+    "pct": 0.9,
+    "escanos": 2
+   },
+   {
+    "id": "CCa",
+    "pct": 0.4,
+    "escanos": 1
+   },
+   {
+    "id": "SALF",
+    "pct": 1.9,
+    "escanos": 0
+   },
+   {
+    "id": "Podemos",
+    "pct": 1.1,
+    "escanos": 0
+   }
+  ]
+ },
+ "sondeos": [
+  {
+   "encuestadora": "Data10/Okdiario",
+   "fecha": "2026-11-23",
+   "muestra": 1500,
+   "participacion": "74.1",
+   "enlace": "https://okdiario.com/espana/ultima-encuesta-publicada-espana-antes-del-29-n-pp-saca-psoe-14-escanos-tendra-vox-mayoria-absoluta-193-21252508",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.8,
+     "escanos": 131
+    },
+    "PSOE": {
+     "pct": 28.3,
+     "escanos": 117
+    },
+    "Vox": {
+     "pct": 18.4,
+     "escanos": 62
+    },
+    "FA": {
+     "pct": 6.3,
+     "escanos": 8
+    },
+    "ERC": {
+     "pct": 2.5,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.4,
+     "escanos": 5
+    },
+    "EH Bildu": {
+     "pct": 1.5,
+     "escanos": 8
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 4
+    },
+    "BNG": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.6,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1.2,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 1.8,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "GESOP/The Adelaide Review",
+   "fecha": "2026-11-23",
+   "muestra": 902,
+   "participacion": "?",
+   "enlace": "https://encuestas.adelaidereview.com.au/primer-sondeo-elecciones-generales-espana-2026-29n-przj-K7m2Q9b.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.9,
+     "escanos": 130
+    },
+    "PSOE": {
+     "pct": 28.2,
+     "escanos": 111
+    },
+    "Vox": {
+     "pct": 18.3,
+     "escanos": 61
+    },
+    "FA": {
+     "pct": 7.6,
+     "escanos": 11
+    },
+    "ERC": {
+     "pct": 2.6,
+     "escanos": 10.5
+    },
+    "Junts": {
+     "pct": 1.4,
+     "escanos": 4
+    },
+    "Podemos": {
+     "pct": 0.5,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 1.4,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "AtlasIntel/PollsterGraph",
+   "fecha": "2026-11-23",
+   "muestra": 1045,
+   "participacion": "?",
+   "enlace": "https://web.archive.org/web/20261123222750/https://pollstergraph.com/uploads/reports/atlas/atlas-pollstergraph-es-20261123-f8115c808c94.pdf",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 29.1,
+     "escanos": 121
+    },
+    "PSOE": {
+     "pct": 29.8,
+     "escanos": 120
+    },
+    "Vox": {
+     "pct": 17.8,
+     "escanos": 64
+    },
+    "FA": {
+     "pct": 7.4,
+     "escanos": 13
+    },
+    "ERC": {
+     "pct": 2.7,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": 1.3,
+     "escanos": 5
+    },
+    "EH Bildu": {
+     "pct": 1.4,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.9,
+     "escanos": 4
+    },
+    "BNG": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.6,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1.2,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 2.1,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Sigma Dos/El Mundo",
+   "fecha": "2026-11-23",
+   "muestra": 5252,
+   "participacion": "76.9",
+   "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/23/6b048219e9cf4a411a8b4580.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.9,
+     "escanos": 127
+    },
+    "PSOE": {
+     "pct": 28.6,
+     "escanos": 117
+    },
+    "Vox": {
+     "pct": 17.8,
+     "escanos": 60.5
+    },
+    "FA": {
+     "pct": 5.5,
+     "escanos": 9
+    },
+    "FV": {
+     "pct": 1.6,
+     "escanos": 3.5
+    },
+    "ERC": {
+     "pct": 2.7,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": 1.4,
+     "escanos": 3.5
+    },
+    "EH Bildu": {
+     "pct": 1.6,
+     "escanos": 6.5
+    },
+    "PNV": {
+     "pct": 0.9,
+     "escanos": 3.5
+    },
+    "BNG": {
+     "pct": 1.1,
+     "escanos": 2.5
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 0.5
+    },
+    "AA": {
+     "pct": 1.8,
+     "escanos": 4.5
+    },
+    "Podemos": {
+     "pct": 0.6,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "EM-Analytics/Electomanía",
+   "fecha": "2026-11-23",
+   "muestra": 9456,
+   "participacion": "74.4",
+   "enlace": "https://electomania.es/tracking-electopanel-23-nov-la-prohibicion-de-publicar-sondeos-entra-en-vigor-con-pp-y-psoe-en-empate-tecnico-y-un-vox-en-descenso/",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.5,
+     "escanos": 130
+    },
+    "PSOE": {
+     "pct": 28.9,
+     "escanos": 122
+    },
+    "Vox": {
+     "pct": 17.9,
+     "escanos": 55
+    },
+    "FA": {
+     "pct": 5.9,
+     "escanos": 9
+    },
+    "FV": {
+     "pct": 1.8,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": 2.7,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.2,
+     "escanos": 4
+    },
+    "EH Bildu": {
+     "pct": 1.5,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.3,
+     "escanos": 0
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 4
+    },
+    "Podemos": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "SALF": {
+     "pct": 2.2,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "SW Demoscopia/La Séptima",
+   "fecha": "2026-11-23",
+   "muestra": 13000,
+   "participacion": "?",
+   "enlace": "https://laseptima.com/wp-content/uploads/2026/11/barometro-n19-23nov2026.pdf",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 30.3,
+     "escanos": 126
+    },
+    "PSOE": {
+     "pct": 32.9,
+     "escanos": 135
+    },
+    "Vox": {
+     "pct": 15.3,
+     "escanos": 48.5
+    },
+    "FA": {
+     "pct": 6.8,
+     "escanos": 10
+    },
+    "ERC": {
+     "pct": 2.6,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": 1.2,
+     "escanos": 3.5
+    },
+    "EH Bildu": {
+     "pct": 1.3,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.7,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1.5,
+     "escanos": 0.5
+    },
+    "SALF": {
+     "pct": 2.1,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "SocioMétrica/El Español",
+   "fecha": "2026-11-23",
+   "muestra": 7781,
+   "participacion": "?",
+   "enlace": "https://www.elespanol.com/espana/politica/20261123/ultimo-sondeo-feijoo-sanchez-alza-puntos-escanos-favor-pp-mayoria-absoluta-derecha/1003744469260_0.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.4,
+     "escanos": 135
+    },
+    "PSOE": {
+     "pct": 29,
+     "escanos": 115
+    },
+    "Vox": {
+     "pct": 18.1,
+     "escanos": 61
+    },
+    "FA": {
+     "pct": 5,
+     "escanos": 6
+    },
+    "FV": {
+     "pct": 1.1,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": 2.4,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.2,
+     "escanos": 5
+    },
+    "EH Bildu": {
+     "pct": 1.5,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 2.1,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Data10/Okdiario",
+   "fecha": "2026-11-22",
+   "muestra": 3000,
+   "participacion": "73.2",
+   "enlace": "https://okdiario.com/espana/derecha-aguanta-empuje-sanchez-pp-vox-sumarian-194-escanos-mayoria-absoluta-holgada-seis-dias-del-29-n-21244630",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.7,
+     "escanos": 130
+    },
+    "PSOE": {
+     "pct": 27.3,
+     "escanos": 113
+    },
+    "Vox": {
+     "pct": 19.1,
+     "escanos": 64
+    },
+    "FA": {
+     "pct": 6.5,
+     "escanos": 9
+    }
+   }
+  },
+  {
+   "encuestadora": "Sondaxe/La Voz de Galicia",
+   "fecha": "2026-11-22",
+   "muestra": 1000,
+   "participacion": "72.2",
+   "enlace": "https://www.lavozdegalicia.es/noticia/espana/2026/11/23/ultima-encuesta-sondaxe-feijoo-logra-mejor-resultado-tracking-gobernar-vox/00031795453504723384652.htm",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.8,
+     "escanos": 131
+    },
+    "PSOE": {
+     "pct": 27.8,
+     "escanos": 113
+    },
+    "Vox": {
+     "pct": 16.4,
+     "escanos": 55
+    },
+    "FA": {
+     "pct": 6.9,
+     "escanos": 11
+    },
+    "FV": {
+     "pct": 2,
+     "escanos": 6
+    },
+    "ERC": {
+     "pct": null,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": null,
+     "escanos": 8
+    },
+    "EH Bildu": {
+     "pct": null,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": null,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": null,
+     "escanos": 3
+    },
+    "CCa": {
+     "pct": null,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": null,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": null,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": null,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "SocioMétrica/El Español",
+   "fecha": "2026-11-22",
+   "muestra": 7266,
+   "participacion": "?",
+   "enlace": "https://www.elespanol.com/espana/politica/20261122/penultimo-sondeo-pp-aventaja-psoe-puntos-escanos-oposicion-semana/1003744468035_0.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.1,
+     "escanos": 134
+    },
+    "PSOE": {
+     "pct": 28.7,
+     "escanos": 114
+    },
+    "Vox": {
+     "pct": 18.4,
+     "escanos": 63
+    },
+    "FA": {
+     "pct": 4.9,
+     "escanos": 5
+    },
+    "FV": {
+     "pct": 1,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": 2.5,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.4,
+     "escanos": 5
+    },
+    "EH Bildu": {
+     "pct": 1.5,
+     "escanos": 8
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 2.2,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Target Point/El Debate",
+   "fecha": "2026-11-21",
+   "muestra": 1206,
+   "participacion": "74.0",
+   "enlace": "https://www.eldebate.com/espana/20261123/feijoo-sanchez-crecen-pelean-primer-puesto-mayoria-absoluta-derecha-sigue-solida_483831.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.5,
+     "escanos": 129
+    },
+    "PSOE": {
+     "pct": 28.8,
+     "escanos": 116
+    },
+    "Vox": {
+     "pct": 17.4,
+     "escanos": 61
+    },
+    "FA": {
+     "pct": 7.3,
+     "escanos": 11.5
+    },
+    "ERC": {
+     "pct": null,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": null,
+     "escanos": 4.5
+    },
+    "EH Bildu": {
+     "pct": null,
+     "escanos": 6.5
+    },
+    "PNV": {
+     "pct": null,
+     "escanos": 3.5
+    },
+    "Podemos": {
+     "pct": 1,
+     "escanos": 0.5
+    }
+   }
+  },
+  {
+   "encuestadora": "Cluster17/Agenda Pública",
+   "fecha": "2026-11-21",
+   "muestra": 1358,
+   "participacion": "?",
+   "enlace": "https://agendapublica.es/noticia/21726/encuesta-29n-mayoria-absoluta-de-pp-y-vox-con-un-psoe-lider-a-costa-de-su-izquierda",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 30.2,
+     "escanos": 123
+    },
+    "PSOE": {
+     "pct": 32.6,
+     "escanos": 133
+    },
+    "Vox": {
+     "pct": 16.9,
+     "escanos": 57
+    },
+    "FA": {
+     "pct": 5.2,
+     "escanos": 7
+    },
+    "ERC": {
+     "pct": null,
+     "escanos": 8
+    },
+    "Junts": {
+     "pct": null,
+     "escanos": 6
+    },
+    "EH Bildu": {
+     "pct": null,
+     "escanos": 8
+    },
+    "PNV": {
+     "pct": null,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": null,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": null,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": null,
+     "escanos": 2
+    },
+    "Podemos": {
+     "pct": 1,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 1.4,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "GESOP/Prensa Ibérica",
+   "fecha": "2026-11-21",
+   "muestra": 905,
+   "participacion": "?",
+   "enlace": "https://www.elperiodico.com/es/politica/20261123/encuesta-elecciones-generales-espana-2026-sondeo-29n-136693938",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.9,
+     "escanos": 133.5
+    },
+    "PSOE": {
+     "pct": 29,
+     "escanos": 113
+    },
+    "Vox": {
+     "pct": 17.5,
+     "escanos": 59.5
+    },
+    "FA": {
+     "pct": 6.7,
+     "escanos": 8.5
+    },
+    "ERC": {
+     "pct": 2.5,
+     "escanos": 10.5
+    },
+    "Junts": {
+     "pct": 1.1,
+     "escanos": 4
+    },
+    "Podemos": {
+     "pct": 0.7,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 1.3,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Data10/Okdiario",
+   "fecha": "2026-11-21",
+   "muestra": 3000,
+   "participacion": "72.6",
+   "enlace": "https://okdiario.com/espana/psoe-recorta-distancias-pero-pp-sigue-cinco-puntos-delante-socialistas-suma-vox-roza-200-escanos-21240493",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.1,
+     "escanos": 133
+    },
+    "PSOE": {
+     "pct": 27,
+     "escanos": 111
+    },
+    "Vox": {
+     "pct": 19,
+     "escanos": 63
+    },
+    "FA": {
+     "pct": 6.6,
+     "escanos": 10
+    }
+   }
+  },
+  {
+   "encuestadora": "Sondaxe/La Voz de Galicia",
+   "fecha": "2026-11-21",
+   "muestra": 1000,
+   "participacion": "71.9",
+   "enlace": "https://pbs.twimg.com/media/HXv0qh4WoAAhDom?format=jpg&name=large",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.1,
+     "escanos": 130
+    },
+    "PSOE": {
+     "pct": 28.2,
+     "escanos": 115
+    },
+    "Vox": {
+     "pct": 17.3,
+     "escanos": 58
+    },
+    "FA": {
+     "pct": 5.4,
+     "escanos": 8
+    },
+    "FV": {
+     "pct": 2,
+     "escanos": 5
+    },
+    "ERC": {
+     "pct": 2.7,
+     "escanos": 10
+    },
+    "Junts": {
+     "pct": 1.7,
+     "escanos": 7
+    },
+    "EH Bildu": {
+     "pct": 1.4,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 4
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.6,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1.5,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 1.7,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "40dB/Prisa",
+   "fecha": "2026-11-21",
+   "muestra": 2000,
+   "participacion": "?",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-22/el-psoe-acaricia-el-empate-con-el-pp-segun-el-tracking-de-40db.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.9,
+     "escanos": 132.5
+    },
+    "PSOE": {
+     "pct": 31.6,
+     "escanos": 124.5
+    },
+    "Vox": {
+     "pct": 16.9,
+     "escanos": 54
+    },
+    "FA": {
+     "pct": 4.1,
+     "escanos": 6.5
+    },
+    "FV": {
+     "pct": 1.2,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": null,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": null,
+     "escanos": 3
+    },
+    "EH Bildu": {
+     "pct": null,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": null,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": null,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": null,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": null,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1,
+     "escanos": 0.5
+    },
+    "SALF": {
+     "pct": 1.4,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Sigma Dos/El Mundo",
+   "fecha": "2026-11-21",
+   "muestra": 4616,
+   "participacion": "?",
+   "enlace": "https://www.elmundo.es/espana/encuestas/2026/11/22/6b033046fc6c830e508b4594.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.7,
+     "escanos": 127
+    },
+    "PSOE": {
+     "pct": 28.3,
+     "escanos": 116
+    },
+    "Vox": {
+     "pct": 17.9,
+     "escanos": 60.5
+    },
+    "FA": {
+     "pct": 5.6,
+     "escanos": 8
+    },
+    "FV": {
+     "pct": 1.6,
+     "escanos": 4.5
+    },
+    "ERC": {
+     "pct": 2.8,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": 1.4,
+     "escanos": 3.5
+    },
+    "EH Bildu": {
+     "pct": 1.6,
+     "escanos": 6.5
+    },
+    "PNV": {
+     "pct": 0.9,
+     "escanos": 3.5
+    },
+    "BNG": {
+     "pct": 1.1,
+     "escanos": 2.5
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 0.5
+    },
+    "AA": {
+     "pct": 1.8,
+     "escanos": 5
+    },
+    "Podemos": {
+     "pct": 0.7,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "40dB/Prisa",
+   "fecha": "2026-11-21",
+   "muestra": 7500,
+   "participacion": "?",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-23/la-ventaja-de-la-derecha-no-cede-mientras-el-psoe-pugna-por-el-primer-puesto.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.8,
+     "escanos": 131.5
+    },
+    "PSOE": {
+     "pct": 30.9,
+     "escanos": 121.5
+    },
+    "Vox": {
+     "pct": 17.3,
+     "escanos": 56
+    },
+    "FA": {
+     "pct": 4.4,
+     "escanos": 6.5
+    },
+    "FV": {
+     "pct": 1.3,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": null,
+     "escanos": 10
+    },
+    "Junts": {
+     "pct": null,
+     "escanos": 4
+    },
+    "EH Bildu": {
+     "pct": null,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": null,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": null,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": null,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": null,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1.1,
+     "escanos": 0.5
+    },
+    "SALF": {
+     "pct": 1.3,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "EM-Analytics/Electomanía",
+   "fecha": "2026-11-21",
+   "muestra": 7982,
+   "participacion": "?",
+   "enlace": "https://electomania.es/tracking-electopanel-22-nov-psoe-y-pp-meten-el-turbo-en-la-recta-final-de-campana-con-mas-escanos-cojos-que-nunca/",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 31.2,
+     "escanos": 129
+    },
+    "PSOE": {
+     "pct": 28.4,
+     "escanos": 122
+    },
+    "Vox": {
+     "pct": 18.3,
+     "escanos": 57
+    },
+    "FA": {
+     "pct": 5.8,
+     "escanos": 9
+    },
+    "FV": {
+     "pct": 1.8,
+     "escanos": 2
+    },
+    "ERC": {
+     "pct": 2.6,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.2,
+     "escanos": 4
+    },
+    "EH Bildu": {
+     "pct": 1.5,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.3,
+     "escanos": 0
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 4
+    },
+    "Podemos": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "SALF": {
+     "pct": 2.1,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "SW Demoscopia/La Séptima",
+   "fecha": "2026-11-21",
+   "muestra": 12000,
+   "participacion": "?",
+   "enlace": "https://laseptima.com/wp-content/uploads/2026/11/barometro-n18-21nov2026.pdf",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 29.9,
+     "escanos": 124
+    },
+    "PSOE": {
+     "pct": 32.5,
+     "escanos": 134
+    },
+    "Vox": {
+     "pct": 15.8,
+     "escanos": 50.5
+    },
+    "FA": {
+     "pct": 6.8,
+     "escanos": 10
+    },
+    "ERC": {
+     "pct": 2.7,
+     "escanos": 11
+    },
+    "Junts": {
+     "pct": 1.3,
+     "escanos": 3.5
+    },
+    "EH Bildu": {
+     "pct": 1.3,
+     "escanos": 6.5
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.6,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1.6,
+     "escanos": 0.5
+    },
+    "SALF": {
+     "pct": 2.1,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "SocioMétrica/El Español",
+   "fecha": "2026-11-21",
+   "muestra": 6842,
+   "participacion": "?",
+   "enlace": "https://www.elespanol.com/espana/politica/20261121/tracking-semana-feijoo-sanchez-ganan-escanos-costa-aliados-oposicion-mantiene-debate/1003744467538_0.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.3,
+     "escanos": 134
+    },
+    "PSOE": {
+     "pct": 28.5,
+     "escanos": 113
+    },
+    "Vox": {
+     "pct": 18.8,
+     "escanos": 65
+    },
+    "FA": {
+     "pct": 4.9,
+     "escanos": 5
+    },
+    "FV": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "ERC": {
+     "pct": 2.5,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.3,
+     "escanos": 5
+    },
+    "EH Bildu": {
+     "pct": 1.5,
+     "escanos": 8
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.6,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 1,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 2.2,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Data10/Okdiario",
+   "fecha": "2026-11-20",
+   "muestra": 750,
+   "participacion": "?",
+   "enlace": "https://okdiario.com/espana/feijoo-roba-70-000-votantes-sanchez-debate-rescata-150-000-abstencion-pp-sube-8-escanos-21232736",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.5,
+     "escanos": 137
+    },
+    "PSOE": {
+     "pct": 26.5,
+     "escanos": 106
+    },
+    "Vox": {
+     "pct": 18.8,
+     "escanos": 62
+    },
+    "FA": {
+     "pct": 6.8,
+     "escanos": 12
+    }
+   }
+  },
+  {
+   "encuestadora": "Ateneo del Dato/elDiario.es",
+   "fecha": "2026-11-20",
+   "muestra": 2000,
+   "participacion": "?",
+   "enlace": "https://www.eldiario.es/politica/pp-gana-minima-psoe-derecha-supera-izquierda-ultima-encuesta-29n_1_13684963.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.1,
+     "escanos": 132.5
+    },
+    "PSOE": {
+     "pct": 30.8,
+     "escanos": 120.5
+    },
+    "Vox": {
+     "pct": 17.6,
+     "escanos": 56.5
+    },
+    "FA": {
+     "pct": 6,
+     "escanos": 10
+    },
+    "Podemos": {
+     "pct": 0.7,
+     "escanos": 0
+    }
+   }
+  },
+  {
+   "encuestadora": "Data10/Okdiario",
+   "fecha": "2026-11-20",
+   "muestra": 3000,
+   "participacion": "72.2",
+   "enlace": "https://okdiario.com/espana/debate-impulsa-pp-hasta-135-escanos-costa-vox-psoe-que-retrocede-4-diputados-21236645",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.3,
+     "escanos": 135
+    },
+    "PSOE": {
+     "pct": 26.6,
+     "escanos": 108
+    },
+    "Vox": {
+     "pct": 19,
+     "escanos": 63
+    },
+    "FA": {
+     "pct": 6.7,
+     "escanos": 11
+    }
+   }
+  },
+  {
+   "encuestadora": "Celeste-Tel/Onda Cero",
+   "fecha": "2026-11-20",
+   "muestra": 1100,
+   "participacion": "70.4",
+   "enlace": "https://www.electografica.com/2026/11/encuesta-celeste-tel-261123.html",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 32.2,
+     "escanos": 132
+    },
+    "PSOE": {
+     "pct": 28.1,
+     "escanos": 112
+    },
+    "Vox": {
+     "pct": 18.9,
+     "escanos": 61
+    },
+    "FA": {
+     "pct": 5.7,
+     "escanos": 10
+    },
+    "FV": {
+     "pct": 1.3,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": 2.4,
+     "escanos": 9
+    },
+    "Junts": {
+     "pct": 1.3,
+     "escanos": 6
+    },
+    "EH Bildu": {
+     "pct": 1.6,
+     "escanos": 7
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 4
+    },
+    "BNG": {
+     "pct": 0.9,
+     "escanos": 2
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    },
+    "AA": {
+     "pct": 1.7,
+     "escanos": 3
+    },
+    "Podemos": {
+     "pct": 0.8,
+     "escanos": 0
+    },
+    "SALF": {
+     "pct": 1.8,
+     "escanos": 0
+    }
+   }
+  }
+ ],
+ "evolucion": [
+  {
+   "mes": "2025-12",
+   "valores": {
+    "PP": 32,
+    "PSOE": 27.6,
+    "Vox": 18.4,
+    "Sumar": 6.3,
+    "ERC": 1.9,
+    "Junts": 1.3,
+    "EH Bildu": 1.3,
+    "PNV": 1.2,
+    "BNG": 1,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "Podemos": 3.9,
+    "SALF": 1.7,
+    "Aliança.cat": 0.8,
+    "AA": 0.1
+   }
+  },
+  {
+   "mes": "2026-01",
+   "valores": {
+    "PP": 32,
+    "PSOE": 26.5,
+    "Vox": 18.6,
+    "Sumar": 6.2,
+    "ERC": 1.9,
+    "Junts": 1.3,
+    "EH Bildu": 1.4,
+    "PNV": 1.1,
+    "BNG": 1,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "Podemos": 4.1,
+    "Aliança.cat": 0.7,
+    "AA": 0.1,
+    "SALF": 1.6
+   }
+  },
+  {
+   "mes": "2026-02",
+   "valores": {
+    "PP": 31.2,
+    "PSOE": 26.6,
+    "Vox": 19.4,
+    "Sumar": 6.4,
+    "ERC": 1.9,
+    "Junts": 1.3,
+    "EH Bildu": 1.3,
+    "PNV": 1.1,
+    "BNG": 0.9,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "Podemos": 3.7,
+    "Aliança.cat": 0.4,
+    "AA": 0.1,
+    "SALF": 2.3
+   }
+  },
+  {
+   "mes": "2026-03",
+   "valores": {
+    "PP": 31.4,
+    "PSOE": 28.3,
+    "Vox": 18.6,
+    "Sumar": 5.9,
+    "ERC": 1.7,
+    "Junts": 1.2,
+    "EH Bildu": 1.3,
+    "PNV": 1.1,
+    "BNG": 0.8,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "Podemos": 3.5,
+    "Aliança.cat": 0.4,
+    "AA": 0.1,
+    "SALF": 1.8
+   }
+  },
+  {
+   "mes": "2026-04",
+   "valores": {
+    "PP": 31.6,
+    "PSOE": 28.2,
+    "Vox": 17.9,
+    "Sumar": 6.1,
+    "ERC": 1.9,
+    "Junts": 1.3,
+    "EH Bildu": 1.4,
+    "PNV": 1.2,
+    "BNG": 0.9,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "Podemos": 3.2,
+    "Aliança.cat": 0.5,
+    "SALF": 2.1,
+    "AA": 0.1
+   }
+  },
+  {
+   "mes": "2026-05",
+   "valores": {
+    "PP": 32.7,
+    "PSOE": 27.5,
+    "Vox": 17.9,
+    "Sumar": 5.8,
+    "ERC": 1.9,
+    "Junts": 1.4,
+    "EH Bildu": 1.3,
+    "PNV": 1.1,
+    "BNG": 0.8,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "AA": 0.7,
+    "Podemos": 3.4,
+    "SALF": 1.9
+   }
+  },
+  {
+   "mes": "2026-06",
+   "valores": {
+    "PP": 32.3,
+    "PSOE": 27.4,
+    "Vox": 17.7,
+    "Sumar": 6.6,
+    "Podemos": 3.1,
+    "SALF": 1.9,
+    "ERC": 1.9,
+    "Junts": 1.2,
+    "EH Bildu": 1.4,
+    "PNV": 1.2,
+    "BNG": 0.8,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "Aliança.cat": 0.9,
+    "AA": 1
+   }
+  },
+  {
+   "mes": "2026-07",
+   "valores": {
+    "PP": 32.3,
+    "PSOE": 26.5,
+    "Vox": 17.9,
+    "Sumar": 6.2,
+    "ERC": 2.1,
+    "Junts": 1.3,
+    "EH Bildu": 1.4,
+    "PNV": 1,
+    "BNG": 0.8,
+    "CCa": 0.5,
+    "UPN": 0.2,
+    "AA": 1,
+    "Podemos": 3.4,
+    "SALF": 1.9,
+    "Aliança.cat": 1
+   }
+  },
+  {
+   "mes": "2026-08",
+   "valores": {
+    "PP": 32.3,
+    "PSOE": 26.2,
+    "Vox": 18.4,
+    "Sumar": 6.3,
+    "Podemos": 3.5,
+    "SALF": 2,
+    "ERC": 2,
+    "Junts": 1.3,
+    "EH Bildu": 1.4,
+    "PNV": 1.1,
+    "BNG": 0.9,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "AA": 0.9,
+    "Aliança.cat": 1.3
+   }
+  },
+  {
+   "mes": "2026-09",
+   "valores": {
+    "PP": 32.8,
+    "PSOE": 26,
+    "Vox": 18.5,
+    "Sumar": 6.1,
+    "Podemos": 3.3,
+    "SALF": 1.9,
+    "ERC": 2,
+    "Junts": 1.3,
+    "EH Bildu": 1.4,
+    "PNV": 1,
+    "BNG": 0.9,
+    "CCa": 0.4,
+    "UPN": 0.2,
+    "AA": 0.9
+   }
+  },
+  {
+   "mes": "2026-10",
+   "valores": {
+    "PP": 31.4,
+    "PSOE": 26.7,
+    "Vox": 19.2,
+    "FA": 6.5,
+    "FV": 1.1,
+    "ERC": 2.3,
+    "Junts": 1.4,
+    "EH Bildu": 1.3,
+    "PNV": 0.9,
+    "BNG": 0.9,
+    "CCa": 0.4,
+    "AA": 1.1,
+    "Podemos": 2.7,
+    "SALF": 1.8,
+    "Sumar": 6.2,
+    "UPN": 0.2,
+    "Aliança.cat": 1
+   }
+  },
+  {
+   "mes": "2026-11",
+   "valores": {
+    "PP": 30.9,
+    "PSOE": 28.4,
+    "Vox": 18.4,
+    "FA": 6.2,
+    "ERC": 2.6,
+    "Junts": 1.3,
+    "EH Bildu": 1.5,
+    "PNV": 0.8,
+    "BNG": 1,
+    "CCa": 0.4,
+    "AA": 1.6,
+    "Podemos": 1.4,
+    "SALF": 1.9,
+    "FV": 1.4
+   }
+  }
+ ],
+ "noticias": [
+  {
+   "titulo": "Elecciones generales 29N, la jornada electoral en directo: más Sánchez o cambio a la derecha",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTnNuRDJIQ2xsUXd1eFpuUkRIampNMGJFVVRuSUJrMzJLVlNUVDJJQUF2ajdDM1hnMkNOOHFMaHdtRVI5YlFBUkVYRkh6czJHS0hjMEdYSTMyRTV4cW5TMVh4RW0zRW5YZ0N1aWN6dTlTSWNEMTVqV2dsX3IzcC1seTNIMTkzY2M2UjE5bnI2VzU1Sm9hcnZGcld4WHNoUElZeDh5aVBXVGJWcm84UDRXMC1LazB0c0hUeF85WGZfeWFJb1luQWR4X3FERllnYkJHSDF3dllqRlRHbmxjcHVheVFYUkg4dlhSbUVmSGIxdW0?oc=5",
+   "fuente": "Diario de Navarra",
+   "fecha": "2026-11-29T12:08:55.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién gana",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T12:08:09.000Z"
+  },
+  {
+   "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
+   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz0gGbAkFVX3lxTFBvTXNyTUc4ckFwZnJfSDcydklCaVprSEx0TUktLVdJYVA1WlNhVTR1bkkxX3dIQ216TjFOOGEtZ2JNTHg2VHlIZ1dmeXNjMW1aNHF4YlRReXRzcnhlaFJOd2swRDg1Zlcya2RIRVhnVjJ3UjJwQ2lVU3JQcHNyWFQzYkFONkJldEVtel9QNzlwM182QUItTzB2TGoyWHAya0tKdnpqb2wyRUtaaDVibl84OHVSb1VkNmc0SjI4VS1waDBzZDBiUUFCdG5fZzdBU3hwdl9hR3RrZWNGajdISW9wdmNYakM3WEJFSjdZRW1WSExDREJFamVsZGQxd3MxdXM2RzhRYVk4X2VqMU9JTEZJZXVrQW1QQWpFdlU?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-11-29T12:07:14.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo | Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria”",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T12:07:13.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en España: cómo y dónde votar, Senado y mesa electoral, 29N hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXJIZXBITXV6MzNyTThCNkxDblVWN0xfdWFNMlo5SktrX0pCQVhKeE1RNkkyMW5ydEtyd1lJbEJKSnJuVnBmTDlMSkdEVG5FOFlEVWVfeGJ5MjY2c0J3b0FIQTVkQjNtSXh1VldJRVpyRjJ4cEpfQ2V0UlNWVlJEX3k4bHMyb2JzQnV6YzU2Y2xMUmRrc0VjQVFiUng3dmJZ?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-11-29T12:06:00.000Z"
+  },
+  {
+   "titulo": "FOTOS | La jornada de elecciones generales, en imágenes",
+   "enlace": "https://www.eldiario.es/politica/fotos-jornada-elecciones-generales-imagenes_3_13702337.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-29T12:04:02.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en España, última hora del 29-N en directo | Feijóo vota en el colegio donde estudió Pedro Sánchez: \"Pido a los españoles que no voten con miedo si no con memoria\"",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMljSAYQBQVVfeXFMUF9kY1R4cU16VDU0aEhxQS1NWnNnYkFWM2dQSHQxel9sNTd4TVpzRDd3RlFjcm01UjBEWWxmSWlTTlBJa003cUxrVTNGaWR4NkNUVjJseGlpZW9IN3F3eDlrQ3VMaTJ4NnNpNE5xd1R3MnJ3d2RIdWFDLU9zbGUyZ2pKN0tk?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-29T12:02:06.000Z"
+  },
+  {
+   "titulo": "Los resultados de las últimas elecciones generales: así quedó tu provincia en 2023",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLUdiNXZCcExtaVBKUldOY3h4cmFKWmw4a0k1SkJ0NGdlZjV5b1J4VFUtUTFtR25RZ3lrNWZSbW81Ul9XeWRUNHVXa0E4SXRiNkxCZnRUU05TX3poY1E0Y0ZXVUdMaHZGXzl0RUU3OGNNNUZZQ19FckViM1Y5LVY3NzJCdG5QMW9NRUNQWlNiNzRpNWR5aFBaay1xVmlNLXJ1ZzNKRzRqZEV1WG9Hc1BMalBkandERVQtUFhoQW9TaVJNcElPUG1KaTdxcU5VU3RwMTZma2I3M21BdWtyeWdFMg?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-11-29T12:00:21.000Z"
+  },
+  {
+   "titulo": "En directo: España vota en unas elecciones que ponen en juego la continuidad de Pedro Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcFV1VmpsQVk2UndMTXJ1QS1HZndFN2NmVWZ2ekJOZUdOS2VSekZfdnplUllFN0EySllPdXFCUjYzamNZckZtNnE2Q3daaGFZRElqYkxIMVVtUklTM2VqM1lkb3M4TENOQkRteEJ0TVpCOXVWbk9Vcy1nQjNzWk5WV2prdnFCZDhBRXY4d2NWdERRWnZDU3E5X0o2ekhIZXFXN3NIY01oNmM5U0ZrZjZfQkE2S1R2ZzVMRkdjd0h0Tm9YTWZldC1QeXNoTndCUnNTVGQwa1ZlRQ?oc=5",
+   "fuente": "France 24",
+   "fecha": "2026-11-29T11:50:41.000Z"
+  },
+  {
+   "titulo": "Las elecciones generales, en imágenes: comienzan las votaciones en todas las urnas electorales de España",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSWxkNlo0MWNDM0N3WlY1dG9BSDVfUm0xMXBFcTY3ajZvLWg1Zzh4aHdNbDVORXZqektaTWVFdDlrMy05eVpjRHFTN2FfQjRXOUprZ0pGUFFkZFhoMmk0UGtVWnh6VENSQ250bUVEQVlsczdSeHowZ21VU2FEMks5LVc3OGZIVVpDSEk0c3lLcjl4dVczdWt2ZUtxY1ZWUndQT0h4OVVldDFucldXNms2OF9lSTF3T05UdXhvVTdhZ0dUc09QVjU1T29uWVRSRVBVMzU5RGdtRU5oUTN6ejdURDRwLXJtX3E3Z0VyS3B3?oc=5",
+   "fuente": "La Voz de Galicia",
+   "fecha": "2026-11-29T11:48:35.000Z"
+  },
+  {
+   "titulo": "La jornada electoral de este 29-N arranca con colas desde primera hora de la mañana",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-jornada-electoral-arranca-con-colas-desde-primera-hora-de-la-manana.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T11:41:18.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N en España, en directo: votaciones, participación, resultados y última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRHMzVFJxSTg4LVJVOUQwdFNrYnVTUzRad24zRWFjRHJpU1Y3cUhpRGhOb2hGZ2xGU1htTkROVFhWU25xWGh4OWd4X0gyU2pjSzdWcjFnbXBJZWpyMzctRnJVSkh2OXAybWlKaEVqY0JGSGZTWS13ZUhnV09LZVZUUXpYWkFkSUtNVkU5dk1STTR6THZjWlF5cVFSS2lZQWM3U0pGeEljNldVV05aVzI0ZXFQQlkydTk1Wkk5NU1xY21QOTZrbjRTUWZDQ0d3ZzV5RVg0eXdTcWxUSkVESHFBRXBYVVY0c3F5bVBn?oc=5",
+   "fuente": "La Razón",
+   "fecha": "2026-11-29T11:40:17.000Z"
+  },
+  {
+   "titulo": "¿A qué hora se sabrán los resultados definitivos de las elecciones generales del 29-N en España?",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT0c4UzItSEs3WlJiWV9nTzI5MUkxTW1pWE50NEtHeU4tY0tjS2I4QWFyWE1ENG1SWlgtdkhKZEJ2dnRxYkV6bVBVRTd2VXdvOEhLYU9NeTMxYjdWV0RQRC1HbnNUVnFfWVVjOXRjQzdrVWZaUEg0YjVVSi1wbnVlSW9WSTFabl9IaURQVWMyWTlXaU9vQnlMRjVwYnBoUURua01pTXNBdThCQ2FrbTN1dF9n0gG3AUFVX3lxTE1qdVBNYkMwQ2xkX2pYUTFJMmdLbmlzS09HSmYwVTRJY2ZmMy1sSVlXUWtzNEdKSUtWWm5aQ0czaWJrX3Vad0luTDJWQzRwUDFJck1oYkNHa3NnZTdPMkVJTW10REVDRWdNY3QwemFXTnE0VUNMeUlwY20tTXhBZDJUOVRFRWRzUXdISUNRakgzLXBabGlLSDRLdEV4UTMzNVNXWmZINW9mUVRpbXRMR0JGMkxiVXc3aw?oc=5",
+   "fuente": "OkDiario",
+   "fecha": "2026-11-29T11:35:11.000Z"
+  },
+  {
+   "titulo": "Candidatos al Congreso y al Senado por Sevilla en las elecciones generales del 29N: listas completas partido a partido",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU25sRmhteVFzM1ZDNkJ0S3NIa1Rld3pENG85SDB3QmptTzB4RGJIbkVTWEJHV19CRjd3R1lXeGZDWGJZYW4tNm5Sb1NYZUN5TWNRaFZqZTl6MWdZc09DZVBYTl9aeTVNSUdfZlkwbVIwWmVETlZtNW0tR2N0endjSzRfVmtCOGZ5eUk2UExLeTd5bVZwWTl6ei11ZndBMWxFTklWdkZFNEhseXN5OXVNMzVyMi1WaEdSa0VDakp2SUpKUdIBxwFBVV95cUxON0xnZ0E5TmZXbEk1T2RuT0VIUW84aWZNTm9ZTDBkT2dRaDIzTUZkVks1ZDA3UHJpdkRCUWF2TjRaLUJnaElkSS1sWDFzUkl2anY5T2pMXzdNaFMwZFBXZThWY1ZUMmR0UW1yQTRLLXhnWllQU2czWkVzSEh3bDZ2bVVNUlhiaXc0RFJOaWdyNFNxZ0pqb2o2YTZ6M1NLMHY1OW5sZzBrUUF4VWNLdnBxcThxODRYNmFUYkt3MklEMXV0NnlBWlpR?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T11:31:39.000Z"
+  },
+  {
+   "titulo": "La jornada electoral, en directo: sigue la última hora de las elecciones generales del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzBlLUtVRE1RZ0FDRktEQ01wYlRpYkxLNmx5cE1VdGVfSTFGRWZtRC05VW5fVzRmb0VfUzZUalZFUnhZcnNLN2VEWXJWNzRGbnUyWi1YeTJ3cWo2YTZiTkJaQTdUOTRIOWd1MjNLNWVkX002RU9iRExwMFRMcFNsOEkxMzJTOHR1N0dLVVctRmg1d3V4djNhQ05oWmQzVHVGQ3JpbU5wVUxDYW96bUc4S3RkU21zMTdhbThlZ2ZUT0VDTFhpUDVOYlYzNVdSOTN5eUtJNnJGR09hZ9IB7gFBVV95cUxONXZEZjdQNnp4TUdGQmZCX0lqX2Q4bDBIdF9wc2pEVlg0T2FTNkFFZG0waTFZVlVmblBNU1lQZnhfMWJGc0J5RlA0bl9iWDNWc1VsQXFjR29PRUdLWGxmbkstT0lBbTR5R1VRcE1LbzY3elA1YllIV0dDNVQ4aUJMOTBicWtYWGZqbnZ3VGFXYVYwUFppSFVPZnJZeXY5WkxzZUV4RGlGVU82anIzRFN2aWJMRGd5Z1ZoNXc5SGJWMWplUktTdkhPeGtUTVVQTE1xekVtaFBMVDBwTWZLbVVEcU1EZEdZZjY2djRqLVNn?oc=5",
+   "fuente": "Cadena SER",
+   "fecha": "2026-11-29T11:26:50.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España, en directo: jornada electoral 29N, votaciones y última hora de Feijóo, Sánc...",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVBmUlM4Y2NEMmxoQWtKdnRvV3ItMGN2aVhiS1laYWZtQnk2MUxESFE0MDhHSVAtSnJWYkZXRUVDTnR1cXgxMExhTlpZNXZpOHpOM3AtUEZIa05GZDJxVHRBMjh6SUlkSXgwSVlkdWNvU0pydnhkWkhtZ0ljVzNtdzZtQTlaTVNOcjc0ODRnMFZxd3BwMFlZSExDRllKcVB5dzdrSE9uWDJ4Y2_SAbABQVVfeXFMTkxlZ1Fsenk3VXNkUG91TUFXbzRQaXhXU1FRYXpVZXdVbDZqSGxlNXhISll6amVCZzdreHpfc3dncTdPUjJldGUzN3hkVUQ0b2N5QUZlMG9kWE5uOXFoQmpPYVVnay1JTFJ4S3ZERC02S3Q4b042dVFPWENuUVZ4Q3A0WE0ySktxaW5xNVFEODNrVXlFR3Z6OGx6eGRDbjlxM2E1QjVCaGlmZXhVRnJhU3U?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T11:22:07.000Z"
+  },
+  {
+   "titulo": "Este es el ganador de las elecciones generales del 29N en España según las últimas encuestas: resultados de PP, PSOE, Vox, Frente Amplio y resto de partidos hoy",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2xwVlBVdDQwNGY2YjIxcDJ2TnJRd0VMeEF2bm5mTTFsS1ZsQ2dsTVU2QkdRVTBSM0MzYTJCSVEyNVNCcmZJQjNHaURIOVZqdDVIZ3BoUHRIM3hUWGJCS2JFNlBOY0IxbTVxS25NLWZUZTY0c2U2ZzhvWHl1WEo3MzBJZFRqZUZzSHNOSTVlc0JEbmNZM2RWUTF3Y2RJQ0djaTEyadIBqgFBVV95cUxONkpZb3ptVFpmanZ3YTNVeGpnbDl2R0ZwSmNXazZueHJPQ2lEMnlSOE9SNWMzMmF3SG0xQVo3TGpGNVdZV3pTNDJzVXpHU2VxaTNzQlh0US1pMmZ1R0VqYk5yY0FuRWZ6akpMdWVPWGIzd29pUkZhVnFUQ2RlRVlCMVBMTFVtN3FJZi1lck8tandGLUZCeHJoVzVCMnRrTW1Bbm5KRDR5aW9mZw?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T11:01:01.000Z"
+  },
+  {
+   "titulo": "Participación Elecciones generales 2026: ¿por qué es importante y cuándo se conoce?",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQU9XUklzdEZFZElIQXItYlRFM29ZR1pPOEpBeFlPX0pKb25aLUIyQ3BGYTJsWC14UFBRYmh3cDFyaTF6Yi1pM3FrbVFkZTZBSUppQjJmSl9aOWk2Z2xDTjFOTFVZc19kbU83LXo4b09ndzg3RXpiYWV5elJBRHE0RHlzMU1ULXhJRmVjRXI1aERNR1JFNFFCYUx0Ul9YVXFPWkI0SEh3dHJNM1VZalVWSVJWU2hlbXN2aFFrRll6dmJtUmlaSDdsYmJBR3FHc2xzd0k4V2dHRURUcGd5X0w00gHfAUFVX3lxTFAyVmRBRmsyb2N5X0loY21rWnVPMzdEVHFmU0lwdU5Ja0VtcWNSMldMMWFCRTJtb2xLclZ4a1k2b3ZHSnRwSWhhNjVRVElua1FLalZPc1lLSEprSHBnd1dTZUliVnFyRkllaEJkaElXWHhVZXBZdjc3eks1anRRbTRYeU1iU2tBa0NKbFZEYXFhLUhXMHdGUXd5WG9mR3B2T05xa0xSeTJRTTBUdVRLMHh4Z0M2VUlDckI0bkJsZGg4UnBpaXpEbWp1cWRxSENXNlBtNTlacW5QaDhtbkhydE0?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-11-29T11:00:16.000Z"
+  },
+  {
+   "titulo": "A qué hora se sabrán los resultados de las elecciones generales 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTlRcnl6WS1halhPMWtGV3RqM0hlMkRUZUtid1BRUE93V1dGVF9fLUo5RklNdUtBRWp6a1o4UXNFMW14TG44VGRBdThCWjRYcnVkX3BldFZVUDBhSjFuZ2lkZm9wLWdoeXBPc3FKNVNsVXlkZ2g1UkZaQktpYjd4M3JUYUpibGtPR1ctUkQyZW5kYWVPNllmM3VSb9IBmwFBVV95cUxOcjRjREFqQXgzb0lUR05uMlZGaHNVcG9IeE1TU2FLcTVlLUlaV29jX3UxTFVDM19WQmF4d3dCaUNmcUJxTXZrNlh0NzNxZHFCNFJKRW5LY0MyMmZLYy1lY1hTenFldzNvX2c5Sm9WcS16d0lXS2tTMmxKWFhKS09LdXBNeS1hQVFsX1hMR3B5anEtbEpMS0dfTDhURQ?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-29T11:00:00.000Z"
+  },
+  {
+   "titulo": "Estos fueron los resultados y los votos de Abascal y Vox en las últimas elecciones generales en España",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1ptSVUyenN2ZlduS0YwbHgwWmZwQk5ENmlvTmJzV2laSGxmMDNLWG5yLTN4aWxTazlpNThJamJzMDFubldkSHRFUEtGVWtQbEN4WGdZNlRhQnZVQlhRYTU4dFFmY3lUdGpVX0xXODRPUFFrQnlOUEFXeEJobGo5aExYRlZlYWxVbjlkbXh1cnJLZTRWckg0bE5ucW1yLWxVb3IwWHpaOERfQdIBrwFBVV95cUxQaTlLTTVzRjZiOVZVNUVOM2h6WlJrbU5reUJYc1BVWFRkVU1JWHZWcTJzT0tWck9TOWkzcV96d28xNFlVdVMwRkw4Z2lOaUhlYU95MnNDNkl6dUItWFRfakg0NWl6Q3dEbVZvYnZjQ3F0MXJ3WjBrYVMxNDMwaGEwZXJUekJ0MHB0QkhxTXUteldmak1xSGdXVm1xN3NXS3hpYUVxNGxvaU1aWmFrZUpN?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T11:00:00.000Z"
+  },
+  {
+   "titulo": "¿Los Reyes de España pueden votar en las elecciones generales de hoy, 29N? Esto es lo que dice la Constitución Española",
+   "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTHJKaTMxV1RsTXFjNmJmdEZacnZZMFBUYVRtck42VmJKdnJobkV6LTNHNEQwckFoSllMM2poQmVPTmNwRzl3N0F3RnZpRHloWG56SC1IZ08weGx1R1poMFhkMlI1LXhwUjBOOXY0VDJSbkxSRkotcXF0X1R5bEZ6MlhRd1k3dkxmcE1NWFNCTVJTeDlIQmhzWGZKbG9CSXJoZ3psVHVTNEU1VUkybEtVbEtMVmcwdzVXem96cm5ONl9MTTdZdW1NU0Z3TE9pRFlaYmpjeUtVcnR2V2V1T3E2QWJLeV9Ub1U0U2U0MUgxcFA0dXdzbndhQ0Jn0gGOAkFVX3lxTFBJTElkUjdBeWpUa0ZrdUZNam9HVWtQRjB1dE5GbUZUNUZtMUt3ZG13V2JOUGdhTFZfX25TaEpVQlBLdWZMblFCcjl4TkE0d1ptZ1ZseUkzTWJnazBCaF8yUmRHLW5fX09oMGhDVkJZb2UxYndHakdQTW5TNmY3NW5mUF85Ny1icXdqaEtGNHJLeTIwTl9tUURvWFhsNGRVempuOC1BVmdiLWVZcUZaYnpaVVh4YlZuNnl4ZEtGdnVNcWphNU5ZRkxvWlBFTlVHRUxlei1obUJaWlpvTndzZmFUclpwOW9kaTFQSW1LMWswYzllZi1BdnE2MnRaMjlHeWpELWFRUTFzUDdzY2JwUQ?oc=5",
+   "fuente": "La Razón",
+   "fecha": "2026-11-29T10:47:08.000Z"
+  },
+  {
+   "titulo": "Elecciones 2026, en directo hoy la última hora: Colau vota en Barcelona y llama a las mujeres a \"alzar la voz\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFgwblQ1WjlBVV9COGlQRl9rVDFhSkZHdFdHLXVLbVJobHVaVDNfczRQbFctc3MzV01PV1pKMzlWWVg1dENQbHJsMmxIcjRSVHBVdFFHX0hlS1lwZGFFTTBtUTVPaWJHOVlYdThoSFBGOHJaUUYzVkRxWU9scWYyS3VCczJtSGdaT0dGLVVRVWtvdk1aVEhvRTRkWGVWTDhGd0VjU0tWWTJsMVU?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-11-29T10:32:00.000Z"
+  },
+  {
+   "titulo": "La participación en las elecciones generales del 29N: datos, mapas y gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-11-29T10:31:20.000Z"
+  },
+  {
+   "titulo": "España llega a las elecciones del 29N marcada por una creciente polarización. 👇",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRE40Y3l4djFfWXFzTHNXVnJEVElzWVVfdUtZOHFKZW1YcU5iNTZTUE5GSzlGOHQ5aFlGRVVONWltSEpabkF5OTlkVkxLLW80TzlwVTZ5LVVFUWc0aGxWcTdvYTlIWG15cENlaUhCcUN0TEhjNU0zX3p1dHFsbmtNcmY1cFg1YnZTSnNJT21pU3AyWEN3YVRnRGgzNlFQMmVXUHlvc0pkSVlGS2g2di1vVnBmM2o0ck1RaHY0YXRNc0N6S3J2dnROYmpEQlRUQWZWa1V2Y0k5MjNmc3BDT0hZU25R?oc=5",
+   "fuente": "Facebook",
+   "fecha": "2026-11-29T10:08:35.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026: ¿Hasta qué hora puedo votar?",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFdQNHlJT2NXQmU3UGViR05UbjhlUWlRSWdFaHV0cXdPcjdYWjRCcTVfSl8ycVhNNnpqbm10Q0RjNGZtTDYtZWhrMGI0Q0RXbW55bjVRRzh3TXR2YkU2OWs5Tk9yNXJPcDNURnNMTFJnY3U5VWp5OWNGOGVkMU85cVR3MFh2dl8yZHluNTA1eEdNRTY1dXZPYU5rUlAtbGs3bF9CcjkwcG1qdmJSd3JWRnBOZGtJRGlkc0NlR1QwNTFRUdIBwgFBVV95cUxQX2VtdlZQT01CUDBOV2pOSjJPRzdJUHNqSzdjVWowa251dWxZWFhLSVFBOTB6aE5BbklYQUt1bDl1c0lsbGN5eVpZV25ialRZT29VUEtfQ3dzRElfNmVhY00zTlZqXy14NWxZVWlBUmJDSm11X0ZtWU9xa3hLVjFTWGp0azY0Uno4dXZUNDBWbnRTVE54VzZ5UUo2b1d0TVN0bi1QUExCTE5ENHRVMVB3UEowb2lnb1RSYWdHSGdCVnpkdw?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-11-29T10:00:26.000Z"
+  },
+  {
+   "titulo": "¿Pueden votar los extranjeros en las elecciones generales de hoy 29-N en España? Lo que exige la ley electoral y quién sí tiene derecho",
+   "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeER2dVBwZHlsck5LS2hrM1hsVGpPcWVVLTktREZoY1Brc3dwMmdVRmhXaWcxd2hXUnl6aUZRQUtsWTAxOFQ1MVk2MVNmRW5BUmQxRnIyUl9KeG9zUEFEYW1OVnlPc2hQczVsOU1XbUhBbTZySjNqN1FKNFF3TmlaUkducmJRNVR1NVpkRzIzRXNQeDBQOVctaUpHMzRUQ29oRHpDbklwbWRST05UOGtVeG84ejBfNFd1T1RkS2tYQ2dlUkdMU21FOVFGWnNpQkFjYUROVllCWHJEQ2dJWmZtUENNeUQ3ZlM4RGVIY2NuaDZMUzVhUXFhWmgzOURibUIy0gGGAkFVX3lxTE4wTmpZOFZWQ0VXMEpTZDBmX2lUSF9qX3k5QU5QOTdISFdEa0VSYnZyUm01RDhHWWNJQXFEQUFnaF9sVzVHcUQySHBTUzZBek9sNkI2Q3RBbEJIcmNEU0xjemZBSlRzWEZZTjl6SVZzaGZoVFZCMU9rQ0JiZHZOWXdpZlFUZDBGN0tpOXFTYUlodW44Y2RyanBjUVFtcGZQUnQ2ZFBiem1oVFd2dC1ReXo0OUlRamNtbndzUXprMnUydVE3TmZMNGdtRlo2RnpwdUMyTjF4WnNMTlo1czlLNmNqck91TzZ5ZV91MVhuSjZweVFyZHBUS0ZJY00ydEh0cFFRZkhHMkE?oc=5",
+   "fuente": "Vozpopuli",
+   "fecha": "2026-11-29T10:00:00.000Z"
+  },
+  {
+   "titulo": "Encuestas de las elecciones generales en España 2026: así están los sondeos del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSEJJOUpMVDkwVjVVVlRUMUtpa1ZVMW5Hb2ZVa3NZandVSG9OR2JVRDFEZFE1aHpLc0VncDNLVDNvM1VpVm9qRjVocVhhUDBCeWR6MXdheVhWT3NNVkc3NHh0cGttaFVScnNpdHdyWkNKNHQydlJ0VW80M2x3Qzd5cjNFMThVTXByUEJQNFFEeHhOZFE0U2ZDMllJZzYwTGpfWG13Rlln0gGmAUFVX3lxTE9mNmtYYTFWaXY2TDU4bGRvOVl3S0N1SW9kQmU5WjlvdkN3clg5UW42S2ExVTR0RHplSUk0WGZ0U25pRExfeFpHNjJ3LVV4TDZkUDZ1VW9Jbl9zeGYzRDBpTl9HMFVTc1dvZUl4b1BmNmx0aEJINnRUaDlRUjRibFNtVWllb2ZZdGNHdHVEU1g2cWczclpNOEpia3NXRE9aNl9TLVFhM2c?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-11-29T09:59:27.000Z"
+  },
+  {
+   "titulo": "¿Cuándo se sabrán los resultados en las Elecciones Generales del 29N? La hora a la que conoceremos quién gana",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVlkUVBQcENvLXFEMDlsZ3ZxM3dFSENvci0xVkszaXJZQ1dWVVZ1NGlsZWV5VUR1ZHlRaWtNaFRsdjhqNVpUdTV3RzlMcV9IUmlNcFY5UEUyckd1a2Zyb0ZSQ1d5OXlfeGFKakRXOEFDa2VCQ2NTSEtKejZFay1fVWhWSHp2MnV4NjREcWMweDFhUHFrYURUY29iUHVJVnlobmhhNTVOWk51eUJ5R0N4SXo4SdIBxwFBVV95cUxOcnJmNEdOam84WUxBNDRHQl8teW5UVTZ3UHBGVEV4NllkSEZpVE9zYnQ1bUpicF9nTGF1MHNDWmhkZkI1UlNRbUY3bFRZZEsyZ0RkWVZuZ3JYQndkTW5zSHhKMzRuX1ZXMjFQSEp2YTJOQ2pWcXlUajVTY3RqaWNacldzdlVkeHpYdW5ZUEZDc3BNbTBCWHZtWmVZakI3bWM2WEdWbFlTak9UWktjWFlMYUk0TmptM2RKMzA4aXJCWjZlb2VnR2Zn?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T09:48:17.000Z"
+  },
+  {
+   "titulo": "¿Cuánto cuestan las Elecciones Generales y cómo se pagan los comicios del 29N?",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXNZbGotSVRNRDVFVGlESUh0aFpNeUJ5eGhVdnJMTTNHMTlBNEtxUXBvNXJUMmctN1l2MnRRSmJYRThZcDd0VnRXZ0JTM2V4b2Y3Rk1DNHA3MHRhTmhSbG9oMWEyOEctamtuWFBOWW4xRUhvbDhORzdtZTFOQW1BT29yTUl0Vy1ldlp6Zlc3WVFBZHFMZlVVWllMVzNCdjZ5RVhOSHhPa1Q1dkNNaDVBR1ZiNjhIMVk0enZSRk5NVdIB0wFBVV95cUxQYXpiMXJaZktFTXRCeTMybDN4UnJfLXg1ajAyMXVlVnlGRFk4NFg3LXlKUGFBOUhvb1FZQTdjUTBuOU9UY2ltdFBqd0xZOVBVTTRHSVdBWEVYcjRIUC0yU2UtOUF0SExnaXpvNU1kQlJvZW5MdkdYRlNjUl90LTUzV3hSWUlMTU4tT0UyQlF0RjdOT0pQWXZYNThNc0xZUnA4V2F3NVBwOHVreml6VlI3RVhHUkw4eHVVSjhmOFdqa3Zwcy1qRkRCczBFZ3gtZzhTVUpv?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T09:38:02.000Z"
+  },
+  {
+   "titulo": "La prensa internacional se fija en las elecciones generales en España y la ve por primera vez a un paso de la extrema derecha",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa3JnZ0xHbGdVblF2WkNtMmtLTDk0Zzk3V3plemROTTA0bVY4U21yUV9LV3M5SGFYWmQzUjhha01mYUJHMzRQZ3RHWXJGSWRqM3liZFY4MGpxLVFuamx0cjJaRWZfbGFEZDFKRGhBTnpLMHdLMFBLYkxkNW5pYTFkRUI3YU1icml3ZFVVZTNXaFpoOFZKR2gweG1OQXUxWjZPaTUyS0pFay1scUl3YURRa1JiUlNFQzBvaC1QZWliU3VPa1RVV3p2c0ltd9IB0AFBVV95cUxPX0s0T1llREF6S255WGZsd09KaENGNW1ZMXVrZ0ViSE1aX200Q1ZaWXJIRHZiWmhNN2xVeldaWVZMUldzQ0d3NmxxSU5iVWdPUGx3b3lpWFhWNzgyS3J1NXRHWFVDaDVKck5NZXE4eVh3XzVWS2kxRUhzOXpfSFVRSjNfQnUzMFMzZWUyRWh0djhuU283VjB5VE9TX3RFOE96c1R3YjN4T2pXQTlRTnlOUnlHVml2aExrc1BQS0pJVHhmdGxidzFPSmhNOUtHY1lm?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-29T09:33:05.000Z"
+  }
+ ],
+ "partidos": {
+  "PP": {
+   "nombre": "PP",
+   "color": "#1d84ce"
+  },
+  "PSOE": {
+   "nombre": "PSOE",
+   "color": "#e30613"
+  },
+  "Vox": {
+   "nombre": "Vox",
+   "color": "#5ac035"
+  },
+  "FA": {
+   "nombre": "Frente Amplio",
+   "color": "#d6336c"
+  },
+  "FV": {
+   "nombre": "Front Valencià",
+   "color": "#f08c00"
+  },
+  "Sumar": {
+   "nombre": "Sumar",
+   "color": "#e5007d"
+  },
+  "ERC": {
+   "nombre": "ERC",
+   "color": "#f5b120"
+  },
+  "Junts": {
+   "nombre": "Junts",
+   "color": "#20c0b2"
+  },
+  "EH Bildu": {
+   "nombre": "EH Bildu",
+   "color": "#00a19a"
+  },
+  "PNV": {
+   "nombre": "PNV",
+   "color": "#008135"
+  },
+  "BNG": {
+   "nombre": "BNG",
+   "color": "#76b3dd"
+  },
+  "CCa": {
+   "nombre": "CC",
+   "color": "#ffd700"
+  },
+  "AA": {
+   "nombre": "Adelante And.",
+   "color": "#3c9a4c"
+  },
+  "Podemos": {
+   "nombre": "Podemos",
+   "color": "#6c2a8c"
+  },
+  "SALF": {
+   "nombre": "SALF",
+   "color": "#7a5230"
+  },
+  "UPN": {
+   "nombre": "UPN",
+   "color": "#0a3a7a"
+  },
+  "Cs": {
+   "nombre": "Cs",
+   "color": "#eb6109"
+  }
+ },
+ "fuentes": {
+  "resultadosOficiales": "https://resultados.29neleccionesgenerales.es/",
+  "interior": "https://www.interior.gob.es/",
+  "sondeos": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Spanish_general_election",
+  "cis": "https://www.cis.es/"
+ }
+}
