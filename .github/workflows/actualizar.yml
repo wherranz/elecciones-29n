@@ -1,38 +1,65 @@
 name: Actualizar datos
 
+# El programador de GitHub ("schedule") es poco fiable: puede retrasar o saltarse
+# ejecuciones durante horas. Por eso cada ejecución trabaja ~50 minutos
+# (actualiza cada 5 min) y al terminar se relanza a sí misma. El cron queda
+# solo como respaldo para reanudar la cadena si se corta.
+
 on:
   schedule:
-    # Cada 10 minutos (GitHub puede retrasar unos minutos las ejecuciones programadas).
-    # Pasada la noche electoral, cambia a "0 */3 * * *" (cada 3 horas).
-    - cron: "*/10 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: actualizar-datos
   cancel-in-progress: false
 
+env:
+  # Hasta esta fecha (UTC) se mantiene el bucle continuo. Después, solo el cron.
+  BUCLE_HASTA: "2026-12-01"
+  RONDAS: "10"        # actualizaciones por ejecución
+  PAUSA: "300"        # segundos entre actualizaciones
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Descargar sondeos y noticias
-        run: node scripts/actualizar.mjs
-      - name: Guardar cambios
+      - name: Actualizar en bucle
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos.json
-          if git diff --cached --quiet; then
-            echo "Sin cambios"
+          rondas=$RONDAS
+          if [[ "$(date -u +%F)" > "$BUCLE_HASTA" ]]; then rondas=1; fi
+          for i in $(seq 1 "$rondas"); do
+            echo "::group::Ronda $i de $rondas ($(date -u +%H:%M) UTC)"
+            git pull --rebase --quiet || true
+            node scripts/actualizar.mjs || echo "El script falló en esta ronda"
+            git add datos.json
+            if git diff --cached --quiet; then
+              echo "Sin cambios"
+            else
+              git commit -q -m "Actualizar datos $(date -u +'%Y-%m-%d %H:%M') UTC"
+              git push --quiet || { git pull --rebase --quiet && git push --quiet; } || echo "No se pudo subir"
+            fi
+            echo "::endgroup::"
+            if [ "$i" -lt "$rondas" ]; then sleep "$PAUSA"; fi
+          done
+      - name: Relanzar la siguiente ejecución
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$(date -u +%F)" > "$BUCLE_HASTA" ]]; then
+            echo "Fuera del periodo de bucle; no se relanza."
           else
-            git commit -m "Actualizar datos $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git push
+            gh workflow run actualizar.yml --ref main -R "$GITHUB_REPOSITORY"
           fi

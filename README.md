@@ -10,7 +10,7 @@ Web estática que muestra:
 Todo funciona con GitHub y es gratis:
 
 - **GitHub Pages** sirve `index.html` y `datos.json`.
-- **GitHub Actions** ejecuta `scripts/actualizar.mjs` cada 10 minutos, regenera `datos.json` y hace commit si ha cambiado.
+- **GitHub Actions** ejecuta `scripts/actualizar.mjs` cada 5 minutos, regenera `datos.json` y hace commit si ha cambiado. Como el programador de GitHub es poco fiable, cada ejecución dura unos 50 minutos y al terminar se relanza a sí misma. El cron de cada 30 minutos queda solo como respaldo. El bucle se detiene solo después de `BUCLE_HASTA`.
 
 ## Fuentes
 
