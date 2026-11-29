@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T14:42:06.346Z",
+ "actualizado": "2026-11-29T14:47:09.615Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1710,28 +1710,46 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales 29N, en directo | Última hora de la participación hoy, reacciones de candidatos, encuestas y resultados",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOG1tTkZ6NVBjQVJGSG1mel8tVmQ3RXpEUUlWZHpuY3BKdHA2WV9CQ2RKSjVlS3QxdmRPeG9GaTI2NlJmdTJldkFrQXRhVmNkQXJlcWY0dmdqV2NsRUcwZmhYQUdLdFpTeHFiNHRaNGpNNGxaLWY3b0hqSjg4WkRucXotR3hnSkxiR3lWOXBxSXluUkUxZjJLaUQwSElJMGdzdkRtcHNDMGR5QmxheTZDTHRNMjJLdmFIbkE?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-29T14:45:00.000Z"
+  },
+  {
    "titulo": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
    "fuente": "El País",
-   "fecha": "2026-11-29T14:38:16.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién gana",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-29T14:36:52.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026 en España, última hora del 29-N en directo | La participación sube más en País Vasco, Ceuta y Melilla, con más del 10%",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMljSAYQBQVVfeXFMUF9kY1R4cU16VDU0aEhxQS1NWnNnYkFWM2dQSHQxel9sNTd4TVpzRDd3RlFjcm01UjBEWWxmSWlTTlBJa003cUxrVTNGaWR4NkNUVjJseGlpZW9IN3F3eDlrQ3VMaTJ4NnNpNE5xd1R3MnJ3d2RIdWFDLU9zbGUyZ2pKN0tk?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-29T14:35:21.000Z"
+   "fecha": "2026-11-29T14:42:47.000Z"
   },
   {
    "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
    "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz0gGbAkFVX3lxTFBvTXNyTUc4ckFwZnJfSDcydklCaVprSEx0TUktLVdJYVA1WlNhVTR1bkkxX3dIQ216TjFOOGEtZ2JNTHg2VHlIZ1dmeXNjMW1aNHF4YlRReXRzcnhlaFJOd2swRDg1Zlcya2RIRVhnVjJ3UjJwQ2lVU3JQcHNyWFQzYkFONkJldEVtel9QNzlwM182QUItTzB2TGoyWHAya0tKdnpqb2wyRUtaaDVibl84OHVSb1VkNmc0SjI4VS1waDBzZDBiUUFCdG5fZzdBU3hwdl9hR3RrZWNGajdISW9wdmNYakM3WEJFSjdZRW1WSExDREJFamVsZGQxd3MxdXM2RzhRYVk4X2VqMU9JTEZJZXVrQW1QQWpFdlU?oc=5",
    "fuente": "Onda Cero",
-   "fecha": "2026-11-29T14:35:15.000Z"
+   "fecha": "2026-11-29T14:40:09.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en España, última hora del 29-N en directo | La participación sube más en País Vasco, Ceuta y Melilla, con más del 10%",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMlg?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-29T14:39:30.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, la jornada electoral en directo: más Sánchez o cambio a la derecha",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTnNuRDJIQ2xsUXd1eFpuUkRIampNMGJFVVRuSUJrMzJLVlNUVDJJQUF2ajdDM1hnMkNOOHFMaHdtRVI5YlFBUkVYRkh6czJHS0hjMEdYSTMyRTV4cW5TMVh4RW0zRW5YZ0N1aWN6dTlTSWNEMTVqV2dsX3IzcC1seTNIMTkzY2M2UjE5bnI2VzU1Sm9hcnZGcld4WHNoUElZeDh5aVBXVGJWcm84UDRXMC1LazB0c0hUeF85WGZfeWFJb1luQWR4X3FERllnYkJHSDF3dllqRlRHbmxjcHVheVFYUkg4dlhSbUVmSGIxdW0?oc=5",
+   "fuente": "Diario de Navarra",
+   "fecha": "2026-11-29T14:37:50.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién gana",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T14:37:29.000Z"
+  },
+  {
+   "titulo": "15 colegios electorales amplían su horario de votación por diferentes incidencias",
+   "enlace": "https://www.europapress.es/nacional/noticia-15-colegios-electorales-amplian-horario-votacion-diferentes-incidencias-20261129153407.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T14:34:07.000Z"
   },
   {
    "titulo": "Elecciones generales en España 2026: participación, cómo votar, encuestas y última hora, 29N en directo",
@@ -1770,12 +1788,6 @@
    "fecha": "2026-11-29T13:46:42.000Z"
   },
   {
-   "titulo": "Elecciones generales 2026 en España, resultados en directo | Participación récord a las 14.00: supera el 45,74%",
-   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPT2gtMHhnWEtGcFFEOUNHczdlV1hWbW8tMTNhVEJWYWwyNlNpcFdFdzZmX043MUxQcWJmV0h6NDAzRjBialBXTm5QSWRDZDZ5UEZTYVVMdmEyMjZXeTVjUDljUUZTRkp3amlsNjdMT1Q2QXBwRThmZXNZbWlhY2ozTkNTc29yLXp3eDU4cVlIeE1SLWZKemxwWHMxcmtVRW1wT1hQY3Jud1BlY3J2OG9KTTZIVzF5MFlxYXVyaUFjRGdtWXJQRm9VRTQwdWtmV3gzbFB0cmZCWGJ5Um9IVzkxSmpmck1ad20yZEFyVy1kRVVxNkU4QjRlTWdtOUFhZW80SHUzaw?oc=5",
-   "fuente": "El Español",
-   "fecha": "2026-11-29T13:46:00.000Z"
-  },
-  {
    "titulo": "¿Quién ganó las elecciones generales del 23J de 2023 y qué resultados dejaron?",
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLWNmQUl0TnZpOWE0cHdYQlVHMXRrbUxwcDBkV3VXVXJDem5tM1lNeVV3MV9FYnhMalpHM0dDQzVhclpnNFNRUEN4ZG1FT1pweEhNMFFIQ3hoS2U1Q0VCM3hMMzhDN24yVERXZlVQcXctWjRxV3o4ZG9kZ3NJcnd1ajlyUzVKbjd0bmNpMVhLbXhJRUlzbnFmRXQtVlk3blNWYXlGVjd5SGtTYzZyZ2Z2S3FBbXQtbUhBOERGNTNyNlJhZ9IB1gFBVV95cUxPOE9sMUFUWC1MQnlXSGcycUhvT2V1cW1RRi0tT3BETXh3bzA3STg3Q21rV1Vob2Y2NUZlMC1fUHJJZkt4cWF2M0VObjh4TGJrLWRJYlB3cXhUM3d1TnNWcXQyb2hGWXUybjd3ZDNmMVVKT3BXOFY1QVlWQWxWWDdkZS05bjRITDkzaXRidEtuUTJ2akN5QnY5MktqX1ZnU1RzOW1UU05KOXZyR3RTYlRIOE93V1NzR0x5aVg1cGlpSHVVZkFhTDU3OHd3Y19jYUVyMkg3SEx3?oc=5",
    "fuente": "Diario AS",
@@ -1792,12 +1804,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWEtNOWp6VXhNRkVDMjRfYUFkeGFCSTI4Zl9HcVhyYTBLb3pjb3N6WG1WbjBiSjVUZHlqNy1rcFZ2Q1BVd0VlUXUway1aSkRSMWxkU194eDdISUptaDk1VlExOG83VnY3TWZrd3BSVFBXOW1IdkwzU0NFLXBpTFFlZlI3aVprNmJqUVZRRlJQVnI5VnlnTjBlQ29IX1JLbGdRUUh3ZldVVFoxc3ltTlRXbGNfbFhpVEFRempjZlBnYTJoZXlHNE92c1pTZGpzRE1QZG1SanA3OHptNnVU0gHcAUFVX3lxTE56RGdVOWQyVzFRZEJLakdMcUEzWjgycXdwV1dnZUZ1UkFKYm5HbGgzNi1RWUVyQ0JGUGFCMDN2d0NFeFRrempxZXp2cVRkT2Vuc1hpMnI2c1dkOE5xd0ZueXZUTl9hVG9pRGJPQ28wUFg2TFpoMC11RENUYWNQZTJrNnQ0RUoxT2dCd0lwekNwdDAxakdZZEdqNldWeDNwQVVaNHhqMWgzTzk3SDBxeVFocTduUlZpNHhxVUxxOWdQekFiX1Q3d1JzSy1HaXJZbGl2ck1RMUR3NWVmT0k?oc=5",
    "fuente": "Antena 3 Noticias",
    "fecha": "2026-11-29T13:30:13.000Z"
-  },
-  {
-   "titulo": "Valencia y Castellón baten el récord de participación de toda España",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2ZiYkVjRWFPTExhNDNWTGhVbW5UZl9PNGNiTlhuWUY0a29IVWszNjFWU1ZLLXd3OG1PYWEzbGlDTHJaUS1CTUtGY21qNVRsa2NWLUNzWnkxRmc4SFYyZF9wWXhKM0VNNlU3YkRnNnlRX0tKaVdKYnhVOGNZRjZJdlFaOWpQWnpXWHRnMmZUVjdVYTRiU19MZS1sYWhLeHdkLXk4VElMMWPSAa4BQVVfeXFMTk53azR2ZHZIUno1YVdEQXVLNjlyVllBVnA5UHNmSl9VckIxTzM4N1BhODhrcVdjSTctY0dxWjV5Q0hNSkQ4QUdsWnhndWZ3RlpIcDJzZ3FXVlZma21maFNMLUlFUGpDRk8yTkNCM3lPYm1XVkF2Z2EyYjRTSm5DT2c4NFBwSjNGXzEyRno5Ml9BYy1LYUw0TDBidzluekV5X0VGUlBzSV93UWtENFJn?oc=5",
-   "fuente": "Las Provincias",
-   "fecha": "2026-11-29T13:29:29.000Z"
   },
   {
    "titulo": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
@@ -1882,12 +1888,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObGdfd1RYRlJQUFFLc0M5UUZ1cUtTLTI5cW9ScjV3eE1Zb3IwNlRPZmlZbWNLblB3UEhZcGJuMTI3MHVmeGtPR1JCc2pUeF91NnpMODhXaHpXMjJab2dCem9OSEJXbjNWa2hISTZ0T2tLbm40bVM3WjNvdHJPTm1SbVg0b0VpNXFmZUNrY0lCc2p6ekgyUnk3Rm1PVVFrMENoV1Q2YjN0SzdnVVVPc0VqWnVEY1NQMzNfbm9WdGNKaVFkLVFj0gHEAUFVX3lxTFBnZDg5blpTdjZ3MWZsT2lxLVdLeWd1Tm81RE1meHhkenN1cDExU1JMUzRHYjc5ZVNsZURPdUU2UlhDWDhnX2JDNmsxeHJZTjdZQlN1bmNYUjlMTk9JZ3gtX2d1QjlVWDRwRmFTdFZDR1hHNEh4LWxHUlJJN3A0ODFLRm5xSnNEX2o0cEhhZzdUc2syd3F6ZExzZnJUcjZPR1pvdU5oQXpULURzV1RCOHRmdXpnVUZKeXRkQnBtWk9Sem80enM?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-11-29T13:02:57.000Z"
-  },
-  {
-   "titulo": "Los datos de participación de las elecciones generales del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3E5TzJfejlmYUtMMTByVW5PVGJkb2NRWGJTUU5XbUVNQUdvWTVfVl9HVGZ0V1d4bU4zUXVmaEZUWXJaUkdJNlp2b0pYSWdQWC1jTFdqSkNlc3A1SllQLUJTNFlZdHB5WUpONXVaVFB6RmNZTUQweC1BOGlDeW9xYnloN2xPZ09XWHU4WXp2UGRKOGx5MUktb3phTUx6SGQ0YV9nTXpFdEF0Tm1UMVNFOVY4OHZuY1Zib3Mtek5wbm5PcHRXMnfSAcYBQVVfeXFMTUN2aWVkbTI4Qmd2RGQ0T0hMcVc2RVdHX3djNkxYRG50SGJYQTZ4Yy12Z0dCWUlrTWtEUEtEOEpxR015S3JCSjhEdzh0UU1qbUZFcW9TZlNzY3dMTzBYM2hPMjhhNGhDUnR4cGxtOThmZ21NX1Rkcy1nNy1qWWVMdXh2aVJMNFFGeWFXTHk4QUwyUU4wQWNBQ3hSMk5XcDZUTFNzTk84YXQ0bDhFVV9SMm4ydmlSd21CWnZEMm9rVzMyNmVmRktB?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-11-29T13:00:15.000Z"
   }
  ],
  "partidos": {
