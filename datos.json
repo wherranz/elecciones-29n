@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:37:53.748Z",
+ "actualizado": "2026-11-29T15:42:56.202Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1713,7 +1713,31 @@
    "titulo": "Elecciones generales 29N, en directo: PSOE, PP, Vox, Frente Amplio | Resultados, participación y quién gana",
    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
    "fuente": "Diario AS",
-   "fecha": "2026-11-29T15:33:10.000Z"
+   "fecha": "2026-11-29T15:39:55.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T15:39:17.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en España: participación, cómo votar, sondeos y última hora, 29N en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXJIZXBITXV6MzNyTThCNkxDblVWN0xfdWFNMlo5SktrX0pCQVhKeE1RNkkyMW5ydEtyd1lJbEJKSnJuVnBmTDlMSkdEVG5FOFlEVWVfeGJ5MjY2c0J3b0FIQTVkQjNtSXh1VldJRVpyRjJ4cEpfQ2V0UlNWVlJEX3k4bHMyb2JzQnV6YzU2Y2xMUmRrc0VjQVFiUng3dmJZ?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-11-29T15:37:00.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España del 29-N, última hora en directo | La participación sube más del 10% en País Vasco, Ceuta y Melilla",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMljSAYQBQVVfeXFMUF9kY1R4cU16VDU0aEhxQS1NWnNnYkFWM2dQSHQxel9sNTd4TVpzRDd3RlFjcm01UjBEWWxmSWlTTlBJa003cUxrVTNGaWR4NkNUVjJseGlpZW9IN3F3eDlrQ3VMaTJ4NnNpNE5xd1R3MnJ3d2RIdWFDLU9zbGUyZ2pKN0tk?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-29T15:36:35.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en directo | 29N, España vota: Sánchez llama a la \"movilización masiva\" ante un Feijóo que pide a los españoles \"votar sin miedo\"",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-29T15:35:15.000Z"
   },
   {
    "titulo": "Elecciones generales en España, en directo: datos de participación, votaciones, jornada electoral 19N y últ...",
@@ -1722,34 +1746,10 @@
    "fecha": "2026-11-29T15:31:17.000Z"
   },
   {
-   "titulo": "Elecciones generales 2026 en España: participación, cómo votar, sondeos y última hora, 29N en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXJIZXBITXV6MzNyTThCNkxDblVWN0xfdWFNMlo5SktrX0pCQVhKeE1RNkkyMW5ydEtyd1lJbEJKSnJuVnBmTDlMSkdEVG5FOFlEVWVfeGJ5MjY2c0J3b0FIQTVkQjNtSXh1VldJRVpyRjJ4cEpfQ2V0UlNWVlJEX3k4bHMyb2JzQnV6YzU2Y2xMUmRrc0VjQVFiUng3dmJZ?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-29T15:30:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España del 29-N, última hora en directo | La participación sube más en País Vasco, Ceuta y Melilla, con más del 10%",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUZDaFE4ZXlrOUY5MWF3SXRJX3NXS2xyYTJNMFZUWnRuRzNTSEZQY1k2TktTcWpKX0R0eDFvZnNZTnV4V09aMUVGQi1jb3pCMVRYWFZIb1o5REpLLWgtVHRMZGJqMmp0aUxiR0RNSG5adTFTRUlNTWR3RC1nWDVJZGZkMljSAYQBQVVfeXFMUF9kY1R4cU16VDU0aEhxQS1NWnNnYkFWM2dQSHQxel9sNTd4TVpzRDd3RlFjcm01UjBEWWxmSWlTTlBJa003cUxrVTNGaWR4NkNUVjJseGlpZW9IN3F3eDlrQ3VMaTJ4NnNpNE5xd1R3MnJ3d2RIdWFDLU9zbGUyZ2pKN0tk?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-29T15:26:25.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fuente": "El País",
-   "fecha": "2026-11-29T15:25:06.000Z"
-  },
-  {
    "titulo": "Tania Sánchez, denunciada por la JEC por llevar una sudadera en apoyo al profesorado en un colegio electoral",
    "enlace": "https://www.eldiario.es/politica/tania-sanchez-denunciada-jec-vestir-sudadera-apoyo-profesorado-huelga_1_13702993.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-29T15:22:48.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026 en directo | 29N, España vota: Sánchez llama a la \"movilización masiva\" ante un Feijóo que pide a los españoles \"votar sin miedo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-29T15:15:15.000Z"
   },
   {
    "titulo": "Diez números para seguir el escrutinio de las elecciones de este 29-N",
@@ -1804,12 +1804,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORFhEY3ctMnpENHVzY0VlU2Nrdy1PT3dNc2U5S2Q3cnY1NnpvWUF1bTl1TGEydEF3YjB2OVBBaGxKaVc3ZlMtOFlrdzkyRTExY0pFSDdKZnN6Ty1hZVVTNTlHS2pBZnpBUnZGYWoxOHJILWJtbndobzB0SlJBY0h1dHZMT1d3VjBkRWppYWI0SFZpT1N0dGZGcTRYbUw4ZnpBRmpBbmo1ZlNfTjU3S3dPejVTMUo5czluM3dRcXNzUG9rRnYyOWRvNDZrS3rSAeABQVVfeXFMT2pVbk9wMjFFT2VSX3c2N0FSTEg5SUN5WDVzVV95VkxiV2h0R1F5cEVUVDliTUVGUmtXQXhnaktmTlIwR2lBU2lzenBONTdTUElsZVBQSHNMZUFxTkd5dHdxYlpqOE9WdGR4dU5QOHd3OWZTU3ZQMWJHc2dXTnlKeXFFazhqRWdLbXpzbnJEZnQtUHVJdU9nVldsTmhrWm9JNXdFTFFQaHFDaFJ6TDdIdE9STWZpeURIeFVqWk8yLXN3MFhsdDVPYjUyQUo3NFAzankwUFRmYXItc3JyZG4xOUY?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-29T14:21:10.000Z"
-  },
-  {
-   "titulo": "Participación elecciones 29-N por comunidades y provincias: comparativa con 2023",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1JlNjZWMjVSMUtzUnl1NDZqOEVfYTRiRXdZTmwzdHNzaFJkUWo5WTJJNzc4eWN4QlNIN2s4TElLUkwtbjMwZWJTRFE3UVJ0RFlzRk81ZlIxX3I3V3YzZ1drbWFNMGdzVFM0ckYxT1VuSmQxem9PS09hVmh1b01ocnNaUEhzbkdIQlNTVmFqZnpmX05zYXE1ZVpzRmROVktWYWNXRUpleWZJWGFSa1pBVDhxMUE1dUk3b0paQktvSzBzWV8wMUdHR1ZCUFTSAdIBQVVfeXFMTmtzOE5rMW1RTzdMUW1sNUMwRUtmX2ZMQkRFWmdpSGhsVENTSjFLRWRtaEg0MWxIdTdJbVBBbElwcTY0OENYd0tKRVBaaTM3YTVWOHdzUUx0YWdjNjFZcjlPeG9JOGVxTE1kUG54NGZsVk9DUmsyOE51WUdIQWxjcWRVcU5uYXhvampMWTVveGRKaGdMUVZzMVcxUTJ4eDAySk9FeHctRFJaQ1J4VDYzdnYtYW9qSGNUa3FQRkN6STFILXhyRTFMYWVCSnVwVmdzNVV3?oc=5",
-   "fuente": "Estrella Digital",
-   "fecha": "2026-11-29T14:07:56.000Z"
   },
   {
    "titulo": "La participación llega al 45,7% a las 14.00 horas, 5,3 puntos más que en 2023, la más alta de toda la serie histórica",
@@ -1888,6 +1882,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX05fSlNERm5tdF9ibEhfalhTM2dSbE5NNFl0WVpJejhMMjhoZno3TmJ0RDBmNHd2aFVIUG1ISTBieUJxZk94YjhjUVdhbDV4Vkx5NFBRdDNaWE40cndFblFJUEJaamhYNGpKTmlmY2YydFY5Q0g5Uk1IUmF4NzZlTGwyUkdMWVFtQmVDdGxMYlhYelhTNTFUV2piMNIBmwFBVV95cUxQc2E3emI5SUczMUFXelg1WnRBaGhLNXBLT2NZRVFvQUFCRDlrQk5CZjNIQ1daUUp3RTIwTmhBdjJtRWhpSlZXZXVVTlhxOERnQ2RTQ0hGeExWZ2M4eVVPeGxTZkQ2R3ExeUZlZVpGNEt1QjdKbjNyMzBXLXFXaFQ1WEIyRnNkbFZrbElLZ3FucGpXWlI4Ul9vbExfbw?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-11-29T13:13:15.000Z"
+  },
+  {
+   "titulo": "La participación a las 14 horas alcanza un récord histórico: el 45,75%, cinco puntos más que en 2023",
+   "enlace": "https://www.europapress.es/nacional/noticia-participacion-sube-52-puntos-14-horas-supera-45-20261129141244.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T13:12:44.000Z"
   }
  ],
  "partidos": {
