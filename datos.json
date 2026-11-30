@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:16:26.504Z",
+ "actualizado": "2026-11-30T12:21:29.072Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,16 +1784,22 @@
  ],
  "noticias": [
   {
+   "titulo": "Última hora de la dimisión de Pedro Sánchez tras los resultados de las elecciones generales 2026, en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T12:18:45.000Z"
+  },
+  {
+   "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T12:18:44.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-11-30T12:13:21.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez dimite tras los resultados de las elecciones generales 2026, en directo | Feijóo, tras la dimisión: “España pasa página”",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T12:10:45.000Z"
   },
   {
    "titulo": "Abascal evita desvelar si pedirá entrar en el Gobierno, pero reclama a Feijóo “prioridad nacional, remigración y rebajas fiscales”",
@@ -1818,12 +1824,6 @@
    "enlace": "https://www.eldiario.es/politica/pp-felicita-dimision-pedro-sanchez-feijoo-pide-respeto-espana-pasa-pagina_1_13705071.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T11:59:41.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEdFdl9lMU9aVGJrNmdxcHNGazE3emhFa0NUTzlWTnZQZ1FKMmY4dWxQOEp4eENwaXpxSDNPS2szYUxGS2dOU2NoU1p1WE1TdnEzbEFoNXpsU0R3OGN1ODhLNFZiSmpEWk9iWlUyVk1GRm9wQk13dE55cXBsMllvXzhBOHVGQXZXYjR0ay13Tk80Y0twcU50eWdXbXBFRXZrVEZGWlRVdmNXRmt3Y2VlTXAycmY2QVRidjNReS1pT1VGMHdGck1KMlhzN3BBNlZpakl30gHTAUFVX3lxTFBrM2NHcXc1X0h4WTZvbFMzdGc2OXRPbGUyUXU0eW9MLXF1Ni1CLW82bWQ3MXFpUzlRRjBGdExlb1QtSnR3eUhNRFJuZXhjVjhHZ1NTT3pqSXMycjlyTVdyWHkzU2dyemN6d2N1WW53UkR0SFhkeEcwNDAtaDlEcERtWEFNT002SW1GWVk2N0lSZUVJMWpKcVV5VnBpZ19fUG1Xd3FPc2dqVWlMM0psN1hONDRYRkQzdlNDTWNoQlJuckkzR3I0UmFOZl9wQ3RqMU9VSW8?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-11-30T11:51:00.000Z"
   },
   {
    "titulo": "Pedro Sánchez dimite y última hora de las elecciones generales, en directo | Sánchez renuncia también a su acta de diputado \"por coherencia\": \"Desde hoy soy un militante más\"",
@@ -1856,10 +1856,10 @@
    "fecha": "2026-11-30T11:20:27.000Z"
   },
   {
-   "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T11:00:33.000Z"
+   "titulo": "Así reflejan los medios internacionales el resultado del 29N: con Vox en el centro de la gobernabilidad de Feijóo",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkViN2JuQXoxZUpmRTRNTUNXN0VOU1hTV0FJM28tTHhuMGZKRTVxLUlXaUlUX0xOOHplMEVvQ2JpMXFzX1lDeUk5WUpBNGFnWlR2S00xbmd5M3pIVUlFZVl1WWpRRURtc2wzVWhhMldFRERqTUlKZlZMSXUxa1B2UlFOYzVXcmp5djJ5dVNjdmIwZjEza0xaVGJFLUV1Qjg0SDNKY0gzckR6cUM1VUw0NmZOOFJOYlR6NTZRajdCajFpTUFHa051TmxleGtpckQxNDFn?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-11-30T11:16:35.000Z"
   },
   {
    "titulo": "Última hora de los resultados de las elecciones generales del 29N, en directo |",
@@ -1890,12 +1890,6 @@
    "enlace": "https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T10:31:41.000Z"
-  },
-  {
-   "titulo": "El mapa de los resultados de las elecciones, calle a calle",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHY5VlcyVXNtUXAyMnVLRkRNS0VKcl96OTlqZXRIc21xUHkxWXl0S2NQcGhjSFVVMUJvSjJvTmZqVVBmcVlubHRuZnh3cl9IUGhYUWc0NkxGYll2Uy1YNVRxaXFsOGxYNjRCbXNQRU1uc3lDaEF0ZHFhM2pOSzRKdW1UVEx6bmhrQnZsQWNQTkhldG5RSFEwY3hOQXRvRU9MSmFj?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T10:22:49.000Z"
   },
   {
    "titulo": "Mapa de voto de España calle a calle en las elecciones generales 2026: consulta a qué partido ha votado tu vecino en el barrio",
@@ -1946,12 +1940,6 @@
    "fecha": "2026-11-30T09:42:34.000Z"
   },
   {
-   "titulo": "Silvia Intxaurrondo, tras el resultado de las elecciones generales 29N en España: «La victoria de Feijóo abre una nueva etapa en nuestro país, va a poder gobernar con Vox»",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUjZyTk1pcmlxOFlLMW5ZXzU5aHhZc1FzS1VSYmhRRm94X3J6RFk1Nlhjd0IzeHNndHFPWDg1NkJqSXFuaEZlQXJtTnMxVTRRQnRRMnRHc0h6V0ktdmZ1VG52dy1YR3gxeWpjWU9lbmxDc2VJOV9Fb0VUa0dBczB1V19UR0FPeXlVaVUzWHRkaURZTFZWYXhUbFc1a0hOTTloUGRDTDI2dThpa1drb09CQk9aYUFGMkxqWXNTT1FQenNDMGh50gHKAUFVX3lxTE1qMEdzWGRfREx0eFBVLTBQa2pjbWVDSVRPMTlEOUpvbzA0WVltS1RQSWNhS0RvMjZFb2xZTnZRblhzSTdaZWpiZ2NzOGVQVWgxQ3hWUnFYOXBsc094d2ZQRlNPQUpVTXlQOFRoMXRkVDBvNktia1lQSFBrbXlUb1FjMHc4SzRtMzRRdlZ2UThHVDJzWXNzY0E1RVh0YmpkOV9Ga0hYYVlWeWV4U055dnNGZ0w5aFViY0U2VWFIWnJTMjhwZ3JIcVc3Qmc?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T09:21:22.000Z"
-  },
-  {
    "titulo": "La prensa internacional reacciona a las elecciones generales: \"Confirma lo que ya era evidente: las dos Españas\"",
    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb0ZjMHFRNU9acVZjWGkwSzEtanR3NmYtSl9aYWxza0RZRTRSVTh0QTFRQ3NPbzIwNXBVdEtreGF4S0p1QmhwWVp5QkhGS0tCWlBIS2laQ3F3N3R5VHFlMll6WXd3dndwQ1hCS2JmQldHbzY2Tkt0WHY4QktOU0E2TDF4ZzVZb3lBOTlKVFJWekZhWGtfMms1a3QzYkNIY0dWQWc1V0M4a25FSE9IaVVRMUYxSFVfMlJRWjVEY1VKdjljTmE3UkE?oc=5",
    "fuente": "El Confidencial",
@@ -1962,6 +1950,18 @@
    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQklsbVNJUm1JSy10b0VLWXNXVjVZay1weTJHMW5ETmt6a2E1S1BXMTFOSDhBSDhDUmZqRmVpU2t2OW93VVh3eXVDeXR6QUxFYVZ6STZ3Z0RwOHFNelRDN1gtaEo5S1ZGTk5McWNsNHpFN2M2bkVvS3VtbUwzY0ZUOG5GRjRGZlh5MW9naXNFY3BwTmdLd0dTdlhRdTFPaDNEQVBuMEk2OFhlX2ZOYUNCU1VwMklCYnM?oc=5",
    "fuente": "CMMedia",
    "fecha": "2026-11-30T08:42:00.000Z"
+  },
+  {
+   "titulo": "Votos sin escaño en las elecciones generales 2026: qué partidos acumulan más y qué significa",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHNieEFSb0VKN0FQRDVpTmpZN1dYR2dLYVUwOV9xLVByd0sxaUUtV2Jmdmw3REdhZUxTbmM3bkRGakpyd0ZPVVkyUDkzQU9WMi1JVkVQV1RCZHhtZ1A2bmgwTG1uYjgxSGVHekJEYng0bVBxcnlwNmpMLTRubE10cjBFZF9xd0sxQ1Jtb2FQaTBiMWpVX0lwOEpZNGV0d29BQ25kWVZoVm0wNjBBLWlGRHhnbGVzVjF5dWRQTU10Z2VvcHdoQ0pENU92UTBSMzg?oc=5",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T08:38:17.000Z"
+  },
+  {
+   "titulo": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N?: claves del giro de España en política exterior",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/que-impacto-tendra-a-nivel-internacional-la-victoria-del-pp-y-vox-el-29-n-claves-del-giro-de-espana-en-politica-exterior.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T08:31:05.000Z"
   }
  ],
  "partidos": {
