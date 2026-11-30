@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T13:37:36.736Z",
+ "actualizado": "2026-11-30T13:42:39.115Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1796,16 +1796,16 @@
    "fecha": "2026-11-30T13:27:00.000Z"
   },
   {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez tras los resultados de las elecciones generales 2026, reacciones en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUE?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T13:24:46.000Z"
-  },
-  {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-30T13:23:45.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | La acusación popular del 'caso Begoña' pide que se le retire el pasaporte",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T13:19:36.000Z"
   },
   {
    "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
@@ -1910,12 +1910,6 @@
    "fecha": "2026-11-30T11:17:19.000Z"
   },
   {
-   "titulo": "Así reflejan los medios internacionales el resultado del 29N: con Vox en el centro de la gobernabilidad de Feijóo",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRkViN2JuQXoxZUpmRTRNTUNXN0VOU1hTV0FJM28tTHhuMGZKRTVxLUlXaUlUX0xOOHplMEVvQ2JpMXFzX1lDeUk5WUpBNGFnWlR2S00xbmd5M3pIVUlFZVl1WWpRRURtc2wzVWhhMldFRERqTUlKZlZMSXUxa1B2UlFOYzVXcmp5djJ5dVNjdmIwZjEza0xaVGJFLUV1Qjg0SDNKY0gzckR6cUM1VUw0NmZOOFJOYlR6NTZRajdCajFpTUFHa051TmxleGtpckQxNDFn?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-11-30T11:16:35.000Z"
-  },
-  {
    "titulo": "Quién ganó las elecciones generales 2026 en España: mapa con los resultados",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTUlFeS1QVjBsdkdLMkFLeWY4OFlfcF9qMXdlZmlBZy1sYVdUeWtpbVU0UURVMVo4bUoxdlZKVHpNU2JYUmU1TjV5dzB2NUlQcnRFMS10dDU1T0huZm9SQTJ6ZFhyM05saE52Wm1MZTFtNVZTdnJldGtUZlJjNV9WQ3BpeDZINl9wSjBrNlBvM0VCNXNTVHlid2lDS2dheWRwVnJPcEI1bmtpdzJlT3lnWjhTVHo4RDVYbjc4UGFUN0htcnVrVUZNZk13Z9IB0AFBVV95cUxQNm93d0JWNTV6c3dPWWtuWW5ST2pYendTVzRQTnpzcDIwbllHMEY2LV9xdkNIMC1uTzU3bnFzeXp1SFR5c2p5NFlPQ3ZYWlJfYXFJbzAwZ0xrSFNYNjhXQ25MOVNaa1lGanZsbTF6ZkNMOWpDWWM2VHRKbkh0VEVTMlluaURWVVdjWEJKbG1iT1lXck5veGpuZlo2b0UtaGZyMWpVMm9Hel9sQXlCckdCd0ZRemZyVGNqZDV1RmFJN1lXbFVQR2ZfcmJjbkY1bXla?oc=5",
    "fuente": "Heraldo de Aragón",
@@ -1952,16 +1946,22 @@
    "fecha": "2026-11-30T10:14:51.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 2026, en gráficos: escaños, mapas y votos por partido",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcE15RHRreUtRMzZmLVFDTWU2ZDRsNlJfbU50NlhsOWRFN0g0cXFKQnE5LWc1NFhNOEVHQ2RqRkpIZEdnekh3TDMzMmkzTTdIbGZ1emFzTFlhc1BiUFFtRl96ZlVzRTQwQzVXTmVEVHg5ZVlLV0hmSExlNEZqd2EtUW00LVZyUXRHZlhQUUhZWUxISGl0Yjk1M2F0aXpZMTFkaHRJQWVuQjU3ZVhmOGt4SHJWeW1RUVRGNG41MDVCTHgyTDU5a2wxWlMtMDg1Rm5nZjlsbHhsZXJzUHRt?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:09:43.000Z"
-  },
-  {
    "titulo": "Cómo ha votado tu ciudad, pueblo o barrio: los resultados de las elecciones generales del 29N calle a calle",
    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUno2R09pRTNzOFloVjZ2Z3JxN3NQS216Z09vaUljek9wX0pHeVJweXh3RjJjV0F5dkx5Mm96WDR1VDNacFE0dEwycEpfNkpGbWtUUE1rZlVvVDV3QUtqMnIxVzBQbkZfbGNvOXltbHlpdnZWLXVkdFNYMFlxUHV3NHBZVjBOVVdNQnU0d25EX0psMHJIZUFyRjdMQ0ZUd2FSTEhtMGdoaXdrUUUwa0xEN1NDMnFpMXBQeFROZjFrLUVLQVhFNnlnVTVvZ2tlT0RCaDBjZy0zTDVodk5tNEZqUnRUekRta3BObnp4OFNaRjBiN0U0UFZF0gH3AUFVX3lxTFA4ZmhwM09ZaWk0NFdLTUlCazlVN3E4TWdMdDk4ZmJYZmU5WG1EUEdQOG8tMXEwbUNKQjBPM0NRR3FOUUdYTEduajh1LWVZREV2alRNREFjTDk5LUZKN2ZRazA0UW1OTWdjRlBhTUphT2ZEUWRxSlJnUS1HR1lodTRGblhmTGt5eEtzMjlITHpOcW5MUGlvcGRmaGVOcHlzQUhmQ3hXRXNGOExIMWtXcEJEOHNKcUJGZmY5aThXLW16MnVFYUVKRkpYYlM4bXgzaTVycENJUWhTQmg3Y09SZnVLa25YZUhwS1NYMlVyVnVMVG8xcU5KRkE?oc=5",
    "fuente": "Onda Cero",
    "fecha": "2026-11-30T10:06:27.000Z"
+  },
+  {
+   "titulo": "Colau critica que Sánchez no buscara el voto de centro y que ignorara el malestar social",
+   "enlace": "https://www.europapress.es/nacional/noticia-colau-critica-sanchez-no-buscara-voto-centro-ignorara-malestar-social-20261130105540.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T09:55:40.000Z"
+  },
+  {
+   "titulo": "¿Cómo habría quedado el resultado de las elecciones generales 2026 con una circunscripción única en España?...",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGhla0wxMk5pd0pBQXJXT1N1UTI1NE81NTlHdXMyTmRWWnNIYnF2WEcyZGxNZ0I2S0lGbHRHYWJyZGlWSlVhSC1hRjJGeXU4WFAtb0U3TnRraWcyMTY0d2lNNUl3RzdiTUxtT1owWkpOQ095ZXU2SUxRVWVLUkpHbDlnQmNRUVY1Tm9UUHVrNEFpSU14NFlhd181OVRWVzRKeWFvLUxGYXVoNDVTbkVBZnU0a2lIVzA4S3RYbDJB0gHDAUFVX3lxTE1GYXpzTUI5ZTVUeERHU0JNa2ZORG10S3BvRUxtQURuRXAxWXVSMVhsZFhWZ3l0OHRaaWFFR251d1lGbVF4UzIwVHFYVmFGOEN3Z3BVVnRsV3FRUzdYRzl3MlJuN25mMlFvdzk5VDh0OHQ0d3lneGxCWUJvcmVZdzBMQS02UW5TY1ktbUlTUjBjbS1hbFIzRWVMRE1xQTFNTlhUY2VHVzdKRlpXOGc5bFpkWnlfSk5vZ1pGYWpqUWdselBoUQ?oc=5",
+   "fuente": "OkDiario",
+   "fecha": "2026-11-30T09:53:47.000Z"
   }
  ],
  "partidos": {
