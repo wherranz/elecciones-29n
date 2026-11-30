@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:05:37.352Z",
+ "actualizado": "2026-11-30T00:10:39.989Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,28 +1783,40 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzJsZVVHVTgtTUNCaU44TU10UHZSQXRaWWplNllaLUNZZ3lzSk9keENzMTBSRkFnQmlnY1g4RDI0NzBsS1ZPdkEteUs2c1dWbzBXWGppTkcxLWFfVU5Nc2ZnUldzc3BmaFdSbkRtMDBRbzRlNkxJd2Y4SFdxVnBMX2ZXNWlSNXFrZUh3dDgtQ0hOcWJVM3dIaHNmYkM2cWN2TUQ4TU5R0gGmAUFVX3lxTFA0elRUOUtpSUdxd1RQd1V0UmIyY3pweVNIVDlQdWFWb0F1MGZ4ZGJQRTN5Q1FjTEhMQWNCbHVZWHctc25sM0FHLURMakpjWVJBRWJBbVdUSHZRaGsyenR0bE5VaWVaemdVb01OZ3J5MllnOFNjdlVVaXVHVGdEQ1dtanhfMUJhU1lqeUxCcWs1dUxQWGQ0bnBFeDR2bW5MMGltREhaNVE?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T00:05:24.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N en Andalucía, en directo: quién ha ganado y resultados en Sevilla, Málaga, Cádiz y...",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpTeTNaalB6MjZnUVVlWXpPdHBKckVNMWxHNDlVUkczZWFtdllOUVBqSGFjVnIwV05ETlI0RTJYTUZWWGtlQ1VMUnZXOHVsbnhqOUNkd0pyM2htbjlHTDNJNXZRZHBfRTRodDU1VDlLU3ZWdzQ5b2g3VnBicTlaYV9jc0tBakRXeXlJYWprREo1UmVUSUF4TnUxZlBHaFRyQzJhbTEtLVBUYjE1eXpQNVRqTdIBuAFBVV95cUxQeS1WUmpFNGVVdkQzVlZub2ZqcVNwVnJ2QlBxZVFlTDNtSVFGSUxxenJxUDlBbXIteXNEc3hqeWJvRE01dDFPdzRIQ3BRNXhlZFIzX3BIM2s5QTd3bzFCdFJYaXliWHktcHpRdVlsaGRFQVR4NzZjeU40RTFEZDhVaTVxWG43d25wRmh0SUpwekk4YVBCamRqSl95Tkdxb0pVZ1UxVGdzY2M2MDRFSFo2TTZkZzVjbjU4?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T00:03:51.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Feijóo gana las elecciones y podrá gobernar junto a una ultraderecha disparada",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
    "fuente": "LaSexta",
-   "fecha": "2026-11-30T00:01:44.000Z"
+   "fecha": "2026-11-30T00:02:52.000Z"
+  },
+  {
+   "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
+   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-11-30T00:00:23.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones en España: con más del 95% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta para gobernar",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wOFpDNUU3QjNjNnVXWk5raTRzblNLZDFON21pdm5PMC1ia3l4SGNQc0JmS2UteXozSkcyNEk1eWRHSF9BQkY5RHI2dEdqeDNHQXFOdGJidVZRVG5q0gFiQVVfeXFMTUNnVmpJeTRzcThhSmlyRjRJT2tiam1NekNoT25IdFpSdDcxRHZXRmxudWNSZF9FWTAzY2xOTDhUeHhXTGVhdlM0RVBzRi1iTks3dlBaUmF5NnVwWWpLVHBQdXc?oc=5",
+   "fuente": "BBC",
+   "fecha": "2026-11-30T00:00:00.000Z"
   },
   {
    "titulo": "El conservador PP gana las elecciones en España: Feijóo asegura que van a gobernar \"sin miedos y sin excusas\"",
    "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BbnpGb0ZCRzlPV0wzQmJQYnVxa3JaTG9fUkJIS3paNzRiTFh5Y01LNHEzMGlOcEJVYVlFVjVhYW9Xbi12R2dIZjZUbkNXalJZUWc4aFQ0aw?oc=5",
    "fuente": "BBC",
    "fecha": "2026-11-29T23:58:54.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 29N en Andalucía, en directo: quién ha ganado y última hora en Sevilla, Mál...",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpTeTNaalB6MjZnUVVlWXpPdHBKckVNMWxHNDlVUkczZWFtdllOUVBqSGFjVnIwV05ETlI0RTJYTUZWWGtlQ1VMUnZXOHVsbnhqOUNkd0pyM2htbjlHTDNJNXZRZHBfRTRodDU1VDlLU3ZWdzQ5b2g3VnBicTlaYV9jc0tBakRXeXlJYWprREo1UmVUSUF4TnUxZlBHaFRyQzJhbTEtLVBUYjE1eXpQNVRqTdIBuAFBVV95cUxQeS1WUmpFNGVVdkQzVlZub2ZqcVNwVnJ2QlBxZVFlTDNtSVFGSUxxenJxUDlBbXIteXNEc3hqeWJvRE01dDFPdzRIQ3BRNXhlZFIzX3BIM2s5QTd3bzFCdFJYaXliWHktcHpRdVlsaGRFQVR4NzZjeU40RTFEZDhVaTVxWG43d25wRmh0SUpwekk4YVBCamRqSl95Tkdxb0pVZ1UxVGdzY2M2MDRFSFo2TTZkZzVjbjU4?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T23:55:29.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzJsZVVHVTgtTUNCaU44TU10UHZSQXRaWWplNllaLUNZZ3lzSk9keENzMTBSRkFnQmlnY1g4RDI0NzBsS1ZPdkEteUs2c1dWbzBXWGppTkcxLWFfVU5Nc2ZnUldzc3BmaFdSbkRtMDBRbzRlNkxJd2Y4SFdxVnBMX2ZXNWlSNXFrZUh3dDgtQ0hOcWJVM3dIaHNmYkM2cWN2TUQ4TU5R0gGmAUFVX3lxTFA0elRUOUtpSUdxd1RQd1V0UmIyY3pweVNIVDlQdWFWb0F1MGZ4ZGJQRTN5Q1FjTEhMQWNCbHVZWHctc25sM0FHLURMakpjWVJBRWJBbVdUSHZRaGsyenR0bE5VaWVaemdVb01OZ3J5MllnOFNjdlVVaXVHVGdEQ1dtanhfMUJhU1lqeUxCcWs1dUxQWGQ0bnBFeDR2bW5MMGltREhaNVE?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-29T23:51:00.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
@@ -1816,12 +1828,6 @@
    "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
    "enlace": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
    "fuente": "elDiario.es",
-   "fecha": "2026-11-29T23:45:16.000Z"
-  },
-  {
-   "titulo": "Resultados Elecciones Generales, en directo | El PP gana y suma mayoría absoluta con Vox, reacciones y últi...",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3lQOXl4bHExOE03enk0VGZiUHFMdEtQa0QxVHZGYmo2WkRSNkd1N1hOWktZNzdQOC1NanZIRVd0eDlUVU5PZHNicy1LUG5pRHp3UVNkRFRKSm9wNVFOb3BkdkRIaTNoV09PT0JmYVN4TmFYN3B2Q1NwTGwweGZtTGJUamFPUTVmeHRKMlQ2aGdsalNaa1l1ZmdVeXNTbS1LbV9XcTBZbFNqaGVPdC1DVjRNWmJJNHNLSWNRXzBqZlBDV0N1RS1zOG9nR2JPNW9TNmxLVTVQX2lsZ9IB3wFBVV95cUxPYXNCQTVWLTItLU8xVFBKX3A2aGNLY3pVcU5naFBvZXU0bTFUVS03YmdHZ242RzV6VjQ4ZW1SOTJCb1hXQ2E5dU5pb0xtaVRtMGg4S2lpdXVEN3V4OVI1ZG93WlVXS2JfYm5lUDlKVEdFbUw5NTJCZWQ3Y1M0cXFRSVZoSHlETHlEdC12ejZQN2IzUG9DeUdKREhxRzVLdE54cWhnOXU3OG9VQUxILTRadURtTzJRUGVTSEg0a0VnNEZhQ2NCTHFpMElNSUZYcng3QWdZOFVZMlhTeXllN2Rj?oc=5",
-   "fuente": "Canarias7",
    "fecha": "2026-11-29T23:45:16.000Z"
   },
   {
@@ -1847,12 +1853,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-psoe-vuelve-ser-segunda-fuerza-pierde-cinco-escanos-queda-lejos-remontada-20261130002316.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T23:23:16.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 por comunidades autónomas: mapa electoral del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdTAxQUk4N1pOY2dadHYyazlxTFpxTzJVVXBZUFNKaUdIcG5SclJOaFVJY01oakVGNUQtdlM1NW1YcHFpREhwaG9DcW4yOEhqTGU2T3BaV3czV1dOQVVLWlNCc3JsVGxTRDd6VENSOUpOYlItVWNhQ0h6SnZURnUtZzV3ZVl6V0hyeGl5emdNV0VucTRoTUtsTnd0aG1fcVRBaVVJZ1JRRWttcnd1VWlFdjRDbkJ4Vi15eFV4YUdXYjFXTEJoSmJmLWxTeXc2eTNCSHYzbVFIdGg?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T23:23:14.000Z"
   },
   {
    "titulo": "Así ha contado la prensa internacional los resultados de las elecciones generales en España: “La derecha expulsa a Sánchez del poder”",
