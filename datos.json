@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T09:03:37.738Z",
+ "actualizado": "2026-11-30T09:08:40.084Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,16 +1783,28 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados de las elecciones generales 2026 en España, en directo: Colau pide conversaciones entre las izquierdas ante un Gobierno de PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T09:05:48.000Z"
+  },
+  {
+   "titulo": "Resultados y ganador de las elecciones generales 2026, en directo | Milei felicita a Feijóo y a su \"amigo\" Abascal: \"España le dijo basta al socialismo empobrecedor de Sánchez\"",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T09:01:24.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones: posibles pactos de Gobierno entre PP y Vox y última hora de la investidura",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-30T09:01:13.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026, reacciones en directo | Sánchez reúne a las 11.00 a su Ejecutiva para valorar el resultado electoral",
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHVjSzk2R1FxVHdwRUNBd2tneDJBNTlDWmNKRzdkNTUybFhCRV9Wa2xLa0RjWThKOGhhbXQ1bXR1anZrWFFoWU9SZ2M0bVdaSERkb2VKaEd3d0YtTXdGMTIwWkktMHdXZkN1dmtrNEVIclBJdVdfRmpCUTZGOWZGOWk2MU5qRld4R1M5Rkg5Uk1GZ2hJMWxUMWJOTUlLTy15eTlwbFkyNktoUFhZdm5lck9NX1o0RXNpcTdKRko3R2ZIMmNRZ1ppS3g4OURkWHpp?oc=5",
    "fuente": "20 Minutos",
    "fecha": "2026-11-30T09:01:06.000Z"
-  },
-  {
-   "titulo": "Resultados y ganador de las elecciones generales 2026 en España, en directo: escaños de PP, PSOE, Vox, Frente Amplio y última hora del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T09:00:43.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Colau carga contra la estrategia de Sánchez de discurso “triunfalista” y llamar a concentrar el voto útil",
@@ -1801,22 +1813,16 @@
    "fecha": "2026-11-30T08:56:48.000Z"
   },
   {
-   "titulo": "Resultados elecciones generales España 2026: quién ha ganado y escaños de PP, PSOE y Vox, 29N en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXJIZXBITXV6MzNyTThCNkxDblVWN0xfdWFNMlo5SktrX0pCQVhKeE1RNkkyMW5ydEtyd1lJbEJKSnJuVnBmTDlMSkdEVG5FOFlEVWVfeGJ5MjY2c0J3b0FIQTVkQjNtSXh1VldJRVpyRjJ4cEpfQ2V0UlNWVlJEX3k4bHMyb2JzQnV6YzU2Y2xMUmRrc0VjQVFiUng3dmJZ?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-30T08:55:47.000Z"
+   "titulo": "Resultados Elecciones Generales 2026, en directo: ganador, escaños de PP, PSOE, Vox, Frente Amplio y últimas noticias del 29N en España hoy",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWxlUFdWLWNFQWxDSWhvRllYZFRxTUFFVUNyRmRvcmFnWnlzODB6SHJNWVA3LVk1M0NOdkpPYWdqbDdSSHBscHdVQm50V0c1bnJER0RZZDBCXzhUMnMwOFVqRm5aeDZlS2w5aV8xRzZmaF9BSlh5QWY3aFJxeHNSYWdGVjVMamFRajEtQnNYdl9OZzN0UVBEbC03c2JnM0ZyMVZEX2tDeTdqUjEybXc?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T08:55:32.000Z"
   },
   {
-   "titulo": "Resultados y ganador de las elecciones generales 2026, en directo | Milei felicita a Feijóo y a su \"amigo\" Abascal: \"España le dijo basta al socialismo empobrecedor de Sánchez\"",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-30T08:50:27.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones: posibles pactos de Gobierno entre PP y Vox y última hora de la investidura",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-30T08:48:19.000Z"
+   "titulo": "Elecciones generales, en directo: resultados, reacciones y última hora del 29N en España y Canarias",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbng1MkN0SFc4QVpVc2FLWFNBbnBIUG4xdTlWRmJXbmRtYjFZR0tOdENvbnF5bTZIcjFzaWRKYm5YUzJOQ0NMQS1HRllBVDRIbkxGS3djZ1doZzA0U3BqZklTNUpvYXQySDV3Q0l6am5QYWZTNjNGUVE3emo0a1hIZkpYMkJqekNvMUY4TEJfcnJ6ZjdYaktpMnRPTExBVGV4aTR0Y1NoQkFyYmxTMkVXRVducjZIVVc4YWfSAb8BQVVfeXFMUEhfQWh0U3F0bTVpTjN6TE5RMDNLVHRiNUFKS1kwV2lJbkJSbkJwSm44c3g4NS1ITzZaeHg0dkZzaklqUlZ5Wll3QjE0dnl0SWxQdURNZHRIc0VQRnZ6V0pyU1V5TTFST09xYURTQjlrZ3d3UFRLbFJiU1BUSkJELUgyT3dkNlpDZjhFRTZ6c1BabzJrMEw5R1NqYVNqdksxQUd1Y3hzbHNIdVl2QXEtekVESnVxV0pPeFU3c2RXOEE?oc=5",
+   "fuente": "Canarias7",
+   "fecha": "2026-11-30T08:46:32.000Z"
   },
   {
    "titulo": "Qué plazos hay para la investidura de Feijóo y las negociaciones: estas son las fechas clave",
@@ -1835,12 +1841,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRU9TZHFidzZtcDFRSWR4VXhNQ2kyXzdSZlRxVWVBZm1LMFBub1J1QVVGU3FjZ3RpYVN1eHZLNGRFcUZkNklkaFN3dUhNYVo4MW15VGpWbWViYU9vYUJjS3R3TnBHMV9FVGc2c2YxaUdMci1iMzMwbFQ3UWVzUGJvWjFsVjVmT3ozajBzVGtvV3RKMHh2X1lzd3RfNFQzaDhBTVlNUFpnblBSa25SR0ROUEd2dmpBUmJqZ2xJb2ZYOTFCOWEweUJHMWtDYzM2OFpmcVk2ckprWTdNdkxpLVI0?oc=5",
    "fuente": "PressDigital",
    "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados Elecciones Generales 2026, en directo: ganador, escaños de PP, PSOE, Vox, Frente Amplio y última...",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWxlUFdWLWNFQWxDSWhvRllYZFRxTUFFVUNyRmRvcmFnWnlzODB6SHJNWVA3LVk1M0NOdkpPYWdqbDdSSHBscHdVQm50V0c1bnJER0RZZDBCXzhUMnMwOFVqRm5aeDZlS2w5aV8xRzZmaF9BSlh5QWY3aFJxeHNSYWdGVjVMamFRajEtQnNYdl9OZzN0UVBEbC03c2JnM0ZyMVZEX2tDeTdqUjEybXfSAbMBQVVfeXFMUGRmQlM5ZjlDcV93eExtY0ZGVHJFUkJGbXVrWTlsbXNpTXR6cXhKV0R3dGJjS2FXYmtXQ2FSMTlNbVFqbU1HamJYNWY3aDNwU3VpN2Fzdmc0dFc4WnFIY3pxcHR2MWFhMmdnQ2gwWFV0UE55ZWV1MElsWEZKVTlmbkdvMmxwaVJaTHFuZ29Ya09vUnU0YXBXSk4zV3ZlVXhIZ09WUjRUWFlIX2RmdW82dFdtTEU?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T07:54:29.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 2026 en España: escrutinio, votos y escaños",
