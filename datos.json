@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T01:16:32.864Z",
+ "actualizado": "2026-11-30T01:21:35.457Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -37,7 +37,7 @@
    },
    {
     "id": "ERC",
-    "pct": 3.0,
+    "pct": 3,
     "escanos": 11
    },
    {
@@ -1795,6 +1795,12 @@
    "fecha": "2026-11-30T01:02:23.000Z"
   },
   {
+   "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
+   "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSW9CNExkWmxYRWtkRGR2RWJBdDlpWmZ2TllqaENabTMtb0VmLVphSlpiOGRiRW53dlFHajRGRjNORWdicy1nMVYweG1PeExha1NQU2hzeWh0LURZZlo1Ulp0VUlTREY3aGR6Ykp6eXgzaW1KMHk3QzF0NkRmalM5dGxhYVdyVUJMTlk0enV2NDhXWjFjTUNVdVhSaUJ6b2RrZVJ2Q0gtQUNfMnBmMjRZVml5U2U4QmpWMUdJSm44VTlQeF93TWxRVWlITXV3aGZPR1Nna294dTl5ZUV5aHk4V2xlblN1dndhOHNSakVPQk5pRl9qWFQ5SGFmTVAtX0FzeEZTdlUzRVlWeHV0UWx5QWk2YnotN05VUXRz?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-11-30T01:00:20.000Z"
+  },
+  {
    "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzJsZVVHVTgtTUNCaU44TU10UHZSQXRaWWplNllaLUNZZ3lzSk9keENzMTBSRkFnQmlnY1g4RDI0NzBsS1ZPdkEteUs2c1dWbzBXWGppTkcxLWFfVU5Nc2ZnUldzc3BmaFdSbkRtMDBRbzRlNkxJd2Y4SFdxVnBMX2ZXNWlSNXFrZUh3dDgtQ0hOcWJVM3dIaHNmYkM2cWN2TUQ4TU5R0gGmAUFVX3lxTFA0elRUOUtpSUdxd1RQd1V0UmIyY3pweVNIVDlQdWFWb0F1MGZ4ZGJQRTN5Q1FjTEhMQWNCbHVZWHctc25sM0FHLURMakpjWVJBRWJBbVdUSHZRaGsyenR0bE5VaWVaemdVb01OZ3J5MllnOFNjdlVVaXVHVGdEQ1dtanhfMUJhU1lqeUxCcWs1dUxQWGQ0bnBFeDR2bW5MMGltREhaNVE?oc=5",
    "fuente": "El Mundo",
@@ -1831,18 +1837,6 @@
    "fecha": "2026-11-30T00:23:34.000Z"
   },
   {
-   "titulo": "La derecha gana las elecciones en España y derrota a Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVVFVHhkUjVpVnZfYTJhY25mLUNiVkZPS1c5NWpnblZhNFlvT0FSSndqVFVxZFBIRVFJREoxcW11WjB6X2FRRHBkZDF5eExwa1NMWU5tcXdPUVIzbHVta3pUVFoxVWY2aFN3VXV5SXJBdENGYlpYSzY3QmhlNk5GbzBnXzhfSjEx?oc=5",
-   "fuente": "The New York Times",
-   "fecha": "2026-11-30T00:15:48.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales de España 2026, en vivo: Sánchez, Feijóo, Abascal y Colau, noticias y más",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlRIZXppNjRlQXVvUnVJOVZqeTQzLWpkakh5ZEZCMmJsYXVZS3BaQ0l0QUN4YThzZkh5Y3ByZ2d0Rk9kalgzcExvSXlKNnFRU2ZrbUpxMHhkOEluczJKM1dFT0FUOERTNjdqYzJLTmFlWTg2dXAzMy1Oa2NZd0U4bm9YWFdJZkZsWUZzZXJYSWRxN2kzcFk3RTFZZzM2Vl9XWWF1eWp0YVBVWlpMNUNEd0xsY1lLVE14Rnc?oc=5",
-   "fuente": "CNN en Español",
-   "fecha": "2026-11-30T00:13:00.000Z"
-  },
-  {
    "titulo": "Las elecciones generales de España, en gráficos: la victoria del PP, el crecimiento de Vox, la caída del PSOE y de la izquierda y la desaparición de Podemos",
    "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaGNpS0EwdUZwQnNHZHZXUlVIMTZZc0YxSlBReXlYdzdmc0VEdEtPcm5yV0pKSTRadXFUeEJjYlp2S0RGb2pIcHoxWWdkOXBBcnpjdUxiOTEwSVJlVXlaMksxS2lrOS1SWHlMMTRMUHV0UWJ1eC1nMmZhcGthZWhUMjR1al9tRmhRLXdtUDMtYTl0eXpsV3NvU3lmWmY4cjV5R2EwSk9HcUxxeG1zeTlfNFdRTUpYTGM1aEVCT285MnVKdGZKd2lSM2ZnS1dtQ2dGYXMtSmxzczZMalcwUDBvbWhpQS1hMlkzWlpWU1BGWC1yT0lHZUJabDRDa3RqbjhhSW4xanRhSi1CYmdtaHRoSUR5U2c1akQw0gGzAkFVX3lxTE1aZ2ZISk10ZzF1WEl2a2x2TEhJZ3pCWEJaeUFlNFlkX29kUlNBOHB1OXRsWndxcnNCaFJwcVUtRmVsbE9ycVRLOXVBT3dyRFFsSDl6eVpUcjcxQUtwOWVyTHlIQ0FwZWpfMll4bDBIU29fYTZmMEZuUm1LaUpOek4tbUlVQnRYdHhlYVEzMVItWldqVU92dDZaTWZnbTBjRF95QlRXbUtJNU0zVGYtOTQzRzkwZnJvSjJrbG9YSnNWZVpTa28yQ3cwOEE0Zk1zNk1PcVhPbklnUXN5OXY3eHdGYXFnYnlDN0JHa2hhZWNtSDhqRFItRmlYYUNrUTFwd05YXzQyNmU5Zkp3ck16cHpuZ1paei16RGVQS0JCMlc2OHdpQVEtazhIMVhyQVZiNGRTcjg?oc=5",
    "fuente": "Infobae",
@@ -1853,12 +1847,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wOFpDNUU3QjNjNnVXWk5raTRzblNLZDFON21pdm5PMC1ia3l4SGNQc0JmS2UteXozSkcyNEk1eWRHSF9BQkY5RHI2dEdqeDNHQXFOdGJidVZRVG5q0gFiQVVfeXFMTUNnVmpJeTRzcThhSmlyRjRJT2tiam1NekNoT25IdFpSdDcxRHZXRmxudWNSZF9FWTAzY2xOTDhUeHhXTGVhdlM0RVBzRi1iTks3dlBaUmF5NnVwWWpLVHBQdXc?oc=5",
    "fuente": "BBC",
    "fecha": "2026-11-30T00:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Requena y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0ZucmtTeEl0LUN2aUc0TGlmRndyQTNYcHE5UVJhMmJqSGlYQU5hbXZ4cTNqbUVLX1lzTTJaOHAxbU8waVJvdXdoLWNMeTlkVjVTVU1MT0VrWGdvQ0pLV3NuRHBXdDQtMEhGUnRMaG1PT1UwczhwN2g1al9RcHZlQlQwNTdKUXp1eGo4MXRJSkhuTkF4WlFNRm1zMVhhdktFaE1r0gGoAUFVX3lxTE5qQ3B1T0FLLXpWQTRpOXZpUUU4U0Q4U0s4dmNtMV9tb21zdk5WTVpZLXQ5Q2dsa0NSRGQzUjNfZlBOV2VmWVBQOXJrR1hjYUJ0Y08tQ1BLRWpzNmRaMHdCV1JvTUJGSEFBR3pBRDNEblRLZUVDNUpXN1NWN0hZVmNEVEktYTI2WTlDSXZINklSYW9fMGhSYWFoOExKQVBlRnh1UVpRRjh5dg?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T23:51:56.000Z"
   },
   {
    "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
@@ -1961,6 +1949,18 @@
    "enlace": "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-29T22:57:13.000Z"
+  },
+  {
+   "titulo": "Sánchez admite la derrota y avanza una oposición dura: \"No vamos a dejarles pasar ni una\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-admite-derrota-avanza-oposicion-dura-no-vamos-dejarles-pasar-20261129235421.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T22:54:21.000Z"
+  },
+  {
+   "titulo": "Elecciones en España: PP y Vox tendrían mayoría absoluta en recuento \"de infarto\" prácticamente concluido",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRng5ZkpWR2Q0V2VhS2NfcmluQUVWNmk5a3VLY29NcnB4bzVJY1ZiR21RUnVDczRQb2c2YUhOcEFvVWRDVzZMRS1NbjY0c1VsUzIxTHZWTTZzQTIweDVCbTdfdl9ta3FuemZDQUJNNmUwMHJjeTQtakNILTN2aG1LYUxqLUVOd3lfZmNmcklPdG1ETzFJMVZ4dC1WY00zRks4ZTUxdXhOX2d3WkdYNDZXcjMzMmxJNHpWbEpQMkdHU0VqYjd2VGJsRnp2OGN6QndEX2FXS1ZZeFBwY191NlBMSmh1Nks4UVBJdmtwYmYteF83eTJZMW9aRXQwV2Q?oc=5",
+   "fuente": "DW.com",
+   "fecha": "2026-11-29T22:52:06.000Z"
   }
  ],
  "partidos": {
