@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:15:42.923Z",
+ "actualizado": "2026-11-30T00:20:45.702Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,10 +1783,28 @@
  ],
  "noticias": [
   {
+   "titulo": "La derecha gana las elecciones en España y derrota a Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVVFVHhkUjVpVnZfYTJhY25mLUNiVkZPS1c5NWpnblZhNFlvT0FSSndqVFVxZFBIRVFJREoxcW11WjB6X2FRRHBkZDF5eExwa1NMWU5tcXdPUVIzbHVta3pUVFoxVWY2aFN3VXV5SXJBdENGYlpYSzY3QmhlNk5GbzBnXzhfSjEx?oc=5",
+   "fuente": "The New York Times",
+   "fecha": "2026-11-30T00:15:48.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Feijóo gana las elecciones y podrá gobernar junto a una ultraderecha disparada",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-11-30T00:13:17.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzJsZVVHVTgtTUNCaU44TU10UHZSQXRaWWplNllaLUNZZ3lzSk9keENzMTBSRkFnQmlnY1g4RDI0NzBsS1ZPdkEteUs2c1dWbzBXWGppTkcxLWFfVU5Nc2ZnUldzc3BmaFdSbkRtMDBRbzRlNkxJd2Y4SFdxVnBMX2ZXNWlSNXFrZUh3dDgtQ0hOcWJVM3dIaHNmYkM2cWN2TUQ4TU5R0gGmAUFVX3lxTFA0elRUOUtpSUdxd1RQd1V0UmIyY3pweVNIVDlQdWFWb0F1MGZ4ZGJQRTN5Q1FjTEhMQWNCbHVZWHctc25sM0FHLURMakpjWVJBRWJBbVdUSHZRaGsyenR0bE5VaWVaemdVb01OZ3J5MllnOFNjdlVVaXVHVGdEQ1dtanhfMUJhU1lqeUxCcWs1dUxQWGQ0bnBFeDR2bW5MMGltREhaNVE?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T00:11:07.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N en Andalucía, en directo: quién ha ganado y resultados en Sevilla, Málaga, Cádiz y...",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpTeTNaalB6MjZnUVVlWXpPdHBKckVNMWxHNDlVUkczZWFtdllOUVBqSGFjVnIwV05ETlI0RTJYTUZWWGtlQ1VMUnZXOHVsbnhqOUNkd0pyM2htbjlHTDNJNXZRZHBfRTRodDU1VDlLU3ZWdzQ5b2g3VnBicTlaYV9jc0tBakRXeXlJYWprREo1UmVUSUF4TnUxZlBHaFRyQzJhbTEtLVBUYjE1eXpQNVRqTdIBuAFBVV95cUxQeS1WUmpFNGVVdkQzVlZub2ZqcVNwVnJ2QlBxZVFlTDNtSVFGSUxxenJxUDlBbXIteXNEc3hqeWJvRE01dDFPdzRIQ3BRNXhlZFIzX3BIM2s5QTd3bzFCdFJYaXliWHktcHpRdVlsaGRFQVR4NzZjeU40RTFEZDhVaTVxWG43d25wRmh0SUpwekk4YVBCamRqSl95Tkdxb0pVZ1UxVGdzY2M2MDRFSFo2TTZkZzVjbjU4?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T00:10:11.000Z"
   },
   {
    "titulo": "Resultados de las elecciones en España: con más del 95% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta para gobernar",
@@ -1799,12 +1817,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BbnpGb0ZCRzlPV0wzQmJQYnVxa3JaTG9fUkJIS3paNzRiTFh5Y01LNHEzMGlOcEJVYVlFVjVhYW9Xbi12R2dIZjZUbkNXalJZUWc4aFQ0aw?oc=5",
    "fuente": "BBC",
    "fecha": "2026-11-29T23:58:54.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales de España 2026, en vivo: Sánchez, Feijóo, Abascal y Colau, noticias y más",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlRIZXppNjRlQXVvUnVJOVZqeTQzLWpkakh5ZEZCMmJsYXVZS3BaQ0l0QUN4YThzZkh5Y3ByZ2d0Rk9kalgzcExvSXlKNnFRU2ZrbUpxMHhkOEluczJKM1dFT0FUOERTNjdqYzJLTmFlWTg2dXAzMy1Oa2NZd0U4bm9YWFdJZkZsWUZzZXJYSWRxN2kzcFk3RTFZZzM2Vl9XWWF1eWp0YVBVWlpMNUNEd0xsY1lLVE14Rnc?oc=5",
-   "fuente": "CNN en Español",
-   "fecha": "2026-11-29T23:53:00.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
@@ -1885,6 +1897,18 @@
    "fecha": "2026-11-29T23:11:36.000Z"
   },
   {
+   "titulo": "Elecciones generales 29N, en directo: resultados, quién ha ganado y escrutinio | Feijóo y Abascal suman mayoría absoluta",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T23:10:53.000Z"
+  },
+  {
+   "titulo": "Resultado de las elecciones generales 2026, en directo: el PP y Vox suman mayoría absoluta con 186 escaños",
+   "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTDSAaMCQVVfeXFMTm42TFlXTGpGYk9WZzJjSWQxc0tzREZoaTJDdzJHb3FlWWs1czdMTzBMYTdwNS1LQmpVd2ZlQVZpTVZ5a0JGY3BwNTVzbGYxc3lpU3ZrR01nVUdraWhwc0tES0lvWkQ1aF9qelljVWZySHU4RzUyLV9YS3M1UjB0X0R6aU1rd0daZ1VlcUxJTGhlWFFJVm1ndWFGckR6VG5rek43RVQyaXZKdWtUYWttcC1faFd2ZUtUeGxxZl8zUHFCZUJDaTJ0RWlyXy1sNjJ6RmJIRE9QdmlTZEc4N2FGcU5BY3M4d3JKdGlHdDMxT2lEa05CanpNZUVSTW1SdmVCMkh0MEJUODJhel8xUWY3MHNPLTNMTkJlNFpDZlRyWUtnMnBB?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-11-29T23:05:13.000Z"
+  },
+  {
    "titulo": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
    "enlace": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html",
    "fuente": "Europa Press",
@@ -1937,30 +1961,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWUd0NjB0TVFLaUVIN2FKS0w2MjJoVHEwcGlwVWp4bm1fT2daMFR4R1BncG5mWS1VTjhmWDl0Uk8wUkxFaVVXSU5idWZBZTZaRUZqbU1pUE5JTWdqQ2RfNXJfam56NTFKc1RLTVVRZ1lXSlhRNS1YRVMyR1U3MzQ4azZRMVhBTjRIM3dtN19DWlhRWGRuTGFvRUpRSlMtOFdUNlhFM1M3RkJ3UF9PX3ZxdEN5ay11T1NUUzVDVmM4N3NhV01CVkx2aDBrTXUzd1B0X1Y4UlAzS25YUm5HZ0xFcUZWQkVEMFo5YkhVd3VkSVBnN0ZtX2h1eE82cXFZTW5pMUk0TXdZb0xqOVpNMHc?oc=5",
    "fuente": "El Economista",
    "fecha": "2026-11-29T22:44:55.000Z"
-  },
-  {
-   "titulo": "Feijóo se cobra la revancha contra Sánchez en su segundo asalto pero necesitará a Vox para gobernar",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-cobra-revancha-contra-sanchez-segundo-asalto-necesitara-vox-gobernar-20261129234337.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T22:43:37.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026: consulta quién va ganando el 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFU5OWJ0aVF0a1dvRjFRVUpKcDJlOGNrcHhJRDk2ZkZVTE9WZFZfTWxKTkRlcnllemx5RERzeWNyNWxSRGphbDZMRENFYUIxQmlrYW9NRF9LUjJHZWM3V25iQkVQcWFuTXFmYkllVW94OGRmNS1MX1dDeENoS1N3WVBrdl80UWFSUlhUWnpHakljR2hiUnJIVDhIakNkS1BtUlF6QWdtb1NMQU5US3RYZnUtQUpyQdIBuwFBVV95cUxQSGVxY1lSM3VHQWh3Mmt5TUdGNWFhS1ZCdW9vUlpHMHBteG83dHFBa1hGZE04R25nZkFLZmZjREJYdVJLcEVPdFVEa1k4a1c5NHB0NTdHQWJMNGtzcXFmamJla2EzYW1CMlJEVnEyOEtEclhuS2dtbUwxNWtpZ29fMFlfUF9BMmx2VnRvN3R3TWlzdVJfdmlfWm9sVS1MNnl6MUZ5VzU4S0t5dl8wSUl2OGtoVnRnb24yM3Zz?oc=5",
-   "fuente": "20 Minutos",
-   "fecha": "2026-11-29T22:39:43.000Z"
-  },
-  {
-   "titulo": "Abascal, tras el escrutinio del 29N: \"¡Misión cumplida, se va, se va, se va!\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-abascal-escrutinio-29n-mision-cumplida-va-20261129233907.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T22:39:07.000Z"
-  },
-  {
-   "titulo": "España gira a la derecha y acaba con el ciclo político de Sánchez",
-   "enlace": "https://www.eldiario.es/politica/espana-gira-derecha-acaba-ciclo-politico-sanchez_129_13702987.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-29T22:38:07.000Z"
   }
  ],
  "partidos": {
