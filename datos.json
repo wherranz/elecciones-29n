@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:50:39.470Z",
+ "actualizado": "2026-11-30T21:55:42.817Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados elecciones generales 2026 en directo | Felipe González considera \"lógica y coherente\" la dimisión de Sánchez tras los resultados del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-30T21:50:15.000Z"
+  },
+  {
    "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
    "fuente": "El Mundo",
@@ -1794,12 +1800,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
    "fuente": "El Confidencial",
    "fecha": "2026-11-30T21:31:10.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | Felipe González considera \"lógica y coherente\" la dimisión de Sánchez tras los resultados del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-30T21:30:17.000Z"
   },
   {
    "titulo": "La Pobla de Mafumet, uno de los tres pueblos catalanes donde ha ganado Vox: “La misión era echar a Pedro Sánchez”",
@@ -1844,12 +1844,6 @@
    "fecha": "2026-11-30T20:46:10.000Z"
   },
   {
-   "titulo": "Felipe González, sobre Sánchez y la sucesión: “No podemos ganar esto sin salir del búnker”",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREVxR190eWlCNERQck9sRVFMbUJNTlQwcmk1QWlmSGcyU280Z3cyMGlCb1hod3Joa1BoVUhfQnZhN2YzOTQ2YTJaMERzQWN5VXRPMkZuU1dxMTRVSnNlNDhJSTB6aUNnQzNSOFBWZGROYXY5Q0NIcHlBdENrZDQtNzhzQzF5MVU0ampMSHZYdC01YU84azR0amJnTEhxN2stczhuSTJmLXE2dFBiOF90LUpDSFR6QnVFS0tIaVJrdkxlYkdOdGtBd1JVOWFFQWxsSHgtZEZqN1RlZFFxcTZKdFU1MNIB9wFBVV95cUxNVjI1NmtJRnpBenk3TEota1Fad1NxUWxPNC1pSEJSN01GMDlUbVBVZzZOQUQ2U0w1bGpnSEtlYUptWlNsNjFiV1BhNnlNdG03OVdQd29VRjFzNWp1S0djWXp3SmxPSXZlZTMybV9FNm4wTGRfWFI0VXpaVktEVV9zQmFDTFVNbE91OVZJRm9SZlpFMGhZUU40VnFzblR6WEM1TzhCNWJlV1Y1bi13SC1WcUI1VEFkRHp3amJwUEV0X0lnSEExanA3U21naGQ4Vm43OE11MlB5QjFFRVBMNUtTdFpvd2ZPNFhwdkF5dERNSkNfdmpGQ3lJ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T19:58:56.000Z"
-  },
-  {
    "titulo": "Última hora de los resultados de las elecciones generales del 29N, en directo |",
    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0N5RXpFellrdVd2bkZ1T2dkVXdxSm1lVTZxajd6V2drOHlfRFVObGZJVktmZ21Tdk9KRlZZN1lMYkZXT1VNdVdBTU1SdFhlbEc2NzhoY3EtcmFkSi1mTHc5R3RvRV8xTWN1VFNqc1k2TnAyRkNuYlJyXy1FMl9iSTFLOXdMc241VUpDMzNRNmdQWXF4eUk00gGcAUFVX3lxTE1aaXNQbHdVbS1wWEtCWDBGMl92dlZISHBSSzNaUm9TSzdmMnBrd0pRQmZoZERkWmJVNkpSVUtVTXJmdHdnMWstcC0zaFFpN0lUbDVSMDRnS0lIYWVsMWZfaVZBcF9JdDB3aTQ3RjE1RGwySnk2RnlaMnFoZVZBR29SNGM2ZVViQm9zb2VkRFgyRkhuY1hLTFM0U0VGYg?oc=5",
    "fuente": "Diario Público",
@@ -1863,8 +1857,8 @@
   },
   {
    "titulo": "Podemos: de asaltar los cielos con cinco millones de votos a arañar los 92.000 una década después",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1dvdFdfRG9PSFliUzRCZF9PRHZlNDU0dFk5VjlGOVFpRmJ0OFBFZmpNVkxidkxocnNGTm9uejNwSGI3MlVFUWRlbjBoWktaR1NIQU8tTWpCN3VTTlpnQXNMekdaWVd4bEJkTHdOXzBYaTlDQTNUeDBIQm1XajVJRHhUSVc3czI2T3BraF9maVUxOThnblZBUTFodGg3VHpDTTZqelotdXJBTjVMNU1fNHU2UDJfdXA2clExUTNtbnN5dlRCMGFWZnE3R0k3S21Ic0Q1TzM4WHEwQTF4aF92Wjk1RlBXR3ZuLWVEelpwc9IBgwJBVV95cUxOWjM0Z3FPTUljUFhjekVSYjRrcHJ3Xy1oTG1VbTJvSjdmaG1hVDYySEFydWVFWHJSSHFDSVZsRDgwQmZ1Q0JKdHJXYml4Q2c1dUpMWlVoamNvbUpZQkFzZEZJa3VrZ19QMnNaOG1oXzF1NjBUN082RUpmMnpzS3dmNjBDX2FjV1h0dXRuZE92a3ExRlg4bElwRjhYdVNvOVFwWklqeVlWR2FRbjUxNm85TFMxVWxwb3J0U1Qzbmdyenl4SUZKNDJLeHhpMGMxQ0ZyZ0VOSTJVTTRTWDFVSEl0WWs4ZHA2TWE3V3hsMnlLS2syS3RSR1hzVlc0RDJ4ancxUEx3?oc=5",
-   "fuente": "EL PAÍS",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/podemos-de-asaltar-los-cielos-con-cinco-millones-de-votos-a-aranar-los-92000-una-decada-despues.html",
+   "fuente": "El País",
    "fecha": "2026-11-30T19:15:00.000Z"
   },
   {
@@ -1962,6 +1956,12 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-11-30T13:06:39.000Z"
+  },
+  {
+   "titulo": "PP, PSOE, Vox, Frente Amplio, ERC y Bildu se ganan grupo en el Congreso y PNV, Junts, Adelante y BNG, a la espera",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-psoe-vox-frente-amplio-erc-bildu-ganan-grupo-congreso-pnv-junts-adelante-bng-espera-20261130140015.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-30T13:00:15.000Z"
   }
  ],
  "partidos": {
