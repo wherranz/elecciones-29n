@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:15:59.569Z",
+ "actualizado": "2026-11-30T06:21:02.063Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,28 +1783,22 @@
  ],
  "noticias": [
   {
+   "titulo": "MAPA | ¿Qué votaron tus vecinos el 29N? Los resultados de las elecciones generales de 2026, calle a calle",
+   "enlace": "https://www.eldiario.es/politica/mapa-votaron-vecinos-29n-resultados-elecciones-generales-2026-calle-calle_1_13701304.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T06:16:34.000Z"
+  },
+  {
    "titulo": "Elecciones generales 2026, última hora en directo",
    "enlace": "https://www.eldiario.es/politica/elecciones-generales-2026-ultima-hora-directo_6_13704440.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T06:06:41.000Z"
   },
   {
-   "titulo": "Resultados Elecciones Generales 2026, en directo: Feijóo ganador, escaños de PP, PSOE, Vox, Frente Amplio y...",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHotVFI4QUR5amlNNnM5aTZsOHc4RVNlcFVKU2FHY09ta2Y4SGdJdlZBbHowWmFUQndoV3l0T0VnU284b0Fjamk0eFZvbnY4bnVDZU5Gbm13M1Z0aThCZmxFbHhPY2RmU1l1ZmxZQ1dUUXB0cXpiR2puckw4WnFaR2xYa1BsSW4xaFJEdFdaSFI4akhoMFJTRzFWRHBYZEtROGxRbDRXeDhxVUtYQVhGdWZFYTlUVVBheHZLNlZnbGtYUHNWeWNWYXlkUzVJM3R5RWlMc1Rn0gHbAUFVX3lxTE9YZkdseG1xLXFFQUlkaTdYeGVhTHlBSEpQQjRIdEplTURMVkhjOWYwTG1JdkVHeHBiampqRUNxR0hJb24xWXNsWEgwUnFIR3Q0aHdndl92d000aTJZMGFobDlVUXNpYUJLLVZrdUNtX3piSU1DUkN3ZjNTT3ZPME1Vb2laLVFmcXhGbGhIR2MxakFISllobVpld0tSUFZpd1NnUWtNcV9lNmdfUVA5WnkzTU1CRlM4bThVMm5EZE5SOFBaSUhvTWtkVXp6dnhBWUFERERHb1BaVUdvbw?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T06:05:32.000Z"
-  },
-  {
    "titulo": "Resultados de las elecciones generales 2026 en España, ganador en directo | El PP de Feijóo logra mayoría absoluta con Vox, y resto de escaños",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
    "fuente": "La Vanguardia",
    "fecha": "2026-11-30T06:02:17.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en España, escrutinio y quién ha ganado, en directo: reacciones a la victoria de Feijóo y de los candidatos Sánchez, Abascal y Colau",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWFiZEV3UmhaYzAydW1DdU5GN2FyVkhVX19aSGN3ZmpnNGMwZkgyQmwtRnM1bVYzM3lOcjFLaTJBc1pRYXE4a2dVNzR1c210ZWo4Zm51UnBSN213dElGbFV0RGtYMzNhMDlsc2dpUlgxT295eVh4SGNERnVZR2ZYend0aGpWMldlLU54MTJQcGpMajFjanhnemppeWtPX2p3Y3p5ZEZNYU1QWWxQTGU1UE1EeFVneG9GUmVObUNnRkxkLTNM0gHEAUFVX3lxTFBub0VxZjRiRTktMG5YUXlrYW9JZEFwSFhpUFhNTWlpNkdlV3l2Mk1JNjdVZGtjR3c5WWpyUElNZnpRY1VmV2JNUTJ1RDhJTC1zUk5xZkozSm9DNmFhX0lVX09rS2hoVllwMjZmSzRPMHZXaHBvZDNxbl9HQ2l1MjN5VVpuTmZLRnFxTlVtdThMSGVhbHo1TkZwQmVMNXFqRnpjcV96MEx2N2tWRTl0TF9ELWM3U2dwREJtN28td1UzQ2lncGk?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-11-30T06:01:01.000Z"
   },
   {
    "titulo": "Última hora de las elecciones generales 2026, el 29N en directo: Resultados, escrutinio y escaños de Sánchez, Feijóo, Abascal y Colau",
@@ -1861,9 +1855,9 @@
    "fecha": "2026-11-30T02:09:39.000Z"
   },
   {
-   "titulo": "\"España ha hablado\", dijo Alberto Núñez Feijóo al celebrar la victoria del Partido Popular en las elecciones generales. Miles de simpatizantes celebraron frente a la sede del PP en Madrid. El PP y la extrema derecha de Vox suman mayoría absoluta en el Par",
+   "titulo": "\"España ha hablado\", dijo Alberto Núñez Feijóo al celebrar la victoria del Partido Popular en las elecciones generales.\n\nMiles de simpatizantes celebraron frente a la sede del PP en Madrid. El PP y la extrema derecha de Vox suman mayoría absoluta en el Parlamento, pero Feijóo no habló de negociar una coalición. Pedro Sánchez reconoció la derrota tras ocho años en el poder.\n\n📹 Reuters\n\n#españa #EleccionesEspaña #PP #BBCMundo - Facebook",
    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb0lWLXJSZ0ViSlVueGZCSjcyRUd0T1ljeHZiYktveDlMaTNMODh6R3Y4VVVfNFhzWFF4ZUI1UWxBdUFoMGRuUkE1Sk0yXzI5VUt0allLMTc0aGI2Zl9Zc20wcWFmdGtXS2RfeXBpTWZPdU5UVExKa2xuZXFWbVp0SWZNbmtZVndmQkhwRnRha09jbHVYT3Jsdm1KWWpUeWVWQnpxSVc5emtldWgyMUxEOXhxTFRNLU9CYlNDbWlYNjlWelB6ZUpFQVFLZk5taV9HOFRha2ZZclA4NDNYcUFCUTk2a3pySVdaUFRYOWZmeTdxWVJa?oc=5",
-   "fuente": "Facebook",
+   "fuente": "Google News",
    "fecha": "2026-11-30T01:51:14.000Z"
   },
   {
@@ -1873,22 +1867,40 @@
    "fecha": "2026-11-30T01:15:26.000Z"
   },
   {
+   "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzJsZVVHVTgtTUNCaU44TU10UHZSQXRaWWplNllaLUNZZ3lzSk9keENzMTBSRkFnQmlnY1g4RDI0NzBsS1ZPdkEteUs2c1dWbzBXWGppTkcxLWFfVU5Nc2ZnUldzc3BmaFdSbkRtMDBRbzRlNkxJd2Y4SFdxVnBMX2ZXNWlSNXFrZUh3dDgtQ0hOcWJVM3dIaHNmYkM2cWN2TUQ4TU5R?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T00:58:18.000Z"
+  },
+  {
    "titulo": "El resultado de las elecciones del 29-N en todas las comunidades autónomas",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-resultado-de-las-elecciones-del-29-n-en-todas-las-comunidades-autonomas.html",
    "fuente": "El País",
    "fecha": "2026-11-30T00:45:05.000Z"
   },
   {
-   "titulo": "BBC News Mundo. . \"Volveremos a gobernar antes de lo que creen\", dijo Pedro Sánchez tras reconocer la victoria del Partido Popular en las elecciones generales de España. El PP y el partido de derecha radical Vox suman mayoría absoluta en el Parlament",
+   "titulo": "BBC News Mundo. . \"Volveremos a gobernar antes de lo que creen\", dijo Pedro Sánchez tras reconocer la victoria del Partido Popular en las elecciones generales de España.\n\nEl PP y el partido de derecha radical Vox suman mayoría absoluta en el Parlamento, según el escrutinio.\n\nSánchez dijo que llamó al líder del PP, Alberto Núñez Feijóo, para felicitarlo, y pidió a sus votantes que \"no se rindan, que resistan\".\n\nLa participación fue la más alta desde 1982.\n\n📹 Reuters\n\n#España #Sánchez #EleccionesEspaña #bbcmundo - Facebook",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmF0WTAwZml6MzFaUml6b2oxdmxTMEZBRi01VjN6S1pHc1lXXy01NlctSHB0QVBRVEYyQy11QUZHQVllTm9wWFAxN0dTWW1oS2Ntd2VfMEU4S29ISS1vSW54ZFZ2ZExRZmZLLVdvdE9ESGFWQXBTcDI2OXFkMjFycEpJc1ZBWXpLaFpWaVhLQ2NOYzF2bzdTQ2ZGbnA0ZkVYNmFfRGJLX0l1bzVYMzJMTWthU19fdnVld1JIZTJJVUpUZmQtRVNvcHFDWTdyWXc1NjVuTzJRWnV4M3F4ckNqWFZ3?oc=5",
-   "fuente": "Facebook",
+   "fuente": "Google News",
    "fecha": "2026-11-30T00:39:46.000Z"
+  },
+  {
+   "titulo": "29N Elecciones Generales: última hora y minuto a minuto en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IclRLOW1LZURGaVE3SHhiQnVHSlN4ZkkxcDRBWUtSdldmdl9FOGVMRDRQcnd4Q1lwY1c2b0JFU3hGbTRKQnNtNUxXcUJNMzVQWTRJekJuSjJHSEZhZHlyeVhxWE5hZG5pTm1tRUxqeHZsM0hpYXFra2FRcw?oc=5",
+   "fuente": "Radio Televisión Canaria",
+   "fecha": "2026-11-30T00:39:13.000Z"
   },
   {
    "titulo": "Alberto Núñez Feijóo conquista Moncloa haciendo valer su perfil de gestor tras 13 años de presidente de Galicia",
    "enlace": "https://www.europapress.es/nacional/noticia-alberto-nunez-feijoo-conquista-moncloa-haciendo-valer-perfil-gestor-13-anos-presidente-galicia-20261130013526.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T00:35:26.000Z"
+  },
+  {
+   "titulo": "Así ha votado España calle a calle en las elecciones generales",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0RRUk9PMHJSLVAtMnpXdmVmVm92Q1BsbHpyekxUb3pIbjduVl9WMG5sQ3RBSUkzVXB5T0NHR3AtN1ZoZFd6YzVJTVdGUUV1YnN1X01Qc2V3SGdIeGstbXNmbk1QbG1ldDdlazd4b1E1ZzIxQzlpMXEwT19udGdDUXplMWdxU1ZWVHJQRDJNVUpoSlozLWxGdEhTZl9hZjhrVmdlSVlDRWY0UXJl0gGyAUFVX3lxTE5Oallvb210bTZ2bzk2aHNhbldkYWlTNTVHblM5YmE2TWNVRVlrS0lUNFJZQjFWdFFlMmdrVm1NdjBuUU9wSTNGMlMySHdCYU11ME1fbDdPS083REdKY3R0cGV3aXhGYVdpaHZrLXZoelZUMWUyVzlUcGhYQ3dzT0JpaUJnVzRRd0tQZmxkdkpPSFJCOGNHaE5DVDVRdk1lM00xZnRtLVNjcGtDdFNlVzJQZ3c?oc=5",
+   "fuente": "El Periódico Extremadura",
+   "fecha": "2026-11-30T00:30:48.000Z"
   },
   {
    "titulo": "Estos fueron los resultados y los votos de Pedro Sánchez y PSOE en las últimas elecciones generales en España",
@@ -1913,6 +1925,12 @@
    "enlace": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-29T23:45:16.000Z"
+  },
+  {
+   "titulo": "Este es el resultado de las elecciones generales en Madrid: los madrileños votan en masa al PP y Frente Amplio consigue la mitad de sus escaños en la capital",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXphNWlZVmxSLXJRZXRqN3M5T2J0NGZnVzQ2ZUE2UlNvRTJDNVZvdXppNGVSam1jWE9iejNTak53eUYxWFc0MURxa19yU3pua1pUWkV3RmNBMi1LemhHR0Z6enNiSnFaQVZTcnYtTXJzZ0RhZHE0ZTBpZk1EWm5xOW1ib1NSOElqclpYZG1iLVFpX1E1aEtaZk95YlRfYTRNXzZj0gG-AUFVX3lxTE11WnNhSVRjRG5XS2gwME5zZURxVm01MXlINnVyb3NfMUdxaWxBSWpGdXZhQVZyNDNNdWlLU0Y2Q3MzNzdjbXIyenVsRUdfMlpOektEdi0zZjFKN0lSZGZRQ0Uwd3I0cW1lcUtCU2ZlVldoSVM0UlB5anFuYTlYeUljY25wX0NWdzZHb05iZGhlRmpKb2dvdjVHbl91MGdFYmhOdnd5dy1xUDJpbExaQkUxRU9pRnJPNVprNUJpQ0E?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-11-29T23:45:00.000Z"
   },
   {
    "titulo": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
@@ -1943,24 +1961,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-11-29T23:29:31.000Z"
-  },
-  {
-   "titulo": "Perfil | Pedro Sánchez, ¿el último baile del jugador eterno?",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
-   "fuente": "El País",
-   "fecha": "2026-11-29T23:26:32.000Z"
-  },
-  {
-   "titulo": "El PSOE vuelve a ser segunda fuerza, pierde cinco escaños y se queda lejos de la remontada",
-   "enlace": "https://www.europapress.es/nacional/noticia-psoe-vuelve-ser-segunda-fuerza-pierde-cinco-escanos-queda-lejos-remontada-20261130002316.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-29T23:23:16.000Z"
-  },
-  {
-   "titulo": "Así ha contado la prensa internacional los resultados de las elecciones generales en España: “La derecha expulsa a Sánchez del poder”",
-   "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOGJzbl9kZ3dzY1lvYlU1bXpERVdyNEM2Qk1UVVhJRi0xZWRpZE1vYUlPTE1EWFBOWXU2N2pzN1UyQmZhaVUzalFoZjctMDM3YXdkbEtlUmROamVvVS1ud3MtMHMzUVVTZVp4R3loc19TalVxZlpCLWVWaUxpd3o1RWV6LVltcXMxZUF0d3laVEJKNjlicVhtR0g0bnk2SVF2YXF6clBlY0ptVTRGWVpKOGpVcGR4NVRFOWtFVGZvVkxJVklMOFF1WmhKYmpMT091RnUwT3RmNnZDeFJiVW1jRmJLSUJmN1pBSmFuUjJMS1JmZFlHZUlDOVdCYjZXTXppTXRR0gGeAkFVX3lxTE0wVFJNSnVabS1SV3QxZ2l3LU81NTNZQlk3X2pTV0lYZXVPV1ZhZnI2UFdzTUVVNE9DX01tRzNzOEU2aDFMTTF6dUVvTVAwR0lmWUUtMEVJVkFrS1FEWkQtZ0lrTzVuS1cwWWh5Q204Nm1kTkIxY1NqYkJ4WUFKdmk3SEVpSTZ3SXJ5S3RxRmZ0LTdHc0E3aGF3NEc5SjV5OHFvbjhaVWZkRXlKTVFyRGIxcElqOGhueDZkZ0piOTdaWWI1QTFSNmJyZS10dkk5ZEtVdFFRR3BtYVFLSVZUY2ljR0N5TFVJM1BnT3k0Z0RGNHh5U0FoQ21fLTJhZmVVcXVGT0JVVU1IMGVkUWpoeFRGQjQ3bWxybXBxVElZSVE?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-29T23:22:00.000Z"
   }
  ],
  "partidos": {
