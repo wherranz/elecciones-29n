@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T10:19:37.946Z",
+ "actualizado": "2026-11-30T10:24:40.366Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,6 +1783,18 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Sánchez llega a Ferraz para analizar los resultados electorales",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T10:19:09.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones: posibles pactos de Gobierno entre PP y Vox y última hora de la investidura",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwNw?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-30T10:18:00.000Z"
+  },
+  {
    "titulo": "Elecciones generales 2026 en España, en directo: El PNV reclama al PSOE que se abstenga en la investidura para que Vox entre en el Gobierno",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
    "fuente": "La Vanguardia",
@@ -1795,20 +1807,8 @@
    "fecha": "2026-11-30T10:14:00.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones: posibles pactos de Gobierno entre PP y Vox y última hora de la investidura",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwNw?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-30T10:13:52.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Sánchez llega a Ferraz para analizar los resultados electorales",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T10:13:16.000Z"
-  },
-  {
    "titulo": "Resultados y ganador de las elecciones generales 2026, en directo | El PNV plantea que el PSOE se abstenga en la investidura de Feijóo para dejar fuera a Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-11-30T10:12:49.000Z"
   },
@@ -1817,6 +1817,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWxlUFdWLWNFQWxDSWhvRllYZFRxTUFFVUNyRmRvcmFnWnlzODB6SHJNWVA3LVk1M0NOdkpPYWdqbDdSSHBscHdVQm50V0c1bnJER0RZZDBCXzhUMnMwOFVqRm5aeDZlS2w5aV8xRzZmaF9BSlh5QWY3aFJxeHNSYWdGVjVMamFRajEtQnNYdl9OZzN0UVBEbC03c2JnM0ZyMVZEX2tDeTdqUjEybXfSAbMBQVVfeXFMUGRmQlM5ZjlDcV93eExtY0ZGVHJFUkJGbXVrWTlsbXNpTXR6cXhKV0R3dGJjS2FXYmtXQ2FSMTlNbVFqbU1HamJYNWY3aDNwU3VpN2Fzdmc0dFc4WnFIY3pxcHR2MWFhMmdnQ2gwWFV0UE55ZWV1MElsWEZKVTlmbkdvMmxwaVJaTHFuZ29Ya09vUnU0YXBXSk4zV3ZlVXhIZ09WUjRUWFlIX2RmdW82dFdtTEU?oc=5",
    "fuente": "ABC",
    "fecha": "2026-11-30T10:10:32.000Z"
+  },
+  {
+   "titulo": "Elecciones generales, en directo: resultados, reacciones y última hora del 29N en España y Canarias",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbng1MkN0SFc4QVpVc2FLWFNBbnBIUG4xdTlWRmJXbmRtYjFZR0tOdENvbnF5bTZIcjFzaWRKYm5YUzJOQ0NMQS1HRllBVDRIbkxGS3djZ1doZzA0U3BqZklTNUpvYXQySDV3Q0l6am5QYWZTNjNGUVE3emo0a1hIZkpYMkJqekNvMUY4TEJfcnJ6ZjdYaktpMnRPTExBVGV4aTR0Y1NoQkFyYmxTMkVXRVducjZIVVc4YWfSAb8BQVVfeXFMUEhfQWh0U3F0bTVpTjN6TE5RMDNLVHRiNUFKS1kwV2lJbkJSbkJwSm44c3g4NS1ITzZaeHg0dkZzaklqUlZ5Wll3QjE0dnl0SWxQdURNZHRIc0VQRnZ6V0pyU1V5TTFST09xYURTQjlrZ3d3UFRLbFJiU1BUSkJELUgyT3dkNlpDZjhFRTZ6c1BabzJrMEw5R1NqYVNqdksxQUd1Y3hzbHNIdVl2QXEtekVESnVxV0pPeFU3c2RXOEE?oc=5",
+   "fuente": "Canarias7",
+   "fecha": "2026-11-30T10:01:32.000Z"
   },
   {
    "titulo": "Resultados elecciones 2026, en directo hoy última hora | Ganador",
@@ -1829,12 +1835,6 @@
    "enlace": "https://www.eldiario.es/politica/judicial-abre-investigacion-juez-reincidio-insultos-pedro-sanchez-plena-campana_1_13704764.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T09:47:08.000Z"
-  },
-  {
-   "titulo": "La prensa internacional reacciona a las elecciones generales: \"Confirma lo que ya era evidente: las dos Españas\"",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb0ZjMHFRNU9acVZjWGkwSzEtanR3NmYtSl9aYWxza0RZRTRSVTh0QTFRQ3NPbzIwNXBVdEtreGF4S0p1QmhwWVp5QkhGS0tCWlBIS2laQ3F3N3R5VHFlMll6WXd3dndwQ1hCS2JmQldHbzY2Tkt0WHY4QktOU0E2TDF4ZzVZb3lBOTlKVFJWekZhWGtfMms1a3QzYkNIY0dWQWc1V0M4a25FSE9IaVVRMUYxSFVfMlJRWjVEY1VKdjljTmE3UkE?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-30T09:07:00.000Z"
   },
   {
    "titulo": "Los resultados de las elecciones generales en Castilla-La Mancha",
