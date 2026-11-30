@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:46:16.917Z",
+ "actualizado": "2026-11-30T00:51:19.505Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,6 +1783,12 @@
  ],
  "noticias": [
   {
+   "titulo": "El resultado de las elecciones del 29-N en todas las comunidades autónomas",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-resultado-de-las-elecciones-del-29-n-en-todas-las-comunidades-autonomas.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T00:45:05.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Feijóo gana las elecciones y podrá gobernar junto a una ultraderecha disparada",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
    "fuente": "LaSexta",
@@ -1837,28 +1843,16 @@
    "fecha": "2026-11-29T23:44:41.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 2026 en Benetússer y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbU5Oa2l2YzVwblJ4WGE5aXExZXVxVnVtVDZIRXN2X21JWUk4bGJ3S0RRMTVpMU91d21OZlk3TlljcDdUU3g0cndodktWcld3SndNdHRDaXFudkJoSUIwcC1ySjVwTWxjTnVsTzNoOThZaTVSbmJoTElDeHRPTjJHN2ttU1Fmb2FyeF85Y25ZU0V6SW9FOG9iZFN4b19kOTI0VnBnUUhLUdIBrAFBVV95cUxQYlp0YzJQVHRpNWxvXzBjODNvOXB5UnFmcUk0STRiejZLQWpaamZUaEZxUDNvaUJNSC1SYkxrZ2w0MXJEZUhGVlVZUDRUSXRaN2Z6ZFN1THIxSVZEYUNYVjVMOHpadDl4amI1Z1Zvc08xUUJnX242QzVoaEY2bjd0ZHY0Y1lQUFpEWl9NMVEwNVVPNlN3emJYUzlxd0liNHZhcEhibnJ3bXdNV3FW?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T23:40:44.000Z"
-  },
-  {
-   "titulo": "La traca final del CIS de Tezanos: fue la peor encuesta de España y volvió a fallar por 66 escaños y más de 15 puntos",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUswaW5KM1p6OEZpV0YxSi16WnllU3pGcjBmTE42Vmw0U0w4dlgxUnQ2NFpsVEZ4am4zQ3ZpSnBNMmcwbV9pY01pS3RIT194WTVKNUJZSUUtSWppN1dIUnRsZzdrZml4OUJTM3VKbzU5Um9kRDE4NXFEWUNjNmRKNzF2bXQ4dFZxVVZablpMMk9jNUtYcjJYNDZINNIBmwFBVV95cUxORjdQUUlzMExuRUZZUFlKbEdlV3NERWlKcjNFTnRJOUNBTVhsRVRUQ3k5QW5LNWd1MmNZVDNndGJHaHpNQUxKNUVKNVZqc0NZQ2Q0T2wtNUp4LWQ2clVZXzJCOTU5emt5NHRkZUNVN3BZREdEV3pndmk5QzRTUnA3c0NRaFI2MGRPR2w1SGdtS1ctVTdOVlF1N0d4bw?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-29T23:35:00.000Z"
+   "titulo": "Resultados de las elecciones generales 2026 por municipios: consulta el mapa y quién gana en cada localidad",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXUzMUdseExwQ3VEamtta3pma1hSSWNremtGbUg0Y1hXYmhPbjZNWHR0dXoyYVB5dnVuSGNWaURNZVU3ZHRMY3VQR01EM2pMQnRsdjRXV3lsR3QyYkVDTFYxbkhaclRaOHlZSjc0QkxBLVF1MW80RlYyWGVDRWFPTWVwQTFnenBsOWp3d3lHd0pqRWVSWFU1STA0Q1phcE5RLUFMWjVxdUtiTmM0MGJCcV81UGI0UkowNU5tQndIbF9HcF9lOGxyZ3pRWkU4YWNsd3VybG1YX3N0MklfWjlrSnpfU215UQ?oc=5",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T23:31:37.000Z"
   },
   {
    "titulo": "Perfil | Núñez Feijóo, la carrera de un líder con una misión: acabar con Sánchez",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-11-29T23:31:14.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Quart de Poblet y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUhmYXFuem5hZzFPSzRDVHVabUQwQ1l0eXUzWHc4QlM1V2dqRmNISW9TN011alFCdkZqYnNCa0gyU09GdjRYbnRWUkFKXzliTjRKc2lkT3BRei02cGNqM3hzamQweHJQWjFObVBNaktjQV8xMjVRQ19MNmROekNfS3F1VlFEQl9ISDRkREkwZDZBTjNNUlA1bm95Y3RTLWFYSlFZUnlrM05rbVF4eFHSAbMBQVVfeXFMUDc4MmVKM01rSTIxODZXbGtjSjRJUGsyUFU5TkozbExmU3JEcEtnb1F3QVlWV0NMYV9nUUFvVzFmNkxQMVozM2EzNHpjcF93d21aZVNFU2NDWmREWW1mRjNmWG1ieXFoYXIySXlkWFNjU2NzMFlQeDFOQ2pacE1NLTFXb0VfdDFsQmxEajF6QUhjcm50R2drNExjcnJYVncxUVByT0pnNHhGcE5LRV9oOWhLQVU?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T23:29:38.000Z"
   },
   {
    "titulo": "Resultados de las elecciones en España 2026: generales y por municipios, provincias y autonomías",
@@ -1909,12 +1903,6 @@
    "fecha": "2026-11-29T23:11:36.000Z"
   },
   {
-   "titulo": "Elecciones generales 29N, en directo: resultados, quién ha ganado y escrutinio | Feijóo y Abascal suman mayoría absoluta",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-29T23:10:53.000Z"
-  },
-  {
    "titulo": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
    "enlace": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html",
    "fuente": "Europa Press",
@@ -1957,10 +1945,22 @@
    "fecha": "2026-11-29T22:47:14.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 2026 en Ricla y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejc1bGFGSC1BU0oxSS1OcFhybWVXN0xsOFRIbVhaWU5nNmNseTlsTTFCRmFKSFIycUM5YTdSM3pSVklSNmJjVUgwU3MwS1VIYXhpXy00NXJoVTdOX00yRHBhQ3V4R29Wd2t5Um9YbWpLYTQ2b0RpS0pMOGQzT3RGMVYzb0tHZ0xxX1JpTGRoUmtGVFM4M3JqMGxDZUtRRUhx0gGmAUFVX3lxTE1BNlZaSDFqeV9ZUDR5Wi1KbkNmVUlVdTg2UXhLcnhIbDZwNWR3a01pc2xpb3dIZUYyNTRWaWFXWVB5U0U4QVYwVnBZbVJkVUJZb1JxSnN5NDZJTzkxM3ZTZFdsU0hEdEZpcjUzNDVOcUZrZmJsYk9DeHUzNDN6NEhESW5KdzNxNEdmVmVkZnlRQjZIUWh2MS1OODEzMGNyaWRMeE1ZV2c?oc=5",
+   "titulo": "Resultados de las elecciones generales 2026 en Almàssera y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMU9rZVA3a3c1Mm9leENpQnZubDNQWGVRWkktM00wc3dBOTgtaDNEWnhUSjBrc1FmcnNHVk9RaVg3OTJKSHVoOVRQcWdZNTNoTkt3ZGMxb1YwVlAzQTV2OU4zWUhqNlZ0elVpVkRVam5EWkM2YjR2enhPYTlDYXNrOHpCSUU4ZEJjQWR5OXMyWklVWl92MHFUdTQ3NnZGNTZQNGd5REVR0gGrAUFVX3lxTFBfSElQeENDMFM3TjBzc0p6bzYzelJNd2xzblZhNUROcDc3aWJwc0RqbzVVdldocFJHSS1NSC13SGhoX0Z2Qkxqdno2YVdzRE9sOW5jQkptWE5YTThZVmNkdG9fTGxNX0lGd1Q0bEFMVi1Wb3ozR1JFWTBjbE1rMDNmak9JcDNrNjd3SkdhUTVCNFp2cEhNSnJCdTVKRm5tUV9JRGhIR2dqTnZjOA?oc=5",
    "fuente": "ABC",
-   "fecha": "2026-11-29T22:46:15.000Z"
+   "fecha": "2026-11-29T22:46:08.000Z"
+  },
+  {
+   "titulo": "Feijóo se cobra la revancha contra Sánchez pero necesitará a Vox para gobernar: \"No os vamos a fallar\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-cobra-revancha-contra-sanchez-segundo-asalto-necesitara-vox-gobernar-20261129234337.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T22:43:37.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales 2026: consulta quién va ganando el 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFU5OWJ0aVF0a1dvRjFRVUpKcDJlOGNrcHhJRDk2ZkZVTE9WZFZfTWxKTkRlcnllemx5RERzeWNyNWxSRGphbDZMRENFYUIxQmlrYW9NRF9LUjJHZWM3V25iQkVQcWFuTXFmYkllVW94OGRmNS1MX1dDeENoS1N3WVBrdl80UWFSUlhUWnpHakljR2hiUnJIVDhIakNkS1BtUlF6QWdtb1NMQU5US3RYZnUtQUpyQdIBuwFBVV95cUxQSGVxY1lSM3VHQWh3Mmt5TUdGNWFhS1ZCdW9vUlpHMHBteG83dHFBa1hGZE04R25nZkFLZmZjREJYdVJLcEVPdFVEa1k4a1c5NHB0NTdHQWJMNGtzcXFmamJla2EzYW1CMlJEVnEyOEtEclhuS2dtbUwxNWtpZ29fMFlfUF9BMmx2VnRvN3R3TWlzdVJfdmlfWm9sVS1MNnl6MUZ5VzU4S0t5dl8wSUl2OGtoVnRnb24yM3Zz?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-29T22:39:43.000Z"
   }
  ],
  "partidos": {
