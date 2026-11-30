@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:36:09.585Z",
+ "actualizado": "2026-11-30T06:41:12.162Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,16 +1783,16 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados de las elecciones generales 2026 en España, escaños y ganador en directo: El PP de Feijóo logra mayoría absoluta con Vox, y última hora de Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T06:38:42.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en España, en directo: reacciones a la victoria de Feijóo y última hora de Sánchez, Abascal, Rufián y Colau",
    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWFiZEV3UmhaYzAydW1DdU5GN2FyVkhVX19aSGN3ZmpnNGMwZkgyQmwtRnM1bVYzM3lOcjFLaTJBc1pRYXE4a2dVNzR1c210ZWo4Zm51UnBSN213dElGbFV0RGtYMzNhMDlsc2dpUlgxT295eVh4SGNERnVZR2ZYend0aGpWMldlLU54MTJQcGpMajFjanhnemppeWtPX2p3Y3p5ZEZNYU1QWWxQTGU1UE1EeFVneG9GUmVObUNnRkxkLTNM0gHEAUFVX3lxTFBub0VxZjRiRTktMG5YUXlrYW9JZEFwSFhpUFhNTWlpNkdlV3l2Mk1JNjdVZGtjR3c5WWpyUElNZnpRY1VmV2JNUTJ1RDhJTC1zUk5xZkozSm9DNmFhX0lVX09rS2hoVllwMjZmSzRPMHZXaHBvZDNxbl9HQ2l1MjN5VVpuTmZLRnFxTlVtdThMSGVhbHo1TkZwQmVMNXFqRnpjcV96MEx2N2tWRTl0TF9ELWM3U2dwREJtN28td1UzQ2lncGk?oc=5",
    "fuente": "El Periódico",
    "fecha": "2026-11-30T06:29:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en España, ganador y escaños en directo: El PP de Feijóo logra mayoría absoluta con Vox, y última hora de Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T06:25:09.000Z"
   },
   {
    "titulo": "MAPA | ¿Qué votaron tus vecinos el 29N? Los resultados de las elecciones generales de 2026, calle a calle",
