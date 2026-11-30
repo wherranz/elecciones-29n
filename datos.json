@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T03:28:31.175Z",
+ "actualizado": "2026-11-30T03:33:39.192Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,10 +1783,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Resultados Elecciones Generales, en directo | El PP gana y suma mayoría absoluta con Vox, reacciones y última hora del 29N en España y Canarias",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3lQOXl4bHExOE03enk0VGZiUHFMdEtQa0QxVHZGYmo2WkRSNkd1N1hOWktZNzdQOC1NanZIRVd0eDlUVU5PZHNicy1LUG5pRHp3UVNkRFRKSm9wNVFOb3BkdkRIaTNoV09PT0JmYVN4TmFYN3B2Q1NwTGwweGZtTGJUamFPUTVmeHRKMlQ2aGdsalNaa1l1ZmdVeXNTbS1LbV9XcTBZbFNqaGVPdC1DVjRNWmJJNHNLSWNRXzBqZlBDV0N1RS1zOG9nR2JPNW9TNmxLVTVQX2lsZw?oc=5",
+   "titulo": "Resultados Elecciones Generales, en directo | El PP gana y suma mayoría absoluta con Vox, reacciones y últi...",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3lQOXl4bHExOE03enk0VGZiUHFMdEtQa0QxVHZGYmo2WkRSNkd1N1hOWktZNzdQOC1NanZIRVd0eDlUVU5PZHNicy1LUG5pRHp3UVNkRFRKSm9wNVFOb3BkdkRIaTNoV09PT0JmYVN4TmFYN3B2Q1NwTGwweGZtTGJUamFPUTVmeHRKMlQ2aGdsalNaa1l1ZmdVeXNTbS1LbV9XcTBZbFNqaGVPdC1DVjRNWmJJNHNLSWNRXzBqZlBDV0N1RS1zOG9nR2JPNW9TNmxLVTVQX2lsZ9IB3wFBVV95cUxPYXNCQTVWLTItLU8xVFBKX3A2aGNLY3pVcU5naFBvZXU0bTFUVS03YmdHZ242RzV6VjQ4ZW1SOTJCb1hXQ2E5dU5pb0xtaVRtMGg4S2lpdXVEN3V4OVI1ZG93WlVXS2JfYm5lUDlKVEdFbUw5NTJCZWQ3Y1M0cXFRSVZoSHlETHlEdC12ejZQN2IzUG9DeUdKREhxRzVLdE54cWhnOXU3OG9VQUxILTRadURtTzJRUGVTSEg0a0VnNEZhQ2NCTHFpMElNSUZYcng3QWdZOFVZMlhTeXllN2Rj?oc=5",
    "fuente": "Canarias7",
-   "fecha": "2026-11-30T03:24:15.000Z"
+   "fecha": "2026-11-30T03:32:02.000Z"
   },
   {
    "titulo": "Resultados Elecciones Generales 2026, en directo: Feijóo ganador, escaños de PP, PSOE, Vox, Frente Amplio y...",
@@ -1837,10 +1837,22 @@
    "fecha": "2026-11-30T00:39:46.000Z"
   },
   {
+   "titulo": "Cómo vota España en elecciones generales: el mapa calle a calle desde 1982",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVFuMVZiRVYxTVRjQk9xY1ljR1Z0Z09GWGFDR1JNNUFwbTU5X29hNGljeDBvUXd0X25abWd1bUZYRkNtZVMza2syUExaSmNBSS14c0Y1dnBlN3lwQXJYMGtrUEdQNkhRYkwwb2ctX3ZFM081Z0ZtTGI1aTFNRTJXOWw5U2JVRHp4cmlvQVhqczFfOUVDMjBBUkdNOA?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T00:37:34.000Z"
+  },
+  {
    "titulo": "Alberto Núñez Feijóo conquista Moncloa haciendo valer su perfil de gestor tras 13 años de presidente de Galicia",
    "enlace": "https://www.europapress.es/nacional/noticia-alberto-nunez-feijoo-conquista-moncloa-haciendo-valer-perfil-gestor-13-anos-presidente-galicia-20261130013526.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T00:35:26.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
+   "fuente": "ORAIN",
+   "fecha": "2026-11-30T00:33:00.000Z"
   },
   {
    "titulo": "Las elecciones generales de España, en gráficos: la victoria del PP, el crecimiento de Vox, la caída del PSOE y de la izquierda y la desaparición de Podemos",
@@ -1849,34 +1861,22 @@
    "fecha": "2026-11-30T00:07:00.000Z"
   },
   {
+   "titulo": "Resultados Elecciones Generales España 2026: escaños por partidos, votos y participación",
+   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QeXA3M3o4U2NzRXJMTGNOMVhzLU0zajFfeFZVa19mb1c2dHR3UXdBdHZvcnM1VFRrRm9qSFdhTUhfM2FqMkRXYnpjZnJFU1g1SEM2WnhEZWpseG80clhqVGl2dGxuQVU4OXRIUWZxMG5zWGNrU3BmTA?oc=5",
+   "fuente": "El HuffPost",
+   "fecha": "2026-11-29T23:50:02.000Z"
+  },
+  {
    "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
    "enlace": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-29T23:45:16.000Z"
   },
   {
-   "titulo": "Este es el resultado de las elecciones generales en Madrid: los madrileños votan en masa al PP y Frente Amplio consigue la mitad de sus escaños en la capital",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXphNWlZVmxSLXJRZXRqN3M5T2J0NGZnVzQ2ZUE2UlNvRTJDNVZvdXppNGVSam1jWE9iejNTak53eUYxWFc0MURxa19yU3pua1pUWkV3RmNBMi1LemhHR0Z6enNiSnFaQVZTcnYtTXJzZ0RhZHE0ZTBpZk1EWm5xOW1ib1NSOElqclpYZG1iLVFpX1E1aEtaZk95YlRfYTRNXzZj0gG-AUFVX3lxTE11WnNhSVRjRG5XS2gwME5zZURxVm01MXlINnVyb3NfMUdxaWxBSWpGdXZhQVZyNDNNdWlLU0Y2Q3MzNzdjbXIyenVsRUdfMlpOektEdi0zZjFKN0lSZGZRQ0Uwd3I0cW1lcUtCU2ZlVldoSVM0UlB5anFuYTlYeUljY25wX0NWdzZHb05iZGhlRmpKb2dvdjVHbl91MGdFYmhOdnd5dy1xUDJpbExaQkUxRU9pRnJPNVprNUJpQ0E?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-29T23:45:00.000Z"
-  },
-  {
    "titulo": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
    "enlace": "https://www.eldiario.es/politica/fracasos-29n-democracia-21-iustitia-europa-pasando-irene-montero-alvise-perez_1_13698119.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-29T23:44:41.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Benetússer y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbU5Oa2l2YzVwblJ4WGE5aXExZXVxVnVtVDZIRXN2X21JWUk4bGJ3S0RRMTVpMU91d21OZlk3TlljcDdUU3g0cndodktWcld3SndNdHRDaXFudkJoSUIwcC1ySjVwTWxjTnVsTzNoOThZaTVSbmJoTElDeHRPTjJHN2ttU1Fmb2FyeF85Y25ZU0V6SW9FOG9iZFN4b19kOTI0VnBnUUhLUdIBrAFBVV95cUxQYlp0YzJQVHRpNWxvXzBjODNvOXB5UnFmcUk0STRiejZLQWpaamZUaEZxUDNvaUJNSC1SYkxrZ2w0MXJEZUhGVlVZUDRUSXRaN2Z6ZFN1THIxSVZEYUNYVjVMOHpadDl4amI1Z1Zvc08xUUJnX242QzVoaEY2bjd0ZHY0Y1lQUFpEWl9NMVEwNVVPNlN3emJYUzlxd0liNHZhcEhibnJ3bXdNV3FW?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T23:40:44.000Z"
-  },
-  {
-   "titulo": "Sánchez no aclara su futuro pero marca el rumbo al PSOE: “No vamos a dejar pasar ni una”",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZHpHVmV2VHJsUlg3U3RDNndJMVhRc3RfQUthSnJuOURSc3daOVlDdzRpV0V2aThOYmJZVm9zNjNYQWtoajItcG1mU3NxMklXNEEtdzQtTXJJRVk1TjB3WUp2d2Z5R1hzSUFKaVNoelllOFJxYnZMazc3M0JmR2pYelhtUVA4eEFTN3A3Q0NqdWpkVlRHVTRkdm5seHBjbG42M2g5MTVXR09HR3dnNWhuZjFCV1IxNmg0SmtPUUJ2WmNjQ0lSTThuSnQ3NUNHMnRMNWpJX1dtWlZsVVZoa2hZWUJR0gH2AUFVX3lxTFBheDY5QmtvV3ZRRXJJNkpuYU9kcUpjc1VfT1p2ME9iYUhOSG8xYlZ5QTBKaGdqVFh6a3k1THZfSldsczZyU3NBZTdoWTRDYzctVzVfamhORjhuV2Noc0hRVGszdlluVXRyTmVPMndqSnc2bjliV19MZWhJNjUzb1cyclBWLVBrT2xNWGlzclZJellJS1VNeGsyM21rTzBzdkpEcXhLWFlwU0hsemxtSjlwanhuUi1ySlFUdmdod2NyMDZNZ3ZJR3BOVHlac3NXU1lma2RRNk5ENzVFblI4STZ4ZmZqOWkyWUlKLVk2MTJpZDdNYXg3Zw?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-29T23:35:38.000Z"
   },
   {
    "titulo": "La traca final del CIS de Tezanos: fue la peor encuesta de España y volvió a fallar por 66 escaños y más de 15 puntos",
@@ -1889,12 +1889,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-11-29T23:31:14.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 en Quart de Poblet y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUhmYXFuem5hZzFPSzRDVHVabUQwQ1l0eXUzWHc4QlM1V2dqRmNISW9TN011alFCdkZqYnNCa0gyU09GdjRYbnRWUkFKXzliTjRKc2lkT3BRei02cGNqM3hzamQweHJQWjFObVBNaktjQV8xMjVRQ19MNmROekNfS3F1VlFEQl9ISDRkREkwZDZBTjNNUlA1bm95Y3RTLWFYSlFZUnlrM05rbVF4eFHSAbMBQVVfeXFMUDc4MmVKM01rSTIxODZXbGtjSjRJUGsyUFU5TkozbExmU3JEcEtnb1F3QVlWV0NMYV9nUUFvVzFmNkxQMVozM2EzNHpjcF93d21aZVNFU2NDWmREWW1mRjNmWG1ieXFoYXIySXlkWFNjU2NzMFlQeDFOQ2pacE1NLTFXb0VfdDFsQmxEajF6QUhjcm50R2drNExjcnJYVncxUVByT0pnNHhGcE5LRV9oOWhLQVU?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-29T23:29:38.000Z"
   },
   {
    "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
@@ -1945,12 +1939,6 @@
    "fecha": "2026-11-29T23:15:31.000Z"
   },
   {
-   "titulo": "Elecciones generales 2026: qué partidos se han quedado sin escaño y cuántos votos se han quedado sin representación en el Congreso",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0lSV2RZdTRpT2E1T1ZJZ0VnMmZsLVB6dXJrVkNOVTRyWklHWHNCbXJKX0Yzb2lJU3FQUzVvU0FvNHZrMlRYSFNCNTBUUWtPQWpzSFk2TmdJY190TGlVRmluV0ZpSk9EcWx1UU9TcTFscjRHYXpmX3gxTlNCdjZoYUZZQXhEWFA0LWJCWG1JNGtFd3BYRW5IY3dBM2dZdUNLRjRzZUNkTkk3NDBDS3l1UlJUcnBjc21aNDFxclRZcGVMZEJkaWswYlZtRERIVXl5amY4QXQ3TVVLTmd6ODQ4d2VmMUVBSmFPWXI4Q0dpU0FOa2VkQ0HSAYoCQVVfeXFMTVpqclBoWnVOWnFNb0U1NXFGcjNpSWRvRnFrWVdOb28wV0VxMWtYa2VCREduYzNzWWRXMkIwUGlpNFRwckVrSTNOX3FTZUp3cGM1eHZKdkhFZDA0Y2w0SGVpeFZYLUR5R0VaZVN4SHQ3WlBNZE1yWVhDT2RGT0JReGlodWRxRXk0NU16VlZObmpkbDJQNWxNdy1VRDBwcWZGbFE1TlpMLWhESXRWVl9rV3ZoRk55clRkTWVlaV9aaUYzZVFSSDJ1QmZuZkdIc3loMlhfSVpjN3NZQmhrZXZrbThDR291Q19pTFltVXkyQWZyRzMxT1l0b2twb0VCVHlwRTRUMFJJVzU1dHc?oc=5",
-   "fuente": "El HuffPost",
-   "fecha": "2026-11-29T23:12:56.000Z"
-  },
-  {
    "titulo": "Abascal se atribuye el mérito de echar a Sánchez al recuperar los 52 diputados de 2019",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html",
    "fuente": "El País",
@@ -1961,6 +1949,18 @@
    "enlace": "https://www.europapress.es/nacional/noticia-colau-critica-estrategia-sanchez-llama-toda-izquierda-unirse-armar-alternativa-ilusionante-20261129235935.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-29T22:59:35.000Z"
+  },
+  {
+   "titulo": "Abascal crece hasta los 52 escaños y será clave para gobernar junto al PP",
+   "enlace": "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-29T22:57:13.000Z"
+  },
+  {
+   "titulo": "Sánchez admite la derrota y avanza una oposición dura: \"No vamos a dejarles pasar ni una\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-admite-derrota-avanza-oposicion-dura-no-vamos-dejarles-pasar-20261129235421.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-11-29T22:54:21.000Z"
   }
  ],
  "partidos": {
