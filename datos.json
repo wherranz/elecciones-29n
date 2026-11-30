@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:11:23.915Z",
+ "actualizado": "2026-11-30T12:16:26.504Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,28 +1784,34 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-30T12:13:21.000Z"
+  },
+  {
    "titulo": "Pedro Sánchez dimite tras los resultados de las elecciones generales 2026, en directo | Feijóo, tras la dimisión: “España pasa página”",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
    "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T12:07:59.000Z"
+   "fecha": "2026-11-30T12:10:45.000Z"
+  },
+  {
+   "titulo": "Abascal evita desvelar si pedirá entrar en el Gobierno, pero reclama a Feijóo “prioridad nacional, remigración y rebajas fiscales”",
+   "enlace": "https://www.eldiario.es/politica/abascal-evita-desvelar-si-pedira-entrar-gobierno-reclama-feijoo-prioridad-nacional-remigracion-rebajas-fiscales_1_13705192.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T12:10:07.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T12:10:00.000Z"
   },
   {
    "titulo": "Feijóo asegura, tras la dimisión de Sánchez, que \"solo cabe el respeto\": \"España pasa página\"",
    "enlace": "https://www.europapress.es/nacional/noticia-feijoo-asegura-dimision-sanchez-solo-cabe-respeto-espana-pasa-pagina-20261130130722.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T12:07:22.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T12:07:08.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-30T12:03:06.000Z"
   },
   {
    "titulo": "El PP se felicita por la dimisión de Pedro Sánchez mientras Feijóo pide \"respeto\": \"España pasa página\"",
@@ -1844,7 +1850,7 @@
    "fecha": "2026-11-30T11:20:50.000Z"
   },
   {
-   "titulo": "Frente Amplio desea suerte a Sánchez tras su dimisión y recalca que le toca al PSOE decidir su rumbo para el futuro",
+   "titulo": "Frente Amplio desea suerte a Sánchez tras su dimisión y recalca que le toca al PSOE decidir su rumbo",
    "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-desea-suerte-sanchez-dimision-recalca-le-toca-psoe-decidir-rumbo-futuro-20261130122027.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T11:20:27.000Z"
@@ -1922,6 +1928,12 @@
    "fecha": "2026-11-30T10:06:27.000Z"
   },
   {
+   "titulo": "¿Cómo habría quedado el resultado de las elecciones generales 2026 con una circunscripción única en España?...",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGhla0wxMk5pd0pBQXJXT1N1UTI1NE81NTlHdXMyTmRWWnNIYnF2WEcyZGxNZ0I2S0lGbHRHYWJyZGlWSlVhSC1hRjJGeXU4WFAtb0U3TnRraWcyMTY0d2lNNUl3RzdiTUxtT1owWkpOQ095ZXU2SUxRVWVLUkpHbDlnQmNRUVY1Tm9UUHVrNEFpSU14NFlhd181OVRWVzRKeWFvLUxGYXVoNDVTbkVBZnU0a2lIVzA4S3RYbDJB0gHDAUFVX3lxTE1GYXpzTUI5ZTVUeERHU0JNa2ZORG10S3BvRUxtQURuRXAxWXVSMVhsZFhWZ3l0OHRaaWFFR251d1lGbVF4UzIwVHFYVmFGOEN3Z3BVVnRsV3FRUzdYRzl3MlJuN25mMlFvdzk5VDh0OHQ0d3lneGxCWUJvcmVZdzBMQS02UW5TY1ktbUlTUjBjbS1hbFIzRWVMRE1xQTFNTlhUY2VHVzdKRlpXOGc5bFpkWnlfSk5vZ1pGYWpqUWdselBoUQ?oc=5",
+   "fuente": "OkDiario",
+   "fecha": "2026-11-30T09:53:47.000Z"
+  },
+  {
    "titulo": "El Poder Judicial abre una investigación al juez que reincidió en sus insultos a Pedro Sánchez en plena campaña",
    "enlace": "https://www.eldiario.es/politica/judicial-abre-investigacion-juez-reincidio-insultos-pedro-sanchez-plena-campana_1_13704764.html",
    "fuente": "elDiario.es",
@@ -1946,22 +1958,10 @@
    "fecha": "2026-11-30T09:07:00.000Z"
   },
   {
-   "titulo": "Canarias, calle a calle: el mapa que muestra cómo han votado tus vecinos en las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUG1NNDVyOGZJZkZIdzRsRlVkSVkwZURvOERJdGtpVTNZRGJBYWZ4X3JPOXU2M0RpSEhCQWktRWs2MFVNMTZsVzVGMkFqN0YwQ3lCd2U2VmZpemNOYlJNNmRtbEtZSkl2NjAyalBpM3hkaDBzNjZCWGtZU0tRYU1WRkhJRnZtOU5PV2FtdU1BOU1TUWU4VUtPNmNsRExJM2dIZkNTSmhaZ0dGVllwUHRJRjFNdTdTMFRVY3fSAb8BQVVfeXFMT3FMODV0NnVWRUpBSmdfRGM5SVpEb0ZKMFhsQ1BNV1Ayci1GRjNIWndiQ2lwVjY3WG5XTVRiRGRxelhBMDdPUnZYVE56OVp3SzY3d1d2QXNCbjlPUWM3Zmg2M2M0WXRMeEdVd25jRzZTQ3Q2NU9JcWhPTXg5dnNXU2g1ODMzeFk1QXZOUmljeFdGR1FMUklTeG9OZGNoN2ZzSzg4OTAyVlpYYXRlVWg2ZEhNUDcwc193SFllRjd0UFk?oc=5",
-   "fuente": "La Provincia",
-   "fecha": "2026-11-30T08:55:14.000Z"
-  },
-  {
    "titulo": "Los resultados de las elecciones generales en Castilla-La Mancha",
    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQklsbVNJUm1JSy10b0VLWXNXVjVZay1weTJHMW5ETmt6a2E1S1BXMTFOSDhBSDhDUmZqRmVpU2t2OW93VVh3eXVDeXR6QUxFYVZ6STZ3Z0RwOHFNelRDN1gtaEo5S1ZGTk5McWNsNHpFN2M2bkVvS3VtbUwzY0ZUOG5GRjRGZlh5MW9naXNFY3BwTmdLd0dTdlhRdTFPaDNEQVBuMEk2OFhlX2ZOYUNCU1VwMklCYnM?oc=5",
    "fuente": "CMMedia",
    "fecha": "2026-11-30T08:42:00.000Z"
-  },
-  {
-   "titulo": "Votos sin escaño en las elecciones generales 2026: qué partidos acumulan más y qué significa",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaHNieEFSb0VKN0FQRDVpTmpZN1dYR2dLYVUwOV9xLVByd0sxaUUtV2Jmdmw3REdhZUxTbmM3bkRGakpyd0ZPVVkyUDkzQU9WMi1JVkVQV1RCZHhtZ1A2bmgwTG1uYjgxSGVHekJEYng0bVBxcnlwNmpMLTRubE10cjBFZF9xd0sxQ1Jtb2FQaTBiMWpVX0lwOEpZNGV0d29BQ25kWVZoVm0wNjBBLWlGRHhnbGVzVjF5dWRQTU10Z2VvcHdoQ0pENU92UTBSMzg?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T08:38:17.000Z"
   }
  ],
  "partidos": {
