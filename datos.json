@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T09:18:44.814Z",
+ "actualizado": "2026-11-30T09:23:46.990Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,10 +1783,22 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados elecciones generales 2026, reacciones en directo | El PNV plantea que el PSOE se abstenga en la investidura de Feijóo para dejar fuera a Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHVjSzk2R1FxVHdwRUNBd2tneDJBNTlDWmNKRzdkNTUybFhCRV9Wa2xLa0RjWThKOGhhbXQ1bXR1anZrWFFoWU9SZ2M0bVdaSERkb2VKaEd3d0YtTXdGMTIwWkktMHdXZkN1dmtrNEVIclBJdVdfRmpCUTZGOWZGOWk2MU5qRld4R1M5Rkg5Uk1GZ2hJMWxUMWJOTUlLTy15eTlwbFkyNktoUFhZdm5lck9NX1o0RXNpcTdKRko3R2ZIMmNRZ1ppS3g4OURkWHpp?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-30T09:20:33.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Colau carga contra la estrategia de Sánchez de discurso “triunfalista” y llamar a concentrar el voto útil",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QQ?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T09:18:04.000Z"
+  },
+  {
    "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones: posibles pactos de Gobierno entre PP y Vox y última hora de la investidura",
    "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
    "fuente": "Diario AS",
-   "fecha": "2026-11-30T09:15:01.000Z"
+   "fecha": "2026-11-30T09:16:18.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 2026 en España, el 29N en directo | Colau pide conversaciones entre las izquierdas ante un Gobierno de PP y Vox",
@@ -1795,20 +1807,8 @@
    "fecha": "2026-11-30T09:14:43.000Z"
   },
   {
-   "titulo": "Resultados elecciones generales 2026, reacciones en directo | El PNV plantea que el PSOE se abstenga en la investidura de Feijóo para dejar fuera a Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHVjSzk2R1FxVHdwRUNBd2tneDJBNTlDWmNKRzdkNTUybFhCRV9Wa2xLa0RjWThKOGhhbXQ1bXR1anZrWFFoWU9SZ2M0bVdaSERkb2VKaEd3d0YtTXdGMTIwWkktMHdXZkN1dmtrNEVIclBJdVdfRmpCUTZGOWZGOWk2MU5qRld4R1M5Rkg5Uk1GZ2hJMWxUMWJOTUlLTy15eTlwbFkyNktoUFhZdm5lck9NX1o0RXNpcTdKRko3R2ZIMmNRZ1ppS3g4OURkWHpp?oc=5",
-   "fuente": "20 Minutos",
-   "fecha": "2026-11-30T09:14:35.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Colau carga contra la estrategia de Sánchez de discurso “triunfalista” y llamar a concentrar el voto útil",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T09:11:07.000Z"
-  },
-  {
-   "titulo": "Resultados y ganador de las elecciones generales 2026, en directo | Milei felicita a Feijóo y a su \"amigo\" Abascal: \"España le dijo basta al socialismo empobrecedor de Sánchez\"",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR?oc=5",
+   "titulo": "Resultados y ganador de las elecciones generales 2026, en directo | El PNV plantea que el PSOE se abstenga en la investidura de Feijóo para dejar fuera a Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-11-30T09:09:38.000Z"
   },
@@ -1871,12 +1871,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-resultados-elecciones-generales-2026-directo-feijoo-gana-29n-ultima-hora-reacciones-20261130082111.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T07:21:11.000Z"
-  },
-  {
-   "titulo": "Elecciones a las Cortes Generales de 29 de noviembre de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbDZGdm1VeGlFeUJ1WlYzbkwzVGZENVRmZWpwX042S3BGdDR2M255c2d1eEw3N3FnNE93d0FMMXp5WEdVZExBZ3ZNX3BpUUR6VEJzUzg5NWROUW11eE9ucDdlMTRFQWtIZFhYbVlyYVhyT3VXQzgzLUJhc2pHUEZFTE51Z0lVV2xMMzVPUHF2RmdfVjFUbHJ2c194cHg0Umo3cEtIRUpGYnFZQUpLSVl1VFZMcGdpLXZOaXNSaXROemlldm1RYndLS0R1T0I2bWhLbmdLWmVnenVLMkF2ZmFKYUxfTEdsaUw3eDRpY0syQkU?oc=5",
-   "fuente": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
-   "fecha": "2026-11-30T07:06:47.000Z"
   },
   {
    "titulo": "Esto es lo que ha votado España este 29N: las elecciones generales de 2026, en cinco gráficos",
@@ -1961,6 +1955,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOXZTcklsem9oX210VUdGcHljTDVzWlF6cTM5SThoUkxaZ0RrN0FuMjFjcEM1aDViNUcxMzh2T1RlVFF6OXJ2ZUNwckYwM1ZYS1M4a0FBR3U1SklONV9pY3VlLXQ1WmhRRmxURGVvdEFmdGxQT3RKbFlGaFU5TFllUkgxZkFuMVVNbHU4WmFqaDlwbm01M2dGZHdWbnd2VHQ5TzlwbnQzM3l0WUYwYlpuUDhsbGVBNmN2TEU2UzgxRU_SAcYBQVVfeXFMTkRKZzJJWW5obllRc3VMUDU1X3ZiYnlkajIyZzdPS0paamJPbTVnTEJDbmRkdXJKVVdYMHB1M1Qwai12MmRaLTE5VWRoS0RDYm1nLXE1LWZXN1BxSGpzZW5MOGhNVDF1dTU1Sm1nZEI1MWE0d2ZDRjhSOUV1b0hDZnh3VGZTUHIyX0VOX3hpWTR5a0E2MlAzbGJYUDhhazdLRHhYWGlManR4R2d5SkN0Y2VQN1I2NWRmZkhTTXFIdE5HcVJZRzFn?oc=5",
    "fuente": "ABC",
    "fecha": "2026-11-30T03:35:29.000Z"
+  },
+  {
+   "titulo": "Derechización récord: las claves de las elecciones en siete gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU2M3Xy1sQUZrbkNMWHdlNlZVeFZPOHVrQXY3ay1ZQUwtNXlSRHV4b2VwZFlBR24wODNMeHlMTXZvcmN4UHJyVFpadl9TVUhmQndKRTBWcmx6TVlERlZmRmtwVmpiNFZCLVlKc0xrVkNtMm1WNnZQR3BwWGlTVUNxVWNxbG5IMzJLY3VyZUdOOTdoYllHdkNaMXliaVpuQlJOc1R4UjZ0ZUlCMC16a1Q0ZGZyWjBUN2hESEM5SXVuQjdiaTJoeFpPazln?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T03:22:15.000Z"
   }
  ],
  "partidos": {
