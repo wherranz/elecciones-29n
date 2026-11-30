@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T04:54:52.943Z",
+ "actualizado": "2026-11-30T04:59:54.887Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,22 +1783,28 @@
  ],
  "noticias": [
   {
-   "titulo": "Resultados de las elecciones generales 2026 en España: Feijóo gana a Sánchez y suma mayoría absoluta con Vox, ganador y reacciones en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T04:38:41.000Z"
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T04:57:42.000Z"
   },
   {
-   "titulo": "Resultados Elecciones Generales 2026, en directo: Feijóo ganador, escaños de PP, PSOE, Vox, Frente Amplio y...",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHotVFI4QUR5amlNNnM5aTZsOHc4RVNlcFVKU2FHY09ta2Y4SGdJdlZBbHowWmFUQndoV3l0T0VnU284b0Fjamk0eFZvbnY4bnVDZU5Gbm13M1Z0aThCZmxFbHhPY2RmU1l1ZmxZQ1dUUXB0cXpiR2puckw4WnFaR2xYa1BsSW4xaFJEdFdaSFI4akhoMFJTRzFWRHBYZEtROGxRbDRXeDhxVUtYQVhGdWZFYTlUVVBheHZLNlZnbGtYUHNWeWNWYXlkUzVJM3R5RWlMc1Rn0gHbAUFVX3lxTE9YZkdseG1xLXFFQUlkaTdYeGVhTHlBSEpQQjRIdEplTURMVkhjOWYwTG1JdkVHeHBiampqRUNxR0hJb24xWXNsWEgwUnFIR3Q0aHdndl92d000aTJZMGFobDlVUXNpYUJLLVZrdUNtX3piSU1DUkN3ZjNTT3ZPME1Vb2laLVFmcXhGbGhIR2MxakFISllobVpld0tSUFZpd1NnUWtNcV9lNmdfUVA5WnkzTU1CRlM4bThVMm5EZE5SOFBaSUhvTWtkVXp6dnhBWUFERERHb1BaVUdvbw?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T04:35:31.000Z"
+   "titulo": "Resultados de las elecciones generales 2026 en España, ganador y reacciones en directo | Feijóo gana a Sánchez y suma mayoría absoluta con Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUE?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T04:47:15.000Z"
   },
   {
    "titulo": "Los resultados de las elecciones generales del 29-N, calle a calle",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeWN0NW0wOHpSQ0x2UEY1dlZxbjZsNkx1T3ZUNVhqcERhNXlESFROR1RjeFVVWFNUczBlMFozNFRVcjF2UmxnM1pfdUFLTEcwX3JQSkVmbWEzZUVJSWp3SlA1cVpjbzRMc2hrdkdPZV9yUVFRSElSNDJibjRlV3RaRVpJNHMtVXVOUmZLdGFnNU5DSi1xanIxME8zcFNidzBKbFM5bDZYcUdxNUhKQ2pFS0hOV0dyWElRN1pNYUJVOGhpWExvbGFF0gHbAUFVX3lxTE15SmFtMHp5bzJEbjhDUHFMYWhVTDRqUHJwYVZIZDRjbEtSOEtjcG01dEdqd2JVZFVuR2VSS0Q2dFVEcno0dFYtSjItWTJsYUZXS0NYbGF2UjZMVHIzckdHeU9vaURYWDVGMzhfaHpyNlU3RUVhWUhYc2tTUEoybjUwN1FRMnE3ekM2SHdmMklLWFFkSHpnVnJtR3ViRlhybnBLQjlzX0xIS2xyTlRiaDRiSE1mMFZGTEp2SnNEdkdTenhaYjVOMHR0Vl9DQnlZeXpEZzZPRlE3aGpjWQ?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-30T04:16:47.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España 2026, en directo | Feijóo y Sánchez reúnen hoy a sus Ejecutivas para valorar el resultado de las elecciones",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHVjSzk2R1FxVHdwRUNBd2tneDJBNTlDWmNKRzdkNTUybFhCRV9Wa2xLa0RjWThKOGhhbXQ1bXR1anZrWFFoWU9SZ2M0bVdaSERkb2VKaEd3d0YtTXdGMTIwWkktMHdXZkN1dmtrNEVIclBJdVdfRmpCUTZGOWZGOWk2MU5qRld4R1M5Rkg5Uk1GZ2hJMWxUMWJOTUlLTy15eTlwbFkyNktoUFhZdm5lck9NX1o0RXNpcTdKRko3R2ZIMmNRZ1ppS3g4OURkWHpp?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-30T04:12:35.000Z"
   },
   {
    "titulo": "Estos fueron los resultados y los votos de Podemos en las últimas elecciones generales en España",
@@ -1817,12 +1823,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wOFpDNUU3QjNjNnVXWk5raTRzblNLZDFON21pdm5PMC1ia3l4SGNQc0JmS2UteXozSkcyNEk1eWRHSF9BQkY5RHI2dEdqeDNHQXFOdGJidVZRVG5q0gFiQVVfeXFMTUNnVmpJeTRzcThhSmlyRjRJT2tiam1NekNoT25IdFpSdDcxRHZXRmxudWNSZF9FWTAzY2xOTDhUeHhXTGVhdlM0RVBzRi1iTks3dlBaUmF5NnVwWWpLVHBQdXc?oc=5",
    "fuente": "BBC",
    "fecha": "2026-11-30T02:09:39.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T01:11:20.000Z"
   },
   {
    "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
@@ -1849,22 +1849,10 @@
    "fecha": "2026-11-30T00:39:13.000Z"
   },
   {
-   "titulo": "Cómo vota España en elecciones generales: el mapa calle a calle desde 1982",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVFuMVZiRVYxTVRjQk9xY1ljR1Z0Z09GWGFDR1JNNUFwbTU5X29hNGljeDBvUXd0X25abWd1bUZYRkNtZVMza2syUExaSmNBSS14c0Y1dnBlN3lwQXJYMGtrUEdQNkhRYkwwb2ctX3ZFM081Z0ZtTGI1aTFNRTJXOWw5U2JVRHp4cmlvQVhqczFfOUVDMjBBUkdNOA?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T00:37:34.000Z"
-  },
-  {
    "titulo": "Alberto Núñez Feijóo conquista Moncloa haciendo valer su perfil de gestor tras 13 años de presidente de Galicia",
    "enlace": "https://www.europapress.es/nacional/noticia-alberto-nunez-feijoo-conquista-moncloa-haciendo-valer-perfil-gestor-13-anos-presidente-galicia-20261130013526.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T00:35:26.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
-   "fuente": "ORAIN",
-   "fecha": "2026-11-30T00:33:00.000Z"
   },
   {
    "titulo": "La derecha gana las elecciones en España y derrota a Sánchez",
@@ -1885,16 +1873,16 @@
    "fecha": "2026-11-30T00:07:00.000Z"
   },
   {
-   "titulo": "Resultados Elecciones Generales España 2026: escaños por partidos, votos y participación",
-   "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QeXA3M3o4U2NzRXJMTGNOMVhzLU0zajFfeFZVa19mb1c2dHR3UXdBdHZvcnM1VFRrRm9qSFdhTUhfM2FqMkRXYnpjZnJFU1g1SEM2WnhEZWpseG80clhqVGl2dGxuQVU4OXRIUWZxMG5zWGNrU3BmTA?oc=5",
-   "fuente": "El HuffPost",
-   "fecha": "2026-11-29T23:50:02.000Z"
-  },
-  {
    "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
    "enlace": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-29T23:45:16.000Z"
+  },
+  {
+   "titulo": "Este es el resultado de las elecciones generales en Madrid: los madrileños votan en masa al PP y Frente Amplio consigue la mitad de sus escaños en la capital",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXphNWlZVmxSLXJRZXRqN3M5T2J0NGZnVzQ2ZUE2UlNvRTJDNVZvdXppNGVSam1jWE9iejNTak53eUYxWFc0MURxa19yU3pua1pUWkV3RmNBMi1LemhHR0Z6enNiSnFaQVZTcnYtTXJzZ0RhZHE0ZTBpZk1EWm5xOW1ib1NSOElqclpYZG1iLVFpX1E1aEtaZk95YlRfYTRNXzZj0gG-AUFVX3lxTE11WnNhSVRjRG5XS2gwME5zZURxVm01MXlINnVyb3NfMUdxaWxBSWpGdXZhQVZyNDNNdWlLU0Y2Q3MzNzdjbXIyenVsRUdfMlpOektEdi0zZjFKN0lSZGZRQ0Uwd3I0cW1lcUtCU2ZlVldoSVM0UlB5anFuYTlYeUljY25wX0NWdzZHb05iZGhlRmpKb2dvdjVHbl91MGdFYmhOdnd5dy1xUDJpbExaQkUxRU9pRnJPNVprNUJpQ0E?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-11-29T23:45:00.000Z"
   },
   {
    "titulo": "Los fracasos del 29N: de Democracia 21 a Iustitia Europa, pasando por Irene Montero y Alvise Pérez",
@@ -1961,6 +1949,18 @@
    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWlhMSFNQbkgxVUJWNS1vMC1SZUppdG92MTFOWWM3QUhhQzE0OFJoVm9iUFM4NzRnRnVna29teENmX0RCY2lnSnBfUVBLNllsSVRuSG5SaHU4UTd6d1hLR3Uwd3MyTmZncGlsVzNxTTdUZXJYS09RaWQ0VVVQTjV2dU5FUU4zOF9fUDVMdWVhbmxObmdYYnhTbDF5RGxpNlFlQV9HTTM3dmY3TlRvWFk1TlI5Zw?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-11-29T23:15:31.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026: qué partidos se han quedado sin escaño y cuántos votos se han quedado sin representación en el Congreso",
+   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNS0lSV2RZdTRpT2E1T1ZJZ0VnMmZsLVB6dXJrVkNOVTRyWklHWHNCbXJKX0Yzb2lJU3FQUzVvU0FvNHZrMlRYSFNCNTBUUWtPQWpzSFk2TmdJY190TGlVRmluV0ZpSk9EcWx1UU9TcTFscjRHYXpmX3gxTlNCdjZoYUZZQXhEWFA0LWJCWG1JNGtFd3BYRW5IY3dBM2dZdUNLRjRzZUNkTkk3NDBDS3l1UlJUcnBjc21aNDFxclRZcGVMZEJkaWswYlZtRERIVXl5amY4QXQ3TVVLTmd6ODQ4d2VmMUVBSmFPWXI4Q0dpU0FOa2VkQ0HSAYoCQVVfeXFMTVpqclBoWnVOWnFNb0U1NXFGcjNpSWRvRnFrWVdOb28wV0VxMWtYa2VCREduYzNzWWRXMkIwUGlpNFRwckVrSTNOX3FTZUp3cGM1eHZKdkhFZDA0Y2w0SGVpeFZYLUR5R0VaZVN4SHQ3WlBNZE1yWVhDT2RGT0JReGlodWRxRXk0NU16VlZObmpkbDJQNWxNdy1VRDBwcWZGbFE1TlpMLWhESXRWVl9rV3ZoRk55clRkTWVlaV9aaUYzZVFSSDJ1QmZuZkdIc3loMlhfSVpjN3NZQmhrZXZrbThDR291Q19pTFltVXkyQWZyRzMxT1l0b2twb0VCVHlwRTRUMFJJVzU1dHc?oc=5",
+   "fuente": "El HuffPost",
+   "fecha": "2026-11-29T23:12:56.000Z"
+  },
+  {
+   "titulo": "Abascal se atribuye el mérito de echar a Sánchez al recuperar los 52 diputados de 2019",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html",
+   "fuente": "El País",
+   "fecha": "2026-11-29T23:11:36.000Z"
   }
  ],
  "partidos": {
