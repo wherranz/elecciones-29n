@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T19:43:41.664Z",
+ "actualizado": "2026-11-30T19:48:44.571Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,12 @@
  ],
  "noticias": [
   {
+   "titulo": "El mapa de los resultados de las elecciones, calle a calle",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHY5VlcyVXNtUXAyMnVLRkRNS0VKcl96OTlqZXRIc21xUHkxWXl0S2NQcGhjSFVVMUJvSjJvTmZqVVBmcVlubHRuZnh3cl9IUGhYUWc0NkxGYll2Uy1YNVRxaXFsOGxYNjRCbXNQRU1uc3lDaEF0ZHFhM2pOSzRKdW1UVEx6bmhrQnZsQWNQTkhldG5RSFEwY3hOQXRvRU9MSmFj?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T19:38:01.000Z"
+  },
+  {
    "titulo": "Resultados de las elecciones generales 29N, en directo | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
@@ -1791,15 +1797,9 @@
   },
   {
    "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-11-30T19:34:50.000Z"
-  },
-  {
-   "titulo": "Dimite Pedro Sánchez, en directo: reacciones y última hora de las elecciones generales del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc2YyXzBianZtQmFlLUs1Z1d3SWtKZUdXRk5neVZGMVAyN3NUQUlzZ2VXTDJ2UlZMZ1A2LXkxbG1NemZaRDAzcUZ3SnNlUHJuOGRUMEprMzVhWlZXRDU0YXpVNDNsN2RCSTg0b0N4Zm9fY29XM1pubm5iQ0tkNWd3X25OUWViSFBfcDhLVUoxaDVmSFIwM1lFTnFIUGJkY285bEc2QXV1cHRucWc0c0ZiOU9SVHgwVVJ2OE4ya0czbmttanF1S1JpajV1bFFVTFRpYnZLTkI1RWY2aVYwZThNaWh3?oc=5",
-   "fuente": "La Razón",
-   "fecha": "2026-11-30T19:30:30.000Z"
   },
   {
    "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
@@ -1842,6 +1842,12 @@
    "enlace": "https://www.europapress.es/nacional/noticia-rufian-dice-marcha-sanchez-merece-respeto-avisa-politica-le-echara-menos-20261130173505.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T16:35:05.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
+   "fuente": "ORAIN",
+   "fecha": "2026-11-30T15:45:47.000Z"
   },
   {
    "titulo": "El PSOE se juega tres gobiernos autonómicos en las elecciones de mayo y evitar el asalto al Constitucional",
@@ -1944,12 +1950,6 @@
    "enlace": "https://www.eldiario.es/politica/pp-felicita-dimision-pedro-sanchez-feijoo-pide-respeto-espana-pasa-pagina_1_13705071.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T11:59:41.000Z"
-  },
-  {
-   "titulo": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXJtalIzdVEzYml5MmdtaHFMa0pSZDk4YnlDRXBBUmN2VFlyQWVERzBGazZDeHpyS1FKSzFqMHp1c2ZJb2t3VGp1Q1NHODZUT2R2Z0VEc00taWJCVEUyMGFGWk56aGFLck1lWEFnVWlqcjM0WDloaVUzcTQ5ZkRscDlyMHVpMEdHYmtJak5ONzFqQl8yYzVFbjFFc9IBmwFBVV95cUxNT3UzaWV4dGJLcGJFUWhjd1Q1WV9EMFVJNTFiaU9GY0JJNDhyeVBDeERBb2tWOXp0eTVJaC1Ma0NZd3BsbWdzSnV5UGFkSXZySEhvYXl5R1V5ekFIZ0hnS2Y5U0NURTNWZVlFb1g1R1NMMG5ram9vOWFONEZFel9DYUpKNGFhQUgxbnBYR2NDQjNrMXVDb1ZFNzVuUQ?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-30T11:34:12.000Z"
   },
   {
    "titulo": "Lee el discurso completo de Pedro Sánchez para anunciar su dimisión: \"España sabrá encontrar otra vez el camino del progreso\"",
