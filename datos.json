@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T22:31:17.627Z",
+ "actualizado": "2026-11-30T22:36:20.124Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,16 +1784,22 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados elecciones generales 2026 en directo | Felipe González considera \"lógica y coherente\" la dimisión de Sánchez tras los resultados del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-30T22:30:19.000Z"
+  },
+  {
    "titulo": "Resultados de las elecciones generales 29N, en directo | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-30T22:24:27.000Z"
   },
   {
-   "titulo": "Resultados elecciones generales 2026 en directo | Felipe González considera \"lógica y coherente\" la dimisión de Sánchez tras los resultados del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-30T22:19:50.000Z"
+   "titulo": "Pedro Sánchez dimite y elecciones generales, en directo | Miles de personas se concentran en Barcelona contra la victoria de la derecha",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkl3cG9RTDhiSFp3RF92ZllkY01CUGNmalBwNGhYTUFtaGQ4c25nV2gtYlllMzU5Y3pBbHl6bTVKSFI2bkZBb0YyaGpIQjNjVEZkaUdtVC1IQlhScEtILWwzS2tsTTNZd2kyNndvakhqa2Ryc05tZFVGenhjUm5fWldZUUh4MUU3dVdRYUdTM0FUVjZNOFFJS0ZyRHJHdWZyOVVsRkZJb1dPN2FmYlZpZVNJbzBBRFRnNjVSY2lsVEtFX3VtdTBUWmdmR1FxT0I1MUJ0ZHVmS3VJT3VnZHhyRnJjVE9QZUxsb2gw?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-30T21:50:28.000Z"
   },
   {
    "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
@@ -1838,16 +1844,16 @@
    "fecha": "2026-11-30T21:00:00.000Z"
   },
   {
+   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones y Pedro Sánchez dimite: última hora de PP, PSOE, Vox...",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-30T20:47:41.000Z"
+  },
+  {
    "titulo": "Felipe González cree que la dimisión de Sánchez es \"lógica y coherente\" y pide \"salir del búnker\"",
    "enlace": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T20:47:26.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEdFdl9lMU9aVGJrNmdxcHNGazE3emhFa0NUTzlWTnZQZ1FKMmY4dWxQOEp4eENwaXpxSDNPS2szYUxGS2dOU2NoU1p1WE1TdnEzbEFoNXpsU0R3OGN1ODhLNFZiSmpEWk9iWlUyVk1GRm9wQk13dE55cXBsMllvXzhBOHVGQXZXYjR0ay13Tk80Y0twcU50eWdXbXBFRXZrVEZGWlRVdmNXRmt3Y2VlTXAycmY2QVRidjNReS1pT1VGMHdGck1KMlhzN3BBNlZpakl30gHTAUFVX3lxTFBrM2NHcXc1X0h4WTZvbFMzdGc2OXRPbGUyUXU0eW9MLXF1Ni1CLW82bWQ3MXFpUzlRRjBGdExlb1QtSnR3eUhNRFJuZXhjVjhHZ1NTT3pqSXMycjlyTVdyWHkzU2dyemN6d2N1WW53UkR0SFhkeEcwNDAtaDlEcERtWEFNT002SW1GWVk2N0lSZUVJMWpKcVV5VnBpZ19fUG1Xd3FPc2dqVWlMM0psN1hONDRYRkQzdlNDTWNoQlJuckkzR3I0UmFOZl9wQ3RqMU9VSW8?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-11-30T20:46:10.000Z"
   },
   {
    "titulo": "Última hora de los resultados de las elecciones generales del 29N, en directo |",
@@ -1868,10 +1874,10 @@
    "fecha": "2026-11-30T19:15:00.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones y Pedro Sánchez dimite: última hora de PP, PSOE, Vox...",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-30T19:14:23.000Z"
+   "titulo": "El partido menos votado de toda España en las elecciones generales: 141 votos",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkRrV3g5UlExNThyeGt6bE5HZlJiaVMwWG9Eblh5SV9RQW9uR1hET0xVMUxiUW9pSzV3SzF4R0JvLXBFc2tBUEFZZGptVXVHanRwWHJUd05JU3cwWF9TenBUM3kxYjZzTzJfdGFPc0U1MHpsWDdQQ25yS081Y1p5dFpVUS1LM0lRaVRtRXZYNUNrWk5RWGo3Z21OcHZKX2QxQWhkd2FJcGpsaWd1anBnd2dSNkpLOHRoaTNwVl82bEZpME1xekRtUncyTWjSAdIBQVVfeXFMT1RYWGI4NUFNdnIyaVhlNjhLT3FlenJ1UzJ2aXVOUE5OemlrNi1MRGZSNG1KdG0xVlNoNWJORmtwdnh1VlRXb2RDcFNGRkZwSFlXV01CMk90ZWVTa2M5WkYxRmFNV1lGS1VyS1pjLUUtSnZGWUxoOE5XdTNwU3FNNlVvNW5DaVZJODF5V3ZrZ0NaWi15czYyR3Uxb0RuZ1BTUEZncDVHQUdlN29GWUxqZGN5V1VONFFHWHd4V0piVDlZTkE4emZNNTZkWnEyWVlvdmF3?oc=5",
+   "fuente": "Heraldo de Aragón",
+   "fecha": "2026-11-30T18:28:01.000Z"
   },
   {
    "titulo": "El Se Acabó La Fiesta de Alvise Pérez no saca ningún diputado pero sí 450.000 votos en toda España",
@@ -1956,12 +1962,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-11-30T13:06:39.000Z"
-  },
-  {
-   "titulo": "PP, PSOE, Vox, Frente Amplio, ERC y Bildu se ganan grupo en el Congreso y PNV, Junts, Adelante y BNG, a la espera",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-psoe-vox-frente-amplio-erc-bildu-ganan-grupo-congreso-pnv-junts-adelante-bng-espera-20261130140015.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T13:00:15.000Z"
   }
  ],
  "partidos": {
