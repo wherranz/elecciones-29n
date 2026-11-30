@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T20:13:59.582Z",
+ "actualizado": "2026-11-30T20:19:02.688Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T20:16:56.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Felipe González considera \"lógica y coherente\" la dimisión de Sánchez tras los resultados del 29N",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
@@ -1794,18 +1800,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-30T20:04:31.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-30T20:02:35.000Z"
-  },
-  {
-   "titulo": "Felipe González, sobre Sánchez y la sucesión: “No podemos ganar esto sin salir del búnker”",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREVxR190eWlCNERQck9sRVFMbUJNTlQwcmk1QWlmSGcyU280Z3cyMGlCb1hod3Joa1BoVUhfQnZhN2YzOTQ2YTJaMERzQWN5VXRPMkZuU1dxMTRVSnNlNDhJSTB6aUNnQzNSOFBWZGROYXY5Q0NIcHlBdENrZDQtNzhzQzF5MVU0ampMSHZYdC01YU84azR0amJnTEhxN2stczhuSTJmLXE2dFBiOF90LUpDSFR6QnVFS0tIaVJrdkxlYkdOdGtBd1JVOWFFQWxsSHgtZEZqN1RlZFFxcTZKdFU1MNIB9wFBVV95cUxNVjI1NmtJRnpBenk3TEota1Fad1NxUWxPNC1pSEJSN01GMDlUbVBVZzZOQUQ2U0w1bGpnSEtlYUptWlNsNjFiV1BhNnlNdG03OVdQd29VRjFzNWp1S0djWXp3SmxPSXZlZTMybV9FNm4wTGRfWFI0VXpaVktEVV9zQmFDTFVNbE91OVZJRm9SZlpFMGhZUU40VnFzblR6WEM1TzhCNWJlV1Y1bi13SC1WcUI1VEFkRHp3amJwUEV0X0lnSEExanA3U21naGQ4Vm43OE11MlB5QjFFRVBMNUtTdFpvd2ZPNFhwdkF5dERNSkNfdmpGQ3lJ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T19:58:56.000Z"
   },
   {
    "titulo": "El mapa de los resultados de las elecciones, calle a calle",
@@ -1868,9 +1862,15 @@
    "fecha": "2026-11-30T16:35:05.000Z"
   },
   {
-   "titulo": "BBC News Mundo. . La derecha podrá volver al poder en España tras ocho años de gobiernos socialistas. 🇪 El Partido Popular de Alberto Núñez Feijóo ganó las elecciones del domingo, pero necesitará a Vox para gobernar. El partido de extrema derecha d",
+   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
+   "fuente": "ORAIN",
+   "fecha": "2026-11-30T15:45:47.000Z"
+  },
+  {
+   "titulo": "BBC News Mundo. . La derecha podrá volver al poder en España tras ocho años de gobiernos socialistas. 🇪\n\nEl Partido Popular de Alberto Núñez Feijóo ganó las elecciones del domingo, pero necesitará a Vox para gobernar.\n\nEl partido de extrema derecha de Santiago Abascal fue el que más creció al sumar 19 diputados más que en 2023.\n\n¿Qué explica estos resultados y qué podría cambiar si Vox entra en el gobierno?\nTe explica Melania Hidalgo en este video.\n\n#España #EleccionesEspaña #Feijóo #Vox #PedroSánchez #BBCMundo - Facebook",
    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVW1JQ0N1VkhNOVJlMmFKeUpXUWdLZUhNbll0QWtlV0xfa2owaXdwbmZzd1lCM3A4SEQ5VFVjQlNfQ0NNZUFvR01sM09nZjQ0czFrQkhRLVdTbDdibm1EQm9QRUI5U3NZMlRQVXp2S3NiTXd2MnkwdmNpUGk3WDVnanE2SEdTcUVacV9QdGVGclBNdm5IRXBEdDhwNExNQUxYVHhCSGUwM0phbjUya3FCdFpaQXRtb01xNjd2MU9YazhkZlVSSjRLaC1wY2lHUVNMa0E1cXJTSExvNlBWUVBza1BrTjl4dVVucElYRXZrRQ?oc=5",
-   "fuente": "Facebook",
+   "fuente": "Google News",
    "fecha": "2026-11-30T15:41:06.000Z"
   },
   {
