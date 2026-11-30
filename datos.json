@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T13:52:43.971Z",
+ "actualizado": "2026-11-30T13:57:46.357Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,28 +1784,34 @@
  ],
  "noticias": [
   {
+   "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-11-30T13:55:24.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | La acusación popular del 'caso Begoña' pide que se le retire el pasaporte",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T13:51:52.000Z"
+  },
+  {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Illa se descarta como relevo de Pedro Sánchez",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T13:48:58.000Z"
+   "fecha": "2026-11-30T13:51:38.000Z"
   },
   {
    "titulo": "La dimisión de Pedro Sánchez y la última hora de los resultados de las elecciones generales 2026, en directo",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
    "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T13:48:46.000Z"
+   "fecha": "2026-11-30T13:48:12.000Z"
   },
   {
    "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-11-30T13:45:26.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-30T13:45:00.000Z"
   },
   {
    "titulo": "HazteOir pide al juez que retire el pasaporte a Begoña Gómez porque Pedro Sánchez ha perdido las elecciones",
@@ -1820,12 +1826,6 @@
    "fecha": "2026-11-30T13:31:35.000Z"
   },
   {
-   "titulo": "Pedro Sánchez dimite, en directo: última hora y reacciones a su decisión tras el resultado del PSOE y la vi...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T13:30:32.000Z"
-  },
-  {
    "titulo": "Fechas clave tras la victoria del PP el 29-N: ¿Qué pasa a partir de ahora? ¿Cuándo se podrá formar gobierno?",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/fechas-clave-tras-la-victoria-del-pp-el-29-n-que-pasa-a-partir-de-ahora-cuando-se-podra-formar-gobierno.html",
    "fuente": "El País",
@@ -1836,6 +1836,12 @@
    "enlace": "https://www.eldiario.es/politica/acertaron-encuestas-29n-clavaron-frente-amplio-inflaron-vox-vieron-subida-final-psoe_1_13704859.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T13:12:20.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEdFdl9lMU9aVGJrNmdxcHNGazE3emhFa0NUTzlWTnZQZ1FKMmY4dWxQOEp4eENwaXpxSDNPS2szYUxGS2dOU2NoU1p1WE1TdnEzbEFoNXpsU0R3OGN1ODhLNFZiSmpEWk9iWlUyVk1GRm9wQk13dE55cXBsMllvXzhBOHVGQXZXYjR0ay13Tk80Y0twcU50eWdXbXBFRXZrVEZGWlRVdmNXRmt3Y2VlTXAycmY2QVRidjNReS1pT1VGMHdGck1KMlhzN3BBNlZpakl30gHTAUFVX3lxTFBrM2NHcXc1X0h4WTZvbFMzdGc2OXRPbGUyUXU0eW9MLXF1Ni1CLW82bWQ3MXFpUzlRRjBGdExlb1QtSnR3eUhNRFJuZXhjVjhHZ1NTT3pqSXMycjlyTVdyWHkzU2dyemN6d2N1WW53UkR0SFhkeEcwNDAtaDlEcERtWEFNT002SW1GWVk2N0lSZUVJMWpKcVV5VnBpZ19fUG1Xd3FPc2dqVWlMM0psN1hONDRYRkQzdlNDTWNoQlJuckkzR3I0UmFOZl9wQ3RqMU9VSW8?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-11-30T13:09:00.000Z"
   },
   {
    "titulo": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
@@ -1956,12 +1962,6 @@
    "enlace": "https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T10:31:41.000Z"
-  },
-  {
-   "titulo": "Mapa de voto de España calle a calle en las elecciones generales 2026: consulta a qué partido ha votado tu vecino en el barrio",
-   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ3ZjU0hvVlBBVTBYRUtTUUdfRTd5dnE4R1A4ZWJ4TTRfMDRmb183S0JKUG9mY2wzdnQxM2p6cGRVTHMwZDd4YlgwODB4eHVXWjhpd3o5bkMzY1piXzZiejVXZWhSdHdyWTR2Ri1LZzVjNVlFR3M0MVEwZV9wNE9SN01peDlCTXVxSlJSbjJRbm9JR2NjX1hlV3JDSGx2QjNncTVuT3Nyc3VPWS1ocWFHbkRDaXBiSXRxZnJpa2VRYW81b1pwSXdocFhJRUliU3hwbEpRYk9JWWhua2gyenQ4YUd5Mm5NdlduNXJwZWJ1N2VqT3FfQXJB0gH8AUFVX3lxTFAyVmlhcEYzRXE3UlViVnd0MUU0WnkzcTB5V3doTHpmdkJCOVJuUWRvVWoxSmlpTnNORmZqOEJCS3BiRHpjNVJqSV9SMktvZXp4TWtCQzJ0UXp1TjY4anNMQXg2QmpCZGVKSjJsMU0tZ0RPNmV2NFBvYVlZUTFscXd3UWNkZUd5eHlzZHZOU0dtRnhFU0FuWDVNeXJkMWtWRFk0VnVOZ3JjNkNjak9kS2drQmdPdHBja3dhaE56d3VEZ1VxUjJORmlxLVlIZHFwN041cUFRMjNZclYwU3lzS2ZaUnJ4dkdWaG5IOVVoOXUwX0VqMnZZUHJQdURwaQ?oc=5",
-   "fuente": "20 Minutos",
-   "fecha": "2026-11-30T10:14:51.000Z"
   }
  ],
  "partidos": {
