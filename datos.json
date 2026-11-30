@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T13:57:46.357Z",
+ "actualizado": "2026-11-30T14:02:48.552Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,28 +1784,34 @@
  ],
  "noticias": [
   {
-   "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-11-30T13:55:24.000Z"
+   "titulo": "La dimisión de Pedro Sánchez y la última hora de los resultados de las elecciones generales 2026, en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T13:58:46.000Z"
   },
   {
    "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | La acusación popular del 'caso Begoña' pide que se le retire el pasaporte",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
    "fuente": "El Mundo",
-   "fecha": "2026-11-30T13:51:52.000Z"
+   "fecha": "2026-11-30T13:58:37.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-11-30T13:57:00.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 29N, en directo | Illa se descarta como relevo de Pedro Sánchez",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T13:51:38.000Z"
+   "fecha": "2026-11-30T13:52:13.000Z"
   },
   {
-   "titulo": "La dimisión de Pedro Sánchez y la última hora de los resultados de las elecciones generales 2026, en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T13:48:12.000Z"
+   "titulo": "Pedro Sánchez dimite, en directo: última hora y reacciones a su decisión tras el resultado del PSOE y la vi...",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T13:50:33.000Z"
   },
   {
    "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
@@ -1830,6 +1836,12 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/fechas-clave-tras-la-victoria-del-pp-el-29-n-que-pasa-a-partir-de-ahora-cuando-se-podra-formar-gobierno.html",
    "fuente": "El País",
    "fecha": "2026-11-30T13:27:00.000Z"
+  },
+  {
+   "titulo": "Cuándo son las próximas elecciones autonómicas y municipales en España",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGVvSEtjMlI3UmhzUmdQTjdLd2wwZ2NDYmZUdVBmSUxZM0NwSWpTZDR5MXZ0UGp5N0cxd3U0eVZNZHdHNEZfRW1YSFVTOFotRExyek9Mc2lRTV9BX0FkVlNfSVRqbVFJMWFmUlRzd01fdm1jTjVrN0lDMUw0RWR1WHVzdEJnVDJzdUU0ZHp2ci1TNzNtTU1uaUNUdHJ0VUdlRExRNzczclBoNmNqaEJ6clktd1UwRFdJWnJmZDk4NE1Xdw?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-11-30T13:20:00.000Z"
   },
   {
    "titulo": "¿Acertaron las encuestas este 29N? Clavaron al Frente Amplio, inflaron a Vox y vieron la subida final del PSOE",
@@ -1934,6 +1946,12 @@
    "fecha": "2026-11-30T11:16:35.000Z"
   },
   {
+   "titulo": "¿Cuándo son las próximas elecciones en España? Serán municipales y más de 35 millones de ciudadanos están l...",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQlJGZFJvZnlFNTdMWEpaWjg5UjE5TEZSV29keFZyaDBjMF8xZzdYMnNuc1ZpRElOZlV0bm8yNC1FdXl6bXA4WUFQSXhrU254aUZlcDJGLVpqbUZDbHVqbmx2WlV2bjNXX2dOQXRaZlpmbTM0VlkwcUR5SnppdG90dmNjZU1JaFRSWjM4RUNVdG9odXpHVWF2OHNEblRuWjJNSHliaHNlV080UmJvWGRqcVFTRTBicG9Ec3g5ODRVdXNsSENJV2tabjl6MVM0OEhKeThWbFRCZ9IB3AFBVV95cUxNOHg4azVfek9NbHVLQWpHd2Y1ZXdSamNURUVyTVkwcE91SEo1ajUzZVp5ZHdlT1kzNjdmNGVGeW9fazY5aHNUcmdkMW5wZFFkOEVnMGVmZGJnSnV5d1UzVnpuU3JUWG0wRjB5ZWZ2SDZTWWpCenZqSVVLZUo3SGJvUkMwSnZ3ZkpIZnZMendOTmZoMnhBc0lZYmF2amNyTlpZT2Z0Y2dMTE15b25MYUdGVkVaSU9XcFZMWTVYUTM5ZWlIdUl5NmEtc1ZJR1RXX3FobzBMRjdIbk1LcUgx?oc=5",
+   "fuente": "OkDiario",
+   "fecha": "2026-11-30T11:01:25.000Z"
+  },
+  {
    "titulo": "Quién ganó las elecciones generales 2026 en España: mapa con los resultados",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTUlFeS1QVjBsdkdLMkFLeWY4OFlfcF9qMXdlZmlBZy1sYVdUeWtpbVU0UURVMVo4bUoxdlZKVHpNU2JYUmU1TjV5dzB2NUlQcnRFMS10dDU1T0huZm9SQTJ6ZFhyM05saE52Wm1MZTFtNVZTdnJldGtUZlJjNV9WQ3BpeDZINl9wSjBrNlBvM0VCNXNTVHlid2lDS2dheWRwVnJPcEI1bmtpdzJlT3lnWjhTVHo4RDVYbjc4UGFUN0htcnVrVUZNZk13Z9IB0AFBVV95cUxQNm93d0JWNTV6c3dPWWtuWW5ST2pYendTVzRQTnpzcDIwbllHMEY2LV9xdkNIMC1uTzU3bnFzeXp1SFR5c2p5NFlPQ3ZYWlJfYXFJbzAwZ0xrSFNYNjhXQ25MOVNaa1lGanZsbTF6ZkNMOWpDWWM2VHRKbkh0VEVTMlluaURWVVdjWEJKbG1iT1lXck5veGpuZlo2b0UtaGZyMWpVMm9Hel9sQXlCckdCd0ZRemZyVGNqZDV1RmFJN1lXbFVQR2ZfcmJjbkY1bXla?oc=5",
    "fuente": "Heraldo de Aragón",
@@ -1944,24 +1962,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYlZ1U2VDaVVjY2phcGhSSlBkNXViMHBpX1RhQXFkSUsyLUIxSjlfMmxwQTdoWk1qcU1RZE8teTFiak1qN0lqTjBaQmhNVkhyY2Rlbm9BbzBxblpxOGxzRE15YmtEaVdicWVvOWFjcDliaXFlLWdmS1ZURzZvazhNZU9RcG9DbVc0LURrU3Z5LXktXzJKQ1BNYWI3aDZUb0w5RFJycEg0MFFlbXRMWW41T2Zn?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-11-30T10:46:00.000Z"
-  },
-  {
-   "titulo": "Sánchez dimite como secretario general, no recogerá el acta y el PSOE estará dirigido por una comisión gestora",
-   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-dimite-psoe-estara-dirigido-comision-gestora-20261130114053.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T10:40:53.000Z"
-  },
-  {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez en directo: el PSOE aprobará este sábado la gestora",
-   "enlace": "https://www.eldiario.es/politica/ultima-hora-dimision-pedro-sanchez-directo_133_13704944.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T10:39:07.000Z"
-  },
-  {
-   "titulo": "Sánchez anuncia su dimisión como líder del PSOE tras la derrota electoral",
-   "enlace": "https://www.eldiario.es/politica/sanchez-anuncia-dimision-lider-psoe-derrota-electoral_1_13704800.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T10:31:41.000Z"
   }
  ],
  "partidos": {
