@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:20:20.113Z",
+ "actualizado": "2026-11-30T21:25:23.628Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,36 @@
  ],
  "noticias": [
   {
+   "titulo": "La Pobla de Mafumet, uno de los tres pueblos catalanes donde ha ganado Vox: “La misión era echar a Pedro Sánchez”",
+   "enlace": "https://www.eldiario.es/catalunya/pobla-mafumet-tres-pueblos-catalanes-ganado-vox-mision-echar-pedro-sanchez_1_13706564.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:23.000Z"
+  },
+  {
+   "titulo": "La izquierda se reordena: Frente Amplio pierde un millón de votos y los partidos soberanistas crecen en la misma medida",
+   "enlace": "https://www.eldiario.es/politica/izquierda-reordena-frente-amplio-pierde-millon-votos-partidos-soberanistas-crecen-medida_1_13705338.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:21.000Z"
+  },
+  {
+   "titulo": "El PP ya apunta a un Gobierno de coalición con Vox mientras Abascal marca sus líneas rojas a Feijóo",
+   "enlace": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:20.000Z"
+  },
+  {
+   "titulo": "Torró y Montero mueven ficha para dirigir la gestora del PSOE en pleno debate sobre relevar a Sánchez antes de las municipales",
+   "enlace": "https://www.eldiario.es/politica/torro-montero-mueven-ficha-dirigir-gestora-psoe-pleno-debate-relevar-sanchez-municipales_1_13706519.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:19.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales 2026 en directo | Felipe González considera \"lógica y coherente\" la dimisión de Sánchez tras los resultados del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-30T21:14:28.000Z"
+  },
+  {
    "titulo": "Resultados de las elecciones generales 29N, en directo | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
    "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
    "fuente": "EL PAÍS",
@@ -1806,6 +1836,18 @@
    "enlace": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T20:47:26.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEdFdl9lMU9aVGJrNmdxcHNGazE3emhFa0NUTzlWTnZQZ1FKMmY4dWxQOEp4eENwaXpxSDNPS2szYUxGS2dOU2NoU1p1WE1TdnEzbEFoNXpsU0R3OGN1ODhLNFZiSmpEWk9iWlUyVk1GRm9wQk13dE55cXBsMllvXzhBOHVGQXZXYjR0ay13Tk80Y0twcU50eWdXbXBFRXZrVEZGWlRVdmNXRmt3Y2VlTXAycmY2QVRidjNReS1pT1VGMHdGck1KMlhzN3BBNlZpakl30gHTAUFVX3lxTFBrM2NHcXc1X0h4WTZvbFMzdGc2OXRPbGUyUXU0eW9MLXF1Ni1CLW82bWQ3MXFpUzlRRjBGdExlb1QtSnR3eUhNRFJuZXhjVjhHZ1NTT3pqSXMycjlyTVdyWHkzU2dyemN6d2N1WW53UkR0SFhkeEcwNDAtaDlEcERtWEFNT002SW1GWVk2N0lSZUVJMWpKcVV5VnBpZ19fUG1Xd3FPc2dqVWlMM0psN1hONDRYRkQzdlNDTWNoQlJuckkzR3I0UmFOZl9wQ3RqMU9VSW8?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-11-30T20:46:10.000Z"
+  },
+  {
+   "titulo": "Felipe González, sobre Sánchez y la sucesión: “No podemos ganar esto sin salir del búnker”",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREVxR190eWlCNERQck9sRVFMbUJNTlQwcmk1QWlmSGcyU280Z3cyMGlCb1hod3Joa1BoVUhfQnZhN2YzOTQ2YTJaMERzQWN5VXRPMkZuU1dxMTRVSnNlNDhJSTB6aUNnQzNSOFBWZGROYXY5Q0NIcHlBdENrZDQtNzhzQzF5MVU0ampMSHZYdC01YU84azR0amJnTEhxN2stczhuSTJmLXE2dFBiOF90LUpDSFR6QnVFS0tIaVJrdkxlYkdOdGtBd1JVOWFFQWxsSHgtZEZqN1RlZFFxcTZKdFU1MNIB9wFBVV95cUxNVjI1NmtJRnpBenk3TEota1Fad1NxUWxPNC1pSEJSN01GMDlUbVBVZzZOQUQ2U0w1bGpnSEtlYUptWlNsNjFiV1BhNnlNdG03OVdQd29VRjFzNWp1S0djWXp3SmxPSXZlZTMybV9FNm4wTGRfWFI0VXpaVktEVV9zQmFDTFVNbE91OVZJRm9SZlpFMGhZUU40VnFzblR6WEM1TzhCNWJlV1Y1bi13SC1WcUI1VEFkRHp3amJwUEV0X0lnSEExanA3U21naGQ4Vm43OE11MlB5QjFFRVBMNUtTdFpvd2ZPNFhwdkF5dERNSkNfdmpGQ3lJ?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T19:58:56.000Z"
   },
   {
    "titulo": "Última hora de los resultados de las elecciones generales del 29N, en directo |",
@@ -1860,12 +1902,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-rufian-dice-marcha-sanchez-merece-respeto-avisa-politica-le-echara-menos-20261130173505.html",
    "fuente": "Europa Press",
    "fecha": "2026-11-30T16:35:05.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
-   "fuente": "ORAIN",
-   "fecha": "2026-11-30T15:45:47.000Z"
   },
   {
    "titulo": "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE",
@@ -1926,42 +1962,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-11-30T13:06:39.000Z"
-  },
-  {
-   "titulo": "PP, PSOE, Vox, Frente Amplio, ERC y Bildu se ganan grupo en el Congreso y PNV, Junts, Adelante y BNG, a la espera",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-psoe-vox-frente-amplio-erc-bildu-ganan-grupo-congreso-pnv-junts-adelante-bng-espera-20261130140015.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T13:00:15.000Z"
-  },
-  {
-   "titulo": "Fechas clave tras las elecciones del 29N: calendario para la investidura y constitución de las Cortes",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFpWN2o2Z0lqMExZX1dyMXFkaDhFLTJXOUF1cU1XaWxWbXk0SC1LNHI0VVNjY195T1pFT1QzQ1pzTlZkeF9ZMUo2bWxaOThzY1o1Yk1CZHBjcUxGOGxYdjBBRFJGeVBvY0poalVtdzJ6TkZfN2NyMTFTN0I1cXNwakhlNnBIcFhobmxSVnlYbW5CR21KRUwwYkJKVFhFdnFFNWQyLXF3UVlib3FOYW1FU3M5NG1zcWlsT3VRNHpwQ2dPM1oxMmhMMkFncFhOVzBJdlJRb1ZLLVBSZU54Zkw2MkhqXzJrYVVj0gHoAUFVX3lxTE13aFg5NXZXWW5VeVdXa1BqaW13M0lDRkJ6a24yRGxhMGpJdGRRTWdLa1dvODdmV0laX1hZemoweTZSSy1NOHFzMGpmQTlSUXMwRExsUGZPZEM3RDdOQm53aWVtMWxIc2RxemRhdjQ5SFdyX0dvUE0tTmJSME1pQmhMWjBDa0NnUjExZEp5cUdraTRjanNUZDV0bE5rY0lnWjRqd2lUVmhXamdJU0hPYWwxVzIxOV9BYUtlWWxmUnVTbXlkLU5VMWJmTzRZamxyVkVoN0J4WlJuLWt5N0VJRDlKazJhNW1ERGY?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-11-30T12:59:18.000Z"
-  },
-  {
-   "titulo": "Abascal cree que la dimisión de Sánchez \"llega ocho años tarde\" y advierte de que no \"significa impunidad\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-abascal-cree-dimision-sanchez-llega-ocho-anos-tarde-advierte-no-significa-impunidad-20261130133846.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T12:38:46.000Z"
-  },
-  {
-   "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T12:18:44.000Z"
-  },
-  {
-   "titulo": "Abascal evita desvelar si pedirá entrar en el Gobierno, pero reclama a Feijóo “prioridad nacional, remigración y rebajas fiscales”",
-   "enlace": "https://www.eldiario.es/politica/abascal-evita-desvelar-si-pedira-entrar-gobierno-reclama-feijoo-prioridad-nacional-remigracion-rebajas-fiscales_1_13705192.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T12:10:07.000Z"
-  },
-  {
-   "titulo": "Abascal evita despejar si Vox entrará en un gobierno con el PP pero promete que harán valer sus votos",
-   "enlace": "https://www.europapress.es/nacional/noticia-abascal-evita-despejar-si-vox-entrara-gobierno-pp-promete-haran-valer-votos-20261130130909.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T12:09:09.000Z"
   }
  ],
  "partidos": {
