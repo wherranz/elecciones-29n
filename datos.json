@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T12:51:58.776Z",
+ "actualizado": "2026-11-30T12:57:01.253Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,16 +1784,28 @@
  ],
  "noticias": [
   {
-   "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-30T12:46:52.000Z"
-  },
-  {
    "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del presidente del PSOE, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-11-30T12:43:00.000Z"
+   "fecha": "2026-11-30T12:54:04.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T12:52:51.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales 2026 en directo | Abascal impone sus \"mínimos\" a Feijóo: \"Prioridad nacional, desregulación de la economía, bajadas fiscales y remigración\"",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-11-30T12:50:43.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Pedro Sánchez, tras su renuncia: \"Hoy es el primer día de un nuevo comienzo\"",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T12:50:24.000Z"
   },
   {
    "titulo": "Abascal cree que la dimisión de Sánchez \"llega ocho años tarde\" y advierte de que no \"significa impunidad\"",
@@ -1808,10 +1820,10 @@
    "fecha": "2026-11-30T12:37:00.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T12:31:14.000Z"
+   "titulo": "Resultados elecciones 2026 y dimisión de Pedro Sánchez, última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFgwblQ1WjlBVV9COGlQRl9rVDFhSkZHdFdHLXVLbVJobHVaVDNfczRQbFctc3MzV01PV1pKMzlWWVg1dENQbHJsMmxIcjRSVHBVdFFHX0hlS1lwZGFFTTBtUTVPaWJHOVlYdThoSFBGOHJaUUYzVkRxWU9scWYyS3VCczJtSGdaT0dGLVVRVWtvdk1aVEhvRTRkWGVWTDhGd0VjU0tWWTJsMVU?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-11-30T12:19:00.000Z"
   },
   {
    "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
@@ -1874,12 +1886,6 @@
    "fecha": "2026-11-30T11:16:35.000Z"
   },
   {
-   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Pedro Sánchez, tras su renuncia: \"Hoy es el primer día de un nuevo comienzo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-11-30T10:46:00.000Z"
-  },
-  {
    "titulo": "Los líderes internacionales felicitan a Feijóo y Abascal con críticas de la ultraderecha a Sánchez: \"Hizo un trabajo horrible\"",
    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYlZ1U2VDaVVjY2phcGhSSlBkNXViMHBpX1RhQXFkSUsyLUIxSjlfMmxwQTdoWk1qcU1RZE8teTFiak1qN0lqTjBaQmhNVkhyY2Rlbm9BbzBxblpxOGxzRE15YmtEaVdicWVvOWFjcDliaXFlLWdmS1ZURzZvazhNZU9RcG9DbVc0LURrU3Z5LXktXzJKQ1BNYWI3aDZUb0w5RFJycEg0MFFlbXRMWW41T2Zn?oc=5",
    "fuente": "RTVE.es",
@@ -1908,12 +1914,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ3ZjU0hvVlBBVTBYRUtTUUdfRTd5dnE4R1A4ZWJ4TTRfMDRmb183S0JKUG9mY2wzdnQxM2p6cGRVTHMwZDd4YlgwODB4eHVXWjhpd3o5bkMzY1piXzZiejVXZWhSdHdyWTR2Ri1LZzVjNVlFR3M0MVEwZV9wNE9SN01peDlCTXVxSlJSbjJRbm9JR2NjX1hlV3JDSGx2QjNncTVuT3Nyc3VPWS1ocWFHbkRDaXBiSXRxZnJpa2VRYW81b1pwSXdocFhJRUliU3hwbEpRYk9JWWhua2gyenQ4YUd5Mm5NdlduNXJwZWJ1N2VqT3FfQXJB0gH8AUFVX3lxTFAyVmlhcEYzRXE3UlViVnd0MUU0WnkzcTB5V3doTHpmdkJCOVJuUWRvVWoxSmlpTnNORmZqOEJCS3BiRHpjNVJqSV9SMktvZXp4TWtCQzJ0UXp1TjY4anNMQXg2QmpCZGVKSjJsMU0tZ0RPNmV2NFBvYVlZUTFscXd3UWNkZUd5eHlzZHZOU0dtRnhFU0FuWDVNeXJkMWtWRFk0VnVOZ3JjNkNjak9kS2drQmdPdHBja3dhaE56d3VEZ1VxUjJORmlxLVlIZHFwN041cUFRMjNZclYwU3lzS2ZaUnJ4dkdWaG5IOVVoOXUwX0VqMnZZUHJQdURwaQ?oc=5",
    "fuente": "20 Minutos",
    "fecha": "2026-11-30T10:14:51.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones 2026, en directo hoy última hora | Ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFgwblQ1WjlBVV9COGlQRl9rVDFhSkZHdFdHLXVLbVJobHVaVDNfczRQbFctc3MzV01PV1pKMzlWWVg1dENQbHJsMmxIcjRSVHBVdFFHX0hlS1lwZGFFTTBtUTVPaWJHOVlYdThoSFBGOHJaUUYzVkRxWU9scWYyS3VCczJtSGdaT0dGLVVRVWtvdk1aVEhvRTRkWGVWTDhGd0VjU0tWWTJsMVU?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-11-30T10:11:00.000Z"
   },
   {
    "titulo": "Resultados de las elecciones generales 2026, en gráficos: escaños, mapas y votos por partido",
