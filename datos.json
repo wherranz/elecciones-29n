@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:35:54.360Z",
+ "actualizado": "2026-11-30T00:36:11.343Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1843,6 +1843,12 @@
    "fecha": "2026-11-29T23:44:41.000Z"
   },
   {
+   "titulo": "Resultados de las elecciones generales 2026 en Benetússer y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbU5Oa2l2YzVwblJ4WGE5aXExZXVxVnVtVDZIRXN2X21JWUk4bGJ3S0RRMTVpMU91d21OZlk3TlljcDdUU3g0cndodktWcld3SndNdHRDaXFudkJoSUIwcC1ySjVwTWxjTnVsTzNoOThZaTVSbmJoTElDeHRPTjJHN2ttU1Fmb2FyeF85Y25ZU0V6SW9FOG9iZFN4b19kOTI0VnBnUUhLUdIBrAFBVV95cUxQYlp0YzJQVHRpNWxvXzBjODNvOXB5UnFmcUk0STRiejZLQWpaamZUaEZxUDNvaUJNSC1SYkxrZ2w0MXJEZUhGVlVZUDRUSXRaN2Z6ZFN1THIxSVZEYUNYVjVMOHpadDl4amI1Z1Zvc08xUUJnX242QzVoaEY2bjd0ZHY0Y1lQUFpEWl9NMVEwNVVPNlN3emJYUzlxd0liNHZhcEhibnJ3bXdNV3FW?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-29T23:40:44.000Z"
+  },
+  {
    "titulo": "Perfil | Núñez Feijóo, la carrera de un líder con una misión: acabar con Sánchez",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
    "fuente": "El País",
@@ -1879,12 +1885,6 @@
    "fecha": "2026-11-29T23:22:00.000Z"
   },
   {
-   "titulo": "Resultado de las elecciones generales 2026, en directo: el PP y Vox suman mayoría absoluta con 186 escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTA?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-11-29T23:20:17.000Z"
-  },
-  {
    "titulo": "Feijóo promete \"gestión, seriedad y trabajo\" y dice que buscará gobernar para \"todos\": \"No os vamos a fallar\"",
    "enlace": "https://www.europapress.es/nacional/noticia-feijoo-promete-gestion-seriedad-trabajo-intentar-gobernar-todos-no-os-vamos-fallar-20261130001923.html",
    "fuente": "Europa Press",
@@ -1907,6 +1907,12 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html",
    "fuente": "El País",
    "fecha": "2026-11-29T23:11:36.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo: resultados, quién ha ganado y escrutinio | Feijóo y Abascal suman mayoría absoluta",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-11-29T23:10:53.000Z"
   },
   {
    "titulo": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
@@ -1951,16 +1957,10 @@
    "fecha": "2026-11-29T22:47:14.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales 2026 en Almàssera y ganador",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMU9rZVA3a3c1Mm9leENpQnZubDNQWGVRWkktM00wc3dBOTgtaDNEWnhUSjBrc1FmcnNHVk9RaVg3OTJKSHVoOVRQcWdZNTNoTkt3ZGMxb1YwVlAzQTV2OU4zWUhqNlZ0elVpVkRVam5EWkM2YjR2enhPYTlDYXNrOHpCSUU4ZEJjQWR5OXMyWklVWl92MHFUdTQ3NnZGNTZQNGd5REVR0gGrAUFVX3lxTFBfSElQeENDMFM3TjBzc0p6bzYzelJNd2xzblZhNUROcDc3aWJwc0RqbzVVdldocFJHSS1NSC13SGhoX0Z2Qkxqdno2YVdzRE9sOW5jQkptWE5YTThZVmNkdG9fTGxNX0lGd1Q0bEFMVi1Wb3ozR1JFWTBjbE1rMDNmak9JcDNrNjd3SkdhUTVCNFp2cEhNSnJCdTVKRm5tUV9JRGhIR2dqTnZjOA?oc=5",
+   "titulo": "Resultados de las elecciones generales 2026 en Ricla y ganador",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejc1bGFGSC1BU0oxSS1OcFhybWVXN0xsOFRIbVhaWU5nNmNseTlsTTFCRmFKSFIycUM5YTdSM3pSVklSNmJjVUgwU3MwS1VIYXhpXy00NXJoVTdOX00yRHBhQ3V4R29Wd2t5Um9YbWpLYTQ2b0RpS0pMOGQzT3RGMVYzb0tHZ0xxX1JpTGRoUmtGVFM4M3JqMGxDZUtRRUhx0gGmAUFVX3lxTE1BNlZaSDFqeV9ZUDR5Wi1KbkNmVUlVdTg2UXhLcnhIbDZwNWR3a01pc2xpb3dIZUYyNTRWaWFXWVB5U0U4QVYwVnBZbVJkVUJZb1JxSnN5NDZJTzkxM3ZTZFdsU0hEdEZpcjUzNDVOcUZrZmJsYk9DeHUzNDN6NEhESW5KdzNxNEdmVmVkZnlRQjZIUWh2MS1OODEzMGNyaWRMeE1ZV2c?oc=5",
    "fuente": "ABC",
-   "fecha": "2026-11-29T22:46:08.000Z"
-  },
-  {
-   "titulo": "Resultados de Podemos en las elecciones generales de España 2026: Irene Montero abandona la política institucional",
-   "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWUd0NjB0TVFLaUVIN2FKS0w2MjJoVHEwcGlwVWp4bm1fT2daMFR4R1BncG5mWS1VTjhmWDl0Uk8wUkxFaVVXSU5idWZBZTZaRUZqbU1pUE5JTWdqQ2RfNXJfam56NTFKc1RLTVVRZ1lXSlhRNS1YRVMyR1U3MzQ4azZRMVhBTjRIM3dtN19DWlhRWGRuTGFvRUpRSlMtOFdUNlhFM1M3RkJ3UF9PX3ZxdEN5ay11T1NUUzVDVmM4N3NhV01CVkx2aDBrTXUzd1B0X1Y4UlAzS25YUm5HZ0xFcUZWQkVEMFo5YkhVd3VkSVBnN0ZtX2h1eE82cXFZTW5pMUk0TXdZb0xqOVpNMHc?oc=5",
-   "fuente": "El Economista",
-   "fecha": "2026-11-29T22:44:55.000Z"
+   "fecha": "2026-11-29T22:46:15.000Z"
   }
  ],
  "partidos": {
