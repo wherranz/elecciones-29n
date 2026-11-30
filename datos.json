@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T01:52:09.981Z",
+ "actualizado": "2026-11-30T01:57:12.805Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1783,6 +1783,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados Elecciones Generales, en directo | El PP gana y suma mayoría absoluta con Vox, reacciones y últi...",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3lQOXl4bHExOE03enk0VGZiUHFMdEtQa0QxVHZGYmo2WkRSNkd1N1hOWktZNzdQOC1NanZIRVd0eDlUVU5PZHNicy1LUG5pRHp3UVNkRFRKSm9wNVFOb3BkdkRIaTNoV09PT0JmYVN4TmFYN3B2Q1NwTGwweGZtTGJUamFPUTVmeHRKMlQ2aGdsalNaa1l1ZmdVeXNTbS1LbV9XcTBZbFNqaGVPdC1DVjRNWmJJNHNLSWNRXzBqZlBDV0N1RS1zOG9nR2JPNW9TNmxLVTVQX2lsZ9IB3wFBVV95cUxPYXNCQTVWLTItLU8xVFBKX3A2aGNLY3pVcU5naFBvZXU0bTFUVS03YmdHZ242RzV6VjQ4ZW1SOTJCb1hXQ2E5dU5pb0xtaVRtMGg4S2lpdXVEN3V4OVI1ZG93WlVXS2JfYm5lUDlKVEdFbUw5NTJCZWQ3Y1M0cXFRSVZoSHlETHlEdC12ejZQN2IzUG9DeUdKREhxRzVLdE54cWhnOXU3OG9VQUxILTRadURtTzJRUGVTSEg0a0VnNEZhQ2NCTHFpMElNSUZYcng3QWdZOFVZMlhTeXllN2Rj?oc=5",
+   "fuente": "Canarias7",
+   "fecha": "2026-11-30T01:54:51.000Z"
+  },
+  {
    "titulo": "Así hemos contado, en directo, los resultados de las elecciones generales 2026 en Aragón y en el resto de España",
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0kzZlFtNDVyU0t1MXRfVVlXRXFncHVheUxLTkQ2WlFoZEpTTkNBTWhhbFR0VlcyNklKVVg5NlUwX25EclN3bVNiZXNlcTRCRGJXa0FEZkUwLXNhWjNvSzd0cUNWSzhrNl9UejVKaGNYZXBrT0tfQ28xU0NxOFp5OGlMcmFvQ3pKT1gyTHF2NVZCWHQ4OGpOSmdfQjhrMERLQTA0c3JGWk5VVHRzdWRsdHpZVGM3TndubjFDQldJS3FLaXdZd0wzbkF4S0FvWXU5?oc=5",
    "fuente": "Heraldo de Aragón",
@@ -1799,12 +1805,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
    "fuente": "El País",
    "fecha": "2026-11-30T01:11:20.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | La izquierda no resiste la subida de la derecha y PP-Vox formarán Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0U9IBsAFBVV95cUxQOVBsd3Y3UUxlYTQzQ25SbnoyaDhZaDVUWGRKcjZxZDVYMmVxQ3o4WUxGX1ZHbGtubTZ1aE9GdnFqWlI0MFktbGowWVZlOUxtX2NuWWZsWng2U3NHbDVpcFlkaDNfOVdZSks1NE4tUkVXNG54QnprZ2tsWE9EWkJiRVVBOU0tY2ltek9XR2FGZ00xSmhzZnJ5Y29SMmpTYVYtcmRKMVdqT0QyUFZNTXFhTA?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-11-30T01:02:23.000Z"
   },
   {
    "titulo": "Elecciones generales 2026 en España, en directo: resultados y ganador del 29N | España entierra el sanchismo y da una mayoría amplia de 186 diputados a PP y Vox",
@@ -1825,16 +1825,10 @@
    "fecha": "2026-11-30T00:45:05.000Z"
   },
   {
-   "titulo": "BBC News Mundo. . \"Volveremos a gobernar antes de lo que creen\", dijo Pedro Sánchez tras reconocer la victoria del Partido Popular en las elecciones generales de España. El PP y el partido de derecha radical Vox suman mayoría absoluta en el Parlament",
+   "titulo": "BBC News Mundo. . \"Volveremos a gobernar antes de lo que creen\", dijo Pedro Sánchez tras reconocer la victoria del Partido Popular en las elecciones generales de España.\n\nEl PP y el partido de derecha radical Vox suman mayoría absoluta en el Parlamento, según el escrutinio.\n\nSánchez dijo que llamó al líder del PP, Alberto Núñez Feijóo, para felicitarlo, y pidió a sus votantes que \"no se rindan, que resistan\".\n\nLa participación fue la más alta desde 1982.\n\n📹 Reuters\n\n#España #Sánchez #EleccionesEspaña #bbcmundo - Facebook",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVmF0WTAwZml6MzFaUml6b2oxdmxTMEZBRi01VjN6S1pHc1lXXy01NlctSHB0QVBRVEYyQy11QUZHQVllTm9wWFAxN0dTWW1oS2Ntd2VfMEU4S29ISS1vSW54ZFZ2ZExRZmZLLVdvdE9ESGFWQXBTcDI2OXFkMjFycEpJc1ZBWXpLaFpWaVhLQ2NOYzF2bzdTQ2ZGbnA0ZkVYNmFfRGJLX0l1bzVYMzJMTWthU19fdnVld1JIZTJJVUpUZmQtRVNvcHFDWTdyWXc1NjVuTzJRWnV4M3F4ckNqWFZ3?oc=5",
-   "fuente": "Facebook",
+   "fuente": "Google News",
    "fecha": "2026-11-30T00:39:46.000Z"
-  },
-  {
-   "titulo": "29N Elecciones Generales: última hora y minuto a minuto en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IclRLOW1LZURGaVE3SHhiQnVHSlN4ZkkxcDRBWUtSdldmdl9FOGVMRDRQcnd4Q1lwY1c2b0JFU3hGbTRKQnNtNUxXcUJNMzVQWTRJekJuSjJHSEZhZHlyeVhxWE5hZG5pTm1tRUxqeHZsM0hpYXFra2FRcw?oc=5",
-   "fuente": "Radio Televisión Canaria",
-   "fecha": "2026-11-30T00:39:13.000Z"
   },
   {
    "titulo": "Alberto Núñez Feijóo conquista Moncloa haciendo valer su perfil de gestor tras 13 años de presidente de Galicia",
@@ -1921,6 +1915,18 @@
    "fecha": "2026-11-29T23:22:00.000Z"
   },
   {
+   "titulo": "Trump y Meloni los primeros líderes en reaccionar a los resultados de las elecciones generales en España",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUZfVTlSRUdDQkdGTUVtVHdCQU14R2FNckhTTTFmQmNWYnZWaFEtRVJDUHlHY2p3MXNRYzZ4UlVpemhlRF9yaHFOZlhCX2k3ekQ2WHhjLWJoMEpHSjVRZFpJWWdRcklubE9iWmJPYS1UZlpmN1ROMWJzWGprc3NVLWlrd3ZsSVlXVlJVOTcxN1g0NVE?oc=5",
+   "fuente": "Radio Televisión Canaria",
+   "fecha": "2026-11-29T23:20:53.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales, en directo: PP y Vox logran una holgada mayoría absoluta",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzBlLUtVRE1RZ0FDRktEQ01wYlRpYkxLNmx5cE1VdGVfSTFGRWZtRC05VW5fVzRmb0VfUzZUalZFUnhZcnNLN2VEWXJWNzRGbnUyWi1YeTJ3cWo2YTZiTkJaQTdUOTRIOWd1MjNLNWVkX002RU9iRExwMFRMcFNsOEkxMzJTOHR1N0dLVVctRmg1d3V4djNhQ05oWmQzVHVGQ3JpbU5wVUxDYW96bUc4S3RkU21zMTdhbThlZ2ZUT0VDTFhpUDVOYlYzNVdSOTN5eUtJNnJGR09hZw?oc=5",
+   "fuente": "Cadena SER",
+   "fecha": "2026-11-29T23:20:19.000Z"
+  },
+  {
    "titulo": "Feijóo promete \"gestión, seriedad y trabajo\" y dice que buscará gobernar para \"todos\": \"No os vamos a fallar\"",
    "enlace": "https://www.europapress.es/nacional/noticia-feijoo-promete-gestion-seriedad-trabajo-intentar-gobernar-todos-no-os-vamos-fallar-20261130001923.html",
    "fuente": "Europa Press",
@@ -1937,12 +1943,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/abascal-se-atribuye-el-merito-de-echar-a-sanchez-al-recuperar-los-52-diputados-de-2019.html",
    "fuente": "El País",
    "fecha": "2026-11-29T23:11:36.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo: resultados, quién ha ganado y escrutinio | Feijóo y Abascal suman mayoría absoluta",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1zMHVtUGNmaTJTdXdpLUpGNXBhNGhxNlJEV0ltcnlzRE56WXZCQW9WVkhpNEtkODdCQzBxdW1RU1BHTGtnUjEzdzhnb3NtN2p5WS10dlV0R0FWbG5raHliYzRyYjBYTW02QTNleXBpdlRFclhuS0d4Z2gwVnk3V2ZsengwM0ZLd3htSTI2OV8yRldPTHgyeW9JbndPREgtaHo2ZzltY0ZidEhaTU55WDBCS3c3U3ljem1ISkZDT2tTU25ZclFxUmVrX01wMUFpd01WYkhQYTRsS284VFHSAfIBQVVfeXFMTXhfdGpWdDA0S3RRbHhTX2FFR0lGR2RGQjNKOU5YQTBmUjJRbEFWRmExTEU3M1RJUThPMGY5TE1jci1QX2h4ejRhakhVSlpmdFh3bHAxY3U4T01iV1RkRlh2bHNIaWhoU2I4Q2t4a1FxN1Qtb253akFCWVVQdnRNWHhoY0hBVjFnT3gxTm5Jcm8yZU5UeE9qU1dwcUc5dXRtTTR1Yy14NHhEMXdtdGNwRGtGT29URnZ0d1hIRXVnN0ZwYk0yMUtrMlk0bVNTckpPYTJCdHpXd1FicGZEVGxCdXRSVExiaGFnRmxxT3U4Vlp0MlE?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-29T23:10:53.000Z"
   },
   {
    "titulo": "Colau critica la estrategia de Sánchez y pide a toda izquierda unirse para armar una alternativa ilusionante",
