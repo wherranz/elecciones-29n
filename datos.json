@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T18:20:13.460Z",
+ "actualizado": "2026-12-01T18:25:15.762Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,18 @@
  ],
  "noticias": [
   {
+   "titulo": "Reacciones tras las elecciones generales 29N, en directo | Pilar Alegría defiende una representación de “todos los territorios” en la gestora del PSOE",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VdIB3wFBVV95cUxNc2VraDFUZTBIU3NFSHlGSDdvZzVmdVVuV3I0M2NEd3lyYU5lWkJjMGVpMzlkX1VWUURRZ19sVFlDOFdGTTJVQUJVdllmWi14MUpCVnRZMDZyT0tiNldMbVFEWDRzS2h4a0Q0WG0zeGpQb1dfeTU0cUM5eWo3WDllT2I1LUVyMFpLRlVyaG9jbzZ1d2VsWnhqY3o5SEgxQmV0bDFoczh1ZWx4VUlEX01kUEktdDdFR2xIUTVVZ2NfM256bVo2T2lJcG1FYmpwU1lFTWx6V2xLenBQakhOQUYw?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-01T18:20:30.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España: Pedro Sánchez dimite y última hora de Feijóo (PP), Abascal (Vox), hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-01T18:19:00.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Frente Amplio permitirá que uno de sus partidos decida si acude a la reunión convocada por Otegi en Gernika",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
@@ -1796,16 +1808,16 @@
    "fecha": "2026-12-01T18:15:13.000Z"
   },
   {
-   "titulo": "Elecciones generales en España: Pedro Sánchez dimite y última hora de Feijóo (PP), Abascal (Vox), hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-01T18:14:00.000Z"
-  },
-  {
    "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-12-01T18:10:52.000Z"
+  },
+  {
+   "titulo": "Última hora de la dimisión de Pedro Sánchez y los resultados de las elecciones generales, en directo: reacciones y noticias del PP, PSOE Y Vox hoy",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFA?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-01T17:56:24.000Z"
   },
   {
    "titulo": "En las elecciones generales España habló de forma clara y concluyente",
@@ -1950,18 +1962,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTg1MmxKQnNsdEdGYkk2QVNDb2Y0TUhkT20ycjBnc2tQeTVwX0lGcVhhRW9qQnl2dFpST2Q4bk5NelNWMnh2RGZEUUZmOGtHVXFKMTVqUzJVeFlCTFlwbkVOQjVuMU9SQ3Z6THUzeU52ZjNMY3VDZ3g3czY0OWkxY01pX0NEWFQtWkFOS2d5TjB2SXFvVTMxSHJzcGs3UDhPVEIzUU1yYWgxa3RPeW8wTXFPMXZlcVVvZ3FFYnRLQdIB0wFBVV95cUxPR3dDRGVoY1kwTFhzdUlwZXV1bkZlbUNJNDBDXzQ3QmFvRFRIbjktZ0Q4M1R3aWVtLWRFVzJOeWYtcFg3TW9iTlRfVWQ2NEpIa3FHTzJUalNGMmc5TUxXb3dtbXNBVVF6dDl2VGpNTW10RHAzcjl5bERfQk1uSzdyeE9RR2ktZ0J0anA4RjNHeXZHNm5wRUM3MEF0eUJPOTVSd200REh1d29JVnkySHRSSnYtZzBCdWg5b29wdEZ2RmpncXFUYU15dHRWdFR0SnhKVHpZ?oc=5",
    "fuente": "El HuffPost",
    "fecha": "2026-12-01T06:12:10.000Z"
-  },
-  {
-   "titulo": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
-   "fuente": "El País",
-   "fecha": "2026-12-01T04:30:01.000Z"
-  },
-  {
-   "titulo": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-   "fuente": "El País",
-   "fecha": "2026-12-01T04:30:01.000Z"
   }
  ],
  "partidos": {
