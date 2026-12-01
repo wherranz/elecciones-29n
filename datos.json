@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T03:00:12.100Z",
+ "actualizado": "2026-12-01T03:05:14.976Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Pedro Sánchez dimite, en directo: reacciones y última hora del resultado del PSOE y la victoria de PP y Vox...",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-01T01:30:31.000Z"
+  },
+  {
    "titulo": "Pedro Sánchez dimite y elecciones generales, en directo | Miles de personas se concentran en Barcelona contra la victoria de la derecha",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkl3cG9RTDhiSFp3RF92ZllkY01CUGNmalBwNGhYTUFtaGQ4c25nV2gtYlllMzU5Y3pBbHl6bTVKSFI2bkZBb0YyaGpIQjNjVEZkaUdtVC1IQlhScEtILWwzS2tsTTNZd2kyNndvakhqa2Ryc05tZFVGenhjUm5fWldZUUh4MUU3dVdRYUdTM0FUVjZNOFFJS0ZyRHJHdWZyOVVsRkZJb1dPN2FmYlZpZVNJbzBBRFRnNjVSY2lsVEtFX3VtdTBUWmdmR1FxT0I1MUJ0ZHVmS3VJT3VnZHhyRnJjVE9QZUxsb2gw?oc=5",
    "fuente": "20 Minutos",
@@ -1800,24 +1806,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNkdfUXdad3FWMnYtYm5Fb3ZzTkh3Z01HbWktdVhSX3dRS1NsRW5xT2YtazRIOENKM3ZKclMteGtCTEZuWVhlNUZGbjlROU9tWG9jY3pSelFDM194TVpmTXhOMlpROXY4SWNNLUJBQ3NsWGFfamZWNGhRVERwYklWZFk1ZjZENVY4cU1QUkRlRWN6cnZxaTVLUkhzX0hld1puNWF6RE1FR2FTamphNGo3ajhUVlE2Z2swZFVn0gHAAUFVX3lxTFBrZWgtc0VOMXp0MUl5NHhYNUJuNVhYZTRfYjFqSjBKREl4U3BsaWZFSnk2SEw3Nk83S2dzTmRjRHBRRkJGLXJrYno2NFJQSFhmbDNld2NaWk53SlFrNGZOXzFqUmIxUE5UU203alZ4VGlvVDVEUk9sMFNZUVVSNVk1RVZ3ZTJLdjRHWHRMb2hPTXVPOFYtc0FvY1ZUQ3dBcHNhandDT1BqRDhOVW5WbXk5cHp4Z0lrT0JLVmQyVUVqUA?oc=5",
    "fuente": "ABC",
    "fecha": "2026-12-01T00:43:49.000Z"
-  },
-  {
-   "titulo": "Cesc Fàbregas emite un comunicado para aclarar sus palabras sobre las elecciones generales de España",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGxSMXVFU2NtS0R2TkthbmliR1U0WF81c2FYRDFvMU9tOWttSEtXcjByQjF0ZDBiLXcxeVZDM3VteEQ5M0NRc3N4V0tmM3JkX19IQ0dDRFF2OXh5UVg0SlhvWmdDMWRsTmRybmpmRVRJS1VZQy0wZHFDaTFac3JhMnBPVWxQdUNXQ2FCakpWYy1JdWpYNkxDdTV1UXFzZGRlV19NbGJjdFplNmlmaDhsaUZzWEpaNHBmTXZzbnBRWlc0MDdzWVFhMnZ3WXZTQXVXd0ktdEU5ONIB1wFBVV95cUxPSHhqa3B4a3NOMWtRUGZmUUdCUVlhbm9SUllON3B5UUIzbEFSODAzTWx5WUllN2dVcEphZUFncWN4NmIxLU1oOVpoSFlJMzVqZXV5Um4yR0FveDV4OF9GQ3NYR29uN1A1VWZOMkZTdjRuVW4xVDRMcThrQlBVYzVPRFQyNE9feEdLbWNVYmt2Wk9hUDhsUHNITlFEbmtsOEtMWVA4MXJ6N2NuYW54X01oeEwtcmU0OHdjekpZZ2d3SWJ1djJ2OUhldTlfeFN5bTBjNi14elJpVQ?oc=5",
-   "fuente": "MARCA",
-   "fecha": "2026-12-01T00:06:42.000Z"
-  },
-  {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-11-30T22:56:35.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
-   "fuente": "ORAIN",
-   "fecha": "2026-11-30T22:47:43.000Z"
   },
   {
    "titulo": "Elecciones en España: Cuándo habrá un nuevo presidente y otras fechas clave tras los comicios",
@@ -1904,6 +1892,12 @@
    "fecha": "2026-11-30T17:36:00.000Z"
   },
   {
+   "titulo": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qRkJ4UXBkS0QxOTRDQzhRYnlCMHlCcllhVW5TcS1zV3BuTDN5QUhTR0xYeDBmMEZCZGctYjNZaUJ4UzFsZDY1cG1wc1BrZzJ1bUtwbVZ3dHdVSUNh0gFiQVVfeXFMTzdSZUtQSjJaWjJOZ0h5a3AyZnMzXy03OWJ1WFh3Tk5lV1F6TjBIbEM5YlFHR3AzdFIyRVQ3dWliSUNjQjNOQ3BLVEp3dXV2SVctdTRXOWxQOFEwbENHOUZmdnc?oc=5",
+   "fuente": "BBC",
+   "fecha": "2026-11-30T16:54:55.000Z"
+  },
+  {
    "titulo": "Rufián dice que la marcha de Sánchez \"merece respeto\" y avisa: \"La política le echará de menos\"",
    "enlace": "https://www.europapress.es/nacional/noticia-rufian-dice-marcha-sanchez-merece-respeto-avisa-politica-le-echara-menos-20261130173505.html",
    "fuente": "Europa Press",
@@ -1962,6 +1956,12 @@
    "enlace": "https://www.eldiario.es/politica/acertaron-encuestas-29n-clavaron-frente-amplio-inflaron-vox-vieron-subida-final-psoe_1_13704859.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T13:12:20.000Z"
+  },
+  {
+   "titulo": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T13:06:39.000Z"
   }
  ],
  "partidos": {
