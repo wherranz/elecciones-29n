@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T07:54:46.665Z",
+ "actualizado": "2026-12-01T07:59:50.333Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,22 +1784,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Pedro Sánchez dimite, en directo: reacciones y última hora del resultado del PSOE y la victoria de PP y Vox...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T07:49:38.000Z"
-  },
-  {
    "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
    "fuente": "El Confidencial",
    "fecha": "2026-12-01T07:48:34.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | Feijóo reúne a su cúpula tras la resaca de la victoria y con la mira puesta en Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-01T07:40:42.000Z"
   },
   {
    "titulo": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
@@ -1814,16 +1802,28 @@
    "fecha": "2026-12-01T07:21:18.000Z"
   },
   {
+   "titulo": "Resultados Madrid 29N por distritos: ¿quién gana las elecciones generales en cada barrio?",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTlowZDlrQlk0YXpqdGR4ODlZd2RCc0R1R2ZGZVRIZXItd1ZYLThfZ1BFMS1sTUpjQjBEZi03UUhENXowUkV4dV9RVHhUUFprelI5Q04yYldWZlduUld3eTl0S2JsYU04aWUyQWZvd1J2SjMtVzYyaVBlRm5ZSGFJN1FrdEl6MzZjeDdKQlBLTWlDcXpUMWdLSW8tQm5mdUpwVXh0Z2VyeTVlMkdCeU4xMWJ2TmR3cEo3bjVZbHVvUFpwV21GVC04VkJoMTbSAeABQVVfeXFMTmRnUVkzdTdZNTZkbUg1anZpakhFQk1mTDktUmQwSEYwQjFfVXJHUnpubW9uYkpGMkFGX05GMld1dkVxNG50dXY1OUh6ODBrakhfX0tzVHd1eURlbnZvMWM5eTN0SWV2QklSakIwWE5FczFnanhnUTlNVVBBN2pWWHA1VlI2NVRqak13cFY2dUs4ZlZxdVgxVm1zX1dDRzJrYW45MXRKNE9tUHBmNnZ6S0s5bk5uVEMzQVdNWUphLVdybzk4bHBUcGZ1bVkzUDNlNC1PdUNuVzFqdVJWNl9KZEM?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-01T07:03:57.000Z"
+  },
+  {
    "titulo": "El BOE publica el cese de Sánchez y el Gobierno al completo, queda en funciones hasta la toma de posesión de Feijóo",
    "enlace": "https://www.europapress.es/nacional/noticia-boe-publica-cese-sanchez-gobierno-completo-queda-funciones-toma-posesion-feijoo-20261201080324.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-01T07:03:24.000Z"
   },
   {
-   "titulo": "El mensaje de una estadounidense a los españoles tras las elecciones generales: \"Lloro con vosotros\"",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTg1MmxKQnNsdEdGYkk2QVNDb2Y0TUhkT20ycjBnc2tQeTVwX0lGcVhhRW9qQnl2dFpST2Q4bk5NelNWMnh2RGZEUUZmOGtHVXFKMTVqUzJVeFlCTFlwbkVOQjVuMU9SQ3Z6THUzeU52ZjNMY3VDZ3g3czY0OWkxY01pX0NEWFQtWkFOS2d5TjB2SXFvVTMxSHJzcGs3UDhPVEIzUU1yYWgxa3RPeW8wTXFPMXZlcVVvZ3FFYnRLQdIB0wFBVV95cUxPR3dDRGVoY1kwTFhzdUlwZXV1bkZlbUNJNDBDXzQ3QmFvRFRIbjktZ0Q4M1R3aWVtLWRFVzJOeWYtcFg3TW9iTlRfVWQ2NEpIa3FHTzJUalNGMmc5TUxXb3dtbXNBVVF6dDl2VGpNTW10RHAzcjl5bERfQk1uSzdyeE9RR2ktZ0J0anA4RjNHeXZHNm5wRUM3MEF0eUJPOTVSd200REh1d29JVnkySHRSSnYtZzBCdWg5b29wdEZ2RmpncXFUYU15dHRWdFR0SnhKVHpZ?oc=5",
-   "fuente": "El HuffPost",
-   "fecha": "2026-12-01T06:12:10.000Z"
+   "titulo": "18 ciudades toman las calles 24 horas después de las elecciones generales contra el avance de PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX2Z0VHd0eVFuQlM4VkE0bV9TbUZrbVBWckRtWGNsVlM2RlV5dE13enpuTXRJV3hLSl9YM0Y3ZHUtQmE1azhSTnRqY0ViQWZXZjZ1QllUd2NiMkZ2LTJBOWZDVFBlbERPTlhBWktUSnV6OEd6UEJJLVYzcGRlRmZlb21fQzFkRUJPYkQ0T0JIYVk4SXB4V0trbjBCengwcHRSSnJCVnVTS1N4MXMxUUZ4OUpmWE1QdXF4Zm9xY2ROYnVuOXJLaUlMMnZyTEo0a21ranhFd2xLdGRZaWxOV3dCVmdFdUNEYWpq0gHoAUFVX3lxTE54LS1qR0V4cm9lQXY3emxUUWcxUTRDMlJiVElFQkJic3NGUzlCbVYxcWhicnVQSWRKZE5iZFJiLXFnaUpKNWNuWWVXTlVuS1pZN3JvS2dOWU1MRmdzZVp2VTFmNHZlSlBEZExId0w2S0IxcTc3aHliTDBPZU5JMGp3QmcxTzdlZGFjU2pLRlpQRFpSc3ctOFJyZzBIUGRVaEZaYlgxMUxBcHNLeXhHcW94TkFyQTR0MXJldDZOS2ZqeGN6RXlyMGp3bUFTRmlMQkZUNFNpMUltZG1FTFpmUVQ5ZG51dVJJQXk?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-01T06:51:05.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo | Última hora de las negociaciones del pacto PP-Vox, dimisión de Pedro Sánchez y reacciones",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1V5aUtyemJjQUM5Q210anJucUdyclhoUDF0enJDbXhod0N4ZTJwc3FvUGpaWGVVallXem1JaEROMGhNUnRMQm9nMnRGQjdDcm8xd0x6dk15T0RReWdxbFVsQk5pWWFTeF9Rb0lCc2ZOMmFPM19xdm9feWZ4NkQ5Z1d1NmI0YXdJZjZKX3lxWTdXQUFRN0ZybE9ySkJOQmxaNGVTVkp5enJzQzdiSDRKUHlISkl1TWZtcFkyeGFrYzNjZlJ4TkY2cnpvcnFrMTMzdWVF0gHTAUFVX3lxTFBQQ2g3WlM5THpuTTBMVG5uazlrcVVDTy1lZ2E1cWhWTXlwVTczdVFraFVNTHVRTm1hcTVrNk1GVWhtZmlHLVFlbnJ3OFVQbzFHMEM0MjNCbEF0X2h0S0V6TVMyS2oxUDNJNFdzUnc3dE9IbkpzZUhueGZLZ3lISi1fVUJzd05NOTBvY1J4SlBrTWIzRFRFcmNzMWt0X1pFdVROMERiWmY0Ui1XNFhURHBxRTBFZFdSWFBHQXZYR1Y3clBJYW9vTzUwTTdvOHRWRG1VdnM?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-01T06:42:00.000Z"
   },
   {
    "titulo": "Reacciones a los resultados de las elecciones generales 2026, en directo: Comienza la era Feijóo sin Sánchez en frente",
@@ -1946,12 +1946,6 @@
    "fecha": "2026-11-30T21:00:00.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones y Pedro Sánchez dimite: última hora de PP, PSOE, Vox...",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-30T20:47:41.000Z"
-  },
-  {
    "titulo": "Felipe González cree que la dimisión de Sánchez es \"lógica y coherente\" y pide \"salir del búnker\"",
    "enlace": "https://www.eldiario.es/politica/felipe-gonzalez-describe-dimision-sanchez-logica-coherente-pide-salir-bunker_1_13706757.html",
    "fuente": "elDiario.es",
@@ -1962,6 +1956,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnhvaVZqeVdKMnZwSFByc0NqSUZUeTRnc3BGYXBVTUJMU0s5QlR0NUVBRF9mUGg1cVpkOTdvYm9XQnEzdmxTRk1lTGFrT2pmckV1VTg0SEthVFB1T1FGOXRDSVZqR0gzd0FGSGNzTXNUeUU0VnB5bVN2cndtQ21RSk9Bc0FmTk1Ua0dLNXpONEpLY0xDOGFLVTFET2lwbHpzODA2azhLRHlDUHNncEFfbmJlNHVoc3BxQVdlMDZXZ0FhOTJiV1YxQjJzMkFIZURpWEJMdlhjVW9XNksy0gHwAUFVX3lxTE9aaS1sdnZ3TU5UeXZTLVd0T0NGQWFnOWdFR0FsZDBCQU80VVNVZ0RIVG84Tkw2YU81Y2RTSjJpaU90V250d3pIT3JVUHhHOFFFeUJoUGdLR1g0UUFRTVluYi1Vb3ZESDRGVTFjUVBxV1ZvcWZqdS13dnNmbjJ4SEJMOGlKMVhOOHJudjN0ODVmWVo0dTdONVcwc1BEdHJ1T1ZlMHJIcExxYUN1elZLTXhTWVFqVHpyVTNjVVIzcVVZem43RDJWUGRXWHp6Z25WT09vdXNyQnNkb2Y3amU4TDFqY1o5eHpJSS1CWkpqMGt4Sg?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-30T19:30:00.000Z"
+  },
+  {
+   "titulo": "Podemos: de asaltar los cielos con cinco millones de votos a arañar los 92.000 una década después",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/podemos-de-asaltar-los-cielos-con-cinco-millones-de-votos-a-aranar-los-92000-una-decada-despues.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T19:15:00.000Z"
   }
  ],
  "partidos": {
