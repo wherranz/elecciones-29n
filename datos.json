@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:38:39.358Z",
+ "actualizado": "2026-12-01T21:43:41.586Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,10 +1784,16 @@
  ],
  "noticias": [
   {
+   "titulo": "El PSOE pide a Armengol que lidere la comisión gestora tras la dimisión de Sánchez",
+   "enlace": "https://www.europapress.es/illes-balears/noticia-psoe-pide-armengol-lidere-comision-gestora-dimision-sanchez-20261201223800.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T21:38:00.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Los jefes de Gabinete de Sánchez y Feijóo hablan sobre el traspaso de poderes",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
-   "fecha": "2026-12-01T21:35:15.000Z"
+   "fecha": "2026-12-01T21:36:05.000Z"
   },
   {
    "titulo": "Reacciones tras las elecciones generales 29N, en directo | Ferraz ofrece presidir la gestora del PSOE a Francina Armengol",
@@ -1830,12 +1836,6 @@
    "enlace": "https://www.eldiario.es/politica/sanchez-ofrecera-feijoo-equipo-transicion-ministerial-facilitar-aterrizaje-nuevo-gobierno_1_13709087.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-01T20:16:23.000Z"
-  },
-  {
-   "titulo": "Begoña Gómez ve \"sinsentido\" que pidan quitarle el pasaporte por la dimisión de Sánchez y destaca su arraigo en Madrid",
-   "enlace": "https://www.europapress.es/nacional/noticia-begona-gomez-ve-sinsentido-pidan-quitarle-pasaporte-dimision-sanchez-destaca-arraigo-madrid-20261201204838.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T19:48:38.000Z"
   },
   {
    "titulo": "Begoña Gómez critica el “oportunismo” de HazteOir al pedir que se le retire el pasaporte tras las elecciones",
