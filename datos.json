@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T18:30:42.004Z",
+ "actualizado": "2026-12-01T18:35:45.075Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,18 @@
  ],
  "noticias": [
   {
+   "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda tras las elecciones generales, el lunes pongo a la venta todos mis pisos»",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlhsRTlIM3k0aFR4MjVwVWdTWlEwdFNmVXlkMFVhdmZXUVRlTXJhUWVoRFRtLVFvQlRueEhyNXdITGpVWFU0N25vcEVVaDhwVmRuV3k1NWF1emdMUXpodnpKYkI5UlN6RmptT1dLWndaWUdERThTSGl0dTQzMEtNTE9PQjZPblNXUmlhQ0JKdndWM21kT1MtTHRadFBPZkhJTWtUajd3b3FIT1pheHpHWm5XT01UQk53QkFaRTNrN0LSAcYBQVVfeXFMUGV5UkpybE04bW05WC1pc3BvNk94LVRIeE8wOERzVEYwaXhOV1RicDVWaVZMNFJJMXFmS3hBeUJqYUUwYmRzODR5cXR2X3l6VmRReVB2MS1qdVZtRGJocVNaRFh2RTFzcktTUWNqZnhtSzlpQlY4UG55cTRFVE9Yc1VCeFVvTzg1bElCZDc4bldjc3Y4NUJoRmd0V2ZzTU5EOUFCSVVYYXBGTjdIWHhxVFl5azZJclpmMnF3eUN6Ty16cHdrbGpB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-01T18:31:52.000Z"
+  },
+  {
+   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-01T18:28:01.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Frente Amplio permitirá que uno de sus partidos decida si acude a la reunión convocada por Otegi en Gernika",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
@@ -1808,12 +1820,6 @@
    "fecha": "2026-12-01T18:15:13.000Z"
   },
   {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T18:10:52.000Z"
-  },
-  {
    "titulo": "En las elecciones generales España habló de forma clara y concluyente",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUcyLUlRa3JmOWZrTzl6aUQxWk1xU1E2RkFlUl9ZN3k0MnhzcF9iTDVKdXd1LS1QZ1pTSEMtVkJXWjhvLWE0eXowNHV5ZDd5MnVEQm1nR0JQZzcyVVp2WDNmMUlWNnpsejdkUXJBNElteVBhcnBlOGJ3dEdKdlhOa0JkUDJfbG8wVXFpc3pfZGhfWElpcXdDVVhfQjdfUmJGTHI2dEJlSWs1MlhBWnNsYzFLMElOTTF4OTVF0gHAAUFVX3lxTE9IenZzRGs4M1d2NFYxYlBFc3RIeUx2Q1NQYjRHWFNCQ1R0c3J0SzUtTXh0YWlaNzZaZnZHRlFoSkp0dU9EQnZsTkROeDRlUzIyT0ZocE0tT21SSjcweHllWE9YZkVfYlV0M09GbTVXczB5RFo5SG1ON0l4TnAzUjF5QVdjTGpXajRLWE11MENHbzdNT2lLS0RZOW1LVHBhVm5UaDhzNnE4dDNJNTU2dFhZZWF0TUZ0a3N1WDdtOHBzVA?oc=5",
    "fuente": "MUNDIARIO",
@@ -1824,12 +1830,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODVyWVhaenY1MDV0NFhtT1M2QmliV2tQendkR3NlbEZXQ3VDVGVubEpnRG5ZZDdPbnJPeHB1THpFUHN3TGNUOXcwdFAxb3JWLUl0Mk15eEFaTllocWZmNmRjcVlaU2xlcmdYQmFMRTVRd2lHUDlSZ0RQV014X3BaOEhpTjRoNklaNm9xYkRxR1VlWEx0N2s3Z05wSnEzZW5xZTF0ZDJudkQ3YU9E0gGyAUFVX3lxTE9FRFEtRjE4SlRib0s2SElDeEhYSTQ4UUJzYngwRUNhOWZKSFI0cjlpYUNwb1VuamVwbzI4NkFlbkhXMWlMQ21PZnlwR3VwTW9FNE1UQUFOajNLQnlEMmhJRlMxQmNlSUViS09tbDcxa2NuVzA3UWFoVjczalBoQzhUWXRTalFXNEVzZVZpTG5pM3lIN29kRUxfcTI3cTdCNEsxQ2ptT1JpQ0twT2VvOXZoYXc?oc=5",
    "fuente": "ABC",
    "fecha": "2026-12-01T16:13:12.000Z"
-  },
-  {
-   "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda tras las elecciones generales, el lunes pongo a la venta todos mis pisos»",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlhsRTlIM3k0aFR4MjVwVWdTWlEwdFNmVXlkMFVhdmZXUVRlTXJhUWVoRFRtLVFvQlRueEhyNXdITGpVWFU0N25vcEVVaDhwVmRuV3k1NWF1emdMUXpodnpKYkI5UlN6RmptT1dLWndaWUdERThTSGl0dTQzMEtNTE9PQjZPblNXUmlhQ0JKdndWM21kT1MtTHRadFBPZkhJTWtUajd3b3FIT1pheHpHWm5XT01UQk53QkFaRTNrN0LSAcYBQVVfeXFMUGV5UkpybE04bW05WC1pc3BvNk94LVRIeE8wOERzVEYwaXhOV1RicDVWaVZMNFJJMXFmS3hBeUJqYUUwYmRzODR5cXR2X3l6VmRReVB2MS1qdVZtRGJocVNaRFh2RTFzcktTUWNqZnhtSzlpQlY4UG55cTRFVE9Yc1VCeFVvTzg1bElCZDc4bldjc3Y4NUJoRmd0V2ZzTU5EOUFCSVVYYXBGTjdIWHhxVFl5azZJclpmMnF3eUN6Ty16cHdrbGpB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T16:12:38.000Z"
   },
   {
    "titulo": "Elecciones en España: impacto en las comunidades autónomas",
