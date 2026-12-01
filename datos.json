@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T04:31:35.318Z",
+ "actualizado": "2026-12-01T04:36:37.827Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,60 @@
  ],
  "noticias": [
   {
+   "titulo": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El balance internacional de Sánchez: fuerte apego a valores clave con algunos ángulos ciegos",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-balance-internacional-de-sanchez-mucha-coherencia-de-valores-con-algunos-angulos-ciegos.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "Sánchez se va de todo y del todo; no habrá tutela",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/sanchez-se-va-de-todo-y-del-todo-no-habra-tutela.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El legado de Pedro Sánchez en la izquierda: avances sociales, fin de tópicos neoliberales y vanguardia comunicativa",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-legado-de-pedro-sanchez-en-la-izquierda-avances-sociales-fin-de-topicos-neoliberales-y-vanguardia-comunicativa.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El abismal error del CIS y la dimisión de Sánchez ponen a Tezanos en la picota",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-abismal-error-del-cis-y-la-dimision-de-sanchez-ponen-a-tezanos-en-la-picota.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
+   "enlace": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "Fronteras, vuelcos y anomalías locales: cinco claves escondidas en el mapa del voto | Elecciones generales | España",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlBKWDMyMXVwY1NGM25xMkxNbVZKNUVhTHh2cnN0V1drT3JhSXA5OFhLQ2w0OGFMU1MtZGo5OU1yVGV2RDZhMlpYd2E2Y0tWaUJoSG5FMkZuUlMxWjBhY09FQ0hnYXROUXdSV19DUFloMzY4OEpLSUItQmJTazBER0l3UUxqUnhxUVNDMkxtVXdfbUJWc3U3c3hZM3Q0bHlmSjYwelNaakhCWHhicUh3QjNlb1ZoZnZqOThpYW55dy04b2RvVENpWktwLUxBVVQzSFdzX253Vlo?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
    "titulo": "Pedro Sánchez dimite, en directo: reacciones y última hora del resultado del PSOE y la victoria de PP y Vox...",
    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
    "fuente": "ABC",
@@ -1875,8 +1929,8 @@
   },
   {
    "titulo": "De la crisis con Podemos e IU al 29-N: el camino de Adelante Andalucía al Congreso",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/de-la-crisis-con-podemos-e-iu-al-29-n-el-camino-de-adelante-andalucia-al-congreso.html",
-   "fuente": "El País",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnhvaVZqeVdKMnZwSFByc0NqSUZUeTRnc3BGYXBVTUJMU0s5QlR0NUVBRF9mUGg1cVpkOTdvYm9XQnEzdmxTRk1lTGFrT2pmckV1VTg0SEthVFB1T1FGOXRDSVZqR0gzd0FGSGNzTXNUeUU0VnB5bVN2cndtQ21RSk9Bc0FmTk1Ua0dLNXpONEpLY0xDOGFLVTFET2lwbHpzODA2azhLRHlDUHNncEFfbmJlNHVoc3BxQVdlMDZXZ0FhOTJiV1YxQjJzMkFIZURpWEJMdlhjVW9XNksy0gHwAUFVX3lxTE9aaS1sdnZ3TU5UeXZTLVd0T0NGQWFnOWdFR0FsZDBCQU80VVNVZ0RIVG84Tkw2YU81Y2RTSjJpaU90V250d3pIT3JVUHhHOFFFeUJoUGdLR1g0UUFRTVluYi1Vb3ZESDRGVTFjUVBxV1ZvcWZqdS13dnNmbjJ4SEJMOGlKMVhOOHJudjN0ODVmWVo0dTdONVcwc1BEdHJ1T1ZlMHJIcExxYUN1elZLTXhTWVFqVHpyVTNjVVIzcVVZem43RDJWUGRXWHp6Z25WT09vdXNyQnNkb2Y3amU4TDFqY1o5eHpJSS1CWkpqMGt4Sg?oc=5",
+   "fuente": "EL PAÍS",
    "fecha": "2026-11-30T19:30:00.000Z"
   },
   {
@@ -1904,64 +1958,10 @@
    "fecha": "2026-11-30T16:35:05.000Z"
   },
   {
-   "titulo": "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/abascal-advierte-a-feijoo-contra-la-tentacion-de-ser-investido-con-la-abstencion-del-psoe.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T15:23:17.000Z"
-  },
-  {
    "titulo": "El PSOE se juega tres gobiernos autonómicos en las elecciones de mayo y evitar el asalto al Constitucional",
    "enlace": "https://www.eldiario.es/politica/psoe-juega-tres-gobiernos-autonomicos-elecciones-mayo-evitar-asalto-constitucional_1_13705121.html",
    "fuente": "elDiario.es",
    "fecha": "2026-11-30T15:15:01.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez renuncia al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NYjBuc3k5NTJJeGhzV1pUTTlVVHRaeUllWW9rVjNoMWs5VTlLYTFFRG5lODVIWkVTZkFRY0trTV9tMkZ5MmRXd3k4eHlkSFpwYmd2ckpXc29hdlpn0gFiQVVfeXFMUFVlRm5xNTJrM2c1ejUzcDVOb2dLY1dIbjFnOHFjUHZoX2ZrbC1RRXB3UWdneWtxbEdjYmJRN01MdGJ6c1ItN3dTejFrZXoxdE5UZ2FVWHFYZnNOWnBSWVhybFE?oc=5",
-   "fuente": "BBC",
-   "fecha": "2026-11-30T14:34:39.000Z"
-  },
-  {
-   "titulo": "De lanzarse a las primarias en 2014 a dejar sus cargos tras la derrota electoral del 29-N: los principales momentos de Sánchez en el PSOE",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/de-lanzarse-a-las-primarias-en-2014-a-dejar-sus-cargos-tras-la-derrota-electoral-del-29-n-los-principales-momentos-de-sanchez-en-el-psoe.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T14:24:55.000Z"
-  },
-  {
-   "titulo": "Una acusación del ‘caso Begoña Gómez’ pide que le retiren el pasaporte tras la dimisión de Sánchez",
-   "enlace": "https://elpais.com/espana/2026-11-30/una-acusacion-del-caso-begona-gomez-pide-que-le-retiren-el-pasaporte-tras-la-dimision-de-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T14:00:39.000Z"
-  },
-  {
-   "titulo": "HazteOir pide al juez que retire el pasaporte a Begoña Gómez porque Pedro Sánchez ha perdido las elecciones",
-   "enlace": "https://www.eldiario.es/politica/hazteoir-pide-juez-retire-pasaporte-begona-gomez-pedro-sanchez-perdido-elecciones_1_13705652.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T13:31:49.000Z"
-  },
-  {
-   "titulo": "Dirigentes territoriales del PSOE defienden que el congreso para relevar a Sánchez sea después de las elecciones de mayo",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/dirigentes-territoriales-del-psoe-defienden-que-el-congreso-para-relevar-a-sanchez-sea-despues-de-las-elecciones-de-mayo.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T13:31:35.000Z"
-  },
-  {
-   "titulo": "Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MbW1hY3FJeG10WDBGNGZFeVlJMGNkRWpGeDhCN2tGa0tJcEx2YmxyMHBnWWo0U2VfQ0JpLXZrYTdpM1pJMGROZ1RBWUlsdkRiQ2JmV1JqUHBYM1NP?oc=5",
-   "fuente": "BBC",
-   "fecha": "2026-11-30T13:29:36.000Z"
-  },
-  {
-   "titulo": "¿Acertaron las encuestas este 29N? Clavaron al Frente Amplio, inflaron a Vox y vieron la subida final del PSOE",
-   "enlace": "https://www.eldiario.es/politica/acertaron-encuestas-29n-clavaron-frente-amplio-inflaron-vox-vieron-subida-final-psoe_1_13704859.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T13:12:20.000Z"
-  },
-  {
-   "titulo": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-11-30T13:06:39.000Z"
   }
  ],
  "partidos": {
