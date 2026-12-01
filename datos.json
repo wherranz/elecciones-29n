@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T06:58:38.564Z",
+ "actualizado": "2026-12-01T07:03:40.865Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Resultados elecciones generales 2026 en directo | Feijóo reúne a su cúpula tras la resaca de la victoria y con la mira puesta en Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-01T06:56:16.000Z"
+  },
+  {
    "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
    "fuente": "El Confidencial",
@@ -1791,7 +1797,7 @@
   },
   {
    "titulo": "Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1V5aUtyemJjQUM5Q210anJucUdyclhoUDF0enJDbXhod0N4ZTJwc3FvUGpaWGVVallXem1JaEROMGhNUnRMQm9nMnRGQjdDcm8xd0x6dk15T0RReWdxbFVsQk5pWWFTeF9Rb0lCc2ZOMmFPM19xdm9feWZ4NkQ5Z1d1NmI0YXdJZjZKX3lxWTdXQUFRN0ZybE9ySkJOQmxaNGVTVkp5enJzQzdiSDRKUHlISkl1TWZtcFkyeGFrYzNjZlJ4TkY2cnpvcnFrMTMzdWVF?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1V5aUtyemJjQUM5Q210anJucUdyclhoUDF0enJDbXhod0N4ZTJwc3FvUGpaWGVVallXem1JaEROMGhNUnRMQm9nMnRGQjdDcm8xd0x6dk15T0RReWdxbFVsQk5pWWFTeF9Rb0lCc2ZOMmFPM19xdm9feWZ4NkQ5Z1d1NmI0YXdJZjZKX3lxWTdXQUFRN0ZybE9ySkJOQmxaNGVTVkp5enJzQzdiSDRKUHlISkl1TWZtcFkyeGFrYzNjZlJ4TkY2cnpvcnFrMTMzdWVF0gHTAUFVX3lxTFBQQ2g3WlM5THpuTTBMVG5uazlrcVVDTy1lZ2E1cWhWTXlwVTczdVFraFVNTHVRTm1hcTVrNk1GVWhtZmlHLVFlbnJ3OFVQbzFHMEM0MjNCbEF0X2h0S0V6TVMyS2oxUDNJNFdzUnc3dE9IbkpzZUhueGZLZ3lISi1fVUJzd05NOTBvY1J4SlBrTWIzRFRFcmNzMWt0X1pFdVROMERiWmY0Ui1XNFhURHBxRTBFZFdSWFBHQXZYR1Y3clBJYW9vTzUwTTdvOHRWRG1VdnM?oc=5",
    "fuente": "El Periódico",
    "fecha": "2026-12-01T06:42:00.000Z"
   },
@@ -1808,10 +1814,10 @@
    "fecha": "2026-12-01T06:31:37.000Z"
   },
   {
-   "titulo": "El mensaje de una estadounidense a los españoles tras las elecciones generales: \"Lloro con vosotros\"",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTg1MmxKQnNsdEdGYkk2QVNDb2Y0TUhkT20ycjBnc2tQeTVwX0lGcVhhRW9qQnl2dFpST2Q4bk5NelNWMnh2RGZEUUZmOGtHVXFKMTVqUzJVeFlCTFlwbkVOQjVuMU9SQ3Z6THUzeU52ZjNMY3VDZ3g3czY0OWkxY01pX0NEWFQtWkFOS2d5TjB2SXFvVTMxSHJzcGs3UDhPVEIzUU1yYWgxa3RPeW8wTXFPMXZlcVVvZ3FFYnRLQdIB0wFBVV95cUxPR3dDRGVoY1kwTFhzdUlwZXV1bkZlbUNJNDBDXzQ3QmFvRFRIbjktZ0Q4M1R3aWVtLWRFVzJOeWYtcFg3TW9iTlRfVWQ2NEpIa3FHTzJUalNGMmc5TUxXb3dtbXNBVVF6dDl2VGpNTW10RHAzcjl5bERfQk1uSzdyeE9RR2ktZ0J0anA4RjNHeXZHNm5wRUM3MEF0eUJPOTVSd200REh1d29JVnkySHRSSnYtZzBCdWg5b29wdEZ2RmpncXFUYU15dHRWdFR0SnhKVHpZ?oc=5",
-   "fuente": "El HuffPost",
-   "fecha": "2026-12-01T06:12:10.000Z"
+   "titulo": "En Estados Unidos señalan un factor clave de las elecciones en España: “¿Se está formando una ola?”",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZnF6VGVNSTlvelVsSjk2YWxOU0poWFpzRmtuMFR4WTJ3cDRJUlltQ0t3VldTYW1jU2RYV1Q1UjdQZ2t2c3pXMzg4TV9jdHNncjFCN1BOX29XVnFZLXpIQ0s3LTMxeEY0Q2lFakNzR1g2amQzenB3OTBoTU5XQ0xRUlJRUGItMGlPLUc2YnIzd2UwcFFVTjlyR3IxTldWMHNuNFdxVDRodlJkWFRjWFBtY2hKbFgwLVFVdThBSlNDSkxCNnF1dWVuYkoyc0FHcU8wU1FDdGtEQdIB6wFBVV95cUxOZWk3aXYxYzFVTTluM2ZTWkFDVkpqQWE1Q0JncHVXRll6R3RQY1ZDem5DSDV3RGVic2xNbF83Qms5NTFQdm8zVFdxbW1ib3RKM2k4elFHYVpYbElRcXRBN3pUY05iaHBmUWNlSXc0czlwNFl4QXJRc0d2Mm5nSFEzQmI5NHdFQlB4ZXI5N1ZuX3BjVEt1cm5oZjAyWjhQdll5VTVUYjhqbm9DdUxpTmZ0YW9Bcks3cTlTWDJmTWdZY1o5blROQW5YZGJVUmkxMFoyQzVBZm1paGdXSU4xMU56TkdMNTR5dE4zSzNN?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-01T06:25:04.000Z"
   },
   {
    "titulo": "Reacciones a los resultados de las elecciones generales 2026, en directo: Comienza la era Feijóo sin Sánchez en frente",
@@ -1926,12 +1932,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFgwblQ1WjlBVV9COGlQRl9rVDFhSkZHdFdHLXVLbVJobHVaVDNfczRQbFctc3MzV01PV1pKMzlWWVg1dENQbHJsMmxIcjRSVHBVdFFHX0hlS1lwZGFFTTBtUTVPaWJHOVlYdThoSFBGOHJaUUYzVkRxWU9scWYyS3VCczJtSGdaT0dGLVVRVWtvdk1aVEhvRTRkWGVWTDhGd0VjU0tWWTJsMVU?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-11-30T21:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones y Pedro Sánchez dimite: última hora de PP, PSOE, Vox...",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-30T20:47:41.000Z"
   },
   {
    "titulo": "Felipe González cree que la dimisión de Sánchez es \"lógica y coherente\" y pide \"salir del búnker\"",
