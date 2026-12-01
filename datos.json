@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:29:29.936Z",
+ "actualizado": "2026-12-01T02:29:52.909Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1808,28 +1808,22 @@
    "fecha": "2026-12-01T00:06:42.000Z"
   },
   {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-11-30T22:56:35.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
-   "fuente": "ORAIN",
-   "fecha": "2026-11-30T22:47:43.000Z"
-  },
-  {
    "titulo": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fOWoyQ0R3aHc4ak5QV1Z1b2lzZVJ5SE9WOGRYQkZlaTQ1d2JnMDJrRXEtTGEzeHZJV3BYc3dKOFZCOGh6VjVGUDQxcVNXU3ZiNlZyVFBzcGIzRHRq?oc=5",
-   "fuente": "BBC",
-   "fecha": "2026-11-30T22:35:06.000Z"
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFVOWDVDN2dHYU1JbzZzam9sN1B2bUt5T201REJBTXR1UkJKYmloRHFhMmNBd2c2dmFTRVpQTkx6VGQ1djRzWFJ6RXZyeUhKYlRVQkd3ekFrNkpKdDd3bnZKY0l3THNONXBtMVpNMUdZZU11OENSazlmOWtpQnZQcndleTNPLTIyR29uSnB3VTBmek9USHZjSHU0NA?oc=5",
+   "fuente": "Yahoo",
+   "fecha": "2026-11-30T22:27:11.000Z"
   },
   {
    "titulo": "Así te hemos contado los resultados de las elecciones generales del 29N, en directo",
    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0N5RXpFellrdVd2bkZ1T2dkVXdxSm1lVTZxajd6V2drOHlfRFVObGZJVktmZ21Tdk9KRlZZN1lMYkZXT1VNdVdBTU1SdFhlbEc2NzhoY3EtcmFkSi1mTHc5R3RvRV8xTWN1VFNqc1k2TnAyRkNuYlJyXy1FMl9iSTFLOXdMc241VUpDMzNRNmdQWXF4eUk00gGcAUFVX3lxTE1aaXNQbHdVbS1wWEtCWDBGMl92dlZISHBSSzNaUm9TSzdmMnBrd0pRQmZoZERkWmJVNkpSVUtVTXJmdHdnMWstcC0zaFFpN0lUbDVSMDRnS0lIYWVsMWZfaVZBcF9JdDB3aTQ3RjE1RGwySnk2RnlaMnFoZVZBR29SNGM2ZVViQm9zb2VkRFgyRkhuY1hLTFM0U0VGYg?oc=5",
    "fuente": "Diario Público",
    "fecha": "2026-11-30T21:37:16.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T21:31:46.000Z"
   },
   {
    "titulo": "La Pobla de Mafumet, uno de los tres pueblos catalanes donde ha ganado Vox: “La misión era echar a Pedro Sánchez”",
@@ -1890,12 +1884,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/podemos-de-asaltar-los-cielos-con-cinco-millones-de-votos-a-aranar-los-92000-una-decada-despues.html",
    "fuente": "El País",
    "fecha": "2026-11-30T19:15:00.000Z"
-  },
-  {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T19:00:49.000Z"
   },
   {
    "titulo": "Los datos del PSOE de Sánchez: de ganar dos elecciones en un año a reunir a la izquierda pero perder",
@@ -1962,6 +1950,18 @@
    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MbW1hY3FJeG10WDBGNGZFeVlJMGNkRWpGeDhCN2tGa0tJcEx2YmxyMHBnWWo0U2VfQ0JpLXZrYTdpM1pJMGROZ1RBWUlsdkRiQ2JmV1JqUHBYM1NP?oc=5",
    "fuente": "BBC",
    "fecha": "2026-11-30T13:29:36.000Z"
+  },
+  {
+   "titulo": "¿Acertaron las encuestas este 29N? Clavaron al Frente Amplio, inflaron a Vox y vieron la subida final del PSOE",
+   "enlace": "https://www.eldiario.es/politica/acertaron-encuestas-29n-clavaron-frente-amplio-inflaron-vox-vieron-subida-final-psoe_1_13704859.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T13:12:20.000Z"
+  },
+  {
+   "titulo": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T13:06:39.000Z"
   }
  ],
  "partidos": {
