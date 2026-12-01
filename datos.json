@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:28:17.612Z",
+ "actualizado": "2026-12-01T21:33:20.366Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,22 +1784,34 @@
  ],
  "noticias": [
   {
+   "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda tras las elecciones generales, el lunes pongo a la venta todos mis pisos»",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlhsRTlIM3k0aFR4MjVwVWdTWlEwdFNmVXlkMFVhdmZXUVRlTXJhUWVoRFRtLVFvQlRueEhyNXdITGpVWFU0N25vcEVVaDhwVmRuV3k1NWF1emdMUXpodnpKYkI5UlN6RmptT1dLWndaWUdERThTSGl0dTQzMEtNTE9PQjZPblNXUmlhQ0JKdndWM21kT1MtTHRadFBPZkhJTWtUajd3b3FIT1pheHpHWm5XT01UQk53QkFaRTNrN0LSAcYBQVVfeXFMUGV5UkpybE04bW05WC1pc3BvNk94LVRIeE8wOERzVEYwaXhOV1RicDVWaVZMNFJJMXFmS3hBeUJqYUUwYmRzODR5cXR2X3l6VmRReVB2MS1qdVZtRGJocVNaRFh2RTFzcktTUWNqZnhtSzlpQlY4UG55cTRFVE9Yc1VCeFVvTzg1bElCZDc4bldjc3Y4NUJoRmd0V2ZzTU5EOUFCSVVYYXBGTjdIWHhxVFl5azZJclpmMnF3eUN6Ty16cHdrbGpB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-01T21:26:35.000Z"
+  },
+  {
+   "titulo": "El voto por renta el 29N: cómo se movilizó la derecha en barrios ricos y pobres",
+   "enlace": "https://www.eldiario.es/politica/voto-renta-29n-movilizo-derecha-barrios-ricos-pobres_1_13707807.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-01T21:23:57.000Z"
+  },
+  {
    "titulo": "Reacciones tras las elecciones generales 29N, en directo | Ferraz ofrece presidir la gestora del PSOE a Francina Armengol",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VdIB3wFBVV95cUxNc2VraDFUZTBIU3NFSHlGSDdvZzVmdVVuV3I0M2NEd3lyYU5lWkJjMGVpMzlkX1VWUURRZ19sVFlDOFdGTTJVQUJVdllmWi14MUpCVnRZMDZyT0tiNldMbVFEWDRzS2h4a0Q0WG0zeGpQb1dfeTU0cUM5eWo3WDllT2I1LUVyMFpLRlVyaG9jbzZ1d2VsWnhqY3o5SEgxQmV0bDFoczh1ZWx4VUlEX01kUEktdDdFR2xIUTVVZ2NfM256bVo2T2lJcG1FYmpwU1lFTWx6V2xLenBQakhOQUYw?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VQ?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-01T21:23:51.000Z"
+  },
+  {
+   "titulo": "Resultados elecciones generales 2026 en directo | Los jefes de Gabinete de Sánchez y Feijóo hablan sobre el traspaso de poderes",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-01T21:20:23.000Z"
   },
   {
    "titulo": "El mapa de los resultados de las elecciones, calle a calle",
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHY5VlcyVXNtUXAyMnVLRkRNS0VKcl96OTlqZXRIc21xUHkxWXl0S2NQcGhjSFVVMUJvSjJvTmZqVVBmcVlubHRuZnh3cl9IUGhYUWc0NkxGYll2Uy1YNVRxaXFsOGxYNjRCbXNQRU1uc3lDaEF0ZHFhM2pOSzRKdW1UVEx6bmhrQnZsQWNQTkhldG5RSFEwY3hOQXRvRU9MSmFj?oc=5",
    "fuente": "ABC",
    "fecha": "2026-12-01T21:15:13.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | Los jefes de Gabinete de Sánchez y Feijóo hablan sobre el traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-01T21:05:15.000Z"
   },
   {
    "titulo": "Feijóo no aclara si está dispuesto a incorporar al partido de Abascal a su Gobierno",
@@ -1856,10 +1868,28 @@
    "fecha": "2026-12-01T17:07:11.000Z"
   },
   {
+   "titulo": "Sheinbaum pide \"respeto\" a México tras las elecciones generales en España",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODVyWVhaenY1MDV0NFhtT1M2QmliV2tQendkR3NlbEZXQ3VDVGVubEpnRG5ZZDdPbnJPeHB1THpFUHN3TGNUOXcwdFAxb3JWLUl0Mk15eEFaTllocWZmNmRjcVlaU2xlcmdYQmFMRTVRd2lHUDlSZ0RQV014X3BaOEhpTjRoNklaNm9xYkRxR1VlWEx0N2s3Z05wSnEzZW5xZTF0ZDJudkQ3YU9E0gGyAUFVX3lxTE9FRFEtRjE4SlRib0s2SElDeEhYSTQ4UUJzYngwRUNhOWZKSFI0cjlpYUNwb1VuamVwbzI4NkFlbkhXMWlMQ21PZnlwR3VwTW9FNE1UQUFOajNLQnlEMmhJRlMxQmNlSUViS09tbDcxa2NuVzA3UWFoVjczalBoQzhUWXRTalFXNEVzZVZpTG5pM3lIN29kRUxfcTI3cTdCNEsxQ2ptT1JpQ0twT2VvOXZoYXc?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-01T16:13:12.000Z"
+  },
+  {
+   "titulo": "¿Qué hará Pedro Sánchez tras dejar la Moncloa? Estas son sus opciones de futuro",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVktsbDU4aGktUFFkU0JNb2dWbWE3bFVEZFU1eVVMd0VWZzFQRlZkaVcwYlVEMk1TT25xZVRsMGVaX1BjWkRNYmJxYm9ETXc5eGViWG9KcWZkTDBGZk05QzRxQlhPSnI3ampmSGhuY1FWNk9GeDlzVUtLYk9ocGJOTGU4ay1kMnVaZkU3VS1DcXRXU1NMc2ktYTd1dlBPVjkzTHBNZ3h4ZURWMW5uZ0FGVmFmdVUxUE1sOGJ1VXBsWG5MNjdybDdOTTVEUEtpRy0yVG9lUFlUVFhhMDhU0gHcAUFVX3lxTE1obnVjblRRd1ZnM2Jud3REOW0wM0ZGZTZXN3pYXzhaTjVVb1pCRENWcm1TVDhrci12aHVoRkRHek1rV3E5SmtVRW1zcmlBcVFWSmk1ZHgtbGlHekliMTI0MkUzQ3RCbnluMjdPU011UmQtUXdLaXg5c3c0ZkY5T0daZGI2WVhkejMySFNDNktiMm9pOFZWVkFyOTJxX3E4aVp1R09VcXhreDNSV1RFcm84bzktVHNWSExMSTJFaTJXNU94YktqV3Y0UXBFMGd5V1JtY25hZEFyaU1VaWQ?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-01T15:56:13.000Z"
+  },
+  {
    "titulo": "Elecciones en España: impacto en las comunidades autónomas",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVZ5Q2JfZlk0c3p5Rm1CSUgwZGgxRkVORlJaLUYwTTV5OGpuLW1SX3ltNG9sdXA4M1JLUUpsYmpQNmZMSmcxRVo0R0J1ZmkyajJNUFZySFhSUnNEWXAzTVk2Y1pxVXY3ZGkzeW5TR2dkS3FBVFhlU21MNmRWdXRid0NfcEt4RnFoVWFzcElPNVMwaHlzUW9VWXg2OUpMb0E?oc=5",
    "fuente": "Morningstar",
    "fecha": "2026-12-01T15:14:13.000Z"
+  },
+  {
+   "titulo": "La reflexión de Pedro Pascal, actor, tras las elecciones: \"Adiós 2026. Hola 1939. España, te quiero progre, libre y antifascista\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZjFPNXo5dU1iRXg4YW1OMmlQbEREOS1tQnZlZWQzS05ReU1rMWdZYk5taGNiZm5xQW52TEhZTVJJVnFSY29hSkZZQnhzTlduMkdiZnRhZVF6OG5Tc2U4Q0JkZllMbGVMT0x3YzFFdUlXellITzNDd1AyQlU2bDJ1aGxn0gGCAUFVX3lxTE5EYXBPSGo2emtMaS1UM0dieUV4QmRKUk9CMVZFNjdUMC1ieHEwdjR6YTlyeW02S0VrVFc3U2JkclVWYWpPZDJGSWVwSW5SNGw5TmRicjNjRy16bnpPOVFpUW5JUzBobm5acEZGLTd0V2R4czF4d2ZqYjN6ZVZMUDg0cHc?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-01T15:11:30.000Z"
   },
   {
    "titulo": "Los líderes del PSOE en Madrid, Navarra y Euskadi piden que el congreso extraordinario se celebre antes de las municipales y autonómicas",
@@ -1880,12 +1910,6 @@
    "fecha": "2026-12-01T13:44:22.000Z"
   },
   {
-   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
-   "fuente": "ORAIN",
-   "fecha": "2026-12-01T13:34:08.000Z"
-  },
-  {
    "titulo": "Sira Rego dimite de su cargo en la ejecutiva de IU tras el 29N: \"Confío en que cada uno asumirá responsabilidad\"",
    "enlace": "https://www.europapress.es/nacional/noticia-sira-rego-renuncia-ejecutiva-iu-29n-mensaje-interno-confio-cada-asuma-responsabilidad-20261201143251.html",
    "fuente": "Europa Press",
@@ -1898,16 +1922,34 @@
    "fecha": "2026-12-01T13:15:51.000Z"
   },
   {
+   "titulo": "Javier Ambrossi habla por primera vez tras las elecciones generales en España: \"Nos aceptan cuando nuestra vida es discreta y agradable pero, cuando somos exitosos, la gente se empieza a sentir incómoda\"",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlc0ZklfMV9oTERoT0hCdzBEdUhhQzBDY0dkQVY4Wmo1VVAyNHMyLWk2UzVTNnZVUUVpcUwwNGRqVkR0SzVhaWJYMnVNVnN3dFJnWkpaU2ttSzcyWHpmOHVtY1pLSHhJQ3FWZXdzVFRsemdRM0VISDVEQWlYSmJPTm1vS01qT2ZZeXhzc1JOWG5nNjR6R0RMV3IzazNWaWM0LV9MSEVRbGdjSEY0?oc=5",
+   "fuente": "ELLE",
+   "fecha": "2026-12-01T12:57:42.000Z"
+  },
+  {
    "titulo": "Sánchez tiene previsto incorporarse al Consejo de Estado una vez que salga de La Moncloa",
    "enlace": "https://www.europapress.es/nacional/noticia-sanchez-tiene-previsto-incorporarse-consejo-estado-vez-salga-moncloa-20261201134041.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-01T12:40:41.000Z"
   },
   {
+   "titulo": "Feijóo se compromete a cumplir su contrato con los españoles y a \"gobernar bien\" y \"para todos\": \"No voy a perder la memoria de lo ocurrido\"",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVUkyUW9QcUp5MXFhUUd6RFNabmJHVUQ0ZG5zRFVadzBSbWVQMWRMQi1rMDM4WjNUa2REU0NIVEZXSGpwbWFzOXR4RVRZOFBQc2ZIcl90WER2dVNKdkdSUG05YXN3SVhYMVM5Q2tmbGlqR2xsOUpXU3ZUNGNoTzl6d241eEpsMHhzVWtFU0k1UzllLVpYaDBOM2ZIV3FfNUJ3am5QMDNOVVRmaUJWRDBEd1llR1o2U0VYNDZFMXdWZWItOXB6ZWpoTjVXR3A4XzNWUkQ2RDNiWEt0emcyT3lwQk5VUHFNMW5hVjBKaFFienpvbW5XcmFKMFVuVTl6cnM2V2JZc2Vn0gGGAkFVX3lxTE04RXdPenJ0bElKRVlURVduY2FpUUhUeHRnU1FPYTNEZEdsN25BWTg2Zy12Y1JCd0hJX3NDRkh5UkhxaG42OU9aR1hRTEJqeGVnQWVjX19JU29rX1pxbHo2ZlFsLU5TM1FCVWo1QWtPZWwxVGZYMGZwTG1XWU5wamxQeXJkcGxEOGU4OXQ5TjltMndwc21NRzdvNWs3YnpjR0x3TDBKMXQtakoxWHRGSFZFRksyMjZSTEt2WTBKZS1sZmtnTWI1RDBQQWpDUVA4ZERzUUhrYjZJVk5HMG9Fa1M2VjJUX3NCMS0xT3lYLWFLanpsMDZjS28yVEJfYTd0LVVybnBYN1E?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-12-01T12:37:22.000Z"
+  },
+  {
    "titulo": "Feijóo pide lealtad al Gobierno en funciones y apela a un Gobierno \"estable\" aunque sin mencionar a Vox",
    "enlace": "https://www.europapress.es/nacional/noticia-feijoo-pide-lealtad-gobierno-funciones-apela-gobierno-estable-acometer-reconstruccion-20261201133347.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-01T12:33:47.000Z"
+  },
+  {
+   "titulo": "Feijóo, tras ganar las elecciones: \"No os lo oculto. Sí he dudado de que pudiera llegar este momento\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUGxFeW5hV2tSZmlxR1NjMWpHN3ljZE03UF9OcG41ckVCSFFkWlJoM3F4V3ZhSk4zYURGaloyQndGUlliSi14cnZlYXJ6M0hXX3pkNWRRZV85bGFFbGZka3QzV29XMmdyVmduS1JibmlPajcxV281MnJ0Mnl2bnZLSkRPNVVibTlJRFdTOGFGOUVZeVgyaHQxNnk5Tk1uWTZHNUlKUlBJOC0yUWxEQVpSNkdOSFpKWGtyaWJzUFM0RWstVmdYX19teFl5TTJpNFRuQ2ptcVlDM0M4ejJGX3pqR1ltONIB4wFBVV95cUxNR3A1eUFEWVpPbEVKa1hWZk1zM0VxUDJfUG9OR09ESnRsM2p5Q0xKdUxQLWtpNUFGWGpHVFZvNWVNS29rTkpFaGpialJxZ29HRWZuVkl2bElTd2dGNFVpdEo2VGJ0RWRJSzhrVmhveUFaUHNVN1RESElPbXM5SjR5b01VR3dFZjEwZ3h0YmpYbll5dU9YQ2pnZXhzOHJRZXgwQ1FXZU8ybEhhVlRuaDk2NHliMVlxMkhjYzRKYms0LUJEQWpaMTNtejgwUzV4SGxpUThHNW1MODF0T0Z2empNUmtEUQ?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-01T12:02:52.000Z"
   },
   {
    "titulo": "El siguiente (y difícil) reto de Feijóo: lograr los tres quintos del Senado que le permitan renovar el Constitucional sin el PSOE",
@@ -1920,48 +1962,6 @@
    "enlace": "https://www.eldiario.es/politica/modelos-corrupcion-futuro-gobierno-alberto-nunez-feijoo_129_13707115.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-01T10:30:01.000Z"
-  },
-  {
-   "titulo": "El comunicado de Cesc Fàbregas para aclarar sus palabras tras las elecciones generales en España: \"No pretendí entrar en el debate político\"",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDhiTGpCYWJHTkJtWjRpZWhfRVdmSmVoQmx2RUdrc2twelJITXpVZ2FtaGVKcG9TTUNsM2FEOXM1akdZT09sTG9xWEstNlhZaDQxZWZlT3pHYzdLY3J1VklfbVdGNFNwUWI0azZncS1JbjFRUlJsMk5lNzhrOVdMZ1pBMmVCRmpwZi0yY0djQ1FrWFRnLWtaN3V3Z9IBmwFBVV95cUxQdUVHS190eXptYmVJdi1kUUI1Ylg4Mk1nWFpXUGdVQnZBdEVEWHpuYTk5N3MtRzItNnJ1Y0ZGdUpNQ29wcW0tTk1xRFVFSzk1UHJ4VG5yUVpmTWhTMmY2Z01Tc3lfUGUxaGpPcUpBNF9lalN5RW11TlRuZVEtUXNYUzZjUjJ1TThCUjNzeXhfTmM2QWFHQ0FYSTY5dw?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T10:11:39.000Z"
-  },
-  {
-   "titulo": "El voto del 29N por sexo y edad: el PP conquista a los jóvenes y el PSOE resiste entre mujeres y mayores de 65",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzlwTUxtVkFGV2dYc20tX0tqLXBiMDQ2VWk1eGlsMUd2NS1kc0wxLTk0S2VnVlZrMDlGbVBiN010WnBnMC1OOWlZbnJva2ZUUkFPRG5tT1BNU3dGMEM3dlJ5YUo2WU1HWHRrc2MwTlZfb2dCYloydTExUlRsWUZkektfQVlaUzlfVGRj0gGQAUFVX3lxTE80Z0ZTZVJ1dWpVQ0tjWlF6NzMtWTFib2stbXMtbXhlLUFfdFFmYmZyV2toZjV1WUtqQUw3X2pxRDZBM1plNmVyWEc5ZlFmX2FjdHVPNkRtVmFLM0daUENBYjJ4dHlmNzgyejNpbi1Sb3drenM5QVZEMldRUTF4VER3QXg4SndiNnNHZFZtdmQzTg?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-01T09:15:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
-   "enlace": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-29n-pactos-gobierno-dimision-sanchez-20261201083515.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T07:35:15.000Z"
-  },
-  {
-   "titulo": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
-   "fuente": "El País",
-   "fecha": "2026-12-01T04:30:01.000Z"
-  },
-  {
-   "titulo": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-   "fuente": "El País",
-   "fecha": "2026-12-01T04:30:01.000Z"
-  },
-  {
-   "titulo": "El balance internacional de Sánchez: fuerte apego a valores clave con algunos ángulos ciegos",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-balance-internacional-de-sanchez-mucha-coherencia-de-valores-con-algunos-angulos-ciegos.html",
-   "fuente": "El País",
-   "fecha": "2026-12-01T04:30:01.000Z"
-  },
-  {
-   "titulo": "Cesc Fàbregas emite un comunicado para aclarar sus palabras sobre las elecciones generales de España",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGxSMXVFU2NtS0R2TkthbmliR1U0WF81c2FYRDFvMU9tOWttSEtXcjByQjF0ZDBiLXcxeVZDM3VteEQ5M0NRc3N4V0tmM3JkX19IQ0dDRFF2OXh5UVg0SlhvWmdDMWRsTmRybmpmRVRJS1VZQy0wZHFDaTFac3JhMnBPVWxQdUNXQ2FCakpWYy1JdWpYNkxDdTV1UXFzZGRlV19NbGJjdFplNmlmaDhsaUZzWEpaNHBmTXZzbnBRWlc0MDdzWVFhMnZ3WXZTQXVXd0ktdEU5ONIB1wFBVV95cUxPSHhqa3B4a3NOMWtRUGZmUUdCUVlhbm9SUllON3B5UUIzbEFSODAzTWx5WUllN2dVcEphZUFncWN4NmIxLU1oOVpoSFlJMzVqZXV5Um4yR0FveDV4OF9GQ3NYR29uN1A1VWZOMkZTdjRuVW4xVDRMcThrQlBVYzVPRFQyNE9feEdLbWNVYmt2Wk9hUDhsUHNITlFEbmtsOEtMWVA4MXJ6N2NuYW54X01oeEwtcmU0OHdjekpZZ2d3SWJ1djJ2OUhldTlfeFN5bTBjNi14elJpVQ?oc=5",
-   "fuente": "MARCA",
-   "fecha": "2026-12-01T00:06:42.000Z"
   }
  ],
  "partidos": {
