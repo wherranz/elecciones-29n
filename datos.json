@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T18:40:48.094Z",
+ "actualizado": "2026-12-01T18:45:51.256Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,18 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España: Pedro Sánchez dimite y última hora de Feijóo (PP), Abascal (Vox), hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-01T18:42:00.000Z"
+  },
+  {
+   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-01T18:38:08.000Z"
+  },
+  {
    "titulo": "Reacciones a los resultados de las elecciones generales 2026, en directo: Pedro Sánchez tiene previsto incorporarse al Consejo de Estado cuando salga de La Moncloa",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZExuRnRONHpxTldUUHd2SXFlUWF3NEYzUzAxR1JMYlBsU0VULVFuNnRDZDdBOFBodGZIaFdtVGdZMnRsUzhPbE1ZOGJsVDI2RzJLdXZCOU1fWElGS1dQajF3bnJOdHBGT2JNSktyOFBzeGlnMTRuZlZBZ0pNSWdoYW1JekFDbTQzR2pyM1RwQXhIdkVndXpLaHQxT3F0SGpoUmRZZ08tbm1lTVVneDV5MDh5QlV4cUZxYUItdEdTV3lwTmhlMVV6c0thaDd4UdIBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
    "fuente": "Antena 3 Noticias",
@@ -1791,7 +1803,7 @@
   },
   {
    "titulo": "Reacciones tras las elecciones generales 29N, en directo | Pilar Alegría defiende una representación de “todos los territorios” en la gestora del PSOE",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VQ?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VdIB3wFBVV95cUxNc2VraDFUZTBIU3NFSHlGSDdvZzVmdVVuV3I0M2NEd3lyYU5lWkJjMGVpMzlkX1VWUURRZ19sVFlDOFdGTTJVQUJVdllmWi14MUpCVnRZMDZyT0tiNldMbVFEWDRzS2h4a0Q0WG0zeGpQb1dfeTU0cUM5eWo3WDllT2I1LUVyMFpLRlVyaG9jbzZ1d2VsWnhqY3o5SEgxQmV0bDFoczh1ZWx4VUlEX01kUEktdDdFR2xIUTVVZ2NfM256bVo2T2lJcG1FYmpwU1lFTWx6V2xLenBQakhOQUYw?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-01T18:32:52.000Z"
   },
@@ -1808,12 +1820,6 @@
    "fecha": "2026-12-01T18:30:21.000Z"
   },
   {
-   "titulo": "Elecciones generales en España: Pedro Sánchez dimite y última hora de Feijóo (PP), Abascal (Vox), hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-01T18:19:00.000Z"
-  },
-  {
    "titulo": "El mapa de los resultados de las elecciones, calle a calle",
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHY5VlcyVXNtUXAyMnVLRkRNS0VKcl96OTlqZXRIc21xUHkxWXl0S2NQcGhjSFVVMUJvSjJvTmZqVVBmcVlubHRuZnh3cl9IUGhYUWc0NkxGYll2Uy1YNVRxaXFsOGxYNjRCbXNQRU1uc3lDaEF0ZHFhM2pOSzRKdW1UVEx6bmhrQnZsQWNQTkhldG5RSFEwY3hOQXRvRU9MSmFj?oc=5",
    "fuente": "ABC",
@@ -1824,18 +1830,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUcyLUlRa3JmOWZrTzl6aUQxWk1xU1E2RkFlUl9ZN3k0MnhzcF9iTDVKdXd1LS1QZ1pTSEMtVkJXWjhvLWE0eXowNHV5ZDd5MnVEQm1nR0JQZzcyVVp2WDNmMUlWNnpsejdkUXJBNElteVBhcnBlOGJ3dEdKdlhOa0JkUDJfbG8wVXFpc3pfZGhfWElpcXdDVVhfQjdfUmJGTHI2dEJlSWs1MlhBWnNsYzFLMElOTTF4OTVF0gHAAUFVX3lxTE9IenZzRGs4M1d2NFYxYlBFc3RIeUx2Q1NQYjRHWFNCQ1R0c3J0SzUtTXh0YWlaNzZaZnZHRlFoSkp0dU9EQnZsTkROeDRlUzIyT0ZocE0tT21SSjcweHllWE9YZkVfYlV0M09GbTVXczB5RFo5SG1ON0l4TnAzUjF5QVdjTGpXajRLWE11MENHbzdNT2lLS0RZOW1LVHBhVm5UaDhzNnE4dDNJNTU2dFhZZWF0TUZ0a3N1WDdtOHBzVA?oc=5",
    "fuente": "MUNDIARIO",
    "fecha": "2026-12-01T17:07:11.000Z"
-  },
-  {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Puente reprocha al presidente de la CEOE que haya estado \"calladito\" sobre la necesidad de inmigrantes",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T16:31:33.000Z"
-  },
-  {
-   "titulo": "Sheinbaum pide \"respeto\" a México tras las elecciones generales en España",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODVyWVhaenY1MDV0NFhtT1M2QmliV2tQendkR3NlbEZXQ3VDVGVubEpnRG5ZZDdPbnJPeHB1THpFUHN3TGNUOXcwdFAxb3JWLUl0Mk15eEFaTllocWZmNmRjcVlaU2xlcmdYQmFMRTVRd2lHUDlSZ0RQV014X3BaOEhpTjRoNklaNm9xYkRxR1VlWEx0N2s3Z05wSnEzZW5xZTF0ZDJudkQ3YU9E0gGyAUFVX3lxTE9FRFEtRjE4SlRib0s2SElDeEhYSTQ4UUJzYngwRUNhOWZKSFI0cjlpYUNwb1VuamVwbzI4NkFlbkhXMWlMQ21PZnlwR3VwTW9FNE1UQUFOajNLQnlEMmhJRlMxQmNlSUViS09tbDcxa2NuVzA3UWFoVjczalBoQzhUWXRTalFXNEVzZVZpTG5pM3lIN29kRUxfcTI3cTdCNEsxQ2ptT1JpQ0twT2VvOXZoYXc?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T16:13:12.000Z"
   },
   {
    "titulo": "Elecciones en España: impacto en las comunidades autónomas",
@@ -1960,6 +1954,12 @@
   {
    "titulo": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
    "fuente": "El País",
    "fecha": "2026-12-01T04:30:01.000Z"
   }
