@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T17:24:25.518Z",
+ "actualizado": "2026-12-01T17:29:28.658Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,34 +1784,22 @@
  ],
  "noticias": [
   {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Puente reprocha al presidente de la CEOE que haya estado \"calladito\" sobre la necesidad de inmigrantes",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T17:03:19.000Z"
-  },
-  {
    "titulo": "Resultados elecciones generales 2026 en directo | Frente Amplio vuelve a cargar contra el PSOE por pedir el \"voto útil\" y \"vestirse\" de ellos: \"Ahora no tiene quién lidere\"",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-12-01T16:50:24.000Z"
   },
   {
-   "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda tras las elecciones generales, el lunes pongo a la venta todos mis pisos»",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlhsRTlIM3k0aFR4MjVwVWdTWlEwdFNmVXlkMFVhdmZXUVRlTXJhUWVoRFRtLVFvQlRueEhyNXdITGpVWFU0N25vcEVVaDhwVmRuV3k1NWF1emdMUXpodnpKYkI5UlN6RmptT1dLWndaWUdERThTSGl0dTQzMEtNTE9PQjZPblNXUmlhQ0JKdndWM21kT1MtTHRadFBPZkhJTWtUajd3b3FIT1pheHpHWm5XT01UQk53QkFaRTNrN0LSAcYBQVVfeXFMUGV5UkpybE04bW05WC1pc3BvNk94LVRIeE8wOERzVEYwaXhOV1RicDVWaVZMNFJJMXFmS3hBeUJqYUUwYmRzODR5cXR2X3l6VmRReVB2MS1qdVZtRGJocVNaRFh2RTFzcktTUWNqZnhtSzlpQlY4UG55cTRFVE9Yc1VCeFVvTzg1bElCZDc4bldjc3Y4NUJoRmd0V2ZzTU5EOUFCSVVYYXBGTjdIWHhxVFl5azZJclpmMnF3eUN6Ty16cHdrbGpB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T16:12:38.000Z"
+   "titulo": "Reacciones tras las elecciones generales 29N, en directo | Frente Amplio carga contra el PSOE por la derrota de la izquierda: “Se vistieron de nosotros y ahora no tienen quién lidere”",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VdIB3wFBVV95cUxNc2VraDFUZTBIU3NFSHlGSDdvZzVmdVVuV3I0M2NEd3lyYU5lWkJjMGVpMzlkX1VWUURRZ19sVFlDOFdGTTJVQUJVdllmWi14MUpCVnRZMDZyT0tiNldMbVFEWDRzS2h4a0Q0WG0zeGpQb1dfeTU0cUM5eWo3WDllT2I1LUVyMFpLRlVyaG9jbzZ1d2VsWnhqY3o5SEgxQmV0bDFoczh1ZWx4VUlEX01kUEktdDdFR2xIUTVVZ2NfM256bVo2T2lJcG1FYmpwU1lFTWx6V2xLenBQakhOQUYw?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-01T16:37:06.000Z"
   },
   {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez y los resultados de las elecciones generales, en directo: reacc...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T16:00:44.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 29N, en directo | Pedro Sánchez dimite como secretario general del PSOE: última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamc1SlRYUVZzMFhud0R2anZyVEVrenBpTzZCeE9TcUd2bU8yUWdZNUp0QWxyelh4NDVyd1Bmc1owLVBQU1JQM1MyRGk4R28zbGotekEzZnNDbW14MTJGLXhZTWdFdlFhd1dsTzl4Z2VVRDZ4UnlJUEJ4M2dVaFRzRGZmWENNTHkzeFFvbzUyQTk1ZlJOS28wRE9MNjRoX0dTSDVfWklxMFpZMHZvQkdQRXRjQ0htZGZERFBleFZzNHNRaXZJWGhfckxfejBOcjdQd2tNUEtIQUl0NE51TklsQ9IB9AFBVV95cUxPYnFWaXVrZmRlZEVfYWJPRUJuRTl4QjlPbkdHN3RkcERpWnZiYVMzVk5TTG04U1p1cTFmWThTNkRFWG95VjFMdFZzOFJRZFpfSDRKR2h1OWhNci1IQUxWQmVpTkNYdmIydDk5RkRnbkpBUTZaTkZhMW1fMmZBY3E4YzRMY2lyakpiUFhqS0tLVnY4SVdZYmxxNlVaTV8wY19lTXFMcVNUQUNEdnc0U2NIVUZiN3ZBM0x0aDVXVGNGbkE3SXlibkp2aDlSaEtGMEZ3SE9RUUgzSWMwMW4xaEFtcmEwekhKTmp3T0lfdWZPMnl4bUli?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-01T16:00:05.000Z"
+   "titulo": "Elecciones generales 29N, en directo | Última hora de las negociaciones del pacto PP-Vox, dimisión de Pedro Sánchez y reacciones",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1V5aUtyemJjQUM5Q210anJucUdyclhoUDF0enJDbXhod0N4ZTJwc3FvUGpaWGVVallXem1JaEROMGhNUnRMQm9nMnRGQjdDcm8xd0x6dk15T0RReWdxbFVsQk5pWWFTeF9Rb0lCc2ZOMmFPM19xdm9feWZ4NkQ5Z1d1NmI0YXdJZjZKX3lxWTdXQUFRN0ZybE9ySkJOQmxaNGVTVkp5enJzQzdiSDRKUHlISkl1TWZtcFkyeGFrYzNjZlJ4TkY2cnpvcnFrMTMzdWVF0gHTAUFVX3lxTFBQQ2g3WlM5THpuTTBMVG5uazlrcVVDTy1lZ2E1cWhWTXlwVTczdVFraFVNTHVRTm1hcTVrNk1GVWhtZmlHLVFlbnJ3OFVQbzFHMEM0MjNCbEF0X2h0S0V6TVMyS2oxUDNJNFdzUnc3dE9IbkpzZUhueGZLZ3lISi1fVUJzd05NOTBvY1J4SlBrTWIzRFRFcmNzMWt0X1pFdVROMERiWmY0Ui1XNFhURHBxRTBFZFdSWFBHQXZYR1Y3clBJYW9vTzUwTTdvOHRWRG1VdnM?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-01T16:16:23.000Z"
   },
   {
    "titulo": "Elecciones en España: impacto en las comunidades autónomas",
@@ -1836,12 +1824,6 @@
    "enlace": "https://www.eldiario.es/politica/feijoo-responde-abascal-prioridades_1_13707953.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-01T13:15:51.000Z"
-  },
-  {
-   "titulo": "Última hora tras las elecciones generales 2026, en directo: Feijóo reúne a la Junta Directiva Nacional del PP para celebrar el resultado del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMHlqVWZxZW9EU0ozdWRhN0kzQXExQkgwTnhoS25MTHAzZVpaZWo1clZyNVlxNGNiSWpadTljRFdSRHlCa3Q0eS1QRXMtMXlGN0lxQzlmU3laYl8zUlVTN3BIejdqTVA0YURPNE8wWUtvVldWRjNGRFBtZ0c4RXJSRF9mRldXOWNhWG1zMExPQklYeDlCY2pSbEhzaGFUS3N4Z2dpZmJxVVVkVzJfc3ZHaEtiRTM5UjhHdTBscUtCMzJqdTM4X0g4aV9qRmNZVnktWGh5QVAxZXI5LWxMTkJwTmtyME1IbG9EeXVIbFJmSEc1RUdXRWRrSThrTEQ1SDJYaHlXNC02bko1akRPN3ZxYXRBY3JCMlNaWFJsNFFtU1d0cFXSAaMCQVVfeXFMTkJWUEZkSzRKV0JsRWFQTFRzMHhiV0dKM2pGR1laSUVJcVNMY21WdTBUSGpCX0NnbUx0bVhGRE16eGY0YTVRakI2NXBDS25jUDJiYl8xaVNjWlhVb29ZMFBuUUQ5eDVRU0R3MGhKWGxSV3ZrSW42RFExUzBoVEJCNUt2TmJTS204YmgwcnZNTU5EZ3JZS3JNM0p3dWhHOWxnNjloVHM2M1pLdWVrQjcwREtyYVk0WjNhaVc4QjZObDNzYkxKUGQ2dTRlazRGQlRadUV0bDAxNS1rMlBHS1h2elNzYzc5SkhveFpnZ0xFX0FoVGpfdDBQLUNqUTdlV2d6Q0s1VV9pUm8wYS11SDAyVUVQam84QzFtRHFCTWdNdVB2d1Iw?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-12-01T13:01:20.000Z"
   },
   {
    "titulo": "Sánchez tiene previsto incorporarse al Consejo de Estado una vez que salga de La Moncloa",
@@ -1878,12 +1860,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzlwTUxtVkFGV2dYc20tX0tqLXBiMDQ2VWk1eGlsMUd2NS1kc0wxLTk0S2VnVlZrMDlGbVBiN010WnBnMC1OOWlZbnJva2ZUUkFPRG5tT1BNU3dGMEM3dlJ5YUo2WU1HWHRrc2MwTlZfb2dCYloydTExUlRsWUZkektfQVlaUzlfVGRj0gGQAUFVX3lxTE80Z0ZTZVJ1dWpVQ0tjWlF6NzMtWTFib2stbXMtbXhlLUFfdFFmYmZyV2toZjV1WUtqQUw3X2pxRDZBM1plNmVyWEc5ZlFmX2FjdHVPNkRtVmFLM0daUENBYjJ4dHlmNzgyejNpbi1Sb3drenM5QVZEMldRUTF4VER3QXg4SndiNnNHZFZtdmQzTg?oc=5",
    "fuente": "Demócrata",
    "fecha": "2026-12-01T09:15:00.000Z"
-  },
-  {
-   "titulo": "Canarias, calle a calle: el mapa que muestra cómo han votado tus vecinos en las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUG1NNDVyOGZJZkZIdzRsRlVkSVkwZURvOERJdGtpVTNZRGJBYWZ4X3JPOXU2M0RpSEhCQWktRWs2MFVNMTZsVzVGMkFqN0YwQ3lCd2U2VmZpemNOYlJNNmRtbEtZSkl2NjAyalBpM3hkaDBzNjZCWGtZU0tRYU1WRkhJRnZtOU5PV2FtdU1BOU1TUWU4VUtPNmNsRExJM2dIZkNTSmhaZ0dGVllwUHRJRjFNdTdTMFRVY3fSAb8BQVVfeXFMT3FMODV0NnVWRUpBSmdfRGM5SVpEb0ZKMFhsQ1BNV1Ayci1GRjNIWndiQ2lwVjY3WG5XTVRiRGRxelhBMDdPUnZYVE56OVp3SzY3d1d2QXNCbjlPUWM3Zmg2M2M0WXRMeEdVd25jRzZTQ3Q2NU9JcWhPTXg5dnNXU2g1ODMzeFk1QXZOUmljeFdGR1FMUklTeG9OZGNoN2ZzSzg4OTAyVlpYYXRlVWg2ZEhNUDcwc193SFllRjd0UFk?oc=5",
-   "fuente": "La Provincia",
-   "fecha": "2026-12-01T09:04:26.000Z"
   },
   {
    "titulo": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
@@ -1934,18 +1910,6 @@
    "fecha": "2026-12-01T04:30:01.000Z"
   },
   {
-   "titulo": "Cesc Fàbregas emite un comunicado para aclarar sus palabras sobre las elecciones generales de España",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGxSMXVFU2NtS0R2TkthbmliR1U0WF81c2FYRDFvMU9tOWttSEtXcjByQjF0ZDBiLXcxeVZDM3VteEQ5M0NRc3N4V0tmM3JkX19IQ0dDRFF2OXh5UVg0SlhvWmdDMWRsTmRybmpmRVRJS1VZQy0wZHFDaTFac3JhMnBPVWxQdUNXQ2FCakpWYy1JdWpYNkxDdTV1UXFzZGRlV19NbGJjdFplNmlmaDhsaUZzWEpaNHBmTXZzbnBRWlc0MDdzWVFhMnZ3WXZTQXVXd0ktdEU5ONIB1wFBVV95cUxPSHhqa3B4a3NOMWtRUGZmUUdCUVlhbm9SUllON3B5UUIzbEFSODAzTWx5WUllN2dVcEphZUFncWN4NmIxLU1oOVpoSFlJMzVqZXV5Um4yR0FveDV4OF9GQ3NYR29uN1A1VWZOMkZTdjRuVW4xVDRMcThrQlBVYzVPRFQyNE9feEdLbWNVYmt2Wk9hUDhsUHNITlFEbmtsOEtMWVA4MXJ6N2NuYW54X01oeEwtcmU0OHdjekpZZ2d3SWJ1djJ2OUhldTlfeFN5bTBjNi14elJpVQ?oc=5",
-   "fuente": "MARCA",
-   "fecha": "2026-12-01T00:06:42.000Z"
-  },
-  {
-   "titulo": "Reacciones tras las elecciones generales 29N | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T23:05:28.000Z"
-  },
-  {
    "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
    "fuente": "ORAIN",
@@ -1962,6 +1926,42 @@
    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0N5RXpFellrdVd2bkZ1T2dkVXdxSm1lVTZxajd6V2drOHlfRFVObGZJVktmZ21Tdk9KRlZZN1lMYkZXT1VNdVdBTU1SdFhlbEc2NzhoY3EtcmFkSi1mTHc5R3RvRV8xTWN1VFNqc1k2TnAyRkNuYlJyXy1FMl9iSTFLOXdMc241VUpDMzNRNmdQWXF4eUk00gGcAUFVX3lxTE1aaXNQbHdVbS1wWEtCWDBGMl92dlZISHBSSzNaUm9TSzdmMnBrd0pRQmZoZERkWmJVNkpSVUtVTXJmdHdnMWstcC0zaFFpN0lUbDVSMDRnS0lIYWVsMWZfaVZBcF9JdDB3aTQ3RjE1RGwySnk2RnlaMnFoZVZBR29SNGM2ZVViQm9zb2VkRFgyRkhuY1hLTFM0U0VGYg?oc=5",
    "fuente": "Diario Público",
    "fecha": "2026-11-30T21:37:16.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite y última hora de los resultados las elecciones generales 2026, en directo | Felipe González considera \"coherente\" la dimisión de Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNsZDRsdmFjZ0hocDAxY3dZUzBqaG9aMDRIUjdWY0dhNFFmQktwakJkcV9KbFQ1Um5GbVlRdVhBTWdRcURQMVk4RUpiOWtGckJSbEMtZGQwQjJvZmotaFJnbDNWMkgwSFpFaFVWR0g4dXIwa09UTkVTTElXU1g4alQzU3pRdmNGN05LWkV4ckU1LVZIME1fQzI1MmhvRU1SRXVZMTJR0gGmAUFVX3lxTE9Ia2FGaFNCZDE1Sk5TZk1idm1VNXBkZjFCR24xaVVHNTlrWmZxaGh6S1JuckdVejhPRXBDanFDY1Zmc1dDMEhJdnpDa2xXdHd4REdjQzkzZzQ0Wk5TVmEwSnFNUmpESjMzYlMxTGZBblBJZU1DTHNoWGk0NWd1NTR4R2t2RHplSWhsRmVLcjRKcG54WTd0aXd6cXZWMUVnUXI4Nl9kS0E?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-11-30T21:31:46.000Z"
+  },
+  {
+   "titulo": "La Pobla de Mafumet, uno de los tres pueblos catalanes donde ha ganado Vox: “La misión era echar a Pedro Sánchez”",
+   "enlace": "https://www.eldiario.es/catalunya/pobla-mafumet-tres-pueblos-catalanes-ganado-vox-mision-echar-pedro-sanchez_1_13706564.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:23.000Z"
+  },
+  {
+   "titulo": "La izquierda se reordena: Frente Amplio pierde un millón de votos y los partidos soberanistas crecen en la misma medida",
+   "enlace": "https://www.eldiario.es/politica/izquierda-reordena-frente-amplio-pierde-millon-votos-partidos-soberanistas-crecen-medida_1_13705338.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:21.000Z"
+  },
+  {
+   "titulo": "El PP ya apunta a un Gobierno de coalición con Vox mientras Abascal marca sus líneas rojas a Feijóo",
+   "enlace": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:20.000Z"
+  },
+  {
+   "titulo": "Torró, Montero y Patxi López mueven ficha para dirigir la gestora del PSOE en pleno debate sobre relevar a Sánchez antes de las municipales",
+   "enlace": "https://www.eldiario.es/politica/torro-montero-mueven-ficha-dirigir-gestora-psoe-pleno-debate-relevar-sanchez-municipales_1_13706519.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-11-30T21:20:19.000Z"
+  },
+  {
+   "titulo": "Elecciones 2026 | Resumen, ganador y dimisión de Pedro Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFgwblQ1WjlBVV9COGlQRl9rVDFhSkZHdFdHLXVLbVJobHVaVDNfczRQbFctc3MzV01PV1pKMzlWWVg1dENQbHJsMmxIcjRSVHBVdFFHX0hlS1lwZGFFTTBtUTVPaWJHOVlYdThoSFBGOHJaUUYzVkRxWU9scWYyS3VCczJtSGdaT0dGLVVRVWtvdk1aVEhvRTRkWGVWTDhGd0VjU0tWWTJsMVU?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-11-30T21:00:00.000Z"
   }
  ],
  "partidos": {
