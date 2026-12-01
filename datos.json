@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:33:36.727Z",
+ "actualizado": "2026-12-01T21:38:39.358Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,28 +1784,22 @@
  ],
  "noticias": [
   {
-   "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda tras las elecciones generales, el lunes pongo a la venta todos mis pisos»",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlhsRTlIM3k0aFR4MjVwVWdTWlEwdFNmVXlkMFVhdmZXUVRlTXJhUWVoRFRtLVFvQlRueEhyNXdITGpVWFU0N25vcEVVaDhwVmRuV3k1NWF1emdMUXpodnpKYkI5UlN6RmptT1dLWndaWUdERThTSGl0dTQzMEtNTE9PQjZPblNXUmlhQ0JKdndWM21kT1MtTHRadFBPZkhJTWtUajd3b3FIT1pheHpHWm5XT01UQk53QkFaRTNrN0LSAcYBQVVfeXFMUGV5UkpybE04bW05WC1pc3BvNk94LVRIeE8wOERzVEYwaXhOV1RicDVWaVZMNFJJMXFmS3hBeUJqYUUwYmRzODR5cXR2X3l6VmRReVB2MS1qdVZtRGJocVNaRFh2RTFzcktTUWNqZnhtSzlpQlY4UG55cTRFVE9Yc1VCeFVvTzg1bElCZDc4bldjc3Y4NUJoRmd0V2ZzTU5EOUFCSVVYYXBGTjdIWHhxVFl5azZJclpmMnF3eUN6Ty16cHdrbGpB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T21:26:35.000Z"
+   "titulo": "Resultados elecciones generales 2026 en directo | Los jefes de Gabinete de Sánchez y Feijóo hablan sobre el traspaso de poderes",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-01T21:35:15.000Z"
+  },
+  {
+   "titulo": "Reacciones tras las elecciones generales 29N, en directo | Ferraz ofrece presidir la gestora del PSOE a Francina Armengol",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VdIB3wFBVV95cUxNc2VraDFUZTBIU3NFSHlGSDdvZzVmdVVuV3I0M2NEd3lyYU5lWkJjMGVpMzlkX1VWUURRZ19sVFlDOFdGTTJVQUJVdllmWi14MUpCVnRZMDZyT0tiNldMbVFEWDRzS2h4a0Q0WG0zeGpQb1dfeTU0cUM5eWo3WDllT2I1LUVyMFpLRlVyaG9jbzZ1d2VsWnhqY3o5SEgxQmV0bDFoczh1ZWx4VUlEX01kUEktdDdFR2xIUTVVZ2NfM256bVo2T2lJcG1FYmpwU1lFTWx6V2xLenBQakhOQUYw?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-01T21:31:52.000Z"
   },
   {
    "titulo": "El voto por renta el 29N: cómo se movilizó la derecha en barrios ricos y pobres",
    "enlace": "https://www.eldiario.es/politica/voto-renta-29n-movilizo-derecha-barrios-ricos-pobres_1_13707807.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-01T21:23:57.000Z"
-  },
-  {
-   "titulo": "Reacciones tras las elecciones generales 29N, en directo | Ferraz ofrece presidir la gestora del PSOE a Francina Armengol",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQUFubC1UZ1NxRmg2UlNobTN1dzlfdzVjR0NqNUJqZmQ4OUlPSW0zZHB5Y3A1Q3BKd19VS013eVBxZ21xQXBndjJQQ09nUi1sVk8zeXBsRTZvMmtOZVdKQ1YwdUs2VDhUZWdtT3E2bGRuU1p2aDk4ZG9tX0lac2YzOEpDR3FTNnptamt5dG1USm54MXRXdURTbG9kTFAxcVVEME9oUHpRa2RpUWQ1eVhlOWI0Z1dyOWpaOXNfaVp5dEF3Mkp3QmJ4cmI0VdIB3wFBVV95cUxNc2VraDFUZTBIU3NFSHlGSDdvZzVmdVVuV3I0M2NEd3lyYU5lWkJjMGVpMzlkX1VWUURRZ19sVFlDOFdGTTJVQUJVdllmWi14MUpCVnRZMDZyT0tiNldMbVFEWDRzS2h4a0Q0WG0zeGpQb1dfeTU0cUM5eWo3WDllT2I1LUVyMFpLRlVyaG9jbzZ1d2VsWnhqY3o5SEgxQmV0bDFoczh1ZWx4VUlEX01kUEktdDdFR2xIUTVVZ2NfM256bVo2T2lJcG1FYmpwU1lFTWx6V2xLenBQakhOQUYw?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-01T21:23:51.000Z"
-  },
-  {
-   "titulo": "Resultados elecciones generales 2026 en directo | Los jefes de Gabinete de Sánchez y Feijóo hablan sobre el traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-01T21:20:23.000Z"
   },
   {
    "titulo": "El mapa de los resultados de las elecciones, calle a calle",
@@ -1946,22 +1940,28 @@
    "fecha": "2026-12-01T09:15:00.000Z"
   },
   {
-   "titulo": "Canarias, calle a calle: el mapa que muestra cómo han votado tus vecinos en las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUG1NNDVyOGZJZkZIdzRsRlVkSVkwZURvOERJdGtpVTNZRGJBYWZ4X3JPOXU2M0RpSEhCQWktRWs2MFVNMTZsVzVGMkFqN0YwQ3lCd2U2VmZpemNOYlJNNmRtbEtZSkl2NjAyalBpM3hkaDBzNjZCWGtZU0tRYU1WRkhJRnZtOU5PV2FtdU1BOU1TUWU4VUtPNmNsRExJM2dIZkNTSmhaZ0dGVllwUHRJRjFNdTdTMFRVY3fSAb8BQVVfeXFMT3FMODV0NnVWRUpBSmdfRGM5SVpEb0ZKMFhsQ1BNV1Ayci1GRjNIWndiQ2lwVjY3WG5XTVRiRGRxelhBMDdPUnZYVE56OVp3SzY3d1d2QXNCbjlPUWM3Zmg2M2M0WXRMeEdVd25jRzZTQ3Q2NU9JcWhPTXg5dnNXU2g1ODMzeFk1QXZOUmljeFdGR1FMUklTeG9OZGNoN2ZzSzg4OTAyVlpYYXRlVWg2ZEhNUDcwc193SFllRjd0UFk?oc=5",
-   "fuente": "La Provincia",
-   "fecha": "2026-12-01T09:04:26.000Z"
-  },
-  {
    "titulo": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
    "enlace": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-29n-pactos-gobierno-dimision-sanchez-20261201083515.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-01T07:35:15.000Z"
   },
   {
-   "titulo": "Reacciones a los resultados de las elecciones generales 2026, en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZ9IBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-01T06:04:11.000Z"
+   "titulo": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El balance internacional de Sánchez: fuerte apego a valores clave con algunos ángulos ciegos",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-balance-internacional-de-sanchez-mucha-coherencia-de-valores-con-algunos-angulos-ciegos.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
   }
  ],
  "partidos": {
