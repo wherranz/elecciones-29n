@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T22:54:34.011Z",
+ "actualizado": "2026-12-01T22:59:36.679Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,6 +1784,12 @@
  ],
  "noticias": [
   {
+   "titulo": "El mapa de los resultados de las elecciones, calle a calle",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHY5VlcyVXNtUXAyMnVLRkRNS0VKcl96OTlqZXRIc21xUHkxWXl0S2NQcGhjSFVVMUJvSjJvTmZqVVBmcVlubHRuZnh3cl9IUGhYUWc0NkxGYll2Uy1YNVRxaXFsOGxYNjRCbXNQRU1uc3lDaEF0ZHFhM2pOSzRKdW1UVEx6bmhrQnZsQWNQTkhldG5RSFEwY3hOQXRvRU9MSmFj?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-01T22:45:13.000Z"
+  },
+  {
    "titulo": "Resultados elecciones generales 2026 en directo | Ainhoa García será la portavoz de Vox en las negociaciones con el PP: confirma \"conversaciones\" entre Abascal y Feijóo",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
@@ -1796,22 +1802,10 @@
    "fecha": "2026-12-01T22:27:00.000Z"
   },
   {
-   "titulo": "El mapa de los resultados de las elecciones, calle a calle",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHY5VlcyVXNtUXAyMnVLRkRNS0VKcl96OTlqZXRIc21xUHkxWXl0S2NQcGhjSFVVMUJvSjJvTmZqVVBmcVlubHRuZnh3cl9IUGhYUWc0NkxGYll2Uy1YNVRxaXFsOGxYNjRCbXNQRU1uc3lDaEF0ZHFhM2pOSzRKdW1UVEx6bmhrQnZsQWNQTkhldG5RSFEwY3hOQXRvRU9MSmFj?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T22:06:35.000Z"
-  },
-  {
    "titulo": "El PSOE pide a Armengol que lidere la comisión gestora tras la dimisión de Sánchez",
    "enlace": "https://www.europapress.es/illes-balears/noticia-psoe-pide-armengol-lidere-comision-gestora-dimision-sanchez-20261201223800.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-01T21:38:00.000Z"
-  },
-  {
-   "titulo": "Javier Medina, propietario de 11 viviendas en España: «Si Frente Amplio se lleva el ministerio de Vivienda tras las elecciones generales, el lunes pongo a la venta todos mis pisos»",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlhsRTlIM3k0aFR4MjVwVWdTWlEwdFNmVXlkMFVhdmZXUVRlTXJhUWVoRFRtLVFvQlRueEhyNXdITGpVWFU0N25vcEVVaDhwVmRuV3k1NWF1emdMUXpodnpKYkI5UlN6RmptT1dLWndaWUdERThTSGl0dTQzMEtNTE9PQjZPblNXUmlhQ0JKdndWM21kT1MtTHRadFBPZkhJTWtUajd3b3FIT1pheHpHWm5XT01UQk53QkFaRTNrN0LSAcYBQVVfeXFMUGV5UkpybE04bW05WC1pc3BvNk94LVRIeE8wOERzVEYwaXhOV1RicDVWaVZMNFJJMXFmS3hBeUJqYUUwYmRzODR5cXR2X3l6VmRReVB2MS1qdVZtRGJocVNaRFh2RTFzcktTUWNqZnhtSzlpQlY4UG55cTRFVE9Yc1VCeFVvTzg1bElCZDc4bldjc3Y4NUJoRmd0V2ZzTU5EOUFCSVVYYXBGTjdIWHhxVFl5azZJclpmMnF3eUN6Ty16cHdrbGpB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-01T21:26:35.000Z"
   },
   {
    "titulo": "Elecciones generales 29N, en directo | Última hora de las negociaciones del pacto PP-Vox, dimisión de Pedro Sánchez y reacciones",
@@ -1874,12 +1868,6 @@
    "fecha": "2026-12-01T17:07:11.000Z"
   },
   {
-   "titulo": "Elecciones en España: impacto en las comunidades autónomas",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVZ5Q2JfZlk0c3p5Rm1CSUgwZGgxRkVORlJaLUYwTTV5OGpuLW1SX3ltNG9sdXA4M1JLUUpsYmpQNmZMSmcxRVo0R0J1ZmkyajJNUFZySFhSUnNEWXAzTVk2Y1pxVXY3ZGkzeW5TR2dkS3FBVFhlU21MNmRWdXRid0NfcEt4RnFoVWFzcElPNVMwaHlzUW9VWXg2OUpMb0E?oc=5",
-   "fuente": "Morningstar",
-   "fecha": "2026-12-01T15:14:13.000Z"
-  },
-  {
    "titulo": "Los líderes del PSOE en Madrid, Navarra y Euskadi piden que el congreso extraordinario se celebre antes de las municipales y autonómicas",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/los-lideres-del-psoe-en-euskadi-y-navarra-piden-que-el-congreso-extraordinario-se-celebre-antes-de-las-municipales-y-autonomicas.html",
    "fuente": "El País",
@@ -1896,6 +1884,12 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
    "fuente": "El País",
    "fecha": "2026-12-01T13:44:22.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
+   "fuente": "ORAIN",
+   "fecha": "2026-12-01T13:34:08.000Z"
   },
   {
    "titulo": "Sira Rego dimite de su cargo en la ejecutiva de IU tras el 29N: \"Confío en que cada uno asumirá responsabilidad\"",
@@ -1934,18 +1928,6 @@
    "fecha": "2026-12-01T10:30:01.000Z"
   },
   {
-   "titulo": "El comunicado de Cesc Fàbregas para aclarar sus palabras tras las elecciones generales en España: \"No pretendí entrar en el debate político\"",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDhiTGpCYWJHTkJtWjRpZWhfRVdmSmVoQmx2RUdrc2twelJITXpVZ2FtaGVKcG9TTUNsM2FEOXM1akdZT09sTG9xWEstNlhZaDQxZWZlT3pHYzdLY3J1VklfbVdGNFNwUWI0azZncS1JbjFRUlJsMk5lNzhrOVdMZ1pBMmVCRmpwZi0yY0djQ1FrWFRnLWtaN3V3Z9IBmwFBVV95cUxQdUVHS190eXptYmVJdi1kUUI1Ylg4Mk1nWFpXUGdVQnZBdEVEWHpuYTk5N3MtRzItNnJ1Y0ZGdUpNQ29wcW0tTk1xRFVFSzk1UHJ4VG5yUVpmTWhTMmY2Z01Tc3lfUGUxaGpPcUpBNF9lalN5RW11TlRuZVEtUXNYUzZjUjJ1TThCUjNzeXhfTmM2QWFHQ0FYSTY5dw?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T10:11:39.000Z"
-  },
-  {
-   "titulo": "El voto del 29N por sexo y edad: el PP conquista a los jóvenes y el PSOE resiste entre mujeres y mayores de 65",
-   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzlwTUxtVkFGV2dYc20tX0tqLXBiMDQ2VWk1eGlsMUd2NS1kc0wxLTk0S2VnVlZrMDlGbVBiN010WnBnMC1OOWlZbnJva2ZUUkFPRG5tT1BNU3dGMEM3dlJ5YUo2WU1HWHRrc2MwTlZfb2dCYloydTExUlRsWUZkektfQVlaUzlfVGRj0gGQAUFVX3lxTE80Z0ZTZVJ1dWpVQ0tjWlF6NzMtWTFib2stbXMtbXhlLUFfdFFmYmZyV2toZjV1WUtqQUw3X2pxRDZBM1plNmVyWEc5ZlFmX2FjdHVPNkRtVmFLM0daUENBYjJ4dHlmNzgyejNpbi1Sb3drenM5QVZEMldRUTF4VER3QXg4SndiNnNHZFZtdmQzTg?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-01T09:15:00.000Z"
-  },
-  {
    "titulo": "Elecciones generales 2026, en directo: última hora tras el 29N, pactos de Gobierno y dimisión de Sánchez",
    "enlace": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-directo-ultima-hora-29n-pactos-gobierno-dimision-sanchez-20261201083515.html",
    "fuente": "Europa Press",
@@ -1962,6 +1944,24 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
    "fuente": "El País",
    "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "El balance internacional de Sánchez: fuerte apego a valores clave con algunos ángulos ciegos",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-balance-internacional-de-sanchez-mucha-coherencia-de-valores-con-algunos-angulos-ciegos.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "Cesc Fàbregas emite un comunicado para aclarar sus palabras sobre las elecciones generales de España",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZGxSMXVFU2NtS0R2TkthbmliR1U0WF81c2FYRDFvMU9tOWttSEtXcjByQjF0ZDBiLXcxeVZDM3VteEQ5M0NRc3N4V0tmM3JkX19IQ0dDRFF2OXh5UVg0SlhvWmdDMWRsTmRybmpmRVRJS1VZQy0wZHFDaTFac3JhMnBPVWxQdUNXQ2FCakpWYy1JdWpYNkxDdTV1UXFzZGRlV19NbGJjdFplNmlmaDhsaUZzWEpaNHBmTXZzbnBRWlc0MDdzWVFhMnZ3WXZTQXVXd0ktdEU5ONIB1wFBVV95cUxPSHhqa3B4a3NOMWtRUGZmUUdCUVlhbm9SUllON3B5UUIzbEFSODAzTWx5WUllN2dVcEphZUFncWN4NmIxLU1oOVpoSFlJMzVqZXV5Um4yR0FveDV4OF9GQ3NYR29uN1A1VWZOMkZTdjRuVW4xVDRMcThrQlBVYzVPRFQyNE9feEdLbWNVYmt2Wk9hUDhsUHNITlFEbmtsOEtMWVA4MXJ6N2NuYW54X01oeEwtcmU0OHdjekpZZ2d3SWJ1djJ2OUhldTlfeFN5bTBjNi14elJpVQ?oc=5",
+   "fuente": "MARCA",
+   "fecha": "2026-12-01T00:06:42.000Z"
+  },
+  {
+   "titulo": "Elecciones en España: Cuándo habrá un nuevo presidente y otras fechas clave tras los comicios",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fOWoyQ0R3aHc4ak5QV1Z1b2lzZVJ5SE9WOGRYQkZlaTQ1d2JnMDJrRXEtTGEzeHZJV3BYc3dKOFZCOGh6VjVGUDQxcVNXU3ZiNlZyVFBzcGIzRHRq0gFiQVVfeXFMTVJiQk53akhqb2lBZUxOYVpaT2ZCMHFiUGx1YnMxcnFoWEhQU1I3eW1jbFk1SWZ5bmIzeVB3OGE1dnFLc2dhNEdjWXFyd3hjbzRjaTZUYXkwUmc1U2dFWjNwOWc?oc=5",
+   "fuente": "BBC",
+   "fecha": "2026-11-30T22:39:52.000Z"
   }
  ],
  "partidos": {
