@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T08:20:03.028Z",
+ "actualizado": "2026-12-01T08:25:06.323Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,12 +1784,6 @@
  ],
  "noticias": [
   {
-   "titulo": "Pedro Sánchez dimite: elecciones generales y última hora de la dimisión del secretario general del PSOE, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-01T08:10:00.000Z"
-  },
-  {
    "titulo": "Elecciones Generales 29N, en directo | Pedro Sánchez dimite como secretario general del PSOE: última hora",
    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamc1SlRYUVZzMFhud0R2anZyVEVrenBpTzZCeE9TcUd2bU8yUWdZNUp0QWxyelh4NDVyd1Bmc1owLVBQU1JQM1MyRGk4R28zbGotekEzZnNDbW14MTJGLXhZTWdFdlFhd1dsTzl4Z2VVRDZ4UnlJUEJ4M2dVaFRzRGZmWENNTHkzeFFvbzUyQTk1ZlJOS28wRE9MNjRoX0dTSDVfWklxMFpZMHZvQkdQRXRjQ0htZGZERFBleFZzNHNRaXZJWGhfckxfejBOcjdQd2tNUEtIQUl0NE51TklsQ9IB9AFBVV95cUxPYnFWaXVrZmRlZEVfYWJPRUJuRTl4QjlPbkdHN3RkcERpWnZiYVMzVk5TTG04U1p1cTFmWThTNkRFWG95VjFMdFZzOFJRZFpfSDRKR2h1OWhNci1IQUxWQmVpTkNYdmIydDk5RkRnbkpBUTZaTkZhMW1fMmZBY3E4YzRMY2lyakpiUFhqS0tLVnY4SVdZYmxxNlVaTV8wY19lTXFMcVNUQUNEdnc0U2NIVUZiN3ZBM0x0aDVXVGNGbkE3SXlibkp2aDlSaEtGMEZ3SE9RUUgzSWMwMW4xaEFtcmEwekhKTmp3T0lfdWZPMnl4bUli?oc=5",
    "fuente": "Diario AS",
@@ -1952,16 +1946,22 @@
    "fecha": "2026-11-30T20:47:26.000Z"
   },
   {
-   "titulo": "Felipe González ve \"lógica\" la dimisión de Sánchez: \"Imagino que no es la primera vez que se le ocurre\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-felipe-gonzalez-ve-logica-dimision-sanchez-imagino-no-primera-vez-le-ocurre-20261130213300.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-11-30T20:33:00.000Z"
-  },
-  {
    "titulo": "De la crisis con Podemos e IU al 29-N: el camino de Adelante Andalucía al Congreso",
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSnhvaVZqeVdKMnZwSFByc0NqSUZUeTRnc3BGYXBVTUJMU0s5QlR0NUVBRF9mUGg1cVpkOTdvYm9XQnEzdmxTRk1lTGFrT2pmckV1VTg0SEthVFB1T1FGOXRDSVZqR0gzd0FGSGNzTXNUeUU0VnB5bVN2cndtQ21RSk9Bc0FmTk1Ua0dLNXpONEpLY0xDOGFLVTFET2lwbHpzODA2azhLRHlDUHNncEFfbmJlNHVoc3BxQVdlMDZXZ0FhOTJiV1YxQjJzMkFIZURpWEJMdlhjVW9XNksy0gHwAUFVX3lxTE9aaS1sdnZ3TU5UeXZTLVd0T0NGQWFnOWdFR0FsZDBCQU80VVNVZ0RIVG84Tkw2YU81Y2RTSjJpaU90V250d3pIT3JVUHhHOFFFeUJoUGdLR1g0UUFRTVluYi1Vb3ZESDRGVTFjUVBxV1ZvcWZqdS13dnNmbjJ4SEJMOGlKMVhOOHJudjN0ODVmWVo0dTdONVcwc1BEdHJ1T1ZlMHJIcExxYUN1elZLTXhTWVFqVHpyVTNjVVIzcVVZem43RDJWUGRXWHp6Z25WT09vdXNyQnNkb2Y3amU4TDFqY1o5eHpJSS1CWkpqMGt4Sg?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-11-30T19:30:00.000Z"
+  },
+  {
+   "titulo": "Podemos: de asaltar los cielos con cinco millones de votos a arañar los 92.000 una década después",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/podemos-de-asaltar-los-cielos-con-cinco-millones-de-votos-a-aranar-los-92000-una-decada-despues.html",
+   "fuente": "El País",
+   "fecha": "2026-11-30T19:15:00.000Z"
+  },
+  {
+   "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T19:00:49.000Z"
   }
  ],
  "partidos": {
