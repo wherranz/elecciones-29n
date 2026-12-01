@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T13:04:55.226Z",
+ "actualizado": "2026-12-01T13:09:57.943Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1796,16 +1796,16 @@
    "fecha": "2026-12-01T13:01:20.000Z"
   },
   {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Feijóo: \"Subiremos el salario mínimo cuando la economía esté fuerte y saneada\"",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T12:53:23.000Z"
-  },
-  {
    "titulo": "Resultados elecciones generales 2026 en directo | Feijóo defiende un \"Gobierno estable\" y lanza guiños a Vox prometiendo \"ordenar la inmigración\", \"reforzar la seguridad\" y bajar los impuestos",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBYY1NBVlRjWVNpa1VMQWYxQWk3SmNkMU1qR1h1WW9mUkJsTXAwUy1UYTFoVUpTbUVzUm5wd0JWTnV3NURLU20tQWtJWEszZWt3aW1FN0FhUmhJTWJnWk84T1NJRDVidUFtVU5HRDBWNDVXMklaUHhYejBtZlBCYjJ2R1F0aEY1cUd3b0ItdVNQT0xPRUZKX3pKMmJBQTAxQlIxOVdCbWs2V2h3dTN0Uw?oc=5",
    "fuente": "LaSexta",
-   "fecha": "2026-12-01T12:44:17.000Z"
+   "fecha": "2026-12-01T13:00:27.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Pedro Sánchez dimite como secretario general del PSOE: última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamc1SlRYUVZzMFhud0R2anZyVEVrenBpTzZCeE9TcUd2bU8yUWdZNUp0QWxyelh4NDVyd1Bmc1owLVBQU1JQM1MyRGk4R28zbGotekEzZnNDbW14MTJGLXhZTWdFdlFhd1dsTzl4Z2VVRDZ4UnlJUEJ4M2dVaFRzRGZmWENNTHkzeFFvbzUyQTk1ZlJOS28wRE9MNjRoX0dTSDVfWklxMFpZMHZvQkdQRXRjQ0htZGZERFBleFZzNHNRaXZJWGhfckxfejBOcjdQd2tNUEtIQUl0NE51TklsQ9IB9AFBVV95cUxPYnFWaXVrZmRlZEVfYWJPRUJuRTl4QjlPbkdHN3RkcERpWnZiYVMzVk5TTG04U1p1cTFmWThTNkRFWG95VjFMdFZzOFJRZFpfSDRKR2h1OWhNci1IQUxWQmVpTkNYdmIydDk5RkRnbkpBUTZaTkZhMW1fMmZBY3E4YzRMY2lyakpiUFhqS0tLVnY4SVdZYmxxNlVaTV8wY19lTXFMcVNUQUNEdnc0U2NIVUZiN3ZBM0x0aDVXVGNGbkE3SXlibkp2aDlSaEtGMEZ3SE9RUUgzSWMwMW4xaEFtcmEwekhKTmp3T0lfdWZPMnl4bUli?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-01T12:44:39.000Z"
   },
   {
    "titulo": "Sánchez tiene previsto incorporarse al Consejo de Estado una vez que salga de La Moncloa",
@@ -1886,22 +1886,10 @@
    "fecha": "2026-12-01T10:11:39.000Z"
   },
   {
-   "titulo": "El precedente de 2016 y la \"llave\" del PSOE para investir a Feijóo y dejar a Vox fuera del Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZW9YNnYtbWNWRFJ3VzNTOG90LUpUMGd3UGNzUXBEMm52YjZQSVRqMmpDQk9mTVNfQUJSaDFjY2RLZEhra3FaRmRfMWZ0ODI1bWV4QXpjN01vT3VRMEJmZzBKQ29ESGdXLUdMY01XSlNnR0t6bW9EYlQ0UWRfUUdhLWVkWFZQWlFBYXpCOEswVUhrdktOOTdxM3lkR0dRY0JZaEpwZ3lsQWlvOTdJRFdUUDJaQVQ2MERQNU5GOTZjendRNnk4U05LSnNEVENWaDBHYjYtcF9PX2M2NUpDVWfSAd4BQVVfeXFMTlFfeTZOTlFoYUZpRXJTLWJSRGIzbmVQc2ZLaWtkVWw3Vi00aUtGMHJ4MzRJeHk5V2hpTm5LV1k2NmRrOVdfQUZzeUo4Z3dVZ1lySVM0cTg0OUwybjhfdTgwNWRNVU5hcDRRTE1SM2ZSMFdldHZMM2RuRXZZQWFtWHg1ek1FR0hnU0w1WW1tVENBdWJIekpLX2dhN2JyVjZwN1FUZ2FMVUpqeEpIUGRFOS1UaXFFWEhzVGhwWlBpX0FpVXlpTmhHajhiUmx4N1hyaHJFeDJmWFpIQ0pIeV9n?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-01T09:43:10.000Z"
-  },
-  {
    "titulo": "El voto del 29N por sexo y edad: el PP conquista a los jóvenes y el PSOE resiste entre mujeres y mayores de 65",
    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdzlwTUxtVkFGV2dYc20tX0tqLXBiMDQ2VWk1eGlsMUd2NS1kc0wxLTk0S2VnVlZrMDlGbVBiN010WnBnMC1OOWlZbnJva2ZUUkFPRG5tT1BNU3dGMEM3dlJ5YUo2WU1HWHRrc2MwTlZfb2dCYloydTExUlRsWUZkektfQVlaUzlfVGRj0gGQAUFVX3lxTE80Z0ZTZVJ1dWpVQ0tjWlF6NzMtWTFib2stbXMtbXhlLUFfdFFmYmZyV2toZjV1WUtqQUw3X2pxRDZBM1plNmVyWEc5ZlFmX2FjdHVPNkRtVmFLM0daUENBYjJ4dHlmNzgyejNpbi1Sb3drenM5QVZEMldRUTF4VER3QXg4SndiNnNHZFZtdmQzTg?oc=5",
    "fuente": "Demócrata",
    "fecha": "2026-12-01T09:15:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España: de 1977 a la victoria de Feijóo",
-   "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USkxQc05Nelo3Z3c4Z0J0cUVjM1lIV0kzUWtfNWtBa3dXTEFMdzdScFlZTlVsbkM0YUY4a0poNE9rdElYWXYxSEhiLXhob2hfaFZZSkwwXzlIS2xiaXJ6bnF6WkpEYlRlcFNkdkVpMWFhOUQteVE?oc=5",
-   "fuente": "GNDiario",
-   "fecha": "2026-12-01T09:14:41.000Z"
   },
   {
    "titulo": "Canarias, calle a calle: el mapa que muestra cómo han votado tus vecinos en las elecciones generales",
@@ -1960,6 +1948,18 @@
   {
    "titulo": "El abismal error del CIS y la dimisión de Sánchez ponen a Tezanos en la picota",
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-abismal-error-del-cis-y-la-dimision-de-sanchez-ponen-a-tezanos-en-la-picota.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "Sánchez se va de todo y del todo; no habrá tutela",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/sanchez-se-va-de-todo-y-del-todo-no-habra-tutela.html",
+   "fuente": "El País",
+   "fecha": "2026-12-01T04:30:01.000Z"
+  },
+  {
+   "titulo": "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
+   "enlace": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
    "fuente": "El País",
    "fecha": "2026-12-01T04:30:01.000Z"
   }
