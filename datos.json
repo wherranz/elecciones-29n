@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T22:18:58.713Z",
+ "actualizado": "2026-12-01T22:19:14.491Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1892,6 +1892,12 @@
    "fecha": "2026-12-01T16:13:12.000Z"
   },
   {
+   "titulo": "¿Qué hará Pedro Sánchez tras dejar la Moncloa? Estas son sus opciones de futuro",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVktsbDU4aGktUFFkU0JNb2dWbWE3bFVEZFU1eVVMd0VWZzFQRlZkaVcwYlVEMk1TT25xZVRsMGVaX1BjWkRNYmJxYm9ETXc5eGViWG9KcWZkTDBGZk05QzRxQlhPSnI3ampmSGhuY1FWNk9GeDlzVUtLYk9ocGJOTGU4ay1kMnVaZkU3VS1DcXRXU1NMc2ktYTd1dlBPVjkzTHBNZ3h4ZURWMW5uZ0FGVmFmdVUxUE1sOGJ1VXBsWG5MNjdybDdOTTVEUEtpRy0yVG9lUFlUVFhhMDhU0gHcAUFVX3lxTE1obnVjblRRd1ZnM2Jud3REOW0wM0ZGZTZXN3pYXzhaTjVVb1pCRENWcm1TVDhrci12aHVoRkRHek1rV3E5SmtVRW1zcmlBcVFWSmk1ZHgtbGlHekliMTI0MkUzQ3RCbnluMjdPU011UmQtUXdLaXg5c3c0ZkY5T0daZGI2WVhkejMySFNDNktiMm9pOFZWVkFyOTJxX3E4aVp1R09VcXhreDNSV1RFcm84bzktVHNWSExMSTJFaTJXNU94YktqV3Y0UXBFMGd5V1JtY25hZEFyaU1VaWQ?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-01T15:56:13.000Z"
+  },
+  {
    "titulo": "Elecciones en España: impacto en las comunidades autónomas",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVZ5Q2JfZlk0c3p5Rm1CSUgwZGgxRkVORlJaLUYwTTV5OGpuLW1SX3ltNG9sdXA4M1JLUUpsYmpQNmZMSmcxRVo0R0J1ZmkyajJNUFZySFhSUnNEWXAzTVk2Y1pxVXY3ZGkzeW5TR2dkS3FBVFhlU21MNmRWdXRid0NfcEt4RnFoVWFzcElPNVMwaHlzUW9VWXg2OUpMb0E?oc=5",
    "fuente": "Morningstar",
@@ -1956,12 +1962,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUGxFeW5hV2tSZmlxR1NjMWpHN3ljZE03UF9OcG41ckVCSFFkWlJoM3F4V3ZhSk4zYURGaloyQndGUlliSi14cnZlYXJ6M0hXX3pkNWRRZV85bGFFbGZka3QzV29XMmdyVmduS1JibmlPajcxV281MnJ0Mnl2bnZLSkRPNVVibTlJRFdTOGFGOUVZeVgyaHQxNnk5Tk1uWTZHNUlKUlBJOC0yUWxEQVpSNkdOSFpKWGtyaWJzUFM0RWstVmdYX19teFl5TTJpNFRuQ2ptcVlDM0M4ejJGX3pqR1ltONIB4wFBVV95cUxNR3A1eUFEWVpPbEVKa1hWZk1zM0VxUDJfUG9OR09ESnRsM2p5Q0xKdUxQLWtpNUFGWGpHVFZvNWVNS29rTkpFaGpialJxZ29HRWZuVkl2bElTd2dGNFVpdEo2VGJ0RWRJSzhrVmhveUFaUHNVN1RESElPbXM5SjR5b01VR3dFZjEwZ3h0YmpYbll5dU9YQ2pnZXhzOHJRZXgwQ1FXZU8ybEhhVlRuaDk2NHliMVlxMkhjYzRKYms0LUJEQWpaMTNtejgwUzV4SGxpUThHNW1MODF0T0Z2empNUmtEUQ?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-12-01T12:02:52.000Z"
-  },
-  {
-   "titulo": "El siguiente (y difícil) reto de Feijóo: lograr los tres quintos del Senado que le permitan renovar el Constitucional sin el PSOE",
-   "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNdUgyTHZNN2pvSDhiX0lCdjVna09BV05pMDVhQmNhZ29nV2Jfb1hQYkFyT1VoQW9tLURfVF9SS1pOYXdIWk0tZ3VPYWVoZElrNTZIQ2psekE0X2pEQ2FlM2x2ZEF1aFhxeXlka1NvX2N0SnpIZUFQZlV1VF9ZZmk0QWxNdzA3YUVNLXpmNkxYeHRtd25ncW1wT25lcjBveVNERU9qWHI3VEs3NzlmNEZEZTIxS2VCWDNUbVlZNUtENG85eFZjRHVBWnVhRXNxYU5PNVdfTFNPUXVWUmg2RTRWRHJLcF9yNF9GNEZMWkE2eUxIUEJ5THBxbDczc0xoY1A5ajQ2QmdtTFFfRW5FellOaUR2bkRsUnNu0gGsAkFVX3lxTE8xakJRT25lTFJiV1owODVuTnZzSWxSWG9RUDZsNGhjVnlSUFZtbDNzUXlHUUpOdEZyMDlZYnJMNjdhZUI4SmtPYUU5VVBPNVh3aFNpRHpqZFFFZG4tQzZiR0hnaEJsSS1UVjl4bUo3ajlNMXlET3FMRHRVSHZjU2xlQlF4VWdvMUVTQVNfRTFqWE5XUnd2TXpNbV9ZV1RfQ1NveEt5bDg3NEZSSXhWQlNlaWtLTlk2LVN5Yk13dzRJRWdJRnIwenppdHV5clRoeXdBM3NFSEZEQkJfUnFZR0M1RFJBd3NNaC1iZ1NTTC0xMDdhWnBMd0p0RGUxc3FVTDZSVnZwZ1NzR2xJWjgxUGF3cmFNYW1YdWJxc0V3UzNFeUJBSVM3TUZITVJySw?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-01T11:15:25.000Z"
   }
  ],
  "partidos": {
