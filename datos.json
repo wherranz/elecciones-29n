@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T00:00:47.331Z",
+ "actualizado": "2026-12-02T00:05:50.016Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1886,6 +1886,12 @@
    "fecha": "2026-12-01T13:44:22.000Z"
   },
   {
+   "titulo": "Elecciones Generales: Encuestas, Noticias y Última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ONGl1Z1J4NzQyalRycXVOb1A1NjhkZkpILVpMQl9BQzgzT2R3MzlmZE1JYS00QmktcVZrYUxkNU5SV01KQXU0M0VSaVM3NHFDZHE2Rm5EN3gxdEYxZ0Rfa0N1dWNQdndreG11N3ZWWQ?oc=5",
+   "fuente": "ORAIN",
+   "fecha": "2026-12-01T13:34:08.000Z"
+  },
+  {
    "titulo": "Sira Rego dimite de su cargo en la ejecutiva de IU tras el 29N: \"Confío en que cada uno asumirá responsabilidad\"",
    "enlace": "https://www.europapress.es/nacional/noticia-sira-rego-renuncia-ejecutiva-iu-29n-mensaje-interno-confio-cada-asuma-responsabilidad-20261201143251.html",
    "fuente": "Europa Press",
@@ -1956,12 +1962,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fOWoyQ0R3aHc4ak5QV1Z1b2lzZVJ5SE9WOGRYQkZlaTQ1d2JnMDJrRXEtTGEzeHZJV3BYc3dKOFZCOGh6VjVGUDQxcVNXU3ZiNlZyVFBzcGIzRHRq0gFiQVVfeXFMTVJiQk53akhqb2lBZUxOYVpaT2ZCMHFiUGx1YnMxcnFoWEhQU1I3eW1jbFk1SWZ5bmIzeVB3OGE1dnFLc2dhNEdjWXFyd3hjbzRjaTZUYXkwUmc1U2dFWjNwOWc?oc=5",
    "fuente": "BBC",
    "fecha": "2026-11-30T22:39:52.000Z"
-  },
-  {
-   "titulo": "La Pobla de Mafumet, uno de los tres pueblos catalanes donde ha ganado Vox: “La misión era echar a Pedro Sánchez”",
-   "enlace": "https://www.eldiario.es/catalunya/pobla-mafumet-tres-pueblos-catalanes-ganado-vox-mision-echar-pedro-sanchez_1_13706564.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T21:20:23.000Z"
   }
  ],
  "partidos": {
