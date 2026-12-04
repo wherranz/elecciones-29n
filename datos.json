@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T20:54:28.982Z",
+ "actualizado": "2026-12-04T10:32:33.069Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,64 +1784,118 @@
  ],
  "noticias": [
   {
-   "titulo": "DIRECTO | PP y Vox negocian el nuevo Gobierno y el PSOE prepara la transición sin Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWEwZXgycTBnalR6c1JlcHNlLVZoX1RhQkt3MGtuU19IZ3BnTUFEZmVRS3dDeXJkcnUwWENEcU5seVUxVWV4LVVEMzZudGtVNVVtM0tXTGFZc3hWa25jRGQtZjJJNDdVTjB0Ty1WVUJYZVhlTUR1dmsxS29fZVotNDlFZWJhUmZpcUk4RVd1REJfcGpjemZjU2hxTWttMDJDdjZ1T05ON3NYNjkxUlItSGQ2elg1bGdOQmh6WlpNdzdCdUd2REJoSEZRTEo1bGJOR1FV0gHTAUFVX3lxTE1QWHhaNFBrS0ZDaUdCQkpIdjV1Z211MW1pNzkzWkNSTHNnRWhZaVlQcjRhOXhSSEQzbmZ6Tm53STNSOHhzcERuVXdJLTRHR1BhUkM3b19ZakFsaHZKRk1kUXdwamFJZElST1lMdWxCc1JIMk9DTmV4UTBNV0l5Y1FpZVh1d3U1MmJQenlITWVkN3RqNVFPaWZKN3IxNnY5SF93ZEtDVEQtU1pFalNXVFJDRGwxNXhtc24tcTh2U0NOSTF0UmE4eVpDZjJ2YTExaG5ob0k?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-03T20:50:22.000Z"
+   "titulo": "Última hora tras las elecciones generales del 29N en directo: el PP prevé que España tenga un nuevo Gobierno en enero tras las negociaciones con Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdmxKb3FxX2dVSUYyOHlmeEZTU0RWaXRsOGVZczM2b01DNDdTZVFrYktiRm1hMl84bHpneU90VkJQYzhJTmU1Z2NNZkN2MHpfT0hvNFp4bmtkeG5CeGE4ZXBrNWdPZko2LXU2cC1idG5ZcEVHX0xJYUpKSDVRRHBFZVdVcXJFeGl3NlpDTG9xZk9NR0dJT0x6dXh4cHJZdjFVbDhTeEV1R05zNlRBT0pfLU05SnUxSGhneUN0Ym1raVlPZFRfbkstSXhvQVRVaXV5MjRMQldXQlFNY1JpYmVkS3laRWpNaTkwOEViR0Z2UXQ0eHd2SXE1NFIzTHJkTUd6RHJRZjF30gGGAkFVX3lxTE81ak5zY200cXZiaWxYSElpbXlwTi1tRHR5c19BbVQwTDJxWjh2NjdLeXNYTHpYVHRkT3BLa0RiZjhnMFExMEwyOGpfcWswdDdLOGlGZnktb0hXZzQxZ2x0MEJLZ0d6bk5oSUZwaUlKelh2VE1MSENaMmMxM05UbUlKeURieXZZcXRFNWJTZjliQUpPSDZwX3UwNERNNGJlVmhDaG5wOXVsZkJFQWhCeWdRdi1aOGFLT09rQ0ZsUFlaSFNqeW5QSmJtOWpBT3Nud1dHV1o5aXJLUlZoT3h1TElibV82SzI5MndjUGg2cGlxYjltU3JLNFFoUWtaNDQ4ZGVYZE1WOWc?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-04T10:30:22.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Ayuso carga contra Pedro Sánchez en su libro",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSlNnSUUwTGdQeHhEc2xONlB5Vi1zTktfQW56bzgxQnJyeF92QzRBLTBPZUJreHY2ZlZNWXh6ZGhETUFJdl9PTWF5ZjhUdGVlcGxCSTRnRl9Kcmcxczg1UU9OeXJGTWRjVk9WVnBtM3lUbWs0U0ItN0xmRzdZV3FHQW1qNTlyYlJNYVl3NG5XT1BTdUpRek9wcDIyVzdOdENnTGJZSW9ZOG1FZEEwankwTHlYSDdHUjV0U29sTmpzaVEyaW1s0gHYAUFVX3lxTFBBV185MGRBWlYtTFl3LWp0bmlyTF9jd1ZzQ3NETzM1LVFuWU54MmVBZ3o4VUJ6ZE5hcUZoTkxMSGxrcmJxTFBzc3NNM0UwbGJwX0Fvb09ZQjdBdDZEQ2QzUTR6YXdhNmYxcW9ScTZyT21ZdlYwOFBGZXZRWTBCN0Z0SzVEWUJPU1NmYXpvTnp6MC0xS0hlOWxiNEl5MDNqYnJ3TWhBa0htNk9QbWkxRVp6Q3FBd0xZUHRSZHVRWk9iUGxwRk5EWVlYcl9YZ1RnQW4yQ29YVTMzeQ?oc=5",
+   "titulo": "Última hora política tras las elecciones, en directo: PP y Vox evitan hablar de sillones y negocian un \"programa político\" para tener un Gobierno \"cuanto antes\"",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0RmOEMySHhUTkt5OURuS1JocUpaYS0zZTVfZHJvRzNXb044UTR5d19vQVJVMUtCTXhSQlYtMG5lQnV4ZEFKbXhIZnJmS1pNTGdjbnlUcWFEX2hkT25nSy04SWRIY1VyblpkTmN6Y1JfeExuTkdtRzZhSFZzc1JxWnpnSEl5NG9YSTZYbGFyWWRiSnltakExc3pOcmh6YW5BYkJZRmkwX2NUZTJ4NUh4Z0xR?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-12-04T10:23:00.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Ada Colau defiende a Frente Amplio como alternativa a PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmdIY3ZWMVIxRzJsdlk4R2tneW5BSkNoanlIVVE2UmZlVE5iU0lEQjRpUUNLbHRIYjdMVzZOVURGdVVXemhzTnNIRzdGM3AyQW5jZkVFcDVJWGplYktnb0h4Sl9SSG00MEROaWtPdDRaZGN6U0VxcElYWWQxbTJjbU1LSDlfRHA3WElZOGZQb2VES2hlQm1HaDI1cDZtV2NNbmJTWXhaNEVnMmdkTDNJZElrbjE2VWFtUTlxckNLWF9DeVNOZlFqZmxWSnFTck8zNEQxd2NqYkZmM2RM0gHwAUFVX3lxTFBHS05NeTZmbUxqQzhLVm14QkVRMzJXNHpfWjRuQnNOdXNLWVFVNGpCNlFDZHhRc3I3bnRkNy16ckRIMm5CZmQtQlJwZ2hQYm5RNlFKQkswNmhrRXp5YUIya0JNdEl4eEJSVjF5MzlaNTR6ZzhsT1AzMUhBQVFEN2d0LTFncF9XUjNhNjRBWDRGbmNWa0ZISHZGTjloZS05THZOd0tEYVhzUnppMkg2bDllaXpGTmhHM2E5elozdmNBcWZrT000UV9aNGJtdXpJTU5BREQ4Q3FCQjc0RFVJTWZTY1hESkxnUDhsWE56RHJweA?oc=5",
    "fuente": "Diario AS",
-   "fecha": "2026-12-03T20:45:01.000Z"
+   "fecha": "2026-12-04T10:20:00.000Z"
   },
   {
-   "titulo": "Reacciones a las elecciones generales, en directo | El PP afirma que se están investigando \"elementos extraños\" en el aumento del voto al PSOE en Melilla y estudia acciones judiciales",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTy1rOWFMTnJkU3h3VUhMcFpEd2J4MWprWTZwazRDMVUxa0g4U2N4Q043MHp4QWhUUWwtUmY3VFpwZHJvWG1NV0hmOVB2VU9BVHVRU3NqQng0eXR5YjZfTTRsMFY0VzFDQ3dNY1N4bGZ6eU9SMkVqLTlKOFVHTEFWWUJjRFnSAYQBQVVfeXFMTWczdkMxRFh6V2R6cnFZQnQyTUtULUxpUlp5SU5HcGFUOVJYNDU2RlNSeF9DZXBSVXVyeHFWdU9XTHhZcGJ5M0Vpa25HOFpPSkFaSXFsaC1ZZnB3Q1pvS3M3dEw5R3ZwdHlpbXJGaUlfMERfT3V0Mk5OenlCUDJFa0w4b2xH?oc=5",
+   "titulo": "Reacciones a las elecciones generales, en directo | Ester Muñoz: \"Probablemente para enero ya haya un Gobierno\"",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZkh3MC1keDJ3S0ZzcW4tTU1BaXBLWFRPQ01VTXR6NExqNWJ5cHF5cGo4eHlqX0xKdVhud1I4NmNXdy1FMFdrc2NvZUZYRTlZUnhCRGJEeFQ5SU5ZU2tnMTBBYXVOa0VkUG5lTVVfbGEyYVJMQlFndVhwZ051cnNkLXFBSGLSAYQBQVVfeXFMTjJGempnQXVjVDRCNXpuenVCay1ZUTlKcjdZaDF5eTJ6SXVXemFvVTJTUXNJMFBJNkw3bC02SDRldWlObThDdlhzSG90RVZIRzJKODF4ZE5yQmFoR1pYUGdlU2xMbC05bXdxSDI4UURVb3otazlnYndjRFZSbEV6Mm92M09K?oc=5",
    "fuente": "El Mundo",
-   "fecha": "2026-12-03T19:55:26.000Z"
+   "fecha": "2026-12-04T10:15:56.000Z"
   },
   {
    "titulo": "Elecciones generales en España 2026: última hora de Feijóo (PP), Abascal (Vox) y resultados, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGVJbjg1MEZHSVBnemRIR1REallLaktpNW1aRnJOa2JHNVFyM1dnb1RkY3Vtc0JxTzU3N2JCSVBpUm1ZWVc0N1FVdHhXWlZqZnVDT3hlQ0MzckpBYTBKOTVHRjhoNHJ0Uy1XYkFsSGdvTl92UzZBZVAxQmNJbmk2bGs2aVc4NjVBQ0VLLWIwVFJOUWktaGROMFRINk1KSTA?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-03T19:44:01.000Z"
+   "fecha": "2026-12-04T10:13:00.000Z"
   },
   {
-   "titulo": "Elecciones generales 29N, en directo | De la Espriella invita a Feijóo a visitar Colombia para relanzar la relación bilateral",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOelRUWWVaVC00VlIxUTJVb3BIZG1lOHpVRTZlZUhyZm5tNmZZMGhITlo1RW9EMjJ4Ykw5aFdqcGRzaEF0cGR4MlRmNGxqNjR1OURJbHVlMlhsR1U5NUFlUmxvM1ZoQ08zc20zUFhCaEw5UERQRFFnemV4QVBSbEFNUWszZTlHYWpMSWRuZENXSmRQM2lUUUU3N2IyZXl2c1pNcjBlRWE4QXFzLXN2OFVOajQ1SjgtS2xCcDdhWEU0Q2xCajUwVk5vTC1RNNIB3wFBVV95cUxPSXVMUGpGMDRMNWF2TF9TbDdRenZHNUJDZlhiSmZSLTRJTWYwSVFSSTZHU0c2YzN0bF9oV2NQWFlGc25aSjBRc042REo0T2pJMjBlU2NqMUxkOXJzRk1kSVdVMXpHcUowcXRLb195R1dhbFgzU3c2RGpFTmtZUFM2ZllfOEJzS3JqVjZfTnZZSlBOam1YZ0J1bTRPNmFHSll3eVd2c1ZXY1FCemJHZVJnN1hvbDRjQjgyV0tONGdkVEo5NFBhMGpxaWEyeXNLNC1yQ3RCZndaNjJxMDNvanZN?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-03T19:00:21.000Z"
+   "titulo": "DIRECTO | PP y Vox negocian el nuevo Gobierno y el PSOE prepara la transición sin Sánchez",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHVCTEVUYnpROTdEdnc0cFI3bkp0RnlMS21Ya0NtQ3Focjc2QmhpN3RpMHJYOUtOM0ZwSUNxVExNYnBUV3RYNElWZlp3UU5mSkNCWC1hMnljQTgzTkNQRzA0QU1zc2lpRHp5R0J5YXBvZUpPZkw0cXJZYjQxQTE4OUtaLTJER1gzekJPUlZQdGdSSEUtZ1VMRFhKLXd6N0liN2pzeFJDazlYZDhYcG5zYmxjVXBQUGN3Nm9WeHZfdE1MdmoweENaTGdJVFpQcmt0SUJZ0gHTAUFVX3lxTE9uZUdRRS1xRjl3RWduTmZrSEpDTFByV20xWlJHcUl6aVJsWW5KWEpFX1AxaU4zTzV0VE9KaFMwZTJodTU5dmhtS2FJQ1l2bU9mMDgxSURVM0pzTW5ISHBmSUF1VGVFRGRzM0NkUnhxYzV2NFBUZDhtWUZFMmt2bFhLV1c4MHQ5RXdKbVZtNjRiNlZoWjhOZ2wxdUFaVHFZR05yZzh0d3FrbDl3cFJKOXpzMmpwZTFuUDNEQ2xmYXZWSUZCckw0cnltRVhBaHhmaGpmem8?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-04T09:54:28.000Z"
+  },
+  {
+   "titulo": "El PP de Melilla llevará a la Junta Electoral \"anomalías\" en el voto del 29N y valora acciones legales",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-melilla-llevara-junta-electoral-anomalias-voto-29n-valora-acciones-legales-20261204104820.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T09:48:20.000Z"
+  },
+  {
+   "titulo": "El PP critica a Marlaska por \"atacar\" a la UCO y no \"dar explicaciones\" sobre por qué Sánchez aparece en el informe",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-critica-marlaska-atacar-uco-no-dar-explicaciones-sanchez-aparece-informe-20261204104256.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T09:42:56.000Z"
+  },
+  {
+   "titulo": "El PP dice que dar estabilidad como quiere Feijóo \"pasa por PGE cada año\" y que habrá Gobierno \"lo más pronto posible\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-dice-dar-estabilidad-quiere-feijoo-pasa-pge-cada-ano-habra-gobierno-mas-pronto-posible-20261204101204.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T09:12:04.000Z"
+  },
+  {
+   "titulo": "El voto CERA entra en juego: estos son los territorios en los que puede cambiar el último escaño",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX19xdEpXQnhNZEJra1RYUWxKdjVsU2dqWE5xcmVCMUV2WHNhaV9CYUdUeXZGUFBGRDRzZmZuX3JFQUNDM1ZFMXBaLUlhTmRCWXlybGpkeDVyT2Z6Q1k3YktmMlBBMENSOE9ZSU9CQlQ1d0lvd29wbV83dDl5aU56TkNFWDZkVjBuekVLTWNqcHZEVkZpejhROElmYTg4S3N4LS1WcFJZNGxwNmMyMmxXX3BfdnE1MVNXU2JpQ0Vkc0h3elpmZkVTVUJ0cjU5UjBseEJGQmpVeWfSAewBQVVfeXFMUGc2ampES01qMDBBWWU4dTg5eHl3WTFwYU5LcEIwdlRJWnYwb3JpU2J0V0hZQlI3SndJQlkyeTFZRkFyLXFDYkRwZzlNZXMtX1dnZzVsSFNxSTUtSzQwdjhWUE1XUDhWYUk3dUgzd0xkekt2TGd3OTI3ZmtxMnVaei1vYUVXVFdSOWJ0aDRNMWxFR2JDSWNObjZjT19rR3ZUTlRYUGFkSXc4LTZpczVJbEoybGVmbDlWNXRCWG5nQXVKMy1pVGZLUzJRWS1yb1VNT0k2cEQtMTlHWEFaa3J0aHpweE5OenRIcjRqTlI?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-04T09:08:05.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-04T07:31:31.000Z"
+  },
+  {
+   "titulo": "Última hora política tras las elecciones generales, en directo: el caso Leire Díez, el PSOE y los pactos PP-Vox Copiar",
+   "enlace": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-elecciones-generales-directo-caso-leire-diez-psoe-pactos-pp-vox-copiar-20261204082856.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-04T07:28:56.000Z"
+  },
+  {
+   "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93VEVrVGhtbkhIWTZTZVpHR0NoWkl4NXRXTHJtckRhV0NQME50TVdkZ1FkUERLdjJzbEhwVEpRTnotVGNQb0gtbkU0X0RFVThHNHlBTk9YdVFFY0Q50gFiQVVfeXFMUFE3RWZRMW1FZVpnMHlfai1OM1ktV0lJV3IyQTk4VHIxS3pQb1hyZE4wRld5dFA5cXFxSUJDa1liZWs0aEg2dXd6MlFxQXRvRkt0eW9aZDVLNWxzUDBDN3RrSEE?oc=5",
+   "fuente": "BBC",
+   "fecha": "2026-12-04T05:07:46.000Z"
+  },
+  {
+   "titulo": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+   "enlace": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+   "fuente": "El País",
+   "fecha": "2026-12-04T04:30:01.000Z"
+  },
+  {
+   "titulo": "Arranca el recuento del voto de los españoles emigrados: los escaños de 10 provincias en vilo por el CERA más abultado de la historia",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2dURWhueHBXaGlOdzV4bjBQeFBJSVBnUXN2YW8xakpNRldXM0oyX1ppVlhIaEtOMTNLNDdVN3dkdEI0THozam00NzNob00wdkZ6Ykt3RWJRUXZwTzhiRWxiNWFwSGtmWXlsOUZ3YzJ4TFZSbFBseUFneHVFV25hX0tHVGV5UXc5c2tjU3p5czZwdllZSXJlNkZ3NzJaZ29iMUkxRFp6X2dVNllCdF9HcDNqUHNnVk5jUDZOdkhjMmRpTjdOa0lxZm5kMjFaU0dEeEhzQ2FCYXk0VUJUaFFpN0MzQjBtVW1wVlA0VdIB8gFBVV95cUxPNERvUUJlRXAwMGI3aTZtdHZxbm1HTjhJRFpCUzNvQnQ1M3Y3a1h2RWRUdjcwVXRnLTZ5c3VqWHJtTXRsb29ZX053b0ZtX2tQZGlNbjJnYUlrOWx0RjlfU21oLW9NTVlfNDM0aVlvdDJISzVfWlF3cUhsNWZiS25vOGJZSTRsbl9LTkR0UXNEeGs0LVhFVTBNRGMxbmlUalJncjNseG9QaGN3cXBPU3NhR0pzU29hTTYwYmVpc2RXLVJpWTdFUF9pcmNXdjlCdHJ0WWxPcEpaN1ZHMkRUUWU2YS1udExTS0hvZ3RjNEtqbnI2Zw?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-12-04T04:01:10.000Z"
+  },
+  {
+   "titulo": "El Supremo corrige por segunda vez al Poder Judicial por nombrar a un juez con menos méritos que la otra candidata",
+   "enlace": "https://www.eldiario.es/politica/supremo-corrige-segunda-vez-judicial-nombrar-juez-meritos-candidata_1_13715566.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-03T20:58:07.000Z"
+  },
+  {
+   "titulo": "Las derechas aprovechan el informe de la UCO para redoblar sus ataques contra Sánchez",
+   "enlace": "https://www.eldiario.es/politica/derechas-aprovechan-informe-uco-redoblar-ataques-sanchez_1_13714655.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-03T20:58:06.000Z"
+  },
+  {
+   "titulo": "El Gobierno de Melilla acudirá a la Junta Electoral para solicitar la repetición de las elecciones del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWV8xdllMU2JlaENWRU04VGtPVlN4VFZ2NkZwRDlmQUM5TXVJSW1ZLUxQMWpRQ1dxRVI5T2xfYzdlNS1SVHBhSEdvN0U3NEluX1lRdUpYRTN5MDJjWlBkY0diV2xTSzZnNzQ0YldCM1BsTS1EVXJwTWI4WTU1V1d3YlhSLVFLdVkzVWZhNjNFMllMMElmR2d3Z3R6TDVpeF9xYzVBMWhLVlBTWEdtMDlWMUkxbGQweFlDNldhQ05ldng5Znlna3lFUTln0gHPAUFVX3lxTE1MVVQzYTBzWDBMZ3ZUd2ZFc2djeHhrakFPdzFKa2ZZVE11Q0JvWnlzZWV6NTFQQVNFRnFKZ2c5anFBb2pMZzVNbjNSVllhU3lXeTUwMzU2RzgxZjJubkpRWUdnRWYxd2ZDZmNwLUNyTjhHd0lOdkh2dXVMaVBzSTRJbUlCQmZ5alJfOGRFNWhCNk9qbFF6U25oZGJ1RjA1X0FUTjcteXhrQVdlemxjVUNNaFowaVlKRU04QUxOb2hZcW1GRnh5UzdkSkx0NjlZQQ?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-03T20:56:33.000Z"
   },
   {
    "titulo": "Elecciones generales 2026: \"Te cedo mi voto\", la campaña que la Junta Electoral ha remitido a la Fiscalía",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY3kzc0Q2dHlwSlhLOUtUOFNKdmtCTk9Uek52WHpOX09zN1B6Q0NrRFNhZHFhRnQ3aFIzRU82UUI2MngxZjg5Qy1nVmtLZzNkd3VmZk1RSTd6clhxbTR6aEw4LXRHOU9uOGM2eGV3ejc5WFlVdURUaFdOc2V0QlR0azJRWlI1WFotdUZWYTlFTWlsakNZSndKc1BBeExBcUN2enBPNjF1QkZtTjdqMUJjZg?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-12-03T18:19:23.000Z"
-  },
-  {
-   "titulo": "El presidente del Senado espera que la investidura de Feijóo sea entre el 15 y 20 de enero: \"Es un 'timing' ambicioso\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-presidente-senado-espera-investidura-feijoo-sea-15-20-enero-timing-ambicioso-20261203191235.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T18:12:35.000Z"
-  },
-  {
-   "titulo": "Ayuso se presentará a la reelección como presidenta del PP de Madrid en el Congreso: \"Lo hago con ilusión y compromiso\"",
-   "enlace": "https://www.europapress.es/madrid/noticia-ayuso-presentara-reeleccion-presidenta-pp-madrid-congreso-hago-ilusion-compromiso-20261203182239.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T17:22:39.000Z"
-  },
-  {
-   "titulo": "Última hora política tras las elecciones, en directo: La juez Tardón imputa a la número dos de Interior en la causa sobre la entrada masiva en Ceuta",
-   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3c0Sy0tbUhpa3Y3UzBDRWVsME9HemR1Y3FUVDBnLVlXYVc2NGZiZGhOV1o1ejVVdUZmMTFQcmZsd3o0R2FHb1Rod05xN1dNQ2tsdWZBaEFNTlRYZWNZb1E4VUUtREJGMG1KZW1jMlFXMTVmTllMVWxQbE1SRU9lT0dTZC10WWhiVjRRT1E0N1Rwb3huQjFMSG55Q3ptWkstZldIbEY5NmVvTm10dmN1Mjhn?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-03T17:08:00.000Z"
-  },
-  {
-   "titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña",
-   "enlace": "https://www.europapress.es/nacional/noticia-jueza-rechaza-denuncia-begona-gomez-pp-video-ia-enmarca-libertad-expresion-campana-20261203175510.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T16:55:10.000Z"
   },
   {
    "titulo": "Un juzgado rechaza la denuncia de Begoña Gómez contra el PP por su vídeo con IA en la campaña electoral",
@@ -1886,22 +1940,10 @@
    "fecha": "2026-12-03T10:49:51.000Z"
   },
   {
-   "titulo": "El día que Leire Díez y Pérez Dolset negaron ante el juez conocer a Pedro Sánchez",
-   "enlace": "https://elpais.com/espana/2026-12-03/el-dia-que-leire-diez-y-perez-dolset-negaron-ante-el-juez-conocer-a-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-03T10:27:57.000Z"
-  },
-  {
    "titulo": "Maíllo, tras el resultado de IU en las elecciones del 29-N: “Asumiremos las responsabilidades que haya que asumir”",
    "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYzZ1SWc2LVdjeDVZNjQ3NmZiMGFucVYtLWNSMERIMUZQZFRxUlg5SnExOGlTVDlPeFZJNGdILTI0Y0tVQW1QWEp4N2VpcUh2R2VNWDJQcC1xTU8xem9HNDlQVWtIMkRWMWx1ZGlCSll5ekZ1R0dlZnc4TC1kQkdDWjJMcHhHMlVrWW02cnQwUjRBRk5LSkVVX1d0YnVNOHZ4SzFuOXpSMjFsM05RTUtUNGFHQkZXZmRXS24yTUZxYmFtWkFXMExBVDZ2SGMxMDVlQmVEbE1qRGtaeEFKRkxrWUVlUWg3SFlmbGEzN05uZ0FtZU9lbFE0SlA5WVN2SWg5Y0Zv0gGXAkFVX3lxTE1JMHVRVUxlbjQ5VllfR3NXSWRtamQycFk0a0E5TGdZUDFoZFNpaEJrR0VzNWVsVXBqZU9GbEhaSzN2eGNjRlZJUkVqZ3B0Vy1lU1BKV3lJR2l1ZFlEcExIX1ZhYnFiZlliYVZqVmE0LW02Qkd1LW1hajRtNjRROXc2eHdyM0EzZzdPTXpuV0xsSWdHZVkwaENwSHdHN2l1QTZ0VXFYckhYZjhaMFZKVXZPRS1tVHRqc2ZLY0hsbFltUXpXMG9XcXBxNjM0b0tSVTNXSVduaXFzbk9ON25vNHY1OEFnUFRTR1pfZFZJMmdKTmhWUW45aDMtWmZOekliUG5FVGt4TzlwZF8xSmFTOVVfaXdmaHlSdw?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-03T10:25:05.000Z"
-  },
-  {
-   "titulo": "Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html",
-   "fuente": "El País",
-   "fecha": "2026-12-03T10:19:06.000Z"
   },
   {
    "titulo": "Feijóo y Abascal pactan mantener en secreto sus equipos negociadores y las conversaciones para un Gobierno conjunto",
@@ -1910,58 +1952,16 @@
    "fecha": "2026-12-03T10:08:58.000Z"
   },
   {
-   "titulo": "Feijóo y Abascal se vieron el miércoles para empezar a negociar un Gobierno y esperan cerrarlo lo más pronto posible",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-abascal-vieron-miercoles-empezar-negociar-gobierno-esperan-sea-mas-pronto-posible-20261203110837.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T10:08:37.000Z"
-  },
-  {
    "titulo": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
    "enlace": "https://elpais.com/espana/2026-12-03/el-unico-mensaje-que-la-uco-incluye-de-sanchez-hace-referencia-a-un-informe-de-17-paginas-de-caracter-politico.html",
    "fuente": "El País",
    "fecha": "2026-12-03T09:47:06.000Z"
   },
   {
-   "titulo": "Última hora de Pedro Sánchez, en directo: el caso Leire Díez, el futuro del PSOE y los contactos PP-Vox",
-   "enlace": "https://www.europapress.es/nacional/noticia-ultima-hora-pedro-sanchez-directo-caso-leire-diez-futuro-psoe-contactos-pp-vox-20261203084104.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-03T07:41:04.000Z"
-  },
-  {
-   "titulo": "Las 22 sospechas que la UCO presenta y que Sánchez califica de “absolutamente falsas”: supuestas reuniones, mensajes de la trama y referencias al “one”",
-   "enlace": "https://elpais.com/espana/2026-12-03/las-22-sospechas-que-la-uco-presenta-y-que-sanchez-califica-de-absolutamente-falsas-supuestas-reuniones-mensajes-de-la-trama-y-referencias-al-one.html",
-   "fuente": "El País",
-   "fecha": "2026-12-03T04:30:01.000Z"
-  },
-  {
    "titulo": "Abascal reclama tener visibilidad y autonomía para entrar en el Gobierno de Feijóo",
    "enlace": "https://elpais.com/espana/2026-12-03/abascal-reclama-tener-visibilidad-y-autonomia-para-entrar-en-el-gobierno-de-feijoo.html",
    "fuente": "El País",
    "fecha": "2026-12-03T04:30:01.000Z"
-  },
-  {
-   "titulo": "El PP promete llegar “hasta donde se pueda” contra Sánchez en pleno traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVkpPQTQ1aDdzSFZYZVVIZ0drdGxLOFk1WHRLZG1XdnpWWk0zTG5jOTVySjRjaXE3akVCWllyeXpHb0xLQUhIeHJ6aFVpY040ZWltTV91SVkxRmNpQU4wSFh5dzdzTDRJa1RXLVg3MkxJUXFkUktQNmxfT2R3SXZzMFpDdEpkdHh4bm9ncVc5aTRNNXpVclFTUHMxcWUycC1qMG1NdlRRRkN6V0pqZF8wOXpOVXdkVXhiYlBCWXJ4UzRTM3ROd1JCbHljd2xkT2o4ekZiVmpzR0h2QXd2cHAyaHR30gH2AUFVX3lxTE5LMTFHZmJzNkRqajFaODNKbm1ESmxwcnBYNlhqcGN5NW9sWTEwM1BvV1RVR3NON3N6X0pGOE1HSmk3aWp3SEVVcnVIMTQ1V3BPMmUwQWxMUzRBdGlhclRPdGxmV1VfNEhTc29pOXlJUDdZMjZtbE9XR19uY0J1d1RDbGgwNTVLSWpxWVVwekdoaUFRYzhBRmVZR0NvOVhvN0kzODBxaU1RdGhiYThETy0xeFBjS2NCTkZoamtRbFV0WENtMFdDcjNGQk1QM3dpQ2t6WXBGTEVNRURMVHFxaTFJSVp5U1pjSFdUVWxremVaM09COGdDQQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-03T04:30:01.000Z"
-  },
-  {
-   "titulo": "La UCO apunta a Pedro Sánchez y se topa con las cloacas del PP que siguen impunes",
-   "enlace": "https://www.eldiario.es/politica/uco-apunta-pedro-sanchez-topa-cloacas-pp-siguen-impunes_129_13712350.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-02T21:47:10.000Z"
-  },
-  {
-   "titulo": "Los acuerdos de PP y Vox en las comunidades que dan pistas sobre la negociación de la investidura de Feijóo",
-   "enlace": "https://www.eldiario.es/politica/acuerdos-pp-vox-comunidades-dan-pistas-negociacion-investidura-feijoo_1_13707647.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-02T21:47:10.000Z"
-  },
-  {
-   "titulo": "La UCO se lanza contra Sánchez por alusiones de terceros, reuniones sin confirmar y la 'teoría del entorno'",
-   "enlace": "https://www.eldiario.es/politica/uco-lanza-sanchez-alusiones-terceros-reuniones-confirmar-teoria-entorno_1_13712556.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-02T21:47:09.000Z"
   }
  ],
  "partidos": {
