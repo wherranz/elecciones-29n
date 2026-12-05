@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T02:18:26.954Z",
+ "actualizado": "2026-12-05T11:02:11.671Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -1784,22 +1784,118 @@
  ],
  "noticias": [
   {
-   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y última hora del PSOE y el sucesor de Pedro Sánchez tras su dimisión",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFA?oc=5",
+   "titulo": "Elecciones Generales 29N, en directo | El PSOE ratifica la comisión gestora liderada por Armengol y fija los próximos pasos del partido",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVUtlUkNkNmMzamhsVHdLV3dac2wweTNBdzRxaU5EVzZ1NlNvd3dYRkRLdnZ0RHBVZkJRLWt2Y1l1ZldOZzVZSEkwUmdHRVR4cDZYNm5rWVVOY0dtR2I0ajliLU82V0hPQjk2djJzRU5rQV93TW9RMllhdEpwak5hc09xSHBRbFJvT0xyTWo0VFdWZDR1cDM3OEkwZmRYQWREbXEzUF85UWlCdnBSN1BSMVN4YlQ5TkxscFBSek5SVU1VS1VYWTVDelJJWGdacExwZEtWV3VWZDZIOTZMMWQ5YXdrcGp2VFhE0gH8AUFVX3lxTE50U1U3YUtJbkdxUWpoOVN3R1BlOS0wZUFhTmpuSHJQMEI5ZDBGVGlwSThhelVQeUR6MXFpMjk5Z01LUFlxSnV5SFROcXlSQWdDbEo2N0lEMV85Wmx2TVNxa2lBcHp1MmZhWklTNHRrdEZzbEdsb3lsY0RwYnptVHBScFViOUdMR2tvLW1LU1RHS2h4ZGxTQkJaX0ZIcWRIcGp5U3FhbGN3X0VWSTl5S1RqN3pkUDFxcTJ5ZmZSMGd6SDVvbHVXeTNCZDdXSlBGSHNDX08xNXRiV3UzeGI0Y09naGdzQ0tmZm90WUdtVzB0UUw5aHVtdlNvR3ZmaQ?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-05T10:47:25.000Z"
+  },
+  {
+   "titulo": "Última hora tras las elecciones generales del 29N en directo: PP y Vox aceleran las negociaciones para formar Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNajNvak1OMzdYS2NrekJ3ODBvU2d2aVZKNkMzLXpWVlVJbkx3WElWZnl1X2k1UDY3X2VXR0NyU25oNGV2RllMb1ZBNGpGd3ZERUw0ZHBYRXR0R21RMjBpaEM1YWtIUWlERGtnbjc4Wk1MRk1GcDh0SkE0VGJBd2VkQVlvNVY4SjBjYVdBcG54UFJYSWdwWXFTR1lwc2JLQmw4WU1FaE1Wd2NTeVBLaDI2QlN3UlpZTHpuVnpIcGtTT3pLZVE0emxGeHRFSGswMEpGeHVvcHpNbC15SzZzTGRRNlE0RkFtQjAweGhrWWxyWk40UzV3Q0piZtIB-AFBVV95cUxNamlsN3BRVVF2WDhvZG1HWEY1QWtlV0QwNU1VREY4dmdpTjJxM3JraVliUzl6X0Zwc1BvcEYxQVp5MmRCdDdlVlYxdlZCZElnODZiZGhvaXg1WHRUOU93YTZ6VlFKc3kxVWJnd2F3cmg2N1pwN09SM3VUVDlIY1ZLMGhkaGFfbkl6bHVtcVo5WWJqakVVR210YzBqYmphVGJmWXFMcnlQYlU2RWJhUWZqeXVBV0xMVTFqTG43UGtDQzlaemk5bTJCbVZ3MkctYXFfSnJzTkpwanVZTmlYbnVGRVFJYzNjMEF1NDlNMDhuaTVsUkN6NnIycg?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-05T10:40:15.000Z"
+  },
+  {
+   "titulo": "Comité federal del PSOE y pacto PP-Vox, en directo | Aprobación este sábado de la gestora socialista y última hora de la formación de nuevo Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbEVEYmI3QjA2Wmowam54d2tqN2NCa0JraHA1MnYwckdFWlpHd1N4ZjBNelpNUUNsc3JHQ1lXOFJoZU1YTUxKQkNONV9KeW9KN1ZIbU9PVGp4RV9IX0s4LXJEZ05ybnV5UFg0d1o0aUNqUjRKRUx5dGFCVXliQzJqdVJEMnZnVVhBUE5FYlkzMko5TFF2ZWwzbFdQRUd4M3dRcERJN3MtQ2RUcDdlcWRRSHdNNDNldl82QVdPNFNQb0twVUdRUWY0eXFIVXBTMzduZlJ30gHTAUFVX3lxTE9CM01GU0JXaTE3dU41bnF6cjJKWDkwYVE5NHdSdF9ucC1GZTUwWHJCRlliOV93SnZCSWExc3VsMDBnekxWTWVzYmJCTmNFamtwdzRRbW9wSzJJaHBCZkZHVFItRTF4UG9TVTFsRDh2bTNJaklvamJESjBkQTRuVWZhUWZPRFpCeHpXbEJmQmo3akJKQzhONDVnSmNVY1pLYXNOQjZVMXllZUV4RHBCd0U3LWJSLTlPMGZTd1Jsc2tTM29ieEQtR1Utb2JCN2tMNEh1ZjQ?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-05T10:37:00.000Z"
+  },
+  {
+   "titulo": "Feijóo marca el rumbo de su política exterior con sus primeros contactos: EEUU, Iberoamérica y Ucrania",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-marca-rumbo-politica-exterior-primeros-contactos-eeuu-iberoamerica-ucrania-20261205105953.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-05T09:59:53.000Z"
+  },
+  {
+   "titulo": "Illa reinvindica el legado de Sánchez y pide que el nuevo PSOE haga de la pluralidad de España una \"fortaleza\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-illa-reinvindica-legado-sanchez-pide-nuevo-psoe-haga-pluralidad-espana-fortaleza-20261205105905.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-05T09:59:05.000Z"
+  },
+  {
+   "titulo": "La reunión del Comité Federal del PSOE, en imágenes | Fotos | Elecciones generales | España",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM0JRcTVpUWxZNzJXNG5Wbkt3TG9OR1JmZzlLbnFDTGx1OTM4S0NNTkUwNDQ3QTIxWmZJc1hPVVNMWk5xMDVYZmNiSTRaOGxsV29tZkNodmxFSC1KMkh2UkI5R1Jlbjk0Smh3QjQ2YW9QSkx2VXVvd1JKRVJQX3hMT3BiRDEwNEZNSWpHU2dobEJUYXktWEdDSHNUSXlGemtkcjcwUjdSaHhXa3IxV1VJYTVBbw?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-05T09:58:58.000Z"
+  },
+  {
+   "titulo": "El PSOE arrebata al BNG el último escaño por A Coruña tras el escrutinio del voto CERA",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjBRSEVKTXd4ZTlBRFFNeGtGVncwTWtPb2lnS3pUY29vZDlDS0dVek5HZWhMLWVINnR3VF9QN2RGU1hwYmZuc2xFVHVQYmFTem82bk5ZXzhLaHk2S212Mk5VUkxZT1RIVFJTaFRnU0JqZHN0d2I4QjNKY0J2UUhDcEUtclA5Nk96aTloaFdxa3FYNXY0QlFNemJRVFNPNWpEaVhwZTBvSGRJSEFOQjFBVVV6Rnhsd29KQjVSQXptWmlOenFxM0RVNms3UnY2VDVLaVE4MkowVUVfUdIB2gFBVV95cUxONjlobE56NktMN2JzelF2OWRyQWpGWWtTZFM2aG03a09jdkZFb1RuaUFLRUc4Q09IYnFRSjJ0RElqM0o1bGc4WWhFcGhnT2JXcjhMdXI1bEs3aEw4Z1VyZ0hqUEV3aTZZUHJ1Z2VNMGw3LVlRQ3lSRGpzNzVXTWh3M04xV2wzdzBxdlJ2NkQ0WDZmRldGYmRTTEVyYk9LQ1VBd0NfQ21ZMmRYZDRFT1JscEE2U3M2cjNvQnZWcmFzbjNGZEl3UXNsdF9wZWt3VFlfUE9vNEFxZmhQQQ?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-12-05T09:25:31.000Z"
+  },
+  {
+   "titulo": "Los portavoces de Defensa de PSOE y Vox repiten en el Congreso y los minoritarios se marchan",
+   "enlace": "https://www.europapress.es/nacional/noticia-portavoces-defensa-psoe-vox-repiten-congreso-minoritarios-marchan-20261205095951.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-05T08:59:51.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
    "fuente": "ABC",
-   "fecha": "2026-12-05T01:00:31.000Z"
+   "fecha": "2026-12-05T08:00:33.000Z"
+  },
+  {
+   "titulo": "Así votaron los jóvenes de menos de 30 años este 29N: la mitad optó por PP o Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUdBcDlfa2RVWlRGUURRYWhJdWZ5ZEYwX3FzbkVramhOSGlxMEtaNkRGUUlSZTctS0w0eF9SRXZuWHVvS0hwY1BGeEgzTUVUekNXanJTbS1OXzdFV1FhVnA3QWJ0MGRhWG5iMldWUWJmWTAya3pKTndlWVE4R1kzcU9NWHBGRXg0akJvMV91UnpfRFhZdG9sM0JDcWJxR3ppRmFQXzRQdnRVRWZ20gGyAUFVX3lxTFBtZ0UxajA2aGphWHVLNkpJcTF2Vmw1RTNiUUx1ZkE3Y1FFRmJSWkR3bzhDRF9Fd2VEcmVFdFBEaE1wUGp5WkxtbmhyRWg0Z1ZnV3htYzJ1RDBnOEtMN05MQTlLY2ZDMUpVR2tSZTIzQk5lV2FSTFp1cjd6d2NBQVppTnhQcjAwWkZ3bXRUTFBwZDFGemZiWDBHcXlsRDBYdVlDeWRQTXFGQ2lIVmdwYjNqRGc?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-12-05T07:52:27.000Z"
+  },
+  {
+   "titulo": "El voto CERA cambia el primer escaño del 29N: el PSOE arrebata al BNG un diputado por A Coruña",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkdyMjl1R0JnU2xCejZMSUIzdzZoYmFKLXhUMUlxaUVTeTIzbnc1V1l0NWlvSU00NXdFN0FqNGlvaWc4YVF1LTdCRG5zaHJaMzhFYVh3djh4ZXJKSmdRZl9HZjQxSzRaNTJNS1FncXJCbTZkRDZhQzNiRkJIWDR2SVRvbmIwNDJqZ3Y1WGxfbG5DcnpCOE41aEJaSkE5YmZnMjF3QTc3dXkxM3RweFdaWNIBtgFBVV95cUxQdm9hVXVqWjBHdlRZblFrLUVJb09lS24yUHQwM2JyTFo0Y2VKeEpISl8tbWkzNDgzeEdmNzJQdHVfSG8wV2l5VHNvUnBGWDVpbWNmM2QxWHpGMG93eF9mSERqSG9qclJkVzBIbzRISWxuTzhuV1JWaldWWk1Wa2htd3hyX252OWZHbmJWcFNZQzNrRUZIbEhkVVlVRFJ6cUhLLWpDd01fUDYxQ2U2M2c1aHFTaFFxdw?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-05T07:48:41.000Z"
+  },
+  {
+   "titulo": "El voto de los españoles en el extranjero da al PSOE un último escaño en Galicia: el BNG se queda sin él en la provincia de A Coruña",
+   "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc0FhU2FEVE9EOFlsZE5LS1h1SXYyeElLcDBOckU2V1dzNHZQUE5yc0ZhVFljc3NDVGs1Z2Y5azRxWG5IV3pjZ3lTNEs4R0VoRFZjZktBdWl4MlNkUzJRTW1KeTJBZkhyRVN2VW1RMjhSMmluTzhYUDZJaENPY0xzUHF1TS1Oc19HOEMwd2JEQXBjdzRuTDNpdWcwQnRXRWs0b3pMbnBNMnlVdzhSYjRwYnZKeS16eE9YdU5vQUh5Q0NMVUpwbmQtSWo3VU5CU0phQy0wN05kRmxLWXI4SU83dThCUm1UeDVPX2lLa20zSWlqQ2pHQThiT3VVVXc3dWVvRC1iMdIBnwJBVV95cUxNZGgxem9pY1NaX2dManp1MVkyZDI5OWVpV2RWa3dTMWNnSEZpel9VQTVkUkE5d09qX01GU2Ryd1JJUEZKN1FXbkJpTFNOR2RxdzY1c2JmVENCWUUwdDNnX1AxbENJd3ZYX1A3NFM5dkdZR0JaTzVYNTVGOW1IRXhEcVhYYnN1LVN6QVZ1Umc2SGsxZXJtOS0tbHdvWGlVTzJ1TGtfbzV4VENMalY5UjJaWFJRajJRRWZrUWJrcWdQaV9vQkREUlpya3ZQNHJjUF9HNXlYdW5MVFctWU5TYVhBdThhRTQ3dHFKZmZUaWFTVkJIX2dnbkdQQlNBYVU1YUVBdFBhRHFxS0FPZDd3eHp5SjI2Q19IVDV0M1l2X29KYw?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05T07:24:00.000Z"
+  },
+  {
+   "titulo": "El último error de Pedro Sánchez: creer que llegar al 75% de participación le haría ganar",
+   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZm5HRnR1X2pYWWI0UnktWFo0b0RkbnRmZ3Z5ZE1vTzNMVXFXaGs4RS1QeUpfeC1Rajdsd1JFaWlMVW9hM1R4bHl5YUpCSmxHUEZzeUl4ZjR2RThkS3JSRjBOTkcwd2tadW1FSjRNc3hQNEpVTllWUkFiODFZNFBfZXNJU1ItdTQzN0HSAY8BQVVfeXFMTmFjdWpSWXhEWjBveVItTVBhVno3bjVfSnRZbUY1RDB0MFhJTnhFYXRDSnFOQ0tyNm1pdlF0MXd4aFRRQU9YbVJhM0ZsS0hVVUxNWkMzcjgtWXZXaUtPcml6bUVuc1E4Z2IwUmphY19WWTNYVjZva1Z2aG02THlEQ28xVXJ2ekQ3VGk0RHdyOFU?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-05T06:50:00.000Z"
+  },
+  {
+   "titulo": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+   "fuente": "El País",
+   "fecha": "2026-12-05T04:30:01.000Z"
+  },
+  {
+   "titulo": "El nuevo resultado del 29N tras el voto CERA: 132 escaños del PP, 117 del PSOE y 52 de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEpISG0tb1gwRHdwZ25Ua0xGZlRjSExmNzlIaDUtbWhvOEdlbTV2aTlzdDlLNGlBSzFoSEVtZWZZZmlrcHd0a3BwVllrVFp1c0hoX3F0VXdhTmZDNTBBMk5sc011RjhpenBuU2NnS1FfSkxrbE5qNXZLNWF4RDhHOVI2SFhET195Nk1JeUtyQ0R6RExQSTJYNC1n0gGfAUFVX3lxTE05cVlLNlh1SFhkR3FXX0JLVGlBWUxhSWxJYTNPNTVLbmFLUlZXM2JULUoxMXI3QzByV1RKX3VkWXpQWFdrS3NQMzBSTjZnWk1Sc2g2VW9pNFN4Um42NUVSY0JRUldPMG9RQTEtQnBuQXA4Qm1JZmZ3RlpLX3pxU3cyTFlVZm1XMzFpbmo5c2xGMlVsNThCb2RHWXdKcHRsWQ?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-05T04:05:24.000Z"
+  },
+  {
+   "titulo": "Quién gana el voto CERA de las elecciones del 29N y qué escaño cambia, en seis gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTm93WnNIQVdRb3N6bUx2eEpJeGtKQ285ejRaLU40bTJrdURwWnJHemZnRkk4N3hOZlpoSzluaFZFRjl5bVNBT2Y1M3hCWHM1WGozd2x1Ujk4eHRpS3piWHhVTWVuTkFCb1BKcS02WEJYWi1FWVgteUhyNGpOLW9sSzJB0gGHAUFVX3lxTE1VYVZFclVodDV3SXVvSm9VaEFFUi01Wk5Tb29BUzViY2Z1MkJxVW1qYTNVQVBNeExaQWE2MVFZdnZzMk15bEU1emEtSk5hbG1sZUtTcWViSktKSzJJbGlxQnQ2TURVdEQwbG5nVUgtX2Q2YmtKNnJ1R2E4WUg4cmZQNzJCRXlLVQ?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-05T03:55:00.000Z"
+  },
+  {
+   "titulo": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkp3ckFzWFFaMU5uanhOUmg0LUFpaGxBdWxMRHJqYWw4dG1NMGgzaFF2U2lkWnVXSGNJOTJPRkxMb3FQdGNRY014X2MxQ2hKdmd5THpZMTh4Ym10cVg5LXZySjE0UWZpZE9LdzZVa3l5VDE5UG9qcVdGRThKRWc3MzBvNWZaQUZxN3pZQ3Q3VlVTMzhxekhXd3BSVzZhTDJk0gGmAUFVX3lxTFBpeTd5LVl3UHlTLVQyc04zdEZ4czZHRnpXSDlQRk1CeWlDOXc5amZadHZSTW5mdWtZTzdzTWVmMG5CMzctbkpYZ2FpU0hwWjlxNVJhWUlFai12YmxCZFhQdU8xWlNadlJCd2VnZkozSUNUMktDMlVQMU1MUnhpamxEV2tvVEpGb0YtZVphUTFyZ0FYSlVpcmZ2bnBsSjRtekwzS3NtVXc?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-05T00:28:44.000Z"
+  },
+  {
+   "titulo": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vUEZkT05xdHlOUFg1b0ZsREY3WHBGbmlCMzhkblNMa0dPZTk3WUlpRFd6bDZ1bENPbGJXVXAwWFdfVmQwbVdndTY1VnFTMHRhd293ODZ3Vk5SSUN4R1lUSWhmcjFLOEhTR2pyUkJuYk5hZjdzaVNLWjJB0gF6QVVfeXFMTXNPZGxZa2EzWm4tWWRZeEhYalc5MVdSVmNRc3dqWHBhR3VzUzRSclBEbGdUOVVOWGFXaXkzZjRXVXNaRGpEbW8wbHI2T0Q5OXFwc05uTlNCV3F1dHJPRjBVbXhmb3lzZ3QxTkEtRGx3WXhTNTQzMWgxUFE?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-04T21:58:56.000Z"
   },
   {
    "titulo": "Reacciones a las elecciones generales, en directo | La Junta Electoral de Melilla no admite la queja del PP sobre \"anomalías\" en las elecciones del 29-N",
    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZkh3MC1keDJ3S0ZzcW4tTU1BaXBLWFRPQ01VTXR6NExqNWJ5cHF5cGo4eHlqX0xKdVhud1I4NmNXdy1FMFdrc2NvZUZYRTlZUnhCRGJEeFQ5SU5ZU2tnMTBBYXVOa0VkUG5lTVVfbGEyYVJMQlFndVhwZ051cnNkLXFBSGLSAYQBQVVfeXFMTjJGempnQXVjVDRCNXpuenVCay1ZUTlKcjdZaDF5eTJ6SXVXemFvVTJTUXNJMFBJNkw3bC02SDRldWlObThDdlhzSG90RVZIRzJKODF4ZE5yQmFoR1pYUGdlU2xMbC05bXdxSDI4UURVb3otazlnYndjRFZSbEV6Mm92M09K?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-12-04T21:42:46.000Z"
-  },
-  {
-   "titulo": "El voto CERA cambia el primer escaño del 29N: el PSOE arrebata al BNG un diputado por A Coruña",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkdyMjl1R0JnU2xCejZMSUIzdzZoYmFKLXhUMUlxaUVTeTIzbnc1V1l0NWlvSU00NXdFN0FqNGlvaWc4YVF1LTdCRG5zaHJaMzhFYVh3djh4ZXJKSmdRZl9HZjQxSzRaNTJNS1FncXJCbTZkRDZhQzNiRkJIWDR2SVRvbmIwNDJqZ3Y1WGxfbG5DcnpCOE41aEJaSkE5YmZnMjF3QTc3dXkxM3RweFdaWNIBtgFBVV95cUxQdm9hVXVqWjBHdlRZblFrLUVJb09lS24yUHQwM2JyTFo0Y2VKeEpISl8tbWkzNDgzeEdmNzJQdHVfSG8wV2l5VHNvUnBGWDVpbWNmM2QxWHpGMG93eF9mSERqSG9qclJkVzBIbzRISWxuTzhuV1JWaldWWk1Wa2htd3hyX252OWZHbmJWcFNZQzNrRUZIbEhkVVlVRFJ6cUhLLWpDd01fUDYxQ2U2M2c1aHFTaFFxdw?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-04T21:40:24.000Z"
   },
   {
    "titulo": "Elecciones generales en España 2026: última hora de Feijóo (PP), Abascal (Vox) y resultados, hoy en directo",
@@ -1826,34 +1922,10 @@
    "fecha": "2026-12-04T20:57:00.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Ada Colau defiende a Frente Amplio como alternativa a PP y Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmdIY3ZWMVIxRzJsdlk4R2tneW5BSkNoanlIVVE2UmZlVE5iU0lEQjRpUUNLbHRIYjdMVzZOVURGdVVXemhzTnNIRzdGM3AyQW5jZkVFcDVJWGplYktnb0h4Sl9SSG00MEROaWtPdDRaZGN6U0VxcElYWWQxbTJjbU1LSDlfRHA3WElZOGZQb2VES2hlQm1HaDI1cDZtV2NNbmJTWXhaNEVnMmdkTDNJZElrbjE2VWFtUTlxckNLWF9DeVNOZlFqZmxWSnFTck8zNEQxd2NqYkZmM2RM0gHwAUFVX3lxTFBHS05NeTZmbUxqQzhLVm14QkVRMzJXNHpfWjRuQnNOdXNLWVFVNGpCNlFDZHhRc3I3bnRkNy16ckRIMm5CZmQtQlJwZ2hQYm5RNlFKQkswNmhrRXp5YUIya0JNdEl4eEJSVjF5MzlaNTR6ZzhsT1AzMUhBQVFEN2d0LTFncF9XUjNhNjRBWDRGbmNWa0ZISHZGTjloZS05THZOd0tEYVhzUnppMkg2bDllaXpGTmhHM2E5elozdmNBcWZrT000UV9aNGJtdXpJTU5BREQ4Q3FCQjc0RFVJTWZTY1hESkxnUDhsWE56RHJweA?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-04T20:49:03.000Z"
-  },
-  {
-   "titulo": "Los últimos escaños en lucha por el voto CERA: un recuento muy ajustado que se disputa dentro de cada bloque",
-   "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHhyUVRLbnBkZHVpcS1MU3dlQVNPLUFzUVlsT29CVV84N3gwZlZjMFhNbDd1cE1LV2c4anhGTURpZ1FQSm10OFlUTTI1dHRYcG1EZU5EU0dfaUxrbHNTU2J2U3lnRUNoVnJ3WVZrYVltRFg0U0VSVVNDWXFRTFg0TDBlZ1FibU1ETFV3ZDRZVGRXMzF6ejdZWEQyWmk4U2dvTHBjdUs5Vm5VcFl3bExqQmRNZndDM0RTbTYxMnF4c2dwUHVIcTgxcEN6MGlrSlNkcDlKS1FRRmppNG1nMjJFTXhOdzFQRG9xWldnVlNHWThhVVVJM1Q3UElsMNIB-wFBVV95cUxOeHRzdU1FV3hSZXFtRHU1dzNLb1E2VklhQ1hFTTZSVHIwNGdMNFNOMklDOS12R1VqNzlZVUt4dGFESlUyc250c3ZWc3BTQWhzanEyMkZIdnFGZUhZN0hUa3N4cHdETWdMa01OSFdrUXRZOGprdzctZnU0Z2p5VFNKQVJaS1VvdFpkdk1rSnBlS2pOLVF1Yl9GRjFTaE1tcUgxSWItQ1lMTlpLVE8yNXhjbFByNE5tRnZ1aDJyX0o3djFPcWlyUFFjWWpPb1FhMlZZU0x2YUVKWkd1LXhUWWpMX2xvcFYtODJkb2xza0ZqZHFQVFNSejZqNGVFVQ?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-04T20:30:21.000Z"
-  },
-  {
    "titulo": "El Partido Socialista arrebata a BNG su último escaño en A Coruña tras el recuento del voto en el extranjero",
    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQjJiNm0yMFd5SVNjSWNYOWdUVjZqNVQ1cVpvY0lDM3BYeUsyODk2eC1fcGRXNl95TFk1bGZMUUFPV2x0TUFHUzZBdVFIT1dYQ2lxbkRYb0x0QU5SQzJrR3otUjAzMnBZSzFuMUtDaVBoanU4Tkw5T3d2dkJQU0JPbktUaWFhY2xYbnRTOHMzTHF5Z2lIdmZNTDk0U0lpSGt4aUtsa1J0X040YmFDbWtnYzNNNHB2SGJLX3BZOG5wTm5tOUNOLV9iekdyWWU2ZnFINDlWenExdGFDM2ZQaUNVUzEwekk5UUVK0gH8AUFVX3lxTE1xTXFZbVU5YmdOQklXQzdvZFNDeVpmQnUweFktazlDbzc0T0FrQXRmcTBocFR4YmNwSDlDYXpKNno0VDFjWkFyQmRrbDE4ckp1bGFsbnlrWXFueFlQc2dPTnRUOGJLTDZCLXktRUc0Y0hacDVDd0F6aU94MjFDVkpMNm1ZUXdxc0RwaWZQVzRRZkZzS2liSWNESnRhb3NORWs5N2JtTk5PeHRETWJFRUxpZkY2TjMwbU53OHNoZUd0NW02M2FJYjY4Z1ZLN2VqcWgzNVBxdFpfdVZfQmctTnlONXlvc0paa1Jqb2wyeHMtcTN1SUZ3bFZ4TGNVQw?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-04T20:05:31.000Z"
-  },
-  {
-   "titulo": "Tres de cada diez jóvenes no votaron en las elecciones del 29N, según el Consejo de la Juventud de España",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VcERWN2xIZ242NjkzaUtvQVQ5aHpSakdqVW83NHFqNDczZjBUb1RVemw3emJSYUppYXBrYXBGZ3M0RW1XNGZqbzJSRU1pRGY0VEx1TGxocHZ4NFVrYTBiSE9lNkl2TFAxQVh6VHkyRlBQRXpiZmtweFQ0Ukx6aFU?oc=5",
-   "fuente": "Boadilladigital",
-   "fecha": "2026-12-04T19:09:22.000Z"
-  },
-  {
-   "titulo": "Resultados del voto CERA en Melilla: el PSOE obtiene 154 votos frente a los 60 del PP y mantiene su escaño",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVMtSHVxa3drQWFWR2UyYXZ0MW9LRTI0NncyQ2pXMHRyX2FNUzVSVDZBcWZqN1RWcXFxZEh5aEhfcEE1UlFIMWVrc1JWX2N5SnppZkdJSl9ZazJHempsSGlGX1BiRGJ4YkhrRjV0ZHR6MnBUYi13NExfNy1rZGdLelpYMEt2M3puNlFBZVhsUzRQMUd1c0QySW9QeThma1UwM1MzZGpB0gGrAUFVX3lxTFBpNXIxQnVjalR2TXROdl9oMXg1ZTl4TFZJdGFfQzlwbmdlaElIeU5XR3VRRjlsYzFZdmR1WXpyNXA3N1BobHNrMVp0b0RCTUwzal81RTNONzhDNU13M2VwTXZmZDZwMGw1bXBqc0gzS1JSX3g1RnE1NmVrS21mejBKOFFBenk3VFB0TmMybDBqblg2UVpFMzVwaGlhQmNpY0FPdGZtUDFVTWgwaw?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-04T17:24:38.000Z"
   },
   {
    "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
@@ -1874,28 +1946,10 @@
    "fecha": "2026-12-04T16:02:25.000Z"
   },
   {
-   "titulo": "No, este mapa no muestra los “verdaderos resultados” de las elecciones del 29N con el PSOE como ganador: es de las europeas de 2019",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGg1RWZxa0JJVWxZUkJYcXlXOGhpc216ejd2U29PNzNIY1M1a3hxVVZlNHN6R05VTmttUF95SHNqRW1QUUFYMGo0bUFENENHODdRS0JNZzg2R0ZtLVJQWDczSlJ0VlVhQlZXRUtUUmkwanlwWk9INWxpOHpQZVlMMzMza25aYTQ0dDIycmYxOXRkeGt2cnJIbDBGSk9rX3o1MlpnYU9JbWxDbzEtY1hfT3JfSklIejhzOVlPMmtZSzd6VEF2SWY1bUhBSF9HcUF6eDRTZXM0aFVsRk9QZjNNLWJXNm9FOFVDYnE0RmJfMm11THk3Tmc?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-04T15:53:37.000Z"
-  },
-  {
-   "titulo": "Arranca el recuento de los votos CERA: estas son las provincias en las que puede cambiar el último escaño",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQWNrNk9taWpzTG4tT1dsRzEwYXdaS3NnaTdEXy1WMmJnV2pRd3NSLVE3RTM4MGFLMlh1S05hVlVsV0hCM1RqeWREbE5JbUVYN2JLVldUYWhuOFdNeUQyVS1iQ28wdEg0ZUNDWnA0aVJreWlOdldaQmlUeWVqZ25naGVBb2xpQzB6aUxjYWRvNHlhbDNWTWhma2FVTG5nTS1ERmVEUjJXeXVTMmRaYkNSM3YtMVRLUzQ5UlYxM25mVHdnZnlLSlI5WXdNUWpJTW1iNHB6a21zaHFCcjYyMHdjQmZMaEFqcHllaFhaTE9NNnhtbHg1QmJLaUpZNUZTQdIB_gFBVV95cUxPY2M1Mzc1OF9oNUJxc0JxcUxYT2tTWjRVU014V050dktEN2EwTWprNzFLN1FoZDhPYXlFZDJvVmN5Y2l6RFR6RVg3T2lpYWJGeEM3aVd1OEtuUzdVRkcwZHBHdWhMbVJWRDRDaUNleWhWd2NHTTd5T3p5dHpvSDNDcGlRbG50cHBmSjM5b1BydkRYSWNtNW81c254a2VObVVzeVB3Tzg5MzlZUDNPU0dxN1dNV05SaWRyWEh1VTA0aTVvM1lySU4xd1pnVlNDQTlmd3F3enJfTFFOaEwxd3RuVUU1M0p4cEIwQkJia0ZydmtPUzhldTY0QVZSR056dw?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-12-04T15:28:59.000Z"
-  },
-  {
    "titulo": "Sigue en directo el recuento del voto CERA: qué partido gana en el exterior y cómo queda el reparto de escaños",
    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzdhRHVrc3Z6YlBfU3M0Y1JyZ2g3REszTGRDUlRjejhMckRya05CZHpPanRBellZUjRBTUNrb2todmM2dTkxSm1rajVWUmQ0VXBWSEQxa054aFJxaWJ6dW9kREx6NE5qU1pBMnNQdHZpTk93b2xOaEFaS2pzQ1NkcmU2WXNZOFNMdTBRdGFoYTE1SWVCX2RkRWJZa1FiV2t4b2fSAacBQVVfeXFMTW1KYmMzVnpsZzhpOHJFVDhDRE05X0g3d1ZtSkVHUVhQLXFhdXU2RnVXZUYtNVFtQjQ2M1REMUY0NzlWQ0o3SUJvcElQdmNVYndickYwYnE4cXVOOVU1SHI0WEFTYU9Zc2lpclVFU0VvRXJEeFhqMy1oU2hKUmZNekx5WmlQdFNidkhONEZTLWw4Vi1oTTUwNDVPb09uc1gwbmg4OUNDNHc?oc=5",
    "fuente": "Demócrata",
    "fecha": "2026-12-04T15:07:00.000Z"
-  },
-  {
-   "titulo": "DIRECTO | PP y Vox negocian el nuevo Gobierno y el PSOE prepara la transición sin Sánchez",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHVCTEVUYnpROTdEdnc0cFI3bkp0RnlMS21Ya0NtQ3Focjc2QmhpN3RpMHJYOUtOM0ZwSUNxVExNYnBUV3RYNElWZlp3UU5mSkNCWC1hMnljQTgzTkNQRzA0QU1zc2lpRHp5R0J5YXBvZUpPZkw0cXJZYjQxQTE4OUtaLTJER1gzekJPUlZQdGdSSEUtZ1VMRFhKLXd6N0liN2pzeFJDazlYZDhYcG5zYmxjVXBQUGN3Nm9WeHZfdE1MdmoweENaTGdJVFpQcmt0SUJZ0gHTAUFVX3lxTE9uZUdRRS1xRjl3RWduTmZrSEpDTFByV20xWlJHcUl6aVJsWW5KWEpFX1AxaU4zTzV0VE9KaFMwZTJodTU5dmhtS2FJQ1l2bU9mMDgxSURVM0pzTW5ISHBmSUF1VGVFRGRzM0NkUnhxYzV2NFBUZDhtWUZFMmt2bFhLV1c4MHQ5RXdKbVZtNjRiNlZoWjhOZ2wxdUFaVHFZR05yZzh0d3FrbDl3cFJKOXpzMmpwZTFuUDNEQ2xmYXZWSUZCckw0cnltRVhBaHhmaGpmem8?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-04T13:13:11.000Z"
   },
   {
    "titulo": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe UCO que les vincula con el 'caso Leire'",
@@ -1908,60 +1962,6 @@
    "enlace": "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-04T12:52:54.000Z"
-  },
-  {
-   "titulo": "Belarra anuncia que dejará el liderazgo de Podemos y convoca un congreso extraordinario en marzo",
-   "enlace": "https://www.eldiario.es/politica/convoca-congreso-extraordinario-marzo-sustituir-belarra-lider_1_13717107.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-04T12:37:28.000Z"
-  },
-  {
-   "titulo": "PSOE gana también el voto CERA en Melilla mientras el PP local presentará anomalías en las elecciones ante la JE",
-   "enlace": "https://www.europapress.es/ceuta-y-melilla/noticia-psoe-gana-tambien-voto-cera-melilla-mientras-pp-estudia-pedir-repeticion-29n-irregularidades-20261204131120.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T12:11:20.000Z"
-  },
-  {
-   "titulo": "El PP dice que dar estabilidad como quiere Feijóo \"pasa por PGE cada año\" y que habrá Gobierno \"lo más pronto posible\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-dice-dar-estabilidad-quiere-feijoo-pasa-pge-cada-ano-habra-gobierno-mas-pronto-posible-20261204101204.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T09:12:04.000Z"
-  },
-  {
-   "titulo": "Última hora política tras las elecciones generales, en directo: el caso Leire Díez, el PSOE y los pactos PP-Vox Copiar",
-   "enlace": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-elecciones-generales-directo-caso-leire-diez-psoe-pactos-pp-vox-copiar-20261204082856.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T07:28:56.000Z"
-  },
-  {
-   "titulo": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-   "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93VEVrVGhtbkhIWTZTZVpHR0NoWkl4NXRXTHJtckRhV0NQME50TVdkZ1FkUERLdjJzbEhwVEpRTnotVGNQb0gtbkU0X0RFVThHNHlBTk9YdVFFY0Q50gFiQVVfeXFMUFE3RWZRMW1FZVpnMHlfai1OM1ktV0lJV3IyQTk4VHIxS3pQb1hyZE4wRld5dFA5cXFxSUJDa1liZWs0aEg2dXd6MlFxQXRvRkt0eW9aZDVLNWxzUDBDN3RrSEE?oc=5",
-   "fuente": "BBC",
-   "fecha": "2026-12-04T05:07:46.000Z"
-  },
-  {
-   "titulo": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
-   "enlace": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
-   "fuente": "El País",
-   "fecha": "2026-12-04T04:30:01.000Z"
-  },
-  {
-   "titulo": "El Supremo corrige por segunda vez al Poder Judicial por nombrar a un juez con menos méritos que la otra candidata",
-   "enlace": "https://www.eldiario.es/politica/supremo-corrige-segunda-vez-judicial-nombrar-juez-meritos-candidata_1_13715566.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-03T20:58:07.000Z"
-  },
-  {
-   "titulo": "Las derechas aprovechan el informe de la UCO para redoblar sus ataques contra Sánchez",
-   "enlace": "https://www.eldiario.es/politica/derechas-aprovechan-informe-uco-redoblar-ataques-sanchez_1_13714655.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-03T20:58:06.000Z"
-  },
-  {
-   "titulo": "La Fiscalía rechaza por ahora imputar a Pedro Sánchez en el caso de Leire Díez en contra de lo que pide la UCO",
-   "enlace": "https://www.eldiario.es/politica/fiscalia-rechaza-momento-imputacion-pedro-sanchez-caso-leire-diez-pedia-uco_1_13713748.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-03T12:37:33.000Z"
   }
  ],
  "partidos": {
