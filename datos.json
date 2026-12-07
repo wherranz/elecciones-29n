@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T00:31:09.750Z",
+ "actualizado": "2026-12-07T09:31:47.964Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -237,6 +237,24 @@
  ],
  "noticias": [
   {
+   "titulo": "Francina Armengol se prepara para abrir por última vez las puertas del Congreso a la ciudadanía",
+   "enlace": "https://www.europapress.es/nacional/noticia-francina-armengol-prepara-abrir-ultima-vez-puertas-congreso-ciudadania-20261207085952.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T07:59:52.000Z"
+  },
+  {
+   "titulo": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
+   "enlace": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
+   "fuente": "El País",
+   "fecha": "2026-12-07T04:30:01.000Z"
+  },
+  {
+   "titulo": "El PSOE se queda con el legado legislativo de Sánchez",
+   "enlace": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-12-07T04:30:01.000Z"
+  },
+  {
    "titulo": "Sánchez da el relevo del poder a Feijóo en el Congreso con la ausencia de Abascal",
    "enlace": "https://www.eldiario.es/politica/sanchez-da-relevo-feijoo-congreso-ausencia-abascal_1_13720229.html",
    "fuente": "elDiario.es",
@@ -259,12 +277,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-congreso-senado-celebran-constitucion-sanchez-armengol-despedida-pp-vox-hablando-prudencia-20261206145232.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-06T13:52:32.000Z"
-  },
-  {
-   "titulo": "Margarita Robles se quedará como diputada en el Congreso para \"hacer oposición\" al PP y Vox",
-   "enlace": "https://www.europapress.es/nacional/noticia-margarita-robles-quedara-diputada-congreso-hacer-oposicion-pp-vox-20261206145059.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-06T13:50:59.000Z"
   },
   {
    "titulo": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
@@ -303,14 +315,14 @@
    "fecha": "2026-12-06T10:34:51.000Z"
   },
   {
-   "titulo": "Los líderes territoriales cumplen el pacto de no abrir en el comité federal el debate sobre la fecha del congreso",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-lideres-territoriales-cumplen-el-pacto-de-no-abrir-en-el-comite-federal-el-debate-sobre-la-fecha-del-congreso.html",
+   "titulo": "Cacería contra Pedro Sánchez",
+   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
   },
   {
-   "titulo": "Cacería contra Pedro Sánchez",
-   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
+   "titulo": "Los líderes territoriales cumplen el pacto de no abrir en el comité federal el debate sobre la fecha del congreso",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-lideres-territoriales-cumplen-el-pacto-de-no-abrir-en-el-comite-federal-el-debate-sobre-la-fecha-del-congreso.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
   },
@@ -339,7 +351,7 @@
    "fecha": "2026-12-04T21:14:50.000Z"
   },
   {
-   "titulo": "Última hora política tras las elecciones generales, en directo: actos por el Día de la Constitución Española",
+   "titulo": "Última hora política tras las elecciones generales, en directo: el caso Leire Díez, el PSOE y los pactos PP-Vox",
    "enlace": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-elecciones-generales-directo-caso-leire-diez-psoe-pactos-pp-vox-copiar-20261204082856.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-04T07:28:56.000Z"
