@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T09:31:47.964Z",
+ "actualizado": "2026-12-07T23:38:42.705Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -237,16 +237,106 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España, noviembre 2026 - Pressenza",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXZWMEdvVmV2V1hNU2dXY2ZCeENTRTMwSTNnbVRDRHJRcHVtczFZVXZKWHFVdVdiMERIRjFDS09PelFqdEJINEtmdkdfUk5XX3hZWXBLanJreFFUbHNielhiTThvSHhCOXRXR0ZBZHI3SGtmQmZJbVBUS3pJWXFzRl95bXRIQnRmVk1j?oc=5",
+   "fuente": "International Press Agency",
+   "fecha": "2026-12-07T20:41:29.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Las petición del PP al Gobierno para el traspaso de poderes",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOUJIWi1JRlg2Sk03RXp0UzlZcGQxbFNfYjBRYTU3Z0FXTTNDTEJPZWlXUVlRX2JUZGYtWHllNFh5dnJMLXhkQlM0c3pKT3dwaXI1S3o1M19rVEZIajdYOUJBWGNoRE1jX3d6MzFwZlByVkw2eElEaVhFNWo1UDVMYzRqU1lYRXpjQ1lvMTBIajkzSkJrZlFscHRVdFBVLUpWclg5ZHE1akJjZ0xFcW41NnVVTE5BeFdIUi1pNkpWUVBvYlhmOUdidmdLMVVSLTM2ZmxQM1h1QVBzQUh1dFdQNdIB9AFBVV95cUxOUW56RlVvUTdzSzJreUZsSFNyOHAxc1d5RlRQZkdGVW1YZHJuMEZaNTNMOHJ4cWM5bzE5X204YnJQSUpOSmlKUG1xc0lrY3otbXZjaUl5cmtyTnRYSkZMNTgwT0JOdmUxM0xsWXZ6bEhkeFU1b2xuNklkc1p5Nk1EZlRDQUp4U1U0YldsNm1UVl9qQnVQWTZLdjlBM2JHUWZ6UjBwcE5UZ0hLcHhZXzRaVDZtMTJlYS00YWhRQ084UkctUjJrR2ZQWC1IclFqOFdRalJIckk0QWs4emhSRS1jbTlDMVRXRnFNT0Y4Zk1fWlE2S1lt?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-07T20:37:47.000Z"
+  },
+  {
+   "titulo": "Reacciones tras las elecciones generales y actualidad política, en directo | Vox dice que \"ya se va avanzando\" en las negociaciones con el PP",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWVwNnI4SVVOd3FXQ3BOOE5KTy1ZX2tCczBWcS1pYnMtUzJsZWdXcVF5MFNxX2laYXppZVkzMFN5TjU2TU9UTWdybGFXNklVSTRfUlBlTmtJRkczRWRQUXNoVjhWVEcyU1gzYXBiaUhYbEFGR1BWdVk0clk0aVhNV0NkZlbSAYQBQVVfeXFMTk5aRWcwbDk0d01PdGRTRElnSWV2Umw0U0NtNGZENzFLYnQ5TmZseW9QU1ZDeVNvV1Q4ZlBqYXNxUnplNmRPbVAyNkZ6bWJMTm9XOTdhYXFIX1JlMDVwaHNXR2d4ejd2MjUtQmxrS2RnZDZScnZoMVR3QlBGalpPTm9pLVRz?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-07T20:02:34.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España | Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFNrLU8zYV9Oc3FLa085bjNOLTY4Yk1pLVM5bTNaMWNrNVl0M2JhOURkdnNEbWt5UVJ3NGc4M1NCbHFoUS1uY0YtMndoV254SXllQVctSjNzX2dNNk4xX0plQzBsblE0bDM3c2FJTEFJTHZvNFJYRUVoY3k5MkZmYzRPVFZta292UGJkTDlic1F6T2hLV05nVWZVazRhZXc?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-07T19:29:00.000Z"
+  },
+  {
+   "titulo": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+   "fuente": "El País",
+   "fecha": "2026-12-07T18:58:03.000Z"
+  },
+  {
+   "titulo": "El Gobierno español en funciones rechaza las demandas de los ganadores de las elecciones",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXI1TURYVUQ2ZFRna3Nwb1hsZUdJV1RhNzZYTWpMMlRNbzA1R1hoVnVtVHhfbFdOUk9oZ2llTjVwTXR6N3RqVWJtY3hiTmFLVEk1dlY4TjJxLU9LWXI3ck85OERyUThqUzZHN3RJcDVLTDZ4TXRieE0xYVJsbEdmZ1N0ZDFLSGxTZTZUQzAxNzNpeTVzNl9rbVhaSTM?oc=5",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-07T16:13:07.000Z"
+  },
+  {
+   "titulo": "El PSOE suma en Málaga casi siete veces más votos del exterior que en Ceuta y Melilla juntas",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNGdHQXQyMk5ZenN1ZnpndUhHbEhyU2VscnFNX1VBY0VaaWRUcTVxcGptek01NlV5WEl4RjdWRk1pQWEzUjROMjBpcFZTZ2pmNXhCbk9RV000bHdRUEJnRFE2dGxVend3TW9GX2ZNcV9RRG5UX2Y3LW1ZejktVWo4N3pzRGt4Tko1MFE2aXVibDdGUEk3Q1dwb2QxdnV2MGZWRF9JTGNjTVhNMTVYaV9XYkZtbnlXdEY3UG1NUThHR0RFa2x4SFJ2YTRKZ2NZUdIB0wFBVV95cUxPTlM5UU04YmVWS1NPZUQ0SFk2U2xaZUtyWDBTRFJuWWtWcjdaRTEzaEdOTzZCWHI3UnhVVXJhMzViMlRUanJOU21wSlJBM1o0MkhUY2VyeDVNOWpHYUFpcUVPUUxkZkhxWGNzY0M1S1c1SlNES1JzVmpOQzVQNlFpVHVzQmtIN3VzWjRTU1FCWjdPbmhpZmo0Z0hSMWxNNlQ4ZlNlbEVibDd1WTE3aThwbHlVX1FHcW5NYmFNNGtVXy1ZVnZiaU9XQ05lT3BlWTBPUndZ?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-07T15:05:59.000Z"
+  },
+  {
+   "titulo": "El PP aventaja al PSOE en Madrid por 12.832 votos del CERA, pero los socialistas ganan en Barcelona por 7.956",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWJ2RkQ4c1FaRXI3cnRkd0dYeGE3MUxWUnB0cVFaNlVjRTZsbHktNkpBekkwTDJoSFA3NVJDYUJLbXZTRzJhNUdRMWhTVDFocG5sV3F3VXFrTEdDTjNEa2t4cFpoTXItWVVxNGhFV29RcE5YY29FVF9IR2laSzQyYTJaeHZMYVE0ajQ0Z2Y5ZWs2bzlZWnBCN3IzQWxUOXB0WG5tTXVPa1lTTkpvN05QOHlyUlI1QmhiblF1clc5azVhbWQ2bk01ZEpjZi14OXJDa2FBb1ExQ3BkMkRsUkhn0gHkAUFVX3lxTFBLMWIxN09FMU81VUJpVUNadTZlQ1RtWnZQVl9DMFJPQkl4QzFhQURVYzFUaG1DRWdxRURkQk5PYk1zZS1PcG9aYWs2T0Y4aEpoN3Vkb0xTbE1XZnZIeERlUHJBM29HMjZ4a1ZpUWljY0pQTXJpRmxJcGxud3BuUktiLVdVWE9SSndYNGUxc054RDBJTEEwTmFzVF9uUnhFMG9OOVBGdGhyTERXaF9RVUNiMjRRNlpJbUNWcExidHJtdlB1TU9LR2pJN1pqTWFGdFJqcWtQWHpTTk0wUEp1MVAzUURsSw?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-07T15:04:08.000Z"
+  },
+  {
+   "titulo": "Por qué votó España el 29N: la gestión de Sánchez pesó más entre los votantes del PP y frenar al rival, entre los del PSOE",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUROaVhObTk4bVd6V3ZsYS1PczRRcVY0SzdTN3BJN25IM0FDZmFZYjBoN2xZejZtRFoxSkw0ZUJ1UHctV2pQcUVaQk1KZkh0b3BGVEZrVmRzSnRTeDVXRV90RTlzTHRRME9vT05XN2ZxSTFSSWtTNUdsWEFVOVpUX0ZReVNUcjlRa3Y40gGQAUFVX3lxTE41NWJIb3JqLTUydlpJdXdnUGtBUllvbG96NFlYcnQ2Ml9NR0ZQNldnQkgzaUx1SGsya1BzRnBYTVBlOWVVOVNSX25FSjhXbDNRT3ZScDBlVk1rTVNPclZoRzk4R1lEUXZrd0xKUGxjOS12UnlYdzhCV2liRjZGUjlEZjF4VU5QQW9WRmhCR0hIYg?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-07T12:18:00.000Z"
+  },
+  {
+   "titulo": "Marlaska renuncia a recoger su acta de diputado del PSOE por Madrid tras la derrota de Sánchez el 29N",
+   "enlace": "https://www.europapress.es/nacional/noticia-marlaska-renuncia-recoger-acta-diputado-psoe-madrid-derrota-sanchez-29n-20261207130251.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T12:02:51.000Z"
+  },
+  {
+   "titulo": "La justicia tras las elecciones: nuevo fiscal general, jueces que salen del Gobierno y la pugna por renovar magistrados",
+   "enlace": "https://www.europapress.es/nacional/noticia-justicia-elecciones-nuevo-fiscal-general-jueces-salen-gobierno-pugna-renovar-magistrados-20261207113947.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T10:39:47.000Z"
+  },
+  {
+   "titulo": "Primer acuerdo entre PP y VOX: impugnarán las elecciones en Melilla y harán una comisión parlamentaria",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTM3ZzVRRnFtUlo5SWNvbjdsMG1MdzB0NWdZbGY0T0R4ODh3VkV5bWtBWlNfblRIM081TkxuSGxCX2ZSVjBxNlpLeWhoTUoxTHhwX1gwMWp0d1VUTXBMU284RlNFNGtGMW9CYUhoMlA4UGFmdGFmQ2xaUDRVNHdZeG90d0t5Q004Sm1teUdNbzNFbTZweVM4YzhZZGkydWNvYTBuNUgzckF6TF9xdzl4aWhycjU2cWxWTF9ma1VFcUpiN2FQRkk5MzBGQURKUQ?oc=5",
+   "fuente": "Telecinco",
+   "fecha": "2026-12-07T09:51:05.000Z"
+  },
+  {
+   "titulo": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+   "fuente": "El País",
+   "fecha": "2026-12-07T09:38:48.000Z"
+  },
+  {
+   "titulo": "El PP gana en Madrid el voto CERA, que no altera el recuento del 29-N",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGJ0VzZIdGNYSzZ0QndVTDlWOUlJVmhBaWxoWnZjZGdmUEc5SDJUdXFqTTZWMUprbzk1ZThIYXV0TXFueEoxdTMtU3FxLTZacXdGdXdBdVVSak9Wc1kzbUdCRkRMbGs0NExXdmViRVYzNlEtSnVSNWlERW44cy1BZ2NyOTdzZVp5Rm0wSVIxRE95UGFGTDdKamtsS0tidDczUUI1RjNDdE1jRUJOakhaSERVNWlLQ3F3QzU2cTJqTjgwV0xwMXNZaUs3WdIB3wFBVV95cUxNaUVRUGxUdms3aTY4UkdOWHlleG9lRjdaVmMwTU5kcy1RamY0VUp6VGs2dk12MFk0R1BVajRQbC1HNkdQNWhoaDVjalVTUGlvMXprbEhybUdORWxZZXlHRUFYOHJhMHUyUEpkY1cyd1A5bnl5RFk2bGZEWmdRSXBzYlJjU2VXNkpYbEpDUFM5XzJ5MnB5TGJVTGx5Z253WllnQkRYWnNGS3ZqVU5YVXlRNDdfZGtYSEpsaUNYSkRSQ18tcnRCMkJwVVRWS2Vrd2w2NHFLRjRsOGl1cTdWdWhV?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-07T09:21:30.000Z"
+  },
+  {
+   "titulo": "PP y Vox impulsarán una comisión de investigación en el Congreso sobre las garantías del sistema electoral",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-vox-impulsaran-comision-investigacion-congreso-garantias-sistema-electoral-20261207101855.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-07T09:18:55.000Z"
+  },
+  {
+   "titulo": "La Junta Electoral de Melilla rechaza las quejas del PP y Vox por supuestas “anomalías” en las elecciones del 29-N",
+   "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTExXdWlwTXZfTkRvWlZlSnh5MDFuQnQ4NGtmOEFscnN5WjFWcUdsbWFpaEtUT1RhcHFQQkhfNmpRZEJMYTNjNkNZVGd1YTFONWRWNWFhZGNMU1o5bHFxUkpaaTBtSnFvNDMzaU9fOEdDdF9uVGNCWF9mcXZuRkpzVlRSalZ0NHR0TlN1UkstSUJQUU1jMGROYVpBUjRHVVBURjlWd3Q4YjhHZnRFcVhnTVlDNmhEeFIzaG5aenlhVnlqVzM4TE1MTTluSzZJWWw2Y0JVMGxDaFhVSDJGbzF1dHQ3bV94WW01WktzbHQzTDJKcVFKSG4xb2hlYW15Z1RDSWhQMzdn0gGaAkFVX3lxTE9RWnlCT0M5WXNBSmc5cDVwcHBaN2duMWc5cjYzVTVYbi1tUVgzdXVtQXlwakxfMWlnaTF2SHFFQTJGXzk1N0E4ajR6UzhockQ5b19NTFJtUnlMV2xHMEZZbDhac1R5YW44d0RJZTlDaWVWcDBudGJKX3p2U1Y1X0UxRXBIYllJM3k1UTcyOVRuUjl1QVQ4ZmdjNGNURkJ5djRoNDZMMGJUcnQ3cHl6WDRtOXM4dnpDd2dKM2FBUmNkQnR3b2dSZER1TlRzVER2RkhCYXMxS0JOXzF5OU9rU3Z1T2RrYU9vQ2U0cTBrWGFjQVJvMi1MQ0ZaRWZ1RnRjRU9iSUJYM2lET1R5dmtoQmMxeGpFb0gwV1Zwdw?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-07T08:20:15.000Z"
+  },
+  {
    "titulo": "Francina Armengol se prepara para abrir por última vez las puertas del Congreso a la ciudadanía",
    "enlace": "https://www.europapress.es/nacional/noticia-francina-armengol-prepara-abrir-ultima-vez-puertas-congreso-ciudadania-20261207085952.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-07T07:59:52.000Z"
-  },
-  {
-   "titulo": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
-   "enlace": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
-   "fuente": "El País",
-   "fecha": "2026-12-07T04:30:01.000Z"
   },
   {
    "titulo": "El PSOE se queda con el legado legislativo de Sánchez",
@@ -255,10 +345,22 @@
    "fecha": "2026-12-07T04:30:01.000Z"
   },
   {
+   "titulo": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
+   "enlace": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
+   "fuente": "El País",
+   "fecha": "2026-12-07T04:30:01.000Z"
+  },
+  {
    "titulo": "Sánchez da el relevo del poder a Feijóo en el Congreso con la ausencia de Abascal",
    "enlace": "https://www.eldiario.es/politica/sanchez-da-relevo-feijoo-congreso-ausencia-abascal_1_13720229.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-06T21:35:27.000Z"
+  },
+  {
+   "titulo": "La Constitución reúne por primera vez a Sánchez, Feijóo y Vox tras las elecciones del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQalNnYXZqMDlNZVp2ZzVRUWt5WmVGUDlodXRjX0VhTkpybEtYOFRERDVSMkFxUWJFbzhIalByRjRoV1ZUV1RPM2hQUFc3MGpuMUtCNGQ3T2h1Y0thOXBtZ0lTSzRmc09oVkV6X0M1d01kRFhRRnpmdWM0ZlNia2ZGTTFac2pLaGVCcjc3dW1XMk4zQ0VYTmFOZ2p1eUNFdjBielRlU0JXTWJXOWJjblRyNzFVRXgwcllCUFFuVU9veDZONUlCNF9NWDl0N3VaSDJKQ0kxY0NKTWFaQlQ2OG9ydl9jbjVhZk9iUC1QeTY1bjR5ZnhOcGVCOXNqRG53VmxEM1A0clJVY0E4WG5vd0RETtIBkAJBVV95cUxPcHhvN3A2c05fZlJ1b3JDdkRwVnd2VnJFZFpZRkJ4LVV3NDdtT2RWdXk1NTFyMWF0YnNVTGVCYW9HVWVDQWV6VzBGbVlSa1ptekFFMFVLYzJkMmpQcHJseW1kY09CU0dlU1JhTDNiN2ZMTHJCS2tRdnZEdThkZ2s0NWhNb0FQMVdJR1dwZWV3YmNYWHVWTzRFTzdvNlNYMk8tNGpMQUVFOHVQb1JTeU0zVDJXUm5uTTZoOU9BVjY4VndHRk00OFIwd01STVRIMGtiU0hXcWhDYktISG4yb3IyaU1DWXoyTnJtaU5oMjJPUTFSaDRDZmxxcW1DbFdpcmFVQlFmR0oxTkRxMVdOTkg0NA?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-06T20:32:09.000Z"
   },
   {
    "titulo": "La izquierda reflexiona tras el 29N sobre su futuro, las alianzas y el rumbo del espacio sin partidos hegemónicos",
@@ -273,10 +375,10 @@
    "fecha": "2026-12-06T15:12:28.000Z"
   },
   {
-   "titulo": "Congreso y Senado celebran la Constitución con Sánchez y Armengol de despedida y el PP y Vox hablando de \"prudencia\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-congreso-senado-celebran-constitucion-sanchez-armengol-despedida-pp-vox-hablando-prudencia-20261206145232.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-06T13:52:32.000Z"
+   "titulo": "El Día de la Constitución, entre bambalinas: del saludo de Sánchez a Feijóo al avión del líder del PP que llegó tarde",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNemdvVjktaUw3S1JGdTVoaDVCZks0YXJHcHE2SFhHUjBKVkJFcUZWTklhSDk2LUlxa2V5X3MtLTkzUFVubkNpSktyMy1Na25RQTRVQUVkMDNJRlg2dlZKRVJEWDhqQTNEUjhxMi1zdkZlbGhQU0E1eHhUR2x3d3FNbktaR1FWYnVqTXhNZ1NkalBwQ1pRQ3ZkR2VsRm95c1Z0M1pfUHpnR2ZuNFdDenVEcVVKYU1mM2pOQmQtdE55ZXUwcFNnRC1abFhiREgwdUcycF9lREl5dFdqUFdoV0RZYTRUSUpNY2xVcUdoVjdvQkhpRUVud2xDS0VBc1lzYzVPNUFOQnhSVkVyd9IBngJBVV95cUxQT1Z1dHN1Nks2N2lGUHY2YVR5ZU1abWV4cmVCLU81YS03eEFpS1RkNFZDR3JFNkhTeldxUGdqanJrV0dTaDFyQ0E5dDFhWGNoOEVlNVVqT3ZTczlJR2k1LUVTdllpbTY2RXgxM2Roa2RodHl4Zmw3RTQ4UlpQa3RXeGpHX1VsMEZ1UEQ0bG9yT1JvMFh1LXRuQ2FUbHJ5VU5sR0xmdFl0RGEzMXd4RkduYkpFMFhBUXNDUHRpR000Qm5jTzJ6YWNOQ0N0TEFBOGhxTER3alhmd2otLUduY3puTE9zbDlfXzZyVVNzN2ZSdTY2RHZtTTdmVHBKaXJRNW1jQ05vcFVaYkVNT2dVRHFKZE1FT1lFSWVjd1B2WmdR?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-06T14:21:39.000Z"
   },
   {
    "titulo": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
@@ -285,16 +387,16 @@
    "fecha": "2026-12-06T12:31:50.000Z"
   },
   {
-   "titulo": "Feijóo ve \"muy difícil\" que haya investidura antes de Reyes",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-ve-muy-dificil-haya-investidura-antes-reyes-20261206133008.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-06T12:30:08.000Z"
-  },
-  {
    "titulo": "Sánchez y Feijóo se saludan en el Congreso y prometen verse para el traspaso de poderes",
    "enlace": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-06T12:11:11.000Z"
+  },
+  {
+   "titulo": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc0dRVUwwRlFDOUlQRTFrcy1IRzM1MHFjY2NIR0JOMVZTYWhwdUM3ZE9YVVA5bm1xYS0wTVRZa3g3RElURDdzcXVRZlJYWVdlUUlBNkJGVWtDbXdhUWw2WXBUWGsxRWNnTjFuWktoY3ljQjBwbTlwT3Nid0ZDSU9IY2JOaTFaRThzTmloc1pRamtNNENHXzN5c3dhc29WVzRXY09FYUp6SHZmNks1RzhKbG9ieU1NajR2U0t6YUdNcHF5dFgwVnpCeXBvRWpoSjNsUWZQWktab3JPdzdMdjJEekJrOGJiZVM5SVlpSUtoX3lXc3Y0RVpSbHQ2MkbSAZACQVVfeXFMTXRvYUdCZmdBQmR2TTZSNlpZNy03b3dvNkpEVzVuZ3d0Tmprd19yY0V6a2R6aFJmNU05NGZKV1BDdm51Z3RhZHJYRmFhdElaSEc2Qk55eG1vTkNqbDZqd0lGU3ZjaWdyRks2dDZjY0l4MGpWY1pOS2JaYVhzS0tndGZMQjg4c1liVkhaYUFmY2ljLURQQndkTTNxV2NQOEE0a25kMEp2dHJiZTdCd0dhLXI2ZTYyQ0hhQ0RNRnNzcnNacWhKaFRVLU80alJ3QkwwdlM3T3J3Q3YzdGpJNHprWW9CcHA0UGJpOWdMZVlHSEEzbTRrS0JKV2RWSVZVVXVNZmt0eWsxN0QzRkU4TlNOcTE?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-06T11:48:54.000Z"
   },
   {
    "titulo": "Sánchez saluda a Feijóo en el Congreso: \"Nos vemos uno de estos días\"",
@@ -309,52 +411,10 @@
    "fecha": "2026-12-06T11:25:32.000Z"
   },
   {
-   "titulo": "Vox vuelve al Congreso a reivindicar la Constitución \"a diferencia del PSOE\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-vox-vuelve-congreso-reivindicar-constitucion-diferencia-psoe-20261206113451.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-06T10:34:51.000Z"
-  },
-  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Los líderes territoriales cumplen el pacto de no abrir en el comité federal el debate sobre la fecha del congreso",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-06/los-lideres-territoriales-cumplen-el-pacto-de-no-abrir-en-el-comite-federal-el-debate-sobre-la-fecha-del-congreso.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Los tres testimonios del ‘caso Leire Díez’ que marcarán el futuro de Sánchez: “Es estupendo saber que nos van a citar a declarar tras un año de bulos”",
-   "enlace": "https://elpais.com/espana/2026-12-06/los-tres-testimonios-del-caso-leire-diez-que-marcaran-el-futuro-de-sanchez-es-estupendo-saber-que-nos-van-a-citar-a-declarar-tras-un-ano-de-bulos.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
-   "enlace": "https://www.eldiario.es/politica/quedarian-parlamentos-autonomicos-si-repitieran-resultados-elecciones-generales_1_13714861.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-05T20:51:47.000Z"
-  },
-  {
-   "titulo": "PSOE y PP vuelven a mantener contactos para la transición del poder y los de Feijóo preparan diez folios de peticiones",
-   "enlace": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-05T13:30:10.000Z"
-  },
-  {
-   "titulo": "¿Quién votó como tú en las elecciones? Así se comportaron las personas de tu misma edad, comunidad o sexo",
-   "enlace": "https://www.eldiario.es/politica/voto-elecciones-comportaron-personas-edad-comunidad-sexo_1_13716685.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-04T21:14:50.000Z"
-  },
-  {
-   "titulo": "Última hora política tras las elecciones generales, en directo: el caso Leire Díez, el PSOE y los pactos PP-Vox",
-   "enlace": "https://www.europapress.es/nacional/noticia-ultima-hora-politica-elecciones-generales-directo-caso-leire-diez-psoe-pactos-pp-vox-copiar-20261204082856.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-04T07:28:56.000Z"
   }
  ],
  "partidos": {
