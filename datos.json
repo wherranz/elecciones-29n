@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T21:15:03.373Z",
+ "actualizado": "2026-12-12T11:21:49.035Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -237,16 +237,70 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUVsMEtxaF9MVzBUX2lmcXRKMzJGTkF1UFRXSHJzUUNIazhxdDlacUpMNHlQNnNvaFRPc1pHX0drVWJHN1Vrbkk0YmNFNzVmTUVMOTFaeFJpdHk0RTUyLTZWQnJady1CY0VpRTVudE43TXBwMzRLVGhQMXRDdkZsYXhNbGhFY1hhdEM2QUE3MVIzNDBUak5VdUFzSE4tWnc?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-12T11:10:00.000Z"
+  },
+  {
+   "titulo": "Maíllo busca aplacar las críticas y llama a la “cohesión” interna para afrontar las elecciones de mayo",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html",
+   "fuente": "El País",
+   "fecha": "2026-12-12T10:58:50.000Z"
+  },
+  {
+   "titulo": "Feijóo gana las elecciones, pero POLITICO le castiga dejándole fuera de su lista y señala a Abascal como el hombre clave en España",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdHh4Tjh5bGlTSFJoUFQ1UkFRZnUzTzlCN09jZlZ5LTc3VDI5YXFkemhSMkV1WVYwd3hvSm53OXVUSnNZWnBGTWRXMmFYVzlGUzNidWp6RmdvOW83VkNieG1LLWlrcHdCWUxNeWFHcEdwZ19QSmtkaVV2eWNHLTFwSjM2OGw4NHRrXzJlb2U3SWdHZW1aU3FzNjdtdXdKbG1XVkNWVnhPSUNad2JNSG8ydk0zWE1xNGp4RmZseFl3T24ycDdWN2ZBQnlSeU81WlI0WW9MRG5rdHJlSDNCYlRHbHdGb1dEaFXSAewBQVVfeXFMTTBQdVFjZlRQbFlLby16MVpzTEEyQ0RvTDdJS3Z3cWVIeEp1bmtWNGdiN1VSSGVKcmtCUGdBMTI0ck54UEFzNVh0bEFzYnJ4LWJSMFV4ekM3T3hmOXNJVVozRTJzSkdsOFpVQnR5SXhOOGxxWmgydkpCaTlkc1BIVlNTRVNabFpqLXhqaFhqMnp6a2RwTXdBSDNvMEZTUFBvcHJ0SDlPNkdIM2c0UG5wN0VhSi1YdHVaN0dyUHhMeVNGTVdNdTJnZ250ajMzRTRtOHFGSDhMd291Q3k4Q3dXay1rSXhoMXlncUZNdE0?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-12T09:57:00.000Z"
+  },
+  {
+   "titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
+   "enlace": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-12T09:39:25.000Z"
+  },
+  {
+   "titulo": "Sánchez y Feijóo trasladan a Bruselas sus diferencias y evidencian ante sus socios lo alejado de sus posturas",
+   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-trasladan-bruselas-diferencias-evidencian-socios-alejado-posturas-20261212082956.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-12T07:29:56.000Z"
+  },
+  {
+   "titulo": "Elecciones generales: a quién votaron ricos y pobres y los barrios con mayor inmigración",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUEltYzM2WkZPMWU0RjVzdG9QcEpLVGVHSzhaVHVXUWt2bmNtVEZOY09KNUxJVnRfOGxhRFlkUVpTcTRLOU8tTG9QaFpXUFFDeXo5Q3k5SFRpczV2emZnWGtCMXQ3MTlTM3RYMkFtZHlGQkttUmg1Y2xLYnh6UENiVkF5VWIwcnoxdldz0gGQAUFVX3lxTFBWUjZxWE1OS1YwRVFBYnJnaktlWlVkaURub2VkQzdaVkUxcmlBRmw4cGF6aWhMQlZsMzUwdXlYalh3RWpvSUZ2TjlncjVvZDRhRmNwQk0tQlJpbEFKR1VsX2xYdC1pczlZUHRIbUZCMGk3cXFsOFRSc0NfUXNaN0prMWNWRDhQYzVuVHk3Z1FSOA?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-12T05:53:14.000Z"
+  },
+  {
+   "titulo": "Polémica del voto CERA: así cambiaría el Congreso si solo contaran los votos de los españoles en el extranjero",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFV5cm92QXB4aFI1NjRNamNJbGJsdUU0c2pJX0pDanVRLTV5Z3Fhcmg2c1VrS0pWZENFdEtoa2ZjRzYzN2l6dklwenF3cUFueW5Ma18yVGdYYmluQ1cxU1psMW5obi0tSFRqNDhPZWdNeE1vVXhhTW5ZSU9nSWpSZndHLUhtcWx6V2RwWUZ4b09sZUVnRUo1Ujh6Y1jSAaIBQVVfeXFMTllIcDZPdVZDaWExNmx3QUpiVUZFbW9MSXhMWFBtOGdDbDdKekxKRGlUSlhNcFhKSWJ2dy0xQ1oxUk5TNVdWNVBZRUN3X0xfS0Y3NHZ3d1hhV0pHS3RDNWF5cjlaY1NFRHRkVDhTd2tIWmVXU19ySUdoN2RZOWd5Q1ZJclhQMW56QWNkSndLWVdva3p2VWRRRURNc3Uza1ppMFBB?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-12T05:44:00.000Z"
+  },
+  {
+   "titulo": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
+   "fuente": "El País",
+   "fecha": "2026-12-12T04:30:01.000Z"
+  },
+  {
+   "titulo": "¿Cómo votaron ricos y pobres? Vox y SALF crecieron en los barrios humildes | Elecciones generales | España",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcFY4OVZvR1QzUGN4STd1cHV4eWVrRWNCdU1TRG9UMmxMQzFOVGdETm1HRWJGY2xxcVRfb0FERGY3SG9UYVBuYnZMcHVZUG5XTFpWOXJPSElQVXhSbnlJcURDaWxyQWgxTmJRZUJ2dVY2cnZBUHZtMl9nWUZ4Q3R5R0N0YU5wVWF1NEJ0bmViZElHNEI0YVZGSVF1RmxPRGZ4NWg5WWVfYTJLOHVnc25KN1djeWFlYk5aaUFrVUduSDloTTNpQlNJUHphLWMtQ3JN?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-12T04:30:01.000Z"
+  },
+  {
+   "titulo": "Así quedarían los Ayuntamientos de las capitales con los resultados de las elecciones generales",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUJIaXJFMktKa1hHenhtc1dmWTJBMFU0QXc5b21KdENmdkw5eDFibGptejdJdWtDclE4dnllVU94X2d1X0xwcGxBTjE0N3NRWEtjbUZHRGhDX005LWtwLWFIanVaeVNkTTQ5MUhwM2gzQWlVUlVzOWMtV3hmaDVFUDFiT1RnTVZuYVVDU2FLTGpBNXd5ZkdQUkFMQXVKRnVPTnV2ZjdsLUlrdk9EdjJwOXFaNTlpVkZ6aWtzbW5vTdIBxAFBVV95cUxNRmI2ajVqdkZMLTFMRUpiS0pMRURPYjJ5Q0U0dXZrMDBOZ3p4NGNDN0dBLVN4TkNaSVV5U2h4Vl9LN2JBa0M3UGFqdUtFUk0tTXlPWVQteHpoNklZdXlYNTctQkFTXzBCejg1QTVJVTJuV201NEpBVWlTYVdNVHByU3Z1S0lmMnhnNmh3UGx4VUwtUVYxNWZIbkJjeFg1VXpPLTNZLWtwSGRMSkNwZFFtMWdFR0otSkNKOW1WRDFBd21RSXpZ?oc=5",
+   "fuente": "El Debate",
+   "fecha": "2026-12-12T03:25:00.000Z"
+  },
+  {
    "titulo": "Negociaciones del pacto PP-Vox, en directo | Última hora de Feijóo y Abascal para formar Gobierno",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFVna2JsbXpZXzFnTm9MWEZiV0xSVzhTVTFFOXBlV0tSUDk1eGtrcVkxTHRUTTdESk9QSHMtOWZSdHBDWmZoQmZIWkJxZll0ZWZRbnZMVG8tLWkwUFo4SlVIeHlsbGZDYkgxb3FfR2p5RUI2Q0FfSWxsVldPQjRRRlhOYWxiQUFucnltVjdzclNvN2tqRmZDTEFWSlB0MlHSAZ8BQVVfeXFMTy1wVTZ0UURReGlJQUpETWNsZG9wSkI5SWZJTWk1QlM3U1hNOFRLT0U4Yi0tTExoVzhLR0dhaDZILWxwVGw2ZzdrR2JhQ0l1TTlOMk5iOENKeXNnM1VScUt4MGpyRkFVUE11WFRzY01yS1RucW9GYVVwRENFQmFEUkpjSGFnbURGWk5EQU9nUnNTOVd5MGtuX2dDVm9pT1Nj?oc=5",
    "fuente": "El Periódico",
    "fecha": "2026-12-11T20:54:21.000Z"
-  },
-  {
-   "titulo": "Última hora del nuevo Gobierno tras las elecciones generales, en directo | El PP denunciará ante la Justicia el 29N en Melilla por fraude electoral",
-   "enlace": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNSzFQZGVWdG5ENlBGZkRJRUNWTmFCMXBOZkZIakdXa2RKdm9DaU5BR25YTmYzWXRDd05UbHVqUWpmZWotNEpKQ18yRGh5SWZMdV9TWG5IZ05fRTFVVXVpb1RCSDY5TC1JSF9ITTV1T21kSGgzblVzNUFpUC1kVGNDaUt1V1ZUcno1VmpZLTY5NE0ycFpocWNTbjJ3YzU3ZDFGNlhyUExBQ3pHLWpUUUtWeHU4aWg4SzU0c2lzNWxUcTUtc0hkUVZ5R1J3ZzQtNXhpU3l6anlZSm4wTGhLd1lTaUQ3bnFvY0E4eTFKLXhIbTBVcFBFeHVNQjhRS295NmFVczNnNElsczhEeHNNc0FqSGxmS2JkTHRyUTl4MGdCZHdFX2FNWU5PaUdhT0s3MWhUVGFDbWxySmd6Z2NSSkRj0gG_AkFVX3lxTE8yczh2WllVQUtYQUF3MTJvUU1vUjNIM2IzNGhCaHFGN2VQeHU1U3ZsTjVxMjI2N2JWM1lpQ29RaUd4eExrMkZkRzdac09yNXFrT2JIMHR6S0xqbkV2UXJBM2lhU1RfSlBzQUZPSzJRVDRZclVjVWJoTGxQeVFnaENQcmN2eXgxRnd3UEVwYkZOeGZkTFBsQTVnN3dXRGRPTTdHUUlkYVFwX0Z4LXY0TzkwemI5a0JFWWV6RmUwYWFBUTJMd3NKM0NuU2lKVDBTM1pUV3FENjFKTzdTMDIteEtCN2ZnbXBLZS15MW5hVWlPb1FCWmZXeVQxTXRwN1gzalpqVno5b3pvbENwUnRiWlVQT25ZZUZDSjdCeU02ejExdVZLZVhZak5pWnY2SDJDUW44YVdDRWtkYzJsOGNRZnc?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-11T20:49:30.000Z"
   },
   {
    "titulo": "Jesús Villegas, el juez tertuliano que ocupó el juzgado de Marlaska y ahora hace campaña para vetar su regreso a la judicatura",
@@ -273,22 +327,10 @@
    "fecha": "2026-12-11T18:00:00.000Z"
   },
   {
-   "titulo": "Vox Melilla estudia la vía penal tras el rechazo de la JEC a repetir las elecciones",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNczdBOTRmWWZqRHRWb2dnS1I0MEF3dTY3SG1DTEF0Q1JhVDFIemRPSkRmeFY0eHNzeE1wcWlhNkNQNWR6aEN3SUNMWDI5ajZiOWtSNk5IQ0pWeHhMV0hXbjBVZDlKOHZvUHJBSW5ndU9sLWZvRHhGSHlldklmZG5MYmZMVUNHc2VQcjFOR0dzM3h5Q0VGUk1peC0xWjdHazgtUmRKZWkwbEJrOFVYT0tVNnM3Vl9sN0Z3RFZBQjNmaXBJeFJtcWxCVFR5M3pTUXBacGlv0gHYAUFVX3lxTFBUelRublJGemxPQTVlSDF6X0c4STNMQW5QNWNRaFZCcHlfUFMwZkNjV0Rqd1RkSS1ic1BXSktSeFJyME5zT3dKU3R6YU52amVUTEVmTFpXUTF1RVI1TGlmYzk1WVRRWWRhamd3dmhiOFRFUXFGVFUtbjNsR2ZTSlh1M21WTzRCVFllb0h3TnhMWXNOWFd1T09IV29IVjAyWnFHYnNfTjhkdmIwR2cyc0ZhLU8tTk8tSjZqdFAyYWlkc1FvY2tLT2NiMk9iNW1ENzBTNjdoaU4wUA?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-11T17:58:00.000Z"
-  },
-  {
    "titulo": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
    "enlace": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
    "fuente": "El País",
    "fecha": "2026-12-11T17:16:16.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España: última hora de la negociación entre Feijóo (PP) y Abascal (Vox), hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeHZyQUwxMzVpTkRMTm5jbU9lOUNHbEJ3ci1STEJMSUFXaUNnb3l0ZlE3ODUzNkNUTC1xT0ZIRHpzeElId3d4WURVMGN5WU42a2VFNVBPQkdHVkhFZGFPRDdEeEx6ek95ekJFRXlBVVBGeng4cXF1ZGQwNjFGT21yWVJjckpUYWg5M0oxOXI1TnczWjVON3g2c2Jxb3JtQjA?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-11T16:48:00.000Z"
   },
   {
    "titulo": "La JEC abre un segundo expediente a Silvia Intxaurrondo por criticar a Feijóo por no acudir a su entrevista",
@@ -303,16 +345,16 @@
    "fecha": "2026-12-11T14:23:35.000Z"
   },
   {
-   "titulo": "Rechazados recursos sobre Melilla y varios sobre el voto exterior en elecciones en España",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDZnWnVoUnBHY0xLMmZqa1RIY3ROTHdCOFRnVGNXSGxoTjRocGttU1FiYlZsOE93eWo5b2lNZUJvdGlsdFV1bXVWYkRYM3Ixano4N25GU1JHVXBaRHVLR1F3UVdHVWFXbnpKc1JqcTQ2bmtLQ2xBLXFFMUItVmc0UHRFWkxRWV9mWlpaaVowYllUS3BvN2dwcXB3WE5lT2poODBBT2FzN1RJX2pVVnVWa2E2RkpaUUMwNUFrUXJaaEFnS2t2d2psS0RlM2p1T29PVHgzYUp3dDJ5UdIB9AFBVV95cUxQNjZ0dnRPQ1JpUWhnUUExcFVPcEoyTlBsdVVqVThLc2R3UnlLMXhhckNRWE1WSkZrR0RfZGhfM19rM1RoS0lxd0tkUV9rX3R1UU1vdTBEVHpSMV9UbVFWNkEyWXg5UEw1Nlo0eXZtbmhJeU1XUDg5TmIzQkJZYlNfdFZ0VG5GdlU2aUd4ckNLY3VIY3RXMjJUcWlPRFJ2RTNXNmVjY3VJeDdOdGZ3Mm9xMFk4UnNCbUJmbU9SUnRpcEFtNnpIWGRIenlrQUVkcjMxVWJ5clJ1cVZfLTVFcEZ0eFJURHVVWG1TeEpCMTY0OEw4Nld1?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-12-11T14:04:00.000Z"
-  },
-  {
    "titulo": "Torres ve en la derogación de la 'ley de memoria democrática' la \"nostalgia\" del Gobierno de Feijóo por el franquismo",
    "enlace": "https://www.europapress.es/nacional/noticia-torres-ve-derogacion-ley-memoria-democratica-nostalgia-gobierno-feijoo-franquismo-20261211145201.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-11T13:52:01.000Z"
+  },
+  {
+   "titulo": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXVGaFdPcmhvRG85d3JKdjN1TV9ER3pNUjdOZ2Q5cHhNRFpCcGRublFReG5MNDNVbl9BYldXN1lGTW03T3JUNUhtaW1NQm9Yc1RiS0lqSzFEWGRHbmNqTHVKbTRvOUZidi1JWmQxZnJMcmFjWEQ3Y2h3ak5tcl9uRndTRzlmTFJoRWV4SEFrZFhVRDhadld3TzB2aXF6NWVfbzRlOFJGbGxwZ9IBrwFBVV95cUxNbDhZdGRqdGN1aFBpcjc0czRzaDFnd0d2WjBlTnZWWThPYnN5Nk84aFl1NDdydTBDcndTZ0I2c0xKSWJqVEdRYm1ZMkdOUlViWHlpMFZ6Q2JTX2Z4WXYxNkNBUVVpZ2RUWlphWUJCa3Y4eEdwTGhwRW1SMWE5SDdIazFlU1cxdzNOSGhJdU1vb3lkZEstZFY5WWpYak5LWjNXTkl4UVZwX2M5YV90dkhj?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-11T13:01:39.000Z"
   },
   {
    "titulo": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
@@ -333,28 +375,10 @@
    "fecha": "2026-12-11T12:38:09.000Z"
   },
   {
-   "titulo": "Cuenta atrás para las próximas elecciones autonómicas y municipales del 23 de mayo de 2027",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnp3RGc5WXZNLU1aclhoS014N3RueXg1dHYzTEJsMzItWXZ0aG4wNnR3WU9ab3N6Z2xma2FIRlRjWGpROWR1Y1VMeGlzdzN2V3NYTDUwVTJETkxvVTY0eEtLdEhUbE9Vc3d3WFJ2MmhSNFVvbG1nMnZieTYtRWljVnFGbGtmc3h6OTNXbjRyM2M0ZGM0UFhjLVpVaXQ?oc=5",
-   "fuente": "Radio Televisión Canaria",
-   "fecha": "2026-12-11T11:53:51.000Z"
-  },
-  {
-   "titulo": "Page pide a PP y Vox que no alcancen \"pactos en A y en B\" y advierte que los ciudadanos \"no solo quieren predicadores\"",
-   "enlace": "https://www.europapress.es/castilla-lamancha/noticia-page-pide-pp-vox-no-alcancen-pactos-advierte-ciudadanos-no-solo-quieren-predicadores-20261211124435.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-11T11:44:35.000Z"
-  },
-  {
    "titulo": "Lolita Flores dice lo que muchos españoles piensan sobre la victoria de Feijóo en las elecciones: «España ha elegido y ha votado por el Partido Popular, que me parece muy bien»",
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGJjdzBPS3RTb2dhRXVyTThTNnE4MklieUFmd0N3TjhnQWZUMk1ramxib28xaXBIMHNvSENhc2FYekdDVzZfSmdOLVRlYmtfX1dEN1F6SzE3THFqMDdQSXN6VXZtUGRmd0g4OFRBeThjRXFyaVp4MVlyS21TdzdtTFJXNnMxblNMYnlXTW1iSmJYTENZbVM2czRkVDh4WDJNSkZOUUhSUTZaWVVuaHFrT3E3bEQ0eTNvRGfSAb8BQVVfeXFMTzh2N2J1SEk5ZGJVRmE1QlI4cERybHZvZlBaOERqLXZFVDhMWHNzVXQzVGNQNDFCeC1qb0Z2SHlYREFyMEw5TlNabHVmd3l2dUdiVEh4SnNEdkZuaGVWZmowdUxfRTlvU0pRb1RwTWp4REgtZkR0VW05SEdHTjFiUHQtaklhWkNNY21LZ2FyOEM1ODdhZE5ZYmVyeWRzdEl0bzBGQXUzQ3lxb05vNDR1SHhVM2JSeVpUUW16elBRR1U?oc=5",
    "fuente": "ABC",
    "fecha": "2026-12-11T10:08:02.000Z"
-  },
-  {
-   "titulo": "La investigación concluye que el impacto de un ganso causó el accidente de helicóptero donde murió una familia catalana en Nueva York",
-   "enlace": "https://elpais.com/espana/2026-12-11/la-investigacion-concluye-que-el-impacto-de-un-ganso-causo-el-accidente-de-helicoptero-donde-murio-una-familia-catalana-en-nueva-york.html",
-   "fuente": "El País",
-   "fecha": "2026-12-11T09:24:40.000Z"
   },
   {
    "titulo": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan estos días por los medios” será el sucesor de Sánchez",
@@ -387,34 +411,10 @@
    "fecha": "2026-12-11T04:30:01.000Z"
   },
   {
-   "titulo": "Así quedarían los parlamentos autonómicos con los resultados de las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVjVpNkdwZV81QU1tTE4wVVFfOHlDMG5xaFdxdWo2ckdXOTk1Xzd1a3ViSlJ2Q09xZnRScmw2NHBNbzhrNnFxckQwUGhPRXdvYkk0dHNJeVRTZHl5Mk1ZMjJ0Z1pTV2h1RzduX0YtbnBVLTcza2FFeDBrVEhDSUxERGJNblItekREYTBlZy10Y2l3OG45bmxKckNVVWczWFpvWHpMSzhsT19COFAwaDRzNXg4aUI1SUc1bzZzUGhxb9IBxAFBVV95cUxNVUhMY1hsZVZTaVBMNVcyaDNhRWw1VjhIeHhvVG9rUnR1WDBzcmxjQTFaaS1tTGRrN2FxRE5mcnR6TXZDb0hyWTQ5ay1CbkRHR0NUeDlJMWU1X2V3V2d4WnNIemxrLWZTZGtCMW9CTVV6dDNrMkNfRkR6ZV9zaGJvQVhIZTdya0RtRnEzcFlEMzVrUjZlZHNDVXNwVktvRVZ0cUczWW5YeEs0NmowR3JKXzIzVE5ic2xaODhSbVZqWDJIT1Qz?oc=5",
-   "fuente": "El Debate",
-   "fecha": "2026-12-11T03:30:00.000Z"
-  },
-  {
    "titulo": "Maíllo reúne a la cúpula de IU presionado por el batacazo del 29N y pendiente de decidir si asiste a la cumbre de Otegi",
    "enlace": "https://www.eldiario.es/politica/maillo-reune-cupula-iu-presionado-batacazo-29n-pendiente-decidir-si-asiste-cumbre-otegi_1_13726835.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-10T21:40:21.000Z"
-  },
-  {
-   "titulo": "El juez Pedraz prolonga la sospecha sobre Pedro Sánchez y deja su futuro en manos de Santos Cerdán",
-   "enlace": "https://www.eldiario.es/politica/juez-pedraz-prolonga-sospecha-pedro-sanchez-deja-futuro-manos-santos-cerdan_1_13728522.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-10T21:40:20.000Z"
-  },
-  {
-   "titulo": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-   "fuente": "El País",
-   "fecha": "2026-12-10T17:28:50.000Z"
-  },
-  {
-   "titulo": "El juez Pedraz sigue el criterio de Anticorrupción y rechaza de momento investigar a Pedro Sánchez en el caso Leire Díez",
-   "enlace": "https://www.eldiario.es/politica/juez-pedraz-sigue-criterio-anticorrupcion-rechaza-investigar-pedro-sanchez_1_13716587.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-10T12:26:24.000Z"
   }
  ],
  "partidos": {
