@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T03:09:17.693Z",
+ "actualizado": "2026-12-13T18:15:16.353Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -9,83 +9,7 @@
  },
  "modo": "resultados",
  "resultados": {
-  "manual": true,
-  "hora": "01:03",
-  "escrutado": 99.94,
-  "fuente": "Demócrata, con datos provisionales del Ministerio del Interior",
-  "participacion": 79.52,
-  "partidos": [
-   {
-    "id": "PP",
-    "pct": 32.95,
-    "escanos": 134
-   },
-   {
-    "id": "PSOE",
-    "pct": 28.87,
-    "escanos": 116
-   },
-   {
-    "id": "Vox",
-    "pct": 16.1,
-    "escanos": 52
-   },
-   {
-    "id": "FA",
-    "pct": 6.74,
-    "escanos": 13
-   },
-   {
-    "id": "ERC",
-    "pct": 3,
-    "escanos": 11
-   },
-   {
-    "id": "EH Bildu",
-    "pct": 1.82,
-    "escanos": 7
-   },
-   {
-    "id": "Junts",
-    "pct": 1.52,
-    "escanos": 5
-   },
-   {
-    "id": "AA",
-    "pct": 1.91,
-    "escanos": 4
-   },
-   {
-    "id": "BNG",
-    "pct": 1.01,
-    "escanos": 3
-   },
-   {
-    "id": "PNV",
-    "pct": 0.91,
-    "escanos": 3
-   },
-   {
-    "id": "CCa",
-    "pct": 0.45,
-    "escanos": 2
-   },
-   {
-    "id": "SALF",
-    "pct": 1.63,
-    "escanos": 0
-   },
-   {
-    "id": "Podemos",
-    "pct": 0.32,
-    "escanos": 0
-   }
-  ]
- },
- "media": {
-  "hasta": "2026-12-04",
-  "encuestas": 1,
-  "metodo": "Media ponderada (antigüedad y muestra) de la última encuesta de cada empresa en los 30 días previos. Excluye encuestas de partidos y las hechas durante la veda.",
+  "participacion": "73.8",
   "partidos": [
    {
     "id": "PP",
@@ -94,22 +18,22 @@
    },
    {
     "id": "PSOE",
-    "pct": 29,
-    "escanos": 116
+    "pct": 28.9,
+    "escanos": 117
    },
    {
     "id": "Vox",
-    "pct": 16,
-    "escanos": 51
+    "pct": 16.1,
+    "escanos": 52
    },
    {
     "id": "ERC",
-    "pct": 3.2,
+    "pct": 3,
     "escanos": 11
    },
    {
     "id": "FA",
-    "pct": 4.9,
+    "pct": 5.3,
     "escanos": 10
    },
    {
@@ -118,23 +42,18 @@
     "escanos": 7
    },
    {
-    "id": "AA",
-    "pct": 2.4,
-    "escanos": 5
-   },
-   {
     "id": "Junts",
     "pct": 1.5,
     "escanos": 5
    },
    {
-    "id": "FV",
-    "pct": 1.4,
-    "escanos": 3
+    "id": "AA",
+    "pct": 1.9,
+    "escanos": 4
    },
    {
-    "id": "BNG",
-    "pct": 1.1,
+    "id": "FV",
+    "pct": 1.4,
     "escanos": 3
    },
    {
@@ -143,18 +62,158 @@
     "escanos": 3
    },
    {
+    "id": "BNG",
+    "pct": 1,
+    "escanos": 2
+   },
+   {
     "id": "CCa",
     "pct": 0.5,
     "escanos": 2
    },
    {
     "id": "SALF",
+    "pct": 1.6,
+    "escanos": 0
+   }
+  ]
+ },
+ "media": {
+  "hasta": "2026-12-11",
+  "encuestas": 1,
+  "metodo": "Media ponderada (antigüedad y muestra) de la última encuesta de cada empresa en los 30 días previos. Excluye encuestas de partidos y las hechas durante la veda.",
+  "partidos": [
+   {
+    "id": "PP",
+    "pct": 33.3,
+    "escanos": 139
+   },
+   {
+    "id": "PSOE",
+    "pct": 29.2,
+    "escanos": 118
+   },
+   {
+    "id": "Vox",
+    "pct": 15.7,
+    "escanos": 46
+   },
+   {
+    "id": "ERC",
+    "pct": 3.1,
+    "escanos": 11
+   },
+   {
+    "id": "FA",
+    "pct": 4.6,
+    "escanos": 9
+   },
+   {
+    "id": "EH Bildu",
+    "pct": 1.8,
+    "escanos": 7
+   },
+   {
+    "id": "Junts",
+    "pct": 1.4,
+    "escanos": 5
+   },
+   {
+    "id": "AA",
+    "pct": 2.2,
+    "escanos": 4
+   },
+   {
+    "id": "FV",
     "pct": 1.5,
+    "escanos": 4
+   },
+   {
+    "id": "PNV",
+    "pct": 0.9,
+    "escanos": 3
+   },
+   {
+    "id": "BNG",
+    "pct": 1,
+    "escanos": 2
+   },
+   {
+    "id": "CCa",
+    "pct": 0.5,
+    "escanos": 2
+   },
+   {
+    "id": "SALF",
+    "pct": 1.4,
     "escanos": 0
    }
   ]
  },
  "sondeos": [
+  {
+   "encuestadora": "EM-Analytics/Electomanía",
+   "fecha": "2026-12-11",
+   "muestra": 1829,
+   "participacion": "?",
+   "enlace": "https://electomania.es/electopanel-13-dic-el-pp-engorda-a-costa-de-vox-durante-las-negociaciones/",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 33.3,
+     "escanos": 139
+    },
+    "PSOE": {
+     "pct": 29.2,
+     "escanos": 118
+    },
+    "Vox": {
+     "pct": 15.7,
+     "escanos": 46
+    },
+    "FA": {
+     "pct": 4.6,
+     "escanos": 9
+    },
+    "ERC": {
+     "pct": 3.1,
+     "escanos": 11
+    },
+    "AA": {
+     "pct": 2.2,
+     "escanos": 4
+    },
+    "EH Bildu": {
+     "pct": 1.8,
+     "escanos": 7
+    },
+    "SALF": {
+     "pct": 1.4,
+     "escanos": 0
+    },
+    "Junts": {
+     "pct": 1.4,
+     "escanos": 5
+    },
+    "FV": {
+     "pct": 1.5,
+     "escanos": 4
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "PNV": {
+     "pct": 0.9,
+     "escanos": 3
+    },
+    "CCa": {
+     "pct": 0.5,
+     "escanos": 2
+    }
+   }
+  },
   {
    "encuestadora": "EM-Analytics/Electomanía",
    "fecha": "2026-12-04",
@@ -223,16 +282,16 @@
   {
    "mes": "2026-12",
    "valores": {
-    "PP": 33,
-    "PSOE": 29,
-    "Vox": 16,
-    "FA": 4.9,
+    "PP": 33.2,
+    "PSOE": 29.1,
+    "Vox": 15.9,
+    "FA": 4.8,
     "ERC": 3.2,
-    "AA": 2.4,
+    "AA": 2.3,
     "EH Bildu": 1.8,
     "SALF": 1.5,
     "Junts": 1.5,
-    "FV": 1.4,
+    "FV": 1.5,
     "BNG": 1.1,
     "PNV": 0.9,
     "CCa": 0.5
@@ -241,16 +300,64 @@
  ],
  "noticias": [
   {
+   "titulo": "Última hora de la actualidad política, en directo: negociaciones PP-Vox, posibles ministros de Feijóo...",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSExmU1VuYnhkWXlsbHNab2N5d1V0cnVjM2VmeEhYV0FCYnVIVHVvNDFfZEl1dWtlLUNxSDJIeG9iS3V3NE9zc0JRbmY1Z0k1NGZqSXFVRHJUWFRIMzdaWjFqYVNFaTNXZU1pWXBwc0NuNFY1aGpRZUtORExLNlVLQWxGQnBWeUE5TnBOY29BV01HOXZObU5EUGRzSTg4RUk4S1lNalNReGFWNDQ5NnliYm1nUkEzZWdSUlpSRHVQMWM4S2RCVjQzaEV2aHVXdWFrNThRT0hVUGVqOHBNOWtJ0gHzAUFVX3lxTE5HWEdHcTdjakJ2b3JncDFhOEExSVpLWkprMUhOMzlQNkhsNUo3WkEyNk11VE1vRmFsUzNlUEF1c3B0SWlRU3RzNGl4RXdPTmt3bXpwZk1hMUNxVnVVckowbW1hRzlGX0VYeWhDSk5hMW1ldDJoZFRsN1dteXJ5UDRxZnZzd3hzN2o1LXR4RTRBTjlLUTd2UzJFOHU3amxpMlpDVnJEeTQzblhydEhYa043ZW5SODIxallSRHpWOVg3UTJtY1p0VnFXOEJURmpnUnQwdmtINjVLTjJTbzN2NHVNcXR0aEhYc3BTdTdKdTA2N0NhNA?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-13T17:58:24.000Z"
+  },
+  {
+   "titulo": "El mapa del 29N que revela la dimensión del avance de Vox: supera al PP y al PSOE juntos en 1.317 municipios",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnFxTEo5Y0p0WmFBbGVzLUl4bnBUS1RjTUhfZldjazRnM3c4X0U2VVprN3hKdEhFclZGVHRxZzhYUGNKby1oTWNiVmNMbHBNXzVzTlJvNURoR0NreEU3WFNRdnoycWdOT2oyaFB0ZjlTR0RSd3J4M0lRNl9DVXE3bDMzc0E5dUNCeVQ5LVp1ZHB2QXhJVC1r0gGcAUFVX3lxTE1WN1R1ejdiSTNBLW9rT0FPTmw5ZTZQalNtOUJvY041aFNaS0Y5OEZ3RmMtVHhwekgzTldzLU1fM3RhRTRKblB0SEtDZkEyRTRSclJtakRvRVJVRGxRYlRGNmxlaFpYQkl5UGstanBVVkc2dzcyczJNbkpNamxGODNPQmhadnlqbmVlQi0tSHlQX3ZLMHp2MGdSUHE1Yw?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-13T14:05:43.000Z"
+  },
+  {
+   "titulo": "Feijóo pedirá este lunes a Sánchez que designe a su equipo para iniciar el traspaso de poderes",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSTZJSFlMZEU1TTBOMGtUQ0wwdEJ5bmtKVmMwdWxyQnJ2RzlOVzZZb1Q5Sjcxb2tZd2w3Y1U0NmM1NmZXcTFKUVJ2dVB4TTNlUnhaTXk5UmJtRTJ6Ml9xNFdtcDd6SlFNekRiLVViYUtNYmJfS0U1TTlXWUwxUGE3eFBQNi1hUzdLd2xrb2sxeDBoU0I5VHlkR281eWpQWVRfcl92NkpYYU54SUQ2LXEzR2p5bDhMQjJPdUJxQ1N1LTM3LXY1NlFKZnlTelN3QUN6NVRyTDZvbjNxcjUxZFVzbGZ0OTYwTnRFY2fSAeoBQVVfeXFMTmhnc1B5V2NzQXBFQ1YzVC1zaVRkanQtOExWaFo2bGczcDA4ZFVsVWZ4WHZUaHRhUWFwcF9GdnF6Z2xkcFoyZUJsVFRSRUdVbElOY0tiVUlmLXNvdFJuejBPM19fcXZsUGdDSmZPa1lKdWQ2RTlPUnUyQ2VhNGZ6aFl2aUFNMFhyTXRwN0tybFFOTVpEWXB1bzlJYWRxdmFwWDlLRUo1STdtM0V5U1hCVk5UMDJzdVRhOEw0LUJhR3dkVWZuLTVrV1UxakFOeWlOTUxBeHFIc05QaDZCQ1IycFBMZ2tiVWJFb1V3?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-13T12:42:34.000Z"
+  },
+  {
+   "titulo": "Feijóo pide a Sánchez que designe un \"equipo negociador\" para el traspaso de poderes",
+   "enlace": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-13T11:29:38.000Z"
+  },
+  {
+   "titulo": "Sánchez y Feijóo se reúnen este lunes en Moncloa para tratar el traspaso de poderes en un clima de desconfianza mutua",
+   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reunen-lunes-moncloa-tratar-traspaso-poderes-clima-desconfianza-mutua-20261213115949.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-13T10:59:49.000Z"
+  },
+  {
+   "titulo": "El PP no pondrá obstáculos a que PNV y CC formen grupo en el Congreso por sus lazos con el partido de Clavijo",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-no-pondra-obstaculos-pnv-cc-formen-grupo-congreso-lazos-partido-clavijo-20261213112950.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-13T10:29:50.000Z"
+  },
+  {
+   "titulo": "La credencial para votar el 29N no llegó a tiempo en varios consulados de China, Europa y América - EFE",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1lOdzJtNHFMWlZMYVlJUWJxMHJyNVNrRVVIYlJHeWNmZnJ6OEtwcWNJTkNSaXFTSm92ekFsa2VGR0dGUlhyRFpVdS1VY1ZzX2Y2TWVReENXRW1sd18wWlRCQ0Q3QTJsajBmd2d2Y0R4REpSclZTWHRMTnR4RGN1Rw?oc=5",
+   "fuente": "Agencia de noticias",
+   "fecha": "2026-12-13T08:02:32.000Z"
+  },
+  {
+   "titulo": "PP y Vox presumen de su estrategia de IA y redes sociales tras el 29N mientras Moncloa guarda silencio",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0hQVU4ycE9jVExBRGRrcU43U284Mnc2MmxXdFZiZWFfNkZlc3ltMFNDQ0NRRVhkal9sdnNIcFU3SWF5cXAzSHB2emd3VDZQZ2laYTZ0TU5LanQzRUFleFpWVU8zLXJPX2xyNld0dXZhWGU3WnM5eWFuUm9sZ3Z4cmRlUUZuVS1D0gGOAUFVX3lxTE00c0ZLVGVYNHl3NXFJRW5GVkNSSUpoQ0FOQ3pnbkxwb1ZIcXAyaFR5VXF5bzNkS1pDRUpwa2RPQWwxaHFnanoyVGZXeERNeXZ2VWpidWVwcE1WSUEzWEt5U2ppRGFfbllkN0wtTDdoZ0NaZ28xQWd1Si16UVRZU1d0Q2E5OVNEbWprSHlPdUE?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-13T04:44:26.000Z"
+  },
+  {
+   "titulo": "Los \"creativos\" que llevaron a la izquierda a perder las elecciones generales",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUJJMjV1ai1DOC1YdEZtUENpYlFGYnY5WFpYc2xpM3h2Vi1FMDV5enByR3l4QkpyR0VZSS1VOGNsbDVJbFVkRXNRTjFyUnBOa3p1LTFfNDZyNzh1UTlKWjMyRjR0NlYxVldVa0E1RFZSUi1OQTY3UkZyQzVfVmhxN0V3aFctYVFQalFQUGYxTGpDWmVVSTFPUzMxblF6b1FHOWxB?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-13T04:00:00.000Z"
+  },
+  {
    "titulo": "Abascal se vende en Roma como salvador de la civilización occidental frente a \"los de fuera\" y a sus enemigos internos",
    "enlace": "https://www.eldiario.es/politica/abascal-erige-roma-salvador-civilizacion-occidental-frente-fuera-enemigos-internos_1_13732486.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-12T18:46:03.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España | La Junta Electoral Central rechaza todos los recursos de Vox sobre el voto exterior",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUVsMEtxaF9MVzBUX2lmcXRKMzJGTkF1UFRXSHJzUUNIazhxdDlacUpMNHlQNnNvaFRPc1pHX0drVWJHN1Vrbkk0YmNFNzVmTUVMOTFaeFJpdHk0RTUyLTZWQnJady1CY0VpRTVudE43TXBwMzRLVGhQMXRDdkZsYXhNbGhFY1hhdEM2QUE3MVIzNDBUak5VdUFzSE4tWnc?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-12T17:49:00.000Z"
   },
   {
    "titulo": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
@@ -277,22 +384,16 @@
    "fecha": "2026-12-12T12:33:41.000Z"
   },
   {
-   "titulo": "Feijóo gana las elecciones, pero POLITICO le castiga dejándole fuera de su lista y señala a Abascal como el hombre clave en España",
-   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdHh4Tjh5bGlTSFJoUFQ1UkFRZnUzTzlCN09jZlZ5LTc3VDI5YXFkemhSMkV1WVYwd3hvSm53OXVUSnNZWnBGTWRXMmFYVzlGUzNidWp6RmdvOW83VkNieG1LLWlrcHdCWUxNeWFHcEdwZ19QSmtkaVV2eWNHLTFwSjM2OGw4NHRrXzJlb2U3SWdHZW1aU3FzNjdtdXdKbG1XVkNWVnhPSUNad2JNSG8ydk0zWE1xNGp4RmZseFl3T24ycDdWN2ZBQnlSeU81WlI0WW9MRG5rdHJlSDNCYlRHbHdGb1dEaFXSAewBQVVfeXFMTTBQdVFjZlRQbFlLby16MVpzTEEyQ0RvTDdJS3Z3cWVIeEp1bmtWNGdiN1VSSGVKcmtCUGdBMTI0ck54UEFzNVh0bEFzYnJ4LWJSMFV4ekM3T3hmOXNJVVozRTJzSkdsOFpVQnR5SXhOOGxxWmgydkpCaTlkc1BIVlNTRVNabFpqLXhqaFhqMnp6a2RwTXdBSDNvMEZTUFBvcHJ0SDlPNkdIM2c0UG5wN0VhSi1YdHVaN0dyUHhMeVNGTVdNdTJnZ250ajMzRTRtOHFGSDhMd291Q3k4Q3dXay1rSXhoMXlncUZNdE0?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-12T09:57:00.000Z"
+   "titulo": "La restauración del Estado de derecho tras las elecciones generales",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWXU2RVR0U3NiYlpMeWRwV19fcGtQVGo0X0FSRm1Vc1ZYc0RIdG04dndyMEQ3M0lGam5tZEpta1lydTRXeEZmQk1ocUpZN3FFeER1a2VlSFRfWExWY21NeWNFYmwyUmZNQ0VwOVBIRXQ2ZkoyZk5kMFBzaERkZlp2N3FnLV9jQkswR09xQmNqY2M1d21aWlJBRlZNbi1oRk1rTFdWQlRCcWNjaGgybHMwdGVQWk5wZEl3SmpSRlJn0gHDAUFVX3lxTE1mSjU3VU5qV2I2OVZhY0dtQmFKSmhiNVpyMjgtejN5Q3J2QlItd3lOSmdGZ2UyVlJydDJZdm54LXpsMWlLdWYzRUx5aEwxdDVHdjhvUUtidjdqTFpRQld5NENwMk9EejctUmdjbmJtTjVqY1ZJWWNoYllxU2pCal9XYm1EMlNiZ2dkYWVadEUtUllDWnJBVFdHYTNKYllOMVBxUGd0OWg2YW9EVDRybnE4MkNaMHRrYW5pMkpscHI5SURNVQ?oc=5",
+   "fuente": "El Diario de Madrid",
+   "fecha": "2026-12-12T10:00:04.000Z"
   },
   {
    "titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
    "enlace": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-12T09:39:25.000Z"
-  },
-  {
-   "titulo": "Sánchez y Feijóo trasladan a Bruselas sus diferencias y evidencian ante sus socios lo alejado de sus posturas",
-   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-trasladan-bruselas-diferencias-evidencian-socios-alejado-posturas-20261212082956.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-12T07:29:56.000Z"
   },
   {
    "titulo": "Polémica del voto CERA: así cambiaría el Congreso si solo contaran los votos de los españoles en el extranjero",
@@ -311,12 +412,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcFY4OVZvR1QzUGN4STd1cHV4eWVrRWNCdU1TRG9UMmxMQzFOVGdETm1HRWJGY2xxcVRfb0FERGY3SG9UYVBuYnZMcHVZUG5XTFpWOXJPSElQVXhSbnlJcURDaWxyQWgxTmJRZUJ2dVY2cnZBUHZtMl9nWUZ4Q3R5R0N0YU5wVWF1NEJ0bmViZElHNEI0YVZGSVF1RmxPRGZ4NWg5WWVfYTJLOHVnc25KN1djeWFlYk5aaUFrVUduSDloTTNpQlNJUHphLWMtQ3JN?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-12T04:30:01.000Z"
-  },
-  {
-   "titulo": "Negociaciones del pacto PP-Vox, en directo | Última hora de Feijóo y Abascal para formar Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFVna2JsbXpZXzFnTm9MWEZiV0xSVzhTVTFFOXBlV0tSUDk1eGtrcVkxTHRUTTdESk9QSHMtOWZSdHBDWmZoQmZIWkJxZll0ZWZRbnZMVG8tLWkwUFo4SlVIeHlsbGZDYkgxb3FfR2p5RUI2Q0FfSWxsVldPQjRRRlhOYWxiQUFucnltVjdzclNvN2tqRmZDTEFWSlB0MlHSAZ8BQVVfeXFMTy1wVTZ0UURReGlJQUpETWNsZG9wSkI5SWZJTWk1QlM3U1hNOFRLT0U4Yi0tTExoVzhLR0dhaDZILWxwVGw2ZzdrR2JhQ0l1TTlOMk5iOENKeXNnM1VScUt4MGpyRkFVUE11WFRzY01yS1RucW9GYVVwRENFQmFEUkpjSGFnbURGWk5EQU9nUnNTOVd5MGtuX2dDVm9pT1Nj?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-11T20:54:21.000Z"
   },
   {
    "titulo": "Jesús Villegas, el juez tertuliano que ocupó el juzgado de Marlaska y ahora hace campaña para vetar su regreso a la judicatura",
@@ -338,15 +433,9 @@
   },
   {
    "titulo": "IU afronta un debate crucial sobre su futuro en plena crisis interna por el hundimiento del 29-N",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-11/iu-afronta-un-debate-crucial-sobre-su-futuro-en-plena-crisis-interna-por-el-hundimiento-del-29-n.html",
-   "fuente": "El País",
+   "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMHBmVHZiM3AyWm4tS0VsSm9NV0dQRlFkOFhVLXdWSDM5bnhsTmxnREVwc0swb0hmOF9OcXlxVU5kbFhoUlZuTmQ4OTlLR1d1WF92ZU5iNnd5c1FMOXNRTGdtd3hFTzlCc1Y3T3NhQzFDUF9JSzg1dXQ4bHVBRFFyanpIWWlBMVpoY0dzNkphZTVDUlFUZVh5SVJJc2ZMTkVFeFpGajZoaXFHRHV2TElmRUJrdWJVMXhNalZJZzRxVVhTSERVOTY3V2ktRmZpT0ZMN19peWFaZUQ0ZTJydHBuOGY2WDdjclNQX0VhYWgtVXnSAYQCQVVfeXFMTVJRd0NKSWpaRlRSRGpPbklub2NEV05MRTRoRVktNVBHRkdiQ2hRalJybUU3ekl0anNOenNWZ2xpdXp6a0hMWnFTaXgxblZZQlBLNV95V3pjRW1aNDhRUUNnQnpIYTJZSlZBWVpfTWEyOTBibmZ1NzhvWkVWT0w0X19STnRjYTlwZmFmY1hIbW5qRHBtTnQxeEtiWV80UXplcUdIWFBheTBqSUJGdXZTaklOS1Z6ZTY0eWtYdC1OTDhRLW5uMVZMcEYwNTFUZGJqV04tRmY5OFZWbDZwYS1Xc2FLM1ZlejBNQ1RiaGloVEJWSUFTR0c3d2VxVlF2U2sxVUo5anA?oc=5",
+   "fuente": "EL PAÍS",
    "fecha": "2026-12-11T18:00:00.000Z"
-  },
-  {
-   "titulo": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
-   "enlace": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-11T17:16:16.000Z"
   },
   {
    "titulo": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
@@ -389,36 +478,6 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-11/auditorias-hoteles-y-sospechas-feijoo-sigue-la-pista-de-juan-manuel-moreno-para-pactar-con-vox.html",
    "fuente": "El País",
    "fecha": "2026-12-11T04:30:01.000Z"
-  },
-  {
-   "titulo": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlR1TDRHNzk1MTllZXdqRGp5elVuajFtaXRJemIwTUVld3J6MktnMmd3blFkSnhCQVhDWGgxMmN1dkx4V0QwV0ZoaTNnXzBTMTVQRVdNajF6ZnBwczRNQlkzLWxYSndsMFllMko3T2ZPc1RaNzJwRFFPU0VqSEM3UWljS2N5ckZNWTA1YjN4VFUzS0EwbWJpZTJoNjFGSDZoSk9sb2xkcEo2TFdycFVuakR5MnVfM1N4VF9veV82aTVVOTNaTmNZV3BHZ9IB3wFBVV95cUxNYUNjX1VMeFRkMHRlNVNuLS1nb25zNjg0YWhtYXJ5NFZoMm41TF9oaERZWnZSZFZJbHpyVUswVktSc2dYdXZYcmNhQm1idjBuWklsc0YtRUhfQ3BMeEQtRTF1OGd2RUxSUk9PYklQaVZ3YzZSYU5aakhpaU1hSGRmTVdJNVpRYXhtcXc0aW9zbUl1ZlU3bEl5V2xFUWkybUc0ejJQNURETFJTQ1lTZThXQ00tZ3VCTG54RFhyc0dsWFJ2N3F6MTM2Qk9kMmd5NG5TaV85T0cxbTF5Qnh1eXJZ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-10T14:05:24.000Z"
-  },
-  {
-   "titulo": "Cacería contra Pedro Sánchez",
-   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Reacciones a las elecciones generales, en directo | Avanza el traspaso de poderes: Feijóo pide al Gobierno en funciones datos detallados de la situación económica",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjEtZy1nZVY2cFItR0dwbXNjaGpQcVJETnR2YlpEVEJUMDN4bXFXMEpJcmhkcVFKR2I2QnQ1LVV0VVY0dEh0OXRVQUdjYnNES3laSzVEbWdDVGRPLW9hUnFrc0xjQUtFQmtaNHRoVG8tSTM3RlNmUlZNMHlkakZoMjlMbXTSAYQBQVVfeXFMTjhzMkl3S2FBWTlYMHJjdnU0ZzdBS2g5YlU4N2g2bjZfLVdOUFZVQU9DY3hPYzJGQklVb3U0ejc0NXR4RElReE5ITnY4SWw3U3l3R2NnNVpJMjJ4TFNlV05rbHRaQWhQcFMzTXdseGpqVG10NEZpcW13V1pRY2FNWU1tYU1W?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-05T20:09:12.000Z"
-  },
-  {
-   "titulo": "Los datos y gráficos de las elecciones: PP y Vox alcanzan la mayoría absoluta y podrán formar gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21LMDJGZEtvTmRaUzZYM01PVENrMHNnOFJWeU1EUGpvOUNkZ1NEMlhaUGNRYXFhVTlSOVduT1BaZk50dDZxOS1LZ25BazdFZHFCSmk0Sm1JUGJVY3ZGYktNZ2FOSjVoMFc0OEJ3dDNpM21XcWNBMFVYMkRjWkJkVWR6TldwM0o5?oc=5",
-   "fuente": "Agenda Pública",
-   "fecha": "2026-11-30T17:21:10.000Z"
-  },
-  {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
  "partidos": {
