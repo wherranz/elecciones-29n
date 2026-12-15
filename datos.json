@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T08:08:55.028Z",
+ "actualizado": "2026-12-15T05:30:42.184Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -300,10 +300,118 @@
  ],
  "noticias": [
   {
-   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
+   "titulo": "Feijóo se abre a la “remigración” de Vox con una versión limitada: expulsar a los inmigrantes que delincan y recortar derechos a los irregulares",
+   "enlace": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html",
+   "fuente": "El País",
+   "fecha": "2026-12-15T04:30:01.000Z"
+  },
+  {
+   "titulo": "Medio siglo de traspasos de poderes: de los “cajones de facturas impagadas” a las 93 exigencias de Feijóo",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-15/medio-siglo-de-traspasos-de-poderes-de-los-cajones-de-facturas-impagadas-a-las-93-exigencias-de-feijoo.html",
+   "fuente": "El País",
+   "fecha": "2026-12-15T04:30:01.000Z"
+  },
+  {
+   "titulo": "'Timing' de investidura de Feijóo para llegar a Moncloa a partir del 11 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Y0RJWXRtbERqNmhLbDRHb3ZFU0RfOWFJNGh4TGw0Zk9MQnJhRmg2R2dibDhJWWhLSnJvdVVCVWRtbjVPSlVySHhuNXAxU24yS0o1N1duZmI2TEdJWU9hVkdZcTM5b2ZFVnZVZENvN29ndWI4R1lsS3liMW_SAYIBQVVfeXFMTXl3SVlZWmVMVFZRakRJUzdfd3lZd3hCQWVFVkdSVTNXNm52MFFqQlZ6X0lRYUVORGZTVV9Wb1lqMU9NSHp1N2FoSHVDMTc5TlNoTlFkTjItM21lUFd5aUlyNkVMM2tuYXFYZmNQc19XTHpkSFVDQ05ObkRSVzM5UGRIdw?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-15T04:00:00.000Z"
+  },
+  {
+   "titulo": "Sánchez convocó elecciones porque creyó que las ganaría",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTg0YlBUdVZaM2ZjMk93SW9EakVwUkwtTjZyWTJFVVNNUjQ0UzhpVXRra0pEMFFWeEZObHBoTE41SHp1ZDlpVlBPcl9HT3Ezb1dxUXZiWlpoRXlMRjdyemswQUVsUW1HZ25VWVEwTkUxaEFhcGducWZhNkU5WFhSV0xZVWVCcDVHbnhTWTRBRVp3bnBVbldSZGsxMldHUWZvbUwwbzFubkg5T0VlRU5KWC1VUGo5dW5POFNNa9IB0AFBVV95cUxPMzU1VnRjNHc5ZE9xcUlKYUZTZ2k3RnRIbWZqU3BGdTRsMVprMjJzaEdxSmsxS2FFNTJNQ2JfYm5kUjBiRDdzRTY4SHZ6cnZscU9vYU8wMmZVaDNTUGVITlVUSHJZc0tuVFB1N2NpX0tjVkRkOXB0VTZGUEtyOU1lM01OWldSWUZoTkdnZXBiM1ZtTzY3RFF2LVlibTdfUW9naDNTem9qVVZlRm5kNzRxUFRUNW9fS1pnY2hmeVA3VVQxNE0yNHloZ3NycDhYMmlZ?oc=5",
+   "fuente": "La Razón",
+   "fecha": "2026-12-14T23:30:17.000Z"
+  },
+  {
+   "titulo": "Aznar: Volver a \"la normalidad\" en España tras Sánchez será \"casi revolucionario\"",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1JfcnJROG1lQkZ3cFpUMDZjdUoyU0taZXJFUE9PQXZwQjhWZGctaVlpRDZETW5mNXFRbXdiMldLb3pmWGFfdmRMZTRKR01XTXhYYUtVTkFMeW5xVWxyamlENDBYdFRJNjA3SVozN2NHWnVhQ2RFMEw2WHVsVGZSOGZxX1I0dnc4Yk5VcDJrSF9EUFdET2ZlSXROcnh3d2htQ1NwQlVlSFF1QkhUdXFKSXpkeG5Ec2hrMGdxYnRB0gHDAUFVX3lxTE9QYWM1SUJTVmtpUlY3Qkc0cGxvazFSdWZFNllpV0VaVXQ1TmFqcWJWWEtqSE5FM0VOam9JcWhobnFVcEQ1S1hMaXJlOVk4NDdxYWVtNGRoMHdPTkFNdVhLeTdTVkloX28wckJPQ2k0aWFFSGlYcFk5QTQzam1JZlRKM3NuV2Y3RllRbjcwNV9abzBHcHJCS0k0LS1naUZ5azRyX0VrNWx4RmdHdHdDR2VVZjlqRVo0VF94ZHc1Mlo5MjUzTQ?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-14T22:24:27.000Z"
+  },
+  {
+   "titulo": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
+   "enlace": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-14T21:56:58.000Z"
+  },
+  {
+   "titulo": "Feijóo y Abascal ya están inmersos en su propio pacto encapuchado",
+   "enlace": "https://www.eldiario.es/politica/feijoo-abascal-inmersos-propio-pacto-encapuchado_129_13735458.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-14T21:56:58.000Z"
+  },
+  {
+   "titulo": "Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
+   "enlace": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-14T21:56:57.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España: traspaso de poderes entre Feijóo y Sánchez y última hora, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkFHOFM1Um1fai1pcnMxUVVfM240aldmV1dudWU0NUlZQUFEeFUwaExuSEhqNWZlbVVmX0FFeUhuTjc4Y21DcWxnUnJkMVNYQWhKa25qVkRfcU1sZU1kWGpNOVhpelZ3dUItRHd1cWtHUG1LTXdHbXQwVWNoNFl3YmZvSFZoaml2S0FtM1Y5dmVGWm1fejdtZ3hwU1UtTjg?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-14T07:33:00.000Z"
+   "fecha": "2026-12-14T21:46:00.000Z"
+  },
+  {
+   "titulo": "Aznar muestra su confianza en Feijóo al considerar que será un líder \"fuerte\" y \"consciente\" de lo que tiene por delante",
+   "enlace": "https://www.europapress.es/islas-canarias/noticia-aznar-muestra-confianza-feijoo-considerar-sera-lider-fuerte-consciente-tiene-delante-20261214220912.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T21:09:12.000Z"
+  },
+  {
+   "titulo": "Vox amenaza a Feijóo: \"Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno\"",
+   "enlace": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-14T18:50:33.000Z"
+  },
+  {
+   "titulo": "Vox advierte de que no entrará a un Gobierno de Feijóo si es el PPE \"quien decide sus políticas\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-vox-advierte-no-entrara-gobierno-feijoo-si-ppe-quien-decide-politicas-20261214194158.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T18:41:58.000Z"
+  },
+  {
+   "titulo": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
+   "enlace": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
+   "fuente": "El País",
+   "fecha": "2026-12-14T15:02:48.000Z"
+  },
+  {
+   "titulo": "El ganador de las elecciones en España quiere que UE mantenga sanciones a Delcy Rodríguez",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3dtenVtNVg5Q2tkcVQ1NWhURmVETkZvTWplSlhVVlBST1VndzhCMHhhOWJNdUgxeXF2cnNHUWpZLUR6UVVCT1daTzZCZ3ZuZjdIR2lySTZUT0RfazAxa3RfcVdJcUVlQkN3TG43dkFvTzcwRUpDOUZTVkl3QkhKOUl3MVhGUkl0OHJBc3g5ME9jS3A0?oc=5",
+   "fuente": "Yahoo",
+   "fecha": "2026-12-14T15:01:51.000Z"
+  },
+  {
+   "titulo": "Sánchez se despide de Feijóo y delega el traspaso de poderes: \"No hemos quedado en volver a vernos\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0FoZl9ocVZkRDgtUlNQVVMwRmpBMmEtZE9IZk5uMGtoOEpScTBrTVdGT1J3QXZHbTVNQkVXSndFdmYtWVJSWFdyV2Rld3QwbjVMR3F0c25QVnVPX3Q3dlQ4eUQtV2hYdDZmVlFZb3c5ZzBVYWlIa3oxczViamNhbHBfcGZBZVRqNjh3eU04ZEpoWFVCbl9OZE1oamwwZWlvR0ptcndiTFQ0NnYtakNJVmQ3SjJaSS1OQ0JLTktZM2RuY3BjZndXT2M1RDNCeVMxQS000gHYAUFVX3lxTE50UFJhcUVwQWpxak5vUmJZVzR1OEpmSEZHc0ZiNDlCRk5QbXJkSzR4aWVKYUZYc2Y3dzFwbEtyOEJvQkZ1Z0JOVVo3X2NNdVhCZHVzQS1fSE9xR2Z5QkVvbzIxaWxLTXk0T2ZXVkM1WU5qLTI1ckFKSXpVUFhQRXhmOU5Ib2V1djVEcFRzOWxDODczWTExajlfMlg5TmI4YnprT2VCaXQ3THdEYXdHdzZBVHh3WEZwa0ZjNV84eDZScUVUN2NYMUU5U3JadUtNSlZWS29SNTdFaQ?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-14T14:04:00.000Z"
+  },
+  {
+   "titulo": "Feijóo incluye a Vox en el traspaso de poderes y Abascal designará a un cargo para recibir esa información",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-propone-vox-forme-parte-traspaso-poderes-abascal-designara-persona-partido-20261214144616.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T13:46:16.000Z"
+  },
+  {
+   "titulo": "Feijóo mete a Vox en el traspaso de poderes con el Gobierno",
+   "enlace": "https://www.eldiario.es/politica/sanchez-confirma-feijoo-bolanos-diego-rubio-seran-coordinen-traspaso-poderes_1_13734615.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-14T12:26:17.000Z"
+  },
+  {
+   "titulo": "Vox exige a Sémper que rectifique por insinuar que los inmigrantes no son seres humanos para los de Abascal",
+   "enlace": "https://www.europapress.es/nacional/noticia-vox-exige-semper-rectifique-insinuar-inmigrantes-no-son-seres-humanos-abascal-20261214105531.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-14T09:55:31.000Z"
+  },
+  {
+   "titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
+   "enlace": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
+   "fuente": "El País",
+   "fecha": "2026-12-14T08:26:04.000Z"
   },
   {
    "titulo": "Última hora política, en directo: reunión entre Sánchez y Feijóo en Moncloa para el traspaso de poderes",
@@ -318,28 +426,10 @@
    "fecha": "2026-12-14T04:30:04.000Z"
   },
   {
-   "titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
-   "enlace": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
-   "fuente": "El País",
-   "fecha": "2026-12-14T04:30:01.000Z"
-  },
-  {
    "titulo": "Los alcaldes del PSOE empujan para alejar la sustitución de Sánchez del 23-M",
    "enlace": "https://elpais.com/espana/2026-12-14/los-alcaldes-del-psoe-empujan-para-alejar-la-sustitucion-de-sanchez-del-23-m.html",
    "fuente": "El País",
    "fecha": "2026-12-14T04:30:01.000Z"
-  },
-  {
-   "titulo": "Vox presiona con Exteriores y Feijóo define la diplomacia española",
-   "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd1NvaTl2eGNacXpyYktzV2MyalR2TVNPSmJuV3pYc3M0RDRqTVNlWGUyM2lReWh4ZWlYdjc4WkNpYkJ3WGMzYy1aeHNGbjZVOERpa3lfRW5DdGJJbTcwamJHOEx1eGlqOEJNZmxtR0p5alZXajg5VmJ4QlpZQlVVVk1GUjVLMUXSAYwBQVVfeXFMUFdLMTU5SEZkME9QeUFmczdNcVNrZlZoQ19nd3Q1eHJrYVowcnRpMVA1THVNdllOaFFDZFBLdE5VUmd6VVN4OGNPQnY1ZVVDd293WkpNYUZROGwxTk8wVi0xZDg0OVVUSVRxUkdXeU12NHppVjJBamhPTmxMRXF0WnA5MWY5RHptX1NNRFk?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-14T04:00:00.000Z"
-  },
-  {
-   "titulo": "Sánchez despide a Pasqual Maragall, \"referente imprescindible del socialismo\": \"Su visión fortaleció la España plural\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-sanchez-despide-pasqual-maragall-referente-imprescindible-socialismo-vision-fortalecio-espana-plural-20261213232151.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T22:21:51.000Z"
   },
   {
    "titulo": "La Audiencia Nacional rechazó investigar el espionaje ilegal a Pedro Sánchez pese a múltiples indicios nunca analizados",
@@ -354,82 +444,10 @@
    "fecha": "2026-12-13T20:14:13.000Z"
   },
   {
-   "titulo": "El mapa del 29N que revela la dimensión del avance de Vox: supera al PP y al PSOE juntos en 1.317 municipios",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVnFxTEo5Y0p0WmFBbGVzLUl4bnBUS1RjTUhfZldjazRnM3c4X0U2VVprN3hKdEhFclZGVHRxZzhYUGNKby1oTWNiVmNMbHBNXzVzTlJvNURoR0NreEU3WFNRdnoycWdOT2oyaFB0ZjlTR0RSd3J4M0lRNl9DVXE3bDMzc0E5dUNCeVQ5LVp1ZHB2QXhJVC1r0gGcAUFVX3lxTE1WN1R1ejdiSTNBLW9rT0FPTmw5ZTZQalNtOUJvY041aFNaS0Y5OEZ3RmMtVHhwekgzTldzLU1fM3RhRTRKblB0SEtDZkEyRTRSclJtakRvRVJVRGxRYlRGNmxlaFpYQkl5UGstanBVVkc2dzcyczJNbkpNamxGODNPQmhadnlqbmVlQi0tSHlQX3ZLMHp2MGdSUHE1Yw?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-13T14:05:43.000Z"
-  },
-  {
-   "titulo": "Feijóo pedirá este lunes a Sánchez que designe a su equipo para iniciar el traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSTZJSFlMZEU1TTBOMGtUQ0wwdEJ5bmtKVmMwdWxyQnJ2RzlOVzZZb1Q5Sjcxb2tZd2w3Y1U0NmM1NmZXcTFKUVJ2dVB4TTNlUnhaTXk5UmJtRTJ6Ml9xNFdtcDd6SlFNekRiLVViYUtNYmJfS0U1TTlXWUwxUGE3eFBQNi1hUzdLd2xrb2sxeDBoU0I5VHlkR281eWpQWVRfcl92NkpYYU54SUQ2LXEzR2p5bDhMQjJPdUJxQ1N1LTM3LXY1NlFKZnlTelN3QUN6NVRyTDZvbjNxcjUxZFVzbGZ0OTYwTnRFY2fSAeoBQVVfeXFMTmhnc1B5V2NzQXBFQ1YzVC1zaVRkanQtOExWaFo2bGczcDA4ZFVsVWZ4WHZUaHRhUWFwcF9GdnF6Z2xkcFoyZUJsVFRSRUdVbElOY0tiVUlmLXNvdFJuejBPM19fcXZsUGdDSmZPa1lKdWQ2RTlPUnUyQ2VhNGZ6aFl2aUFNMFhyTXRwN0tybFFOTVpEWXB1bzlJYWRxdmFwWDlLRUo1STdtM0V5U1hCVk5UMDJzdVRhOEw0LUJhR3dkVWZuLTVrV1UxakFOeWlOTUxBeHFIc05QaDZCQ1IycFBMZ2tiVWJFb1V3?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-13T12:42:34.000Z"
-  },
-  {
    "titulo": "Feijóo pide a Sánchez que designe un \"equipo negociador\" para el traspaso de poderes",
    "enlace": "https://www.eldiario.es/politica/feijoo-pide-sanchez-designe-equipo-negociador-traspaso-poderes_1_13732984.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-13T11:29:38.000Z"
-  },
-  {
-   "titulo": "El PP no pondrá obstáculos a que PNV y CC formen grupo en el Congreso por sus lazos con el partido de Clavijo",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-no-pondra-obstaculos-pnv-cc-formen-grupo-congreso-lazos-partido-clavijo-20261213112950.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T10:29:50.000Z"
-  },
-  {
-   "titulo": "La credencial para votar el 29N no llegó a tiempo en varios consulados de China, Europa y América - EFE",
-   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1lOdzJtNHFMWlZMYVlJUWJxMHJyNVNrRVVIYlJHeWNmZnJ6OEtwcWNJTkNSaXFTSm92ekFsa2VGR0dGUlhyRFpVdS1VY1ZzX2Y2TWVReENXRW1sd18wWlRCQ0Q3QTJsajBmd2d2Y0R4REpSclZTWHRMTnR4RGN1Rw?oc=5",
-   "fuente": "Agencia de noticias",
-   "fecha": "2026-12-13T08:02:32.000Z"
-  },
-  {
-   "titulo": "Abascal se vende en Roma como salvador de la civilización occidental frente a \"los de fuera\" y a sus enemigos internos",
-   "enlace": "https://www.eldiario.es/politica/abascal-erige-roma-salvador-civilizacion-occidental-frente-fuera-enemigos-internos_1_13732486.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-12T18:46:03.000Z"
-  },
-  {
-   "titulo": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html",
-   "fuente": "El País",
-   "fecha": "2026-12-12T17:20:59.000Z"
-  },
-  {
-   "titulo": "La Junta Electoral Central rechaza 35 recursos de Vox contra el escrutinio del voto exterior en las generales",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZzJKUUlCdEp5LVFIdGFRcGhJMVVxN3BZLW5JWE1JWVBrZ056NHhWbFdDTTVMRlBNYndkMXlVMVJaVmptUGRVQWVmV2d6b24yYlpkbDctTm51eE95dmxHUktxZFgwUDE0dUc5YVlKWmJXLUR4TEY4SktaQkxMQ0c4Q0Uta2hLSEZkdUZMZmo4V2JpSFJqWG1sMEVLV3pTWDB0X3Z1bDhYOXlBQ2dnWEE1b255N0trTFRqVFdoR3VDbC1yM2s?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-12T13:47:40.000Z"
-  },
-  {
-   "titulo": "Maíllo pide \"cohesión interna\" en IU tras el 29N y reivindica al Frente Amplio para \"resistir\" al Gobierno de PP y Vox",
-   "enlace": "https://www.eldiario.es/politica/maillo-pide-cohesion-interna-iu-29n-reivindica-frente-amplio-resistir-gobierno-pp-vox_1_13732035.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-12T12:40:01.000Z"
-  },
-  {
-   "titulo": "Álvarez de Toledo se reúne con Machado en Venezuela para trasladarle el apoyo de Feijóo mientras el PP exige mantener las sanciones a Delcy Rodríguez",
-   "enlace": "https://www.eldiario.es/politica/alvarez-toledo-reune-machado-venezuela-trasladarle-apoyo-feijoo-pp-exige-mantener-sanciones-delcy-rodriguez_1_13731640.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-12T09:39:25.000Z"
-  },
-  {
-   "titulo": "Polémica del voto CERA: así cambiaría el Congreso si solo contaran los votos de los españoles en el extranjero",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFV5cm92QXB4aFI1NjRNamNJbGJsdUU0c2pJX0pDanVRLTV5Z3Fhcmg2c1VrS0pWZENFdEtoa2ZjRzYzN2l6dklwenF3cUFueW5Ma18yVGdYYmluQ1cxU1psMW5obi0tSFRqNDhPZWdNeE1vVXhhTW5ZSU9nSWpSZndHLUhtcWx6V2RwWUZ4b09sZUVnRUo1Ujh6Y1jSAaIBQVVfeXFMTllIcDZPdVZDaWExNmx3QUpiVUZFbW9MSXhMWFBtOGdDbDdKekxKRGlUSlhNcFhKSWJ2dy0xQ1oxUk5TNVdWNVBZRUN3X0xfS0Y3NHZ3d1hhV0pHS3RDNWF5cjlaY1NFRHRkVDhTd2tIWmVXU19ySUdoN2RZOWd5Q1ZJclhQMW56QWNkSndLWVdva3p2VWRRRURNc3Uza1ppMFBB?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-12T05:44:00.000Z"
-  },
-  {
-   "titulo": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
-   "fuente": "El País",
-   "fecha": "2026-12-12T04:30:01.000Z"
-  },
-  {
-   "titulo": "¿Cómo votaron ricos y pobres? Vox y SALF crecieron en los barrios humildes | Elecciones generales | España",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcFY4OVZvR1QzUGN4STd1cHV4eWVrRWNCdU1TRG9UMmxMQzFOVGdETm1HRWJGY2xxcVRfb0FERGY3SG9UYVBuYnZMcHVZUG5XTFpWOXJPSElQVXhSbnlJcURDaWxyQWgxTmJRZUJ2dVY2cnZBUHZtMl9nWUZ4Q3R5R0N0YU5wVWF1NEJ0bmViZElHNEI0YVZGSVF1RmxPRGZ4NWg5WWVfYTJLOHVnc25KN1djeWFlYk5aaUFrVUduSDloTTNpQlNJUHphLWMtQ3JN?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-12T04:30:01.000Z"
   },
   {
    "titulo": "Negociaciones del pacto PP-Vox, en directo | Última hora de Feijóo y Abascal para formar Gobierno",
@@ -438,22 +456,10 @@
    "fecha": "2026-12-11T20:54:21.000Z"
   },
   {
-   "titulo": "Jesús Villegas, el juez tertuliano que ocupó el juzgado de Marlaska y ahora hace campaña para vetar su regreso a la judicatura",
-   "enlace": "https://www.eldiario.es/politica/jesus-villegas-juez-tertuliano-ocupo-juzgado-marlaska-ahora-campana-vetar-regreso-judicatura_1_13731250.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-11T20:23:49.000Z"
-  },
-  {
-   "titulo": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaVlYRjN6a3ZxSFNhZ3NyZ3ZNUWQ4UDdZSFQ2VHo5RGpZbDBZY0k1clk4TkxxQU1lWHQyNlYtU0VwQ2o0cE16VmhrbDkyTkowdnJTb1BMUWFMN0hPUkVMRENYbDg0d0lMTXhTTVFMZkVqM0QtYmNZVEdLelNlTnFaRVk2NnUyaWgzWWVOS1ZDTEVSUzNiUkVmaFZVbFlpODBHX3B4T1V5aFdvWUY4MVhzc3JCRjdOeG1JbkRkX1M4TDVaRy1ab3hfekxCaXY4aUVFYmNtU09tNEFJd2hYT05IOFhfd2szdGhF0gH8AUFVX3lxTE15Qlh1THpSLWE0b3ZqS2lOaUdnYmFyZXhfLWxTUVBKRGUtdUpVMk5zS3dpZDQ3RmV6TFA4OTNLYzRTYXJWQXdpX1hrWGN3X2tzUnVyNGU2MUttTEh6UmpRdlI5WHg4UDdWdUxmUERjQkY3eE1TMXRGRzRRVi1zYjJPZDVEa1BqSWpHX3p5TlRvQWR1a0tBN3RsWW5qN01qTm9VODZuSzlMS2ZDWnRkRmxoMmNEMlNVZ3pwX1pQVllCUlFsUGZldEZxbDlpX3VtRm4xYnNJMDU0aml3d2ozS3VJdVpGUEY3ajdNZjItbWRhTGhwZmhDVmFSTDJPSA?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-11T12:45:49.000Z"
-  },
-  {
-   "titulo": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-11T04:30:01.000Z"
+   "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-10T10:25:17.000Z"
   },
   {
    "titulo": "Cacería contra Pedro Sánchez",
@@ -462,22 +468,16 @@
    "fecha": "2026-12-06T04:30:01.000Z"
   },
   {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
+   "titulo": "Reacciones a las elecciones generales, en directo | Avanza el traspaso de poderes: Feijóo pide al Gobierno en funciones datos detallados de la situación económica",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjEtZy1nZVY2cFItR0dwbXNjaGpQcVJETnR2YlpEVEJUMDN4bXFXMEpJcmhkcVFKR2I2QnQ1LVV0VVY0dEh0OXRVQUdjYnNES3laSzVEbWdDVGRPLW9hUnFrc0xjQUtFQmtaNHRoVG8tSTM3RlNmUlZNMHlkakZoMjlMbXTSAYQBQVVfeXFMTjhzMkl3S2FBWTlYMHJjdnU0ZzdBS2g5YlU4N2g2bjZfLVdOUFZVQU9DY3hPYzJGQklVb3U0ejc0NXR4RElReE5ITnY4SWw3U3l3R2NnNVpJMjJ4TFNlV05rbHRaQWhQcFMzTXdseGpqVG10NEZpcW13V1pRY2FNWU1tYU1W?oc=5",
    "fuente": "El Mundo",
-   "fecha": "2026-12-01T08:00:00.000Z"
+   "fecha": "2026-12-05T08:00:00.000Z"
   },
   {
-   "titulo": "Reacciones tras las elecciones generales 29N | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
+   "titulo": "Reacciones tras las elecciones generales 29N - 4 de diciembre de 2026 | La Junta Electoral de Melilla no admite la queja del PP sobre incidencias en la jornada electoral por presentarla antes de acabar el escrutinio",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVZhbjJHRTJqMGJqamU5cTFQb3p3RzlPMEVYclRoaDM3aTRkZ25HS1pOU0hWSHJKTUVSREh1RG0ta0c2bV9LUEdhSzk4MndJb05ENk9BMlNTVGZpMHB0VzFfNzRvakp0NWtyT2M4SFlNa0lfU3R4UXloa0xLaTJkZzd3S09DemlBd0Y3T0p5cVlpNjVIZjdyOGUxd0FTOUVJeUZTLVlwQzhWSGZDN1ZINmFWaC1UN2VfMXfSAc4BQVVfeXFMTlZrRkI5SDdaWXNwTkVTcTlWVGZiamx4bjVtN1dFNE1zVGJLRDRGaWs1RGNYZlFvZVBKRmRLem5JTHB3ZWhHSUJWRThFdUJLMVFrenRVYUhNX3hQamxMU0dPSzBzbXlJMjB1UHFDYzV4U1prZzRXZXIzQTlVOER5bHVGakFGLVYyM3RJbzJ3bm9Dd3ZUUnN4RW1wNVViZzdqeEpzV0dNQV9KLTQtNlpBdnlzVl9TR3lvRHJTQ3hsOXFXdGJfc000ejdLV0tvU0E?oc=5",
    "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T08:00:00.000Z"
+   "fecha": "2026-12-04T08:00:00.000Z"
   }
  ],
  "partidos": {
