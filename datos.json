@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:59:16.061Z",
+ "actualizado": "2026-12-16T13:23:50.866Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -300,20 +300,56 @@
  ],
  "noticias": [
   {
-   "titulo": "Feijóo invoca el espíritu de la Ley para la Reforma Política para unir a los españoles: \"Voy a estar a la altura\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-invoca-espiritu-ley-reforma-politica-unir-espanoles-voy-estar-altura-20261215232138.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T22:21:38.000Z"
+   "titulo": "Actualidad política, en directo: última hora de la negociación PP-Vox, posibles ministros de Feijóo...",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSXM4QkViQURCUHNBUjBlVTg5RFN1ZzZBSEV3YTd3Q0twQW9ZSS1haDY5b2otenFRQzVzZU16cGU2aXA2QjNMRWp1cG1Sekp3Zy00TnNsemZyWFdKNFdBQV9vODJoTUtBYXRRUDJKY3kzQTdaMDFxYWtlRXVfRnAzTlI4TGhxWkczNHZFV1k1Q01yb3JTLUhFVVJ0bE0zakctRnpIMGFVMmExSUJoMG9ndlExUUpIR0c1RHp1WjVTa1B5TjFDcHRndFlENEFjZmRTRExVbFlXNTdmQQ?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-16T12:57:49.000Z"
   },
   {
-   "titulo": "Elecciones generales en España: traspaso de poderes entre Feijóo y Sánchez y última hora, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkFHOFM1Um1fai1pcnMxUVVfM240aldmV1dudWU0NUlZQUFEeFUwaExuSEhqNWZlbVVmX0FFeUhuTjc4Y21DcWxnUnJkMVNYQWhKa25qVkRfcU1sZU1kWGpNOVhpelZ3dUItRHd1cWtHUG1LTXdHbXQwVWNoNFl3YmZvSFZoaml2S0FtM1Y5dmVGWm1fejdtZ3hwU1UtTjg?oc=5",
+   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWZfVFZYLXNYbTByMVlHSUtwRGsxS2xwNVFkRFAwVDB4Y1htUTBQUnFvUi1yOUg2Ynh4T2dKTEpYVTFOSkp0dU9xVzl6NzZ3QlBfdGdSN0doZVAtMTNBbV93SVFqaGc5LWlxWUU0YmllalQ2STVwTUw3VnJCWDJ4UFFnUGZJQ0V2ZUJnenltcEFFX01WUVdCQVBYTUs1UE0?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-15T22:02:48.000Z"
+   "fecha": "2026-12-16T12:54:00.000Z"
+  },
+  {
+   "titulo": "Los equipos negociadores acordados por Sánchez y Feijóo se reunirán este jueves para \"avanzar\" en el traspaso de poderes",
+   "enlace": "https://www.europapress.es/nacional/noticia-equipos-negociadores-acordados-sanchez-feijoo-reuniran-jueves-avanzar-traspaso-poderes-20261216134252.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T12:42:52.000Z"
+  },
+  {
+   "titulo": "Adelante Andalucía reta a Feijóo a pedir perdón por la 'Kitchen' y vigilará el uso que PP y Vox hagan de la Policía",
+   "enlace": "https://www.europapress.es/nacional/noticia-adelante-andalucia-reta-feijoo-pedir-perdon-kitchen-vigilara-uso-pp-vox-hagan-policia-20261216121207.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T11:12:07.000Z"
+  },
+  {
+   "titulo": "El PSOE recrimina a Feijóo que esté \"calladito\" ante la corrupción y pedirá la entrada en prisión de Fernández Díaz",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-recrimina-feijoo-calladito-corrupcion-pedira-entrada-prision-fernandez-diaz-20261216104629.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T09:46:29.000Z"
+  },
+  {
+   "titulo": "Colau ironiza con que la sentencia de 'Kitchen' llegue tras 29N, con un PP \"líder\" de la corrupción: \"Qué casualidad\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-colau-ve-casual-sentencia-kitchen-llegue-29n-dice-pp-lider-corrupcion-europa-20261216085437.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T07:54:37.000Z"
+  },
+  {
+   "titulo": "El ideólogo de las deportaciones masivas aplaude a Feijóo por alinearse con la “remigración”, concepto que no asumen ni Meloni ni Le Pen",
+   "enlace": "https://elpais.com/internacional/2026-12-16/el-ideologo-de-las-deportaciones-masivas-aplaude-a-feijoo-por-alinearse-con-la-remigracion-concepto-que-no-asumen-ni-meloni-ni-le-pen.html",
+   "fuente": "El País",
+   "fecha": "2026-12-16T04:30:01.000Z"
+  },
+  {
+   "titulo": "Armengol retrasa la elección de sus portavoces del PSOE mientras busca el consenso sobre la fecha del congreso",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-16/armengol-retrasa-la-eleccion-de-sus-portavoces-del-psoe-mientras-busca-el-consenso-sobre-la-fecha-del-congreso.html",
+   "fuente": "El País",
+   "fecha": "2026-12-16T04:30:01.000Z"
   },
   {
    "titulo": "El líder del PP y ganador de las elecciones generales del pasado 29-N ha cerrado su discurso en la cena de Navidad de su partido agradeciendo a la presidenta madrileña y al alcalde de Madrid, José Luis Martínez-Almeida, su implicación en la campaña electoral",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGxYMnItbjJEb291TDlCdndQQW56RUhSQ1RleG9wVk80Z0gyRXlTazJUVWtmLXVyd2xpTGNLdmg1VWUxT1ZYN2JFYzNXQmJXOEdIVVVva2t5cFFLa2ZHcFRSMVFneGhoQ3puSUoxUURmXzlxeUVQNHk1X0xUbl82TzlvRWRTaXpxU1pSMzBUOWFEa0JtaXVMTDBaMHVoS2Q1MDJuUTI4clVLOWstZjlBYUstNFlpQ0hfd2tEUlJlX2g1SEk5S09GckxXV0NDNkpBQlRjOXQ5X0YyTTktcTF1cmlrUQ?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ1RkX095cTJDOEgzT0p6aUN4d1NtQWhuU1FMRDJvMnNmLS14anZmZFMzMWN4WEFfcGw2MjI5MjBEcVlTb3kyRGV6V0h5Vkg0dmRsdXB1eVZ0dmZWc3NackhYdGNSdmdsMnNCTFFnNXpoTmx6eFNIUE1sbEF4MEhBWGdnSkI4TGVvaVJpMzMzWXlzd3dZWThvX2RtN2o4cnlOdXZIeldrNkd3TmNaRE5lLWI2TkdfcmlrWjFadG1sOHdCSVpmc0p3RFlZUm5MdlVzWTlHS0N6V2I5WWRhNzhjempB?oc=5",
    "fuente": "Facebook",
    "fecha": "2026-12-15T22:01:41.000Z"
   },
@@ -336,48 +372,6 @@
    "fecha": "2026-12-15T21:01:04.000Z"
   },
   {
-   "titulo": "Una tarde leyendo la Biblia de los insultos de Sánchez: “Esto no va a acabar”",
-   "enlace": "https://elpais.com/espana/2026-12-15/una-tarde-leyendo-la-biblia-de-los-insultos-de-sanchez-esto-no-va-a-acabar.html",
-   "fuente": "El País",
-   "fecha": "2026-12-15T20:04:43.000Z"
-  },
-  {
-   "titulo": "Rodríguez avisa a Feijóo que su insistencia en las sanciones hace peligrar la inversión española en Venezuela",
-   "enlace": "https://www.europapress.es/internacional/noticia-delcy-rodriguez-avisa-feijoo-insistencia-sanciones-pone-peligro-inversion-espanola-venezuela-20261215195732.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T18:57:32.000Z"
-  },
-  {
-   "titulo": "Los partidos de Frente Amplio exigen a Feijóo que dé explicaciones tras la condena al exministro Fernández Díaz",
-   "enlace": "https://www.europapress.es/nacional/noticia-partidos-frente-amplio-exigen-feijoo-explicaciones-condena-exministro-fernandez-diaz-20261215190010.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T18:00:10.000Z"
-  },
-  {
-   "titulo": "Vox presenta recurso ante el Supremo por el \"aumento desproporcionado\" al PSOE en Melilla tras el 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmNNOUVpQVlNcnpJUGVMU0dmNmNFcWNqMm9YZGZYLUp6a0xkSnZCYnBXNXpTRzBJakstRVVFUU5lbVk0UEFGbURtY01mdG1ZYnhjTW5aVkU2dEhzWkZMMFFoTUNXdnVqVjhFZ0hIQjBvemtDaXdoRUVRZFJVY09lRjF0ekR0VVRiNTVhQUZnU295LTRtYy13SExGaFV0OWJMd2NOMHhoYTRFSzRSV0c3RXJJSGllb2hxamloaUV6eElyMkh1ZjZnU25oSXJ1VzlxeThzekRPTEI2VE1HQ0Nj0gHkAUFVX3lxTE9iZ0FJLUlBVWo2QW5wcUVER2RzOEMtNzVfN3QzTVBQcFlpRF95Mm9zWTlEaHBJRkI2eldwS3JPVVNXUG5PTF83YnRNTVU2NjNpM20xeDRUbnJ3TWxwUWItN2pjdjg5NG9xNTlGNUZWT1BEdHE3eFl4MFlPalVSU2FnZGk0UUJfZ3pCRGhZNUNMVEpSOGVTd3hQcld5VTFRQWtrLWNPTEVxOFE4N0poaVdlWlV0NmVvanpETlpkMFMydzN3RnB5LVNBSGlQbzlQQkIyczNNb0RBS0h1TERwU3VUOVcwbw?oc=5",
-   "fuente": "Diario en Positivo",
-   "fecha": "2026-12-15T16:25:16.000Z"
-  },
-  {
-   "titulo": "Feijóo, sobre la sentencia: “Las decisiones judiciales se acatan. En España hay independencia judicial”",
-   "enlace": "https://elpais.com/espana/2026-12-15/el-pp-respeta-el-fallo-de-fernandez-diaz-mientras-el-psoe-exige-explicaciones-a-feijoo.html",
-   "fuente": "El País",
-   "fecha": "2026-12-15T16:19:47.000Z"
-  },
-  {
-   "titulo": "El PSOE reclama a Feijóo que \"pida perdón\" por la 'Operación Kitchen' porque pretendía beneficiar al PP",
-   "enlace": "https://www.europapress.es/nacional/noticia-psoe-reclama-feijoo-pida-perdon-operacion-kitchen-porque-pretendia-beneficiar-pp-20261215164355.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T15:43:55.000Z"
-  },
-  {
-   "titulo": "El Gobierno exige explicaciones a Feijóo por una sentencia del 'caso Kitchen' \"de extraordinaria gravedad\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-gobierno-exige-explicaciones-feijoo-sentencia-caso-kitchen-extraordinaria-gravedad-20261215160257.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-15T15:02:57.000Z"
-  },
-  {
    "titulo": "Vox pide al Supremo anular y repetir las elecciones generales en Melilla en un plazo de tres meses",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEtTT3RCZHZ1MlkwbExaX29tNGRWUnNLdmhocDRnWFRNSDE0cUpKZUs5SWs3MDlHalZBTVp1bW1Udjk5eG5pT1U4VXJORFRSelNrZjZDa2paYXNfUjBEUGlRSGJERFd1enZ1MjVMNWNhaFNKaW9UaG15bUMtU252U2k3SkQ2bll0MWszTXRMSWVvSTJZeVJLd3pLaFZiX1FfX2lRaUpIRmJMd2FMQjluWVl1bzExOFNuV2NQMnUxNmdZTno4WHM3UXZJQzFmdERPckFFcmJrQ2Y1SXpNWjhkdVpXM1duT2RoZ2Nn0gHrAUFVX3lxTE96d05xXzdMRjk0LV9NZlo3MGZUODVuTlpjbExJNy1kZFFpc1Y3TFU0OGhsUWlubWpFMjJfczhNSTd2eUhKdUFseEVHcnRGU3dIQWNhQ2F0cE9rQU9meFRnSFZFaXVJMGJCUFIzVDlVT1NWSnFybFo1bV9HaGVQa0lzbDNJUVgxbnRBdTIwTENaaElYaHVXQVNJOUFfT1IxT3NlaTVoOGxGR3AxLXB0RVZFUVJzV01oR0tpRkM1X0N5X0w5RTZ5MmtHVkNjTU82MEZCV1luTkVSMFQ5anZXUVdvX2h0SGxSVXVDakU?oc=5",
    "fuente": "Onda Cero",
@@ -390,28 +384,16 @@
    "fecha": "2026-12-15T14:52:12.000Z"
   },
   {
-   "titulo": "Vox lleva al Supremo los resultados del 29N en Melilla y pide anularlos",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaU1pWF9sSHNObi12cVhWZ0FpY3g0eVVwNTVmenZBeXNxWGFhWGNQdER1Q3ZZYi02N1UtYVlCRXlERHVyT0hYTGtuZW8zeUEwWUpucU5DWk9UcURVemdNX3V6TE05Q3lfeWl5ZVRfT0FSX2pCLXBsaW8wQTNWTVpQSzUxbG5GRHpXcmVldk5lTXRfV3BZY0U4aE1BV3hjR0dMZXNKYThIUDFNd9IBrwFBVV95cUxNSkg1b0VySThRRnk1SUJLd2l0MmJ2QnotVnl6UWNZM2xhTU1EYW5NVkVMSU5HbGhtMmROczMzZWNmM2ZDcmJRWnFJYjFXakltenc0UW1sR0xNdXVYQ2h2bTNjY3hWb2UyYWU5UzZwVGZhVnM4SDBKTHlrNVdVSm9aLXZFSGg5Q0NoYlRRSU9vVUJOaEpXU1FtT25ReVZ4RnVZQkdkdUs3VnE4Rlk4SEFj?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-15T14:20:49.000Z"
-  },
-  {
-   "titulo": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-15/el-pp-afirma-que-la-remigracion-que-exige-vox-no-son-deportaciones-masivas.html",
-   "fuente": "El País",
-   "fecha": "2026-12-15T13:31:02.000Z"
-  },
-  {
    "titulo": "Vox recurre ante el Supremo los resultados del 29-N en Melilla entre acusaciones al PSOE",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-15/vox-recurre-ante-el-supremo-los-resultados-de-las-elecciones-en-melilla-entre-acusaciones-al-psoe.html",
-   "fuente": "El País",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalRjYXRiXzVzMzd3RmJ4Ri1UOVNEN01ZLTF5Z2diVS1DOE00TjdFOE14a0RhR012c3ZmNUJkdE1Sc1U4YXRMMkUwYVlyRTk3THF2TkllcFl1Wm0zYkpjbzNDeVhIaldBa0dWS3dOVzFkNjl4Zm1XcVRCRmZJTm85bUFJcG4wbjJUUmxleHc0c1o3M1QxclRfcEEzaVozSmFyMTI1eGd1SDFTMDZ2V3dneVEzQi1TODR6aGdvYVptMkxHamFpLWJBd3doRjBoMTFXNDRqcndIb0xLdmw4dFZpYWJmZXN0Y2pKbmp5dzY0NlVvQdIBhgJBVV95cUxOYnR2OV94X1FUNUZkcl8yeG95eTAzWVEzSTFNRGh3VWs5OXU1endnaU9UWXE2Tm1JSU00MGEwMGNBOUlsbVk0NFl4NUpIcHhzOWwwWC1zVHpSU29nUXpwRmpONWQ4Mk1KeVZPTlNPNWRUY0s2S3ZSSmNnZVFmRnBFT2hfTzBTX2E0dndSQUdnSnNqU1gwNTg5V3lQSUgxc0Vkb2pZdWZHOXA4Z2w3LWZYd3N0YVN6VXBEUnllUF9EVmQ4eUd2NDNUa1RJNUtJQWN3Q1lPejVMVk1wMGpKalcwSWNDUVRMck1raUctUnhiMkVTczlfQ29POS1PbzRMRmJQR0FVeXhR?oc=5",
+   "fuente": "EL PAÍS",
    "fecha": "2026-12-15T12:55:19.000Z"
   },
   {
-   "titulo": "El PP atribuye a la “firmeza” de Feijóo el indulto a opositores venezolanos que se anunció hace dos semanas",
-   "enlace": "https://elpais.com/espana/2026-12-15/el-pp-atribuye-a-la-firmeza-de-feijoo-el-indulto-a-opositores-venezolanos-que-se-anuncio-hace-dos-semanas.html",
-   "fuente": "El País",
-   "fecha": "2026-12-15T11:31:15.000Z"
+   "titulo": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTFGUVJiRXNvX0xGU0FLTVVwQjFBUzJTYmt2czYxUy1nR2VFQUxsWEVBRFdmM0tkTFRjS3g4eEV6b3VFcVNnQ2s3VS1aUFpIeWxEaWJxQS1xMjlrT1hZM1VKTlBNUlVGZWFKVTVMMVllOFRvNUdxbkJvNU1pYnhOWVNENGdDcXVjMnNLTENiLUItMjk3Sk9kdjlPREhzRjlBdk03WDZ0c2tTR1BNMlVPT2ExQ2V4enEtdXk4eWhCV2dtR1d6NnZUckVOdy1kMTlKUE800gHnAUFVX3lxTE1QMUZjSHkzRGdxV0N1WUowYlB0RnoxSzQ1S2Z3YXVkMXg1TDFnczQ0TkxBcEUtaXlHTjRYSnpmZFZXZ0tqOHN6ZXNfSHdESjRvb0NRcDQyeXhqTmtVeVV0VWw4eFViWHdVRFNwcVFseU5zMGlUS05BcUhRYjZTM0lUWlh2cFl0U3RPYkI5Y3ZNMHJOT0V2c25YV2E3UzNja3cwOEo5NVFIT05fa05HaFJlN0o1WmRiQXlHMUVwUHptUVhsRnI2Y0Vxdi1GN1IxQ2N1R3Jxc2NERHpZNmlQNk1qUXhaM3dtSQ?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-15T11:58:36.000Z"
   },
   {
    "titulo": "Feijóo empotra a Vox en el traspaso de poderes en plenas negociaciones para un Gobierno de coalición",
@@ -420,40 +402,16 @@
    "fecha": "2026-12-14T21:56:58.000Z"
   },
   {
-   "titulo": "Feijóo y Abascal ya están inmersos en su propio pacto encapuchado",
-   "enlace": "https://www.eldiario.es/politica/feijoo-abascal-inmersos-propio-pacto-encapuchado_129_13735458.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-14T21:56:58.000Z"
-  },
-  {
-   "titulo": "Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
-   "enlace": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-14T21:56:57.000Z"
-  },
-  {
-   "titulo": "Vox amenaza a Feijóo: \"Si el Partido Popular Europeo decide las políticas del PP, no estaremos en ese gobierno\"",
-   "enlace": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-14T18:50:33.000Z"
-  },
-  {
    "titulo": "Arturo Pérez-Reverte, alto y claro tras los resultados de las elecciones generales en España: «Votar no vale para nada en un país en el que quien vota es analfabeto»",
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0FDZ0cwcXFxZ2VfT3hUaE5Dc1N2UDkxeW8xSTdCdzF2MDZOSmxmMEdKX1dEUkNKTElCODAxLUFER0pRRW1jaWJ0WWVtdUVJb3ptLUlURHF4YS1HdDlEZnhiZmJtbnozQUZsbjNvNl9UcndVa0JldGNfczRZRWhrUFdXeFJMbEl3bUlmOTlISVZuekV6Y3QydndSeFBldnVWSWFoRTIyLW1jd9IBrwFBVV95cUxOSWJpM0pmSnJHOHJsN1RVTklIQmstenlRazNoM2ppbDVXVnd5M0FjUzFkTXhJd2pRUVV2dlpPYlhLWnBOWmQ1UTRkYVhEZl9TMWVMN2txRFFjNTItZjQ2SmNHMG5vRngzZExuMzROWmNoTlBXZW1Hck1ZY05hQ3NucHU0Qk54QVg0RGEydTEyN2JvTWU1Q2tRUUpCQno4TFZRbXJwdEV0M2hXaUliYkVn?oc=5",
    "fuente": "ABC",
    "fecha": "2026-12-14T04:30:04.000Z"
   },
   {
-   "titulo": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1NhYlNDdEFMS08zZGREeUNJTUxBOHR1eXVPYXk5ZXRsekdUdVRCZVNwbkNhcXBranFDNzBFMHBqQnlpQWRZQWt2Z19QVzhsVjI3X3lTZWxnTXZEVzMxRktUSzIycFRuTVhHOHgyMjZranBDcWZxZm9oeFliTlhzUEdreENacVB2bmZxaTNyVmdKeGFYay1lcnRVLU5EWjdtLVgyZnFn0gG6AUFVX3lxTFBzanNXcF9JTVE5SXdyUnRmREtTcV9meHRpZ0w0YVB0NDdUTDhiMXlZamVSYU1DSUNteTROMG5hTnVRN0U4Q1V1ZDdPWDQwVnl5U3N2UEh3bThqd2EyRVRST1FkME5QRXBQbGNmLVJrZHh6dGNYb0o0U1FBS3Zsd3hkWkZVNlNVNnp5anVCNHFNV25aaFV5Y2hXRFZNWEliSFpXWktTNDlibGFRVVBQaDJnT1FKODVRbDNCZw?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-14T04:30:01.000Z"
-  },
-  {
-   "titulo": "La credencial para votar el 29N no llegó a tiempo en varios consulados de China, Europa y América - EFE",
-   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc1lOdzJtNHFMWlZMYVlJUWJxMHJyNVNrRVVIYlJHeWNmZnJ6OEtwcWNJTkNSaXFTSm92ekFsa2VGR0dGUlhyRFpVdS1VY1ZzX2Y2TWVReENXRW1sd18wWlRCQ0Q3QTJsajBmd2d2Y0R4REpSclZTWHRMTnR4RGN1Rw?oc=5",
-   "fuente": "Agencia de noticias",
-   "fecha": "2026-12-13T08:02:32.000Z"
+   "titulo": "Negociaciones del pacto PP-Vox, en directo | Última hora de Feijóo y Abascal para formar Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFVna2JsbXpZXzFnTm9MWEZiV0xSVzhTVTFFOXBlV0tSUDk1eGtrcVkxTHRUTTdESk9QSHMtOWZSdHBDWmZoQmZIWkJxZll0ZWZRbnZMVG8tLWkwUFo4SlVIeHlsbGZDYkgxb3FfR2p5RUI2Q0FfSWxsVldPQjRRRlhOYWxiQUFucnltVjdzclNvN2tqRmZDTEFWSlB0MlHSAZ8BQVVfeXFMTy1wVTZ0UURReGlJQUpETWNsZG9wSkI5SWZJTWk1QlM3U1hNOFRLT0U4Yi0tTExoVzhLR0dhaDZILWxwVGw2ZzdrR2JhQ0l1TTlOMk5iOENKeXNnM1VScUt4MGpyRkFVUE11WFRzY01yS1RucW9GYVVwRENFQmFEUkpjSGFnbURGWk5EQU9nUnNTOVd5MGtuX2dDVm9pT1Nj?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-11T20:54:21.000Z"
   },
   {
    "titulo": "Cacería contra Pedro Sánchez",
@@ -462,22 +420,64 @@
    "fecha": "2026-12-06T04:30:01.000Z"
   },
   {
-   "titulo": "Reacciones a las elecciones generales, en directo | Avanza el traspaso de poderes: Feijóo pide al Gobierno en funciones datos detallados de la situación económica | España",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjEtZy1nZVY2cFItR0dwbXNjaGpQcVJETnR2YlpEVEJUMDN4bXFXMEpJcmhkcVFKR2I2QnQ1LVV0VVY0dEh0OXRVQUdjYnNES3laSzVEbWdDVGRPLW9hUnFrc0xjQUtFQmtaNHRoVG8tSTM3RlNmUlZNMHlkakZoMjlMbXQ?oc=5",
+   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
    "fuente": "El Mundo",
-   "fecha": "2026-12-05T08:00:00.000Z"
+   "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
-   "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
+   "titulo": "Feijóo no aclara si está dispuesto a incorporar al partido de Abascal a su Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZExuRnRONHpxTldUUHd2SXFlUWF3NEYzUzAxR1JMYlBsU0VULVFuNnRDZDdBOFBodGZIaFdtVGdZMnRsUzhPbE1ZOGJsVDI2RzJLdXZCOU1fWElGS1dQajF3bnJOdHBGT2JNSktyOFBzeGlnMTRuZlZBZ0pNSWdoYW1JekFDbTQzR2pyM1RwQXhIdkVndXpLaHQxT3F0SGpoUmRZZ08tbm1lTVVneDV5MDh5QlV4cUZxYUItdEdTV3lwTmhlMVV6c0thaDd4UdIBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-01T08:00:00.000Z"
+  },
+  {
+   "titulo": "El PP gana en Tomelloso las Elecciones Generales con un 44,66% de los votos en una jornada con una participación excepcional del 78,47%",
+   "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbkdhUGs3UUlBWTRYRzNZYXF5Rmduc0FEOEN3REdROU5ubnlNMVhEOUloMmdSY1VVaFNYdGlpSHRuVm5UanRiWV9aa0ZDMkJNNUxvM1hueGVyeThZYlVRcWpkdjBQSC0wa2c?oc=5",
+   "fuente": "Ayuntamiento de Tomelloso",
+   "fecha": "2026-12-01T08:00:00.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 2026: los votos que gana y pierde cada partido respecto a las elecciones de 2023",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSkxXY2hiRVI5RHlHNm1fT3ZuTGJTcllXQmNZeWpaTXN6UG4td3N2Y2VOdVdtOXZkMjd5N19fc3FsYzBSVGNJTUxzdnczOXEzdlV1UkRUcG1vWU5FcWJ4R1cza3FPMl9pUlhZN3JUa2pub18ydlFLRDFhMjU5U0FkVGpJRW5lS0ZwT080bXpPMTJKcTdYRUlBN296R1NlMWNtTnc2bGg5cTNxdEdLT212aTlBQ1I3eFFBQ0RWNWxReXpMWVJWZnJWVEJWS2NxalpJSFAtZDZ6WVZpZmhUU2c?oc=5",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-01T08:00:00.000Z"
+  },
+  {
+   "titulo": "Los datos y gráficos de las elecciones: PP y Vox alcanzan la mayoría absoluta y podrán formar gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21LMDJGZEtvTmRaUzZYM01PVENrMHNnOFJWeU1EUGpvOUNkZ1NEMlhaUGNRYXFhVTlSOVduT1BaZk50dDZxOS1LZ25BazdFZHFCSmk0Sm1JUGJVY3ZGYktNZ2FOSjVoMFc0OEJ3dDNpM21XcWNBMFVYMkRjWkJkVWR6TldwM0o5?oc=5",
+   "fuente": "Agenda Pública",
+   "fecha": "2026-11-30T08:11:06.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo: el PP gana y logra una mayoría absoluta holgada con Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnRxMldaVDlFdUZwcklBR29MX0FORXpMQUVQdENXWmFkelBtY0pGOU03WEF3MWVDVHlyaW1Xd1FqRnJVSXZWUXhrR3hfS1oyeFFEX0NscVFEZXlaQjhJSnlGcFhjRExmMnBDX0NuZ3NYZjVQc0JHYldzZHVmUVduaTdSS1NydE5SYm5BX2ZVR3dHQllhZllDTDJCellYLXZpTG13dGM0S0N4MUNDcHZjck9FNnlTMXFNdThMemdxc01QRU9ib1h3SThB?oc=5",
+   "fuente": "La Voz de Galicia",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "El Partido Popular obtiene una gran victoria en Torrejón de Ardoz con 10 puntos de ventaja sobre el PSOE en las Elecciones Generales con una participación histórica del 81,95%",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmVUNmNySTkwb2dXUjJ4Z2N2eWhDZHg2bkpLU1cyUkNjY1ByYmg2dWZfUHg2ejhPbmtSNEJyRVdIdVdiOFNKUmxfNkFUQVRNRUl5cFhyRjdoS0wtSk9fOW95WlF6ZHV3LXl2R0VfUHZxNEstVk5lVE5xVlpuRmZKY1VRLTdyRnpPTVh1dFJCMWUxWUxsMVM5NE50VzVqUGhCSndla3Y2N200ZV82dHR3R1R0NVctSEs0elREeG5lY0dhUQ?oc=5",
+   "fuente": "Ayuntamiento de Torrejon",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
    "fuente": "RTVE.es",
-   "fecha": "2026-12-04T08:00:00.000Z"
+   "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
-   "titulo": "El Partido Socialista arrebata a BNG su último escaño en A Coruña tras el recuento del voto en el extranjero",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQjJiNm0yMFd5SVNjSWNYOWdUVjZqNVQ1cVpvY0lDM3BYeUsyODk2eC1fcGRXNl95TFk1bGZMUUFPV2x0TUFHUzZBdVFIT1dYQ2lxbkRYb0x0QU5SQzJrR3otUjAzMnBZSzFuMUtDaVBoanU4Tkw5T3d2dkJQU0JPbktUaWFhY2xYbnRTOHMzTHF5Z2lIdmZNTDk0U0lpSGt4aUtsa1J0X040YmFDbWtnYzNNNHB2SGJLX3BZOG5wTm5tOUNOLV9iekdyWWU2ZnFINDlWenExdGFDM2ZQaUNVUzEwekk5UUVK0gH8AUFVX3lxTE1xTXFZbVU5YmdOQklXQzdvZFNDeVpmQnUweFktazlDbzc0T0FrQXRmcTBocFR4YmNwSDlDYXpKNno0VDFjWkFyQmRrbDE4ckp1bGFsbnlrWXFueFlQc2dPTnRUOGJLTDZCLXktRUc0Y0hacDVDd0F6aU94MjFDVkpMNm1ZUXdxc0RwaWZQVzRRZkZzS2liSWNESnRhb3NORWs5N2JtTk5PeHRETWJFRUxpZkY2TjMwbU53OHNoZUd0NW02M2FJYjY4Z1ZLN2VqcWgzNVBxdFpfdVZfQmctTnlONXlvc0paa1Jqb2wyeHMtcTN1SUZ3bFZ4TGNVQw?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-04T08:00:00.000Z"
+   "titulo": "Boadilla, municipio de más de mil electores con mayor participación en las elecciones generales",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcnVMYTJsWE1rVnFkTGNxRVBKb01fNS1PVFZ4djIwblduMm9lYnhpMTlKTTlYVm8wVGJpYjh2dnlqV1VaUnNERTVmWEIzTjB0NDdWTGdHWi1vTWlQbXNJOVhWQjBaMTl1Vnh0R0I3MzdkWW5xUGE5VzVHQzhSUmZDQzh6ZXBkeXk1S1Y2VDdJOUR3QUlZdXFvSk9OZjJ6ZFpKSF96dk1TWVJLSnBGeGFLNFd4Q1cwYTJLampJLUZ6ekFjTHlCT1l4a3VENDdzUDBKOWJOcGVrVnMzWGc?oc=5",
+   "fuente": "Ayuntamiento de Boadilla del Monte",
+   "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
  "partidos": {
