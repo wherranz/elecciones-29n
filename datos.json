@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:04:53.115Z",
+ "actualizado": "2026-12-17T08:44:35.066Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -300,16 +300,22 @@
  ],
  "noticias": [
   {
-   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWZfVFZYLXNYbTByMVlHSUtwRGsxS2xwNVFkRFAwVDB4Y1htUTBQUnFvUi1yOUg2Ynh4T2dKTEpYVTFOSkp0dU9xVzl6NzZ3QlBfdGdSN0doZVAtMTNBbV93SVFqaGc5LWlxWUU0YmllalQ2STVwTUw3VnJCWDJ4UFFnUGZJQ0V2ZUJnenltcEFFX01WUVdCQVBYTUs1UE0?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-16T23:07:00.000Z"
+   "titulo": "Costa dice adiós a Sánchez con un video homenaje a su ochos años en el Consejo Europeo: \"Ha sido un placer, Pedro\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-costa-dice-adios-sanchez-video-homenaje-ochos-anos-consejo-europeo-sido-placer-pedro-20261217093820.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-17T08:38:20.000Z"
   },
   {
-   "titulo": "Última hora de las elecciones generales, en directo | Los equipos del PP y del Gobierno se reúnen el viernes para avanzar en el traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObkdJeHNJQ241NGVETVBqd1pHeThFaFpxb3BYWVQxTGZMZWpIT0ZQUGJwVk1ZUEpLZXBFMjJma3JFMElBMHV4X09JTlJBWUFPY1FIWGxscThkWGN6NlJXUmtIWndVRmRyYkhpbDVkcFZySEM5RzFKVnhPbDg2RENwSjVxNUQ5NU92SllKQ0VidkFEaU1KTnNFeFl2LTFrM25UVkYyclMzQWd6djRj0gGsAUFVX3lxTE9HVmFmOHRRWHJzUktoNllCMUxYQjBoOUJqRTlqYkctdFZyZi1zYlB3eDZCOUV4UEZnMzliU2JjY3J6Z2xReURzOElxUU05X3Q5WG5iUjltLVpDdWZTeXRSUGFRekFMWUFMdjVCV1lqZ01yQUVPdlFVMlhaQk1mS2VmWXpCQ1dFT25jN0oybHlxWEdScUliVEVoeWVUS2NXaF9mYjMyOGJYM1Z5T04?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-16T22:47:10.000Z"
+   "titulo": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+   "enlace": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+   "fuente": "El País",
+   "fecha": "2026-12-17T04:30:01.000Z"
+  },
+  {
+   "titulo": "Joaquín Almunia: “La fecha del congreso debe ser la mejor para el PSOE, no para un dirigente municipal o autonómico”",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-17/joaquin-almunia-sanchez-ha-hecho-politicas-con-los-principios-y-valores-que-tuvimos-en-los-ochenta-y-noventa.html",
+   "fuente": "El País",
+   "fecha": "2026-12-17T04:30:01.000Z"
   },
   {
    "titulo": "Armengol perfila la dirección del PSOE en Congreso y Senado mientras gana peso relevar a Sánchez antes de mayo",
@@ -324,6 +330,12 @@
    "fecha": "2026-12-16T20:47:10.000Z"
   },
   {
+   "titulo": "Gamarra descarta un indulto a Fernández Díaz porque Feijóo cumplirá \"la palabra dada\" y no indultará a políticos",
+   "enlace": "https://www.europapress.es/nacional/noticia-gamarra-descarta-indulto-fernandez-diaz-porque-feijoo-cumplira-palabra-dada-no-indultara-politicos-20261216211658.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-16T20:16:58.000Z"
+  },
+  {
    "titulo": "Frente Amplio se constituirá como grupo plurinacional en el Congreso con Ada Colau como portavoz",
    "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-constituira-grupo-plurinacional-congreso-ada-colau-portavoz-20261216193543.html",
    "fuente": "Europa Press",
@@ -336,40 +348,10 @@
    "fecha": "2026-12-16T17:45:48.000Z"
   },
   {
-   "titulo": "Los alcaldes del PSOE en la FEMP piden que el congreso para escoger al sucesor de Sánchez sea después de las elecciones de mayo",
-   "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNazBVdnJoQ3VUSU1tRk9EeUc2am9iYmZjVTZ6eVA0QXhDV3Q0VHJWU0pyRFpUdTVidUE1ZGZKV2RpbmVZa2RnWVJPNVJFc1dNVThyRDFOZG5xUGo5clVUb1FWMk1Ray1Dd3MtdC04bl9DVUtKanFacDZ4WXFqemJqbXdqTkVyeTMwYVBSTFdZVVN2ZzlkbGNBMFZ4MlRibEFKOXFfUVVwVlBvSGxlZlVValpITXJsUUk4S21PY1ZPS3laZUh0VHFmRFBwbjVOaVBzZEtIUmZralo4dWozdFc0Z0dhTThSck9FcXNPYnBzY0JNbVNjMERqeUlyWHZJb29tb3BweUctZHBVM0dBWFV4TG1ZV0dxQk1QWlHSAa4CQVVfeXFMUGxPWkhqV3VqeTMwUklCcTFsV1pRdURGU25MY3BPdGNfLWs0NFZEelg5ZzBXcHZ2ZDVoT0doTGNhcHJXbFNzS1N3U3IyeGROY25WY2g3X3NseVd0bjJpQmk1V2UxclJfRzFkQVhmZGx1VTU3OGxNWXNmR0lVbHQwYWg0eU1GRWZXc0ZDeldoRFZxakV1bDVBeFpQWFZBdUlkbm1aSUJkREtXVDRIODFsOW90WmNoby1WQ1lLY0k3TDFOU29VM3EyTzB0R3lDRkJqdGo0TVhtT1c0dGpmejVERXo5WVBTdXpORE0tUW9CeUo2ZzFoekdHZjRnSlMyODk4bDAwUy1BXzlZQTZGYkc0SnUtSGdjYjFhUUswbG9xYnFPRWQxVUJ2NjJfelh1WkE?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-16T17:37:57.000Z"
-  },
-  {
-   "titulo": "Sánchez elogia a Maragall y comparte su visión de España \"plural y diversa\"",
-   "enlace": "https://www.europapress.es/catalunya/noticia-sanchez-elogia-maragall-afirma-compartir-vision-espana-plural-diversa-20261216145527.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-16T13:55:27.000Z"
-  },
-  {
-   "titulo": "El ideólogo de las deportaciones masivas aplaude a Feijóo por alinearse con la “remigración”, concepto que no asumen ni Meloni ni Le Pen",
-   "enlace": "https://elpais.com/internacional/2026-12-16/el-ideologo-de-las-deportaciones-masivas-aplaude-a-feijoo-por-alinearse-con-la-remigracion-concepto-que-no-asumen-ni-meloni-ni-le-pen.html",
-   "fuente": "El País",
-   "fecha": "2026-12-16T04:30:01.000Z"
-  },
-  {
-   "titulo": "Armengol retrasa la elección de sus portavoces del PSOE mientras busca el consenso sobre la fecha del congreso",
-   "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWEdjVlQ1NkR6SllaOXplQzdPcU9GTXNWcmdLa0lJcERlaU5wVjNfdHNaVVc1XzdnT1NmZzRZLWJic0txWnVJN2l0U0pqX3lFZllodGdtY0ZieThhdGNPa1hSTVpjbDNLRnBrQVUtSzMzanZVOEhtUS1QREFxMndaaDg5U0NqaWJNUXRPcUJLTDc1cmZBaUdpSkNRMzBlNkFNZHNlc1ZEXzFUTDlmbElVM2hHX1Rvclk0QUNuSmtuWGdqTzZkeEpHWXR0a3hQaUdzMkQzYWVMUUdzTXRTNkl4SUltZ0tsQTRzVVM4NG9tNEpxbnZOQWFYRWtBdXN6NHVRaGdZ0gGXAkFVX3lxTE1TS3FRMHprRzdObHZEY0o4WG15LUhQcElMbUNFa0xKcXcyUE5jX282RzJaUXpwenRScWdTQThmdDZUX01fbHJjTTJldHV5NEt5QUg5RXRrM1QzenpUNk1EQUZORXJXYTNjLTBjTEFETFFqanlLQ0drY3JpRlhkckh5TGVKR2tiSXdMbzZ4X1ZydFhrRXZFbHdUSzd0Q24wUUpZM2QxdEJzSFk3cjZQWmZtcVh0cl9leElXRGdYVHBnVmxSR0ZFUE1PdkpfNVA4Z3FWaXFiRGVCcVBVZ1N4NWRfZjdSSUR1d284RkhZLVgyUFpXQ2R6M3QxRnpHbUFCOU1Qa1hfTk9uZW9iUjhuNnpUQzlyc2xITQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-16T04:30:01.000Z"
-  },
-  {
    "titulo": "El Frente Amplio echa a andar en el Congreso con un cónclave para definir el rol de Ada Colau y Emilio Delgado",
    "enlace": "https://www.eldiario.es/politica/frente-amplio-echa-andar-congreso-conclave-definir-rol-ada-colau-emilio-delgado_1_13738849.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-15T21:43:18.000Z"
-  },
-  {
-   "titulo": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
-   "enlace": "https://elpais.com/espana/2026-12-15/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-aplicamos-la-prioridad-humana.html",
-   "fuente": "El País",
-   "fecha": "2026-12-15T21:21:12.000Z"
   },
   {
    "titulo": "Feijóo defiende a Ayuso el día de la sentencia de Kitchen: \"Te han dado palos desde todos los despachos del aparato del Estado\"",
@@ -378,106 +360,10 @@
    "fecha": "2026-12-15T21:01:04.000Z"
   },
   {
-   "titulo": "Vox pide al Supremo anular y repetir las elecciones generales en Melilla en un plazo de tres meses",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEtTT3RCZHZ1MlkwbExaX29tNGRWUnNLdmhocDRnWFRNSDE0cUpKZUs5SWs3MDlHalZBTVp1bW1Udjk5eG5pT1U4VXJORFRSelNrZjZDa2paYXNfUjBEUGlRSGJERFd1enZ1MjVMNWNhaFNKaW9UaG15bUMtU252U2k3SkQ2bll0MWszTXRMSWVvSTJZeVJLd3pLaFZiX1FfX2lRaUpIRmJMd2FMQjluWVl1bzExOFNuV2NQMnUxNmdZTno4WHM3UXZJQzFmdERPckFFcmJrQ2Y1SXpNWjhkdVpXM1duT2RoZ2Nn0gHrAUFVX3lxTE96d05xXzdMRjk0LV9NZlo3MGZUODVuTlpjbExJNy1kZFFpc1Y3TFU0OGhsUWlubWpFMjJfczhNSTd2eUhKdUFseEVHcnRGU3dIQWNhQ2F0cE9rQU9meFRnSFZFaXVJMGJCUFIzVDlVT1NWSnFybFo1bV9HaGVQa0lzbDNJUVgxbnRBdTIwTENaaElYaHVXQVNJOUFfT1IxT3NlaTVoOGxGR3AxLXB0RVZFUVJzV01oR0tpRkM1X0N5X0w5RTZ5MmtHVkNjTU82MEZCV1luTkVSMFQ5anZXUVdvX2h0SGxSVXVDakU?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-12-15T14:57:55.000Z"
-  },
-  {
-   "titulo": "Vox recurre ante el Supremo los resultados de las elecciones en Melilla",
-   "enlace": "https://www.eldiario.es/politica/vox-recurre-supremo-resultados-elecciones-melilla_1_13738448.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-15T14:52:12.000Z"
-  },
-  {
-   "titulo": "Vox recurre ante el Supremo los resultados del 29-N en Melilla entre acusaciones al PSOE",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalRjYXRiXzVzMzd3RmJ4Ri1UOVNEN01ZLTF5Z2diVS1DOE00TjdFOE14a0RhR012c3ZmNUJkdE1Sc1U4YXRMMkUwYVlyRTk3THF2TkllcFl1Wm0zYkpjbzNDeVhIaldBa0dWS3dOVzFkNjl4Zm1XcVRCRmZJTm85bUFJcG4wbjJUUmxleHc0c1o3M1QxclRfcEEzaVozSmFyMTI1eGd1SDFTMDZ2V3dneVEzQi1TODR6aGdvYVptMkxHamFpLWJBd3doRjBoMTFXNDRqcndIb0xLdmw4dFZpYWJmZXN0Y2pKbmp5dzY0NlVvQdIBhgJBVV95cUxOYnR2OV94X1FUNUZkcl8yeG95eTAzWVEzSTFNRGh3VWs5OXU1endnaU9UWXE2Tm1JSU00MGEwMGNBOUlsbVk0NFl4NUpIcHhzOWwwWC1zVHpSU29nUXpwRmpONWQ4Mk1KeVZPTlNPNWRUY0s2S3ZSSmNnZVFmRnBFT2hfTzBTX2E0dndSQUdnSnNqU1gwNTg5V3lQSUgxc0Vkb2pZdWZHOXA4Z2w3LWZYd3N0YVN6VXBEUnllUF9EVmQ4eUd2NDNUa1RJNUtJQWN3Q1lPejVMVk1wMGpKalcwSWNDUVRMck1raUctUnhiMkVTczlfQ29POS1PbzRMRmJQR0FVeXhR?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-15T12:55:19.000Z"
-  },
-  {
-   "titulo": "El PP descarta deportaciones masivas y el Gobierno carga contra Feijóo con palabras de Merz: “La remigración es limpieza étnica”",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTFGUVJiRXNvX0xGU0FLTVVwQjFBUzJTYmt2czYxUy1nR2VFQUxsWEVBRFdmM0tkTFRjS3g4eEV6b3VFcVNnQ2s3VS1aUFpIeWxEaWJxQS1xMjlrT1hZM1VKTlBNUlVGZWFKVTVMMVllOFRvNUdxbkJvNU1pYnhOWVNENGdDcXVjMnNLTENiLUItMjk3Sk9kdjlPREhzRjlBdk03WDZ0c2tTR1BNMlVPT2ExQ2V4enEtdXk4eWhCV2dtR1d6NnZUckVOdy1kMTlKUE800gHnAUFVX3lxTE1QMUZjSHkzRGdxV0N1WUowYlB0RnoxSzQ1S2Z3YXVkMXg1TDFnczQ0TkxBcEUtaXlHTjRYSnpmZFZXZ0tqOHN6ZXNfSHdESjRvb0NRcDQyeXhqTmtVeVV0VWw4eFViWHdVRFNwcVFseU5zMGlUS05BcUhRYjZTM0lUWlh2cFl0U3RPYkI5Y3ZNMHJOT0V2c25YV2E3UzNja3cwOEo5NVFIT05fa05HaFJlN0o1WmRiQXlHMUVwUHptUVhsRnI2Y0Vxdi1GN1IxQ2N1R3Jxc2NERHpZNmlQNk1qUXhaM3dtSQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-15T11:58:36.000Z"
-  },
-  {
-   "titulo": "Arturo Pérez-Reverte, alto y claro tras los resultados de las elecciones generales en España: «Votar no vale para nada en un país en el que quien vota es analfabeto»",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb0FDZ0cwcXFxZ2VfT3hUaE5Dc1N2UDkxeW8xSTdCdzF2MDZOSmxmMEdKX1dEUkNKTElCODAxLUFER0pRRW1jaWJ0WWVtdUVJb3ptLUlURHF4YS1HdDlEZnhiZmJtbnozQUZsbjNvNl9UcndVa0JldGNfczRZRWhrUFdXeFJMbEl3bUlmOTlISVZuekV6Y3QydndSeFBldnVWSWFoRTIyLW1jd9IBrwFBVV95cUxOSWJpM0pmSnJHOHJsN1RVTklIQmstenlRazNoM2ppbDVXVnd5M0FjUzFkTXhJd2pRUVV2dlpPYlhLWnBOWmQ1UTRkYVhEZl9TMWVMN2txRFFjNTItZjQ2SmNHMG5vRngzZExuMzROWmNoTlBXZW1Hck1ZY05hQ3NucHU0Qk54QVg0RGEydTEyN2JvTWU1Q2tRUUpCQno4TFZRbXJwdEV0M2hXaUliYkVn?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-14T04:30:04.000Z"
-  },
-  {
-   "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-10T10:25:17.000Z"
-  },
-  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "El nuevo resultado del 29N tras el voto CERA: 132 escaños del PP, 117 del PSOE y 52 de Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEpISG0tb1gwRHdwZ25Ua0xGZlRjSExmNzlIaDUtbWhvOEdlbTV2aTlzdDlLNGlBSzFoSEVtZWZZZmlrcHd0a3BwVllrVFp1c0hoX3F0VXdhTmZDNTBBMk5sc011RjhpenBuU2NnS1FfSkxrbE5qNXZLNWF4RDhHOVI2SFhET195Nk1JeUtyQ0R6RExQSTJYNC1n0gGfAUFVX3lxTE05cVlLNlh1SFhkR3FXX0JLVGlBWUxhSWxJYTNPNTVLbmFLUlZXM2JULUoxMXI3QzByV1RKX3VkWXpQWFdrS3NQMzBSTjZnWk1Sc2g2VW9pNFN4Um42NUVSY0JRUldPMG9RQTEtQnBuQXA4Qm1JZmZ3RlpLX3pxU3cyTFlVZm1XMzFpbmo5c2xGMlVsNThCb2RHWXdKcHRsWQ?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-05T08:00:00.000Z"
-  },
-  {
-   "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026: los votos que gana y pierde cada partido respecto a las elecciones de 2023",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSkxXY2hiRVI5RHlHNm1fT3ZuTGJTcllXQmNZeWpaTXN6UG4td3N2Y2VOdVdtOXZkMjd5N19fc3FsYzBSVGNJTUxzdnczOXEzdlV1UkRUcG1vWU5FcWJ4R1cza3FPMl9pUlhZN3JUa2pub18ydlFLRDFhMjU5U0FkVGpJRW5lS0ZwT080bXpPMTJKcTdYRUlBN296R1NlMWNtTnc2bGg5cTNxdEdLT212aTlBQ1I3eFFBQ0RWNWxReXpMWVJWZnJWVEJWS2NxalpJSFAtZDZ6WVZpZmhUU2c?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Los datos y gráficos de las elecciones: PP y Vox alcanzan la mayoría absoluta y podrán formar gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21LMDJGZEtvTmRaUzZYM01PVENrMHNnOFJWeU1EUGpvOUNkZ1NEMlhaUGNRYXFhVTlSOVduT1BaZk50dDZxOS1LZ25BazdFZHFCSmk0Sm1JUGJVY3ZGYktNZ2FOSjVoMFc0OEJ3dDNpM21XcWNBMFVYMkRjWkJkVWR6TldwM0o5?oc=5",
-   "fuente": "Agenda Pública",
-   "fecha": "2026-11-30T08:11:06.000Z"
-  },
-  {
-   "titulo": "Reacciones tras las elecciones generales 29N | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 29N, en directo | Feijóo gana las elecciones y Pedro Sánchez dimite: última hora de PP, PSOE, Vox...",
-   "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMDJlTFRxbkdoUHpxZllGMTl1TzhWYVJKNXNnZ2x6c1VrXzZXbk03QzQ0VlFVUmozRGV6azZBS09xLUp6OGxzWkdxeEE2X2ZzN1U5SFJELWhjV1g0MGFDZW9oa1FJY1FYa0llcUZsRDM3a0NNbEhlUnAwNnQzelJKMGFuR1RqN1NKTVd6UEdQRTVLcWFhVEJvZnpTTzF1c3NpSWgwVVBVWTdnTldkSTA0bDBlNmxDWC1heDRVc3RLZGRyRFl6dmloUFV3WC01UjJ1aUpkRmg2M3ZDT3RRZ0E2ZUhhN0duUDhCMVMtOEVERFBkOVlnYnlQN24xSDRNa3h5Vk9KaC1oUTJhWVdOS2cwN9IBpAJBVV95cUxNbWw4NXFrWXBKOEN5ZEh0OFUyUGw2LWNqZ0JjX2l0cVptZ01uTTNiU1E0elVSQmotZ1ZuYU1IVFk4Vmo4YWgwUlc1SEdCeFF6MHhtT25CRWQ1b29TbjctOXlPS2tnaGJZc3lSUUh0LVBXM0xMTkxTWVVHdTBON2hwcnBTaE1peThsM3pROVN1ZnpXREx0VmtGNzdYclhMaThCdHhybEdRWVBQZFc2SEFnTWozbW5aZ3N1dXBfcnBHRkZHeUp5MFdYVGFoLWtLZG9jSmNpUHEtTEdGMjdfUF83bTkzYmRSNjdPampOYlZCQjVwZ0UtaDM0VHNoQ2oyTWtPUWRheTdJelllaUpKMDlhVS1nMDd0TEtoeWVEU3ZHaGtYTUl1?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N, en directo: el PP gana y logra una mayoría absoluta holgada con Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnRxMldaVDlFdUZwcklBR29MX0FORXpMQUVQdENXWmFkelBtY0pGOU03WEF3MWVDVHlyaW1Xd1FqRnJVSXZWUXhrR3hfS1oyeFFEX0NscVFEZXlaQjhJSnlGcFhjRExmMnBDX0NuZ3NYZjVQc0JHYldzZHVmUVduaTdSS1NydE5SYm5BX2ZVR3dHQllhZllDTDJCellYLXZpTG13dGM0S0N4MUNDcHZjck9FNnlTMXFNdThMemdxc01QRU9ib1h3SThB?oc=5",
-   "fuente": "La Voz de Galicia",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Así te hemos contado la última hora sobre los resultados de las elecciones y la actualidad política del 30 de noviembre de 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXpxSElvZ2p3dFNHSXBmcjdCY2VNOFRwY3N2clpad1ZWcDNzdHppXzRBQ0dFNGQ4LUc0VHhhZUtjd2t5M1djZEU0OGlHcWVjM0ptLVlfQ1dyeWhwVTFrQndKdFhsWllHRDhESDBFOERrRHBlM3BvVTNwdTlfVzlnSG56MUdQdlNvUGdaZldOdGxSbjhWVTNCQllR0gGfAUFVX3lxTE1NWlhVRjg0VFRFYXFNTWZQS1FTdnlUTmM4clFjYWh0OVpiOTRFQjlfU3hDTzlob1NLSFNWQkFrRGt5YjZ4SkhhX1BiSkZDQkZHVDRTV1ZDOUNqQllicFpfQ1djUVBNdy14VDZTWVZSY2JUSGM1QjV3RDlSQlVKT3hxQVA4UzF3WnlzLTZ1eU9GNUpPc2ZMdUh0Sm0teW0wRQ?oc=5",
-   "fuente": "elDiario.es",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 29N en Andalucía, en directo: quién ha ganado y resultados en Sevilla, Málaga, Cádiz y...",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpTeTNaalB6MjZnUVVlWXpPdHBKckVNMWxHNDlVUkczZWFtdllOUVBqSGFjVnIwV05ETlI0RTJYTUZWWGtlQ1VMUnZXOHVsbnhqOUNkd0pyM2htbjlHTDNJNXZRZHBfRTRodDU1VDlLU3ZWdzQ5b2g3VnBicTlaYV9jc0tBakRXeXlJYWprREo1UmVUSUF4TnUxZlBHaFRyQzJhbTEtLVBUYjE1eXpQNVRqTdIBuAFBVV95cUxQeS1WUmpFNGVVdkQzVlZub2ZqcVNwVnJ2QlBxZVFlTDNtSVFGSUxxenJxUDlBbXIteXNEc3hqeWJvRE01dDFPdzRIQ3BRNXhlZFIzX3BIM2s5QTd3bzFCdFJYaXliWHktcHpRdVlsaGRFQVR4NzZjeU40RTFEZDhVaTVxWG43d25wRmh0SUpwekk4YVBCamRqSl95Tkdxb0pVZ1UxVGdzY2M2MDRFSFo2TTZkZzVjbjU4?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
  "partidos": {
