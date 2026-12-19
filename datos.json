@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T20:03:21.897Z",
+ "actualizado": "2026-12-19T23:18:08.156Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -300,10 +300,22 @@
  ],
  "noticias": [
   {
-   "titulo": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM1VsSVNVcmRVTWh2bEx3UG9PNm1DM0s5R1laeFdWVnZRYm0zR1AzTVhGaWo0NUtROXFkQllZalZsaGFkSHd3RVRfUEh4VE5GUU1UQWFCNFQ5ZXVGR0hwX2N6MjNwQjR4NXQ0aUpqV09uUVV4UTBpWW53R1RoZkdHdjJNcTB6dVRBb0RNV3BhclZjdTJnOHpaNDB1aFVRTW5rZk5PWlpiTHRvVzZZN0F0RzFvdlg2cmtDYUFDaU0wNDhPVUxXM1JxUjRpOW03U21BN3ZJdFhtZlk4YjVZMm9aTDJtbnnSAeoBQVVfeXFMTWg1eEY1WDF5TWkxeWw2cmNtbm5OTTdhTzFIZE9lT1JaaE41QXBwS0pOdlpKTlZrZk5iZnRGekplaGpFTVJLNkNNd2dIOC04NUxLVnNLcFpZb3F6M2FlYVJpMmtsNVNnN3RsWWJVbDZiNW9qeU8yT1h4bkxxemJ3MUo1cnc5RnRiMkU4ZkkwakdOSHdEaktBemtWWGJORktocGl5UGI0eTN1aDltQ1NwNEs1UkxveVVGc0lacUFZMk5jRVlzbGc0VkNrNkFBQmg0aTlGRVlIbmJYcks0VFl5U2FTbnNKV3ZMbWln?oc=5",
-   "fuente": "20 Minutos",
-   "fecha": "2026-12-19T17:12:14.000Z"
+   "titulo": "La AMDH señala un aumento de las devoluciones desde Ceuta tras las elecciones en España",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMERibzRuQ18zdlotRDhBUVhzSVJIc3AwWWNqakx5NlUxeVFZbzZhU203LS1xV0dLRjhWXzJvQ09wMGYwbXVQSVZjWFpUM2NvY2Z4NTg4V2x5aU0zMTY3VUpQc0VUTEcyZEszclZQd19RQXJiV0lNbzFIQ3BFdTdBZ3ViUWJBMTJRNnZ4R0xn?oc=5",
+   "fuente": "El Faro de Ceuta",
+   "fecha": "2026-12-19T22:04:30.000Z"
+  },
+  {
+   "titulo": "El PSOE discute la sucesión de Sánchez con más líderes territoriales a favor de abordar ya el congreso extraordinario",
+   "enlace": "https://www.eldiario.es/politica/psoe-discute-sucesion-sanchez-lideres-territoriales-favor-abordar-congreso-extraordinario_1_13746462.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-19T20:41:41.000Z"
+  },
+  {
+   "titulo": "El PP planea renovar el Constitucional con candidatos de perfil duro tras años de insultos al tribunal",
+   "enlace": "https://www.eldiario.es/politica/pp-planea-renovar-constitucional-candidatos-perfil-duro-anos-insultos-tribunal_1_13729351.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-19T20:41:41.000Z"
   },
   {
    "titulo": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España",
@@ -465,18 +477,6 @@
    "titulo": "El PP gana las elecciones y suma con Vox una holgada mayoría absoluta de 186 escaños",
    "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTDSAaMCQVVfeXFMTm42TFlXTGpGYk9WZzJjSWQxc0tzREZoaTJDdzJHb3FlWWs1czdMTzBMYTdwNS1LQmpVd2ZlQVZpTVZ5a0JGY3BwNTVzbGYxc3lpU3ZrR01nVUdraWhwc0tES0lvWkQ1aF9qelljVWZySHU4RzUyLV9YS3M1UjB0X0R6aU1rd0daZ1VlcUxJTGhlWFFJVm1ndWFGckR6VG5rek43RVQyaXZKdWtUYWttcC1faFd2ZUtUeGxxZl8zUHFCZUJDaTJ0RWlyXy1sNjJ6RmJIRE9QdmlTZEc4N2FGcU5BY3M4d3JKdGlHdDMxT2lEa05CanpNZUVSTW1SdmVCMkh0MEJUODJhel8xUWY3MHNPLTNMTkJlNFpDZlRyWUtnMnBB?oc=5",
    "fuente": "Antena 3 Noticias",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "El Partido Popular obtiene una gran victoria en Torrejón de Ardoz con 10 puntos de ventaja sobre el PSOE en las Elecciones Generales con una participación histórica del 81,95%",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmVUNmNySTkwb2dXUjJ4Z2N2eWhDZHg2bkpLU1cyUkNjY1ByYmg2dWZfUHg2ejhPbmtSNEJyRVdIdVdiOFNKUmxfNkFUQVRNRUl5cFhyRjdoS0wtSk9fOW95WlF6ZHV3LXl2R0VfUHZxNEstVk5lVE5xVlpuRmZKY1VRLTdyRnpPTVh1dFJCMWUxWUxsMVM5NE50VzVqUGhCSndla3Y2N200ZV82dHR3R1R0NVctSEs0elREeG5lY0dhUQ?oc=5",
-   "fuente": "Ayuntamiento de Torrejon",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
-   "fuente": "RTVE.es",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
