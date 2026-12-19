@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:38:16.575Z",
+ "actualizado": "2026-12-19T20:03:21.897Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -300,6 +300,18 @@
  ],
  "noticias": [
   {
+   "titulo": "Una ONG marroquí cifra en más de 1.000 los migrantes retornados desde Ceuta tras las elecciones en España",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM1VsSVNVcmRVTWh2bEx3UG9PNm1DM0s5R1laeFdWVnZRYm0zR1AzTVhGaWo0NUtROXFkQllZalZsaGFkSHd3RVRfUEh4VE5GUU1UQWFCNFQ5ZXVGR0hwX2N6MjNwQjR4NXQ0aUpqV09uUVV4UTBpWW53R1RoZkdHdjJNcTB6dVRBb0RNV3BhclZjdTJnOHpaNDB1aFVRTW5rZk5PWlpiTHRvVzZZN0F0RzFvdlg2cmtDYUFDaU0wNDhPVUxXM1JxUjRpOW03U21BN3ZJdFhtZlk4YjVZMm9aTDJtbnnSAeoBQVVfeXFMTWg1eEY1WDF5TWkxeWw2cmNtbm5OTTdhTzFIZE9lT1JaaE41QXBwS0pOdlpKTlZrZk5iZnRGekplaGpFTVJLNkNNd2dIOC04NUxLVnNLcFpZb3F6M2FlYVJpMmtsNVNnN3RsWWJVbDZiNW9qeU8yT1h4bkxxemJ3MUo1cnc5RnRiMkU4ZkkwakdOSHdEaktBemtWWGJORktocGl5UGI0eTN1aDltQ1NwNEs1UkxveVVGc0lacUFZMk5jRVlzbGc0VkNrNkFBQmg0aTlGRVlIbmJYcks0VFl5U2FTbnNKV3ZMbWln?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-12-19T17:12:14.000Z"
+  },
+  {
+   "titulo": "ONG marroquí cifra en más de 1.000 los retornados de Ceuta tras las elecciones en España",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHE4Q0h1dnZhbjUtYlQ3V0p0bDVRSVN6WnBqeGtnTEt5N3o0a0pHVE1qOWd3Wk51NHJYbkN6YWdlZUJFZlQ5ZWZqNXY2d0FNYUpqUlVkUFRCWHVfbS1hSVd2V1hoQkZHNFBveWZwZzA1WGZaUTRJam9JbXQtYjZJTFBpUW5zS0dLdE9CREFLcWwtX2JqSWp3YjlWTGPSAaIBQVVfeXFMTXVyMkl6Z01uMlhYeERTT1ctTk1BMUR0R0M1YVRuUXlYNUR0cVZYVVZmUVlYYkx0cnZvVzdWbGlnTEp0MFBnV2tyaVBXZVZWV0ZFOGQ4VURqb3FteTJUaWQ4NHBPb1U5UG1rRVFYMDlJbmF6VzJVNkpJRHdEeUVnUmpGZzRHRmQxX2trMjhWVnYwc2VuaU40S1hCa1JNRXBac05n?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-19T17:03:33.000Z"
+  },
+  {
    "titulo": "Celima Gallego (JJpD) exige a Feijóo no recortar derechos y ve \"aroma algo inconstitucional\" en la 'prioridad nacional'",
    "enlace": "https://www.europapress.es/nacional/noticia-celima-gallego-jjpd-exige-feijoo-no-recortar-derechos-ve-aroma-algo-inconstitucional-prioridad-nacional-20261219172722.html",
    "fuente": "Europa Press",
@@ -354,10 +366,10 @@
    "fecha": "2026-12-18T19:24:16.000Z"
   },
   {
-   "titulo": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYjhTb3VMZXNYeWRrM3J1RU9wU0JXSTNLUlVFM09RNVVEdzlKWUljV0J3X1Z0YUROUEtnUlZmVnozZDZRUjI5aS10RThycEZzYWVjMTBrRlYwNVlfN0RzUkp4VTkwOHpNcE9qaFRnWUxXLW9fR1hsV2NKdXdxMy1yMHlKYUtpajVGVXRCcGFzV0piYmxhUEVRQzBsMzByeE1KLVVOTlZTak1vZElmZ0t1SnZHd3dmVl9qbUxWUHgwOUxoZHZFdm1NLXhBQzlJakV5aWxWQ3lrWVk0cVAzQ192bjdmak9ZLVY0MHfSAf4BQVVfeXFMTUlQbzR0M3RrOTV1T005cDE2aDZjZlNmeXpiTkNROVg4RnFJN3hRMTlqSVFSd3Vha1VmdW9iSERRQkN2NERjbUxMY1YwcDZpY2F3M3NpZzlSNkR6S3NYQTRvVGFCRXZqWkxfVGVXdlBoUzRJN1YxQl9EQmpjdHBIRDVPcE95YlhGOXo4T3EwZjc4MWYwTW1GSW1xVTljOFNyUGJqNU5SSXhRYTRxYmZIZDN4WklQVDlFVkhzUmJwUmdQc1R5ZzJsMWZWTExpMGt4LW0tQmhtVGdFcEVETnZlemRPcWhkbFpNVm1sb09ETVAxQW9aOEFLdWpsUG5PUUE?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-18T15:40:24.000Z"
+   "titulo": "Euronews Verify: Desmontamos los bulos tras las elecciones del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYUJvTmluNm0xQUQwZlJydjhnLWw0c3czZkM5SkVWOWMydjV3WTN1OHItWGFsa182aEx0LThvTm8tVlN1WlhPdE9Bc3l4WjI0QnBOQWdBNjRQZjdTTV9fclJVOWx6OXk4MzRxak5xeC1oWWsyOVNYeUp3VDVIMzRlajFkUUZ4djM5N1RkclRGSWxMY3podk9LdGw3M0ZVSUg0TWxLdQ?oc=5",
+   "fuente": "Euronews",
+   "fecha": "2026-12-18T17:35:35.000Z"
   },
   {
    "titulo": "Cambios en el Ayuntamiento de Oviedo tras las elecciones generales: una renuncia y un cese",
@@ -414,15 +426,15 @@
    "fecha": "2026-12-06T04:30:01.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
    "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
    "fuente": "El Mundo",
+   "fecha": "2026-12-01T08:00:00.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Pedro Sánchez dimite como secretario general del PSOE: última hora",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamc1SlRYUVZzMFhud0R2anZyVEVrenBpTzZCeE9TcUd2bU8yUWdZNUp0QWxyelh4NDVyd1Bmc1owLVBQU1JQM1MyRGk4R28zbGotekEzZnNDbW14MTJGLXhZTWdFdlFhd1dsTzl4Z2VVRDZ4UnlJUEJ4M2dVaFRzRGZmWENNTHkzeFFvbzUyQTk1ZlJOS28wRE9MNjRoX0dTSDVfWklxMFpZMHZvQkdQRXRjQ0htZGZERFBleFZzNHNRaXZJWGhfckxfejBOcjdQd2tNUEtIQUl0NE51TklsQ9IB9AFBVV95cUxPYnFWaXVrZmRlZEVfYWJPRUJuRTl4QjlPbkdHN3RkcERpWnZiYVMzVk5TTG04U1p1cTFmWThTNkRFWG95VjFMdFZzOFJRZFpfSDRKR2h1OWhNci1IQUxWQmVpTkNYdmIydDk5RkRnbkpBUTZaTkZhMW1fMmZBY3E4YzRMY2lyakpiUFhqS0tLVnY4SVdZYmxxNlVaTV8wY19lTXFMcVNUQUNEdnc0U2NIVUZiN3ZBM0x0aDVXVGNGbkE3SXlibkp2aDlSaEtGMEZ3SE9RUUgzSWMwMW4xaEFtcmEwekhKTmp3T0lfdWZPMnl4bUli?oc=5",
+   "fuente": "Diario AS",
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
@@ -444,6 +456,12 @@
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
+   "titulo": "Elecciones generales 29N en Andalucía, en directo: quién ha ganado y resultados en Sevilla, Málaga, Cádiz y...",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWpTeTNaalB6MjZnUVVlWXpPdHBKckVNMWxHNDlVUkczZWFtdllOUVBqSGFjVnIwV05ETlI0RTJYTUZWWGtlQ1VMUnZXOHVsbnhqOUNkd0pyM2htbjlHTDNJNXZRZHBfRTRodDU1VDlLU3ZWdzQ5b2g3VnBicTlaYV9jc0tBakRXeXlJYWprREo1UmVUSUF4TnUxZlBHaFRyQzJhbTEtLVBUYjE1eXpQNVRqTdIBuAFBVV95cUxQeS1WUmpFNGVVdkQzVlZub2ZqcVNwVnJ2QlBxZVFlTDNtSVFGSUxxenJxUDlBbXIteXNEc3hqeWJvRE01dDFPdzRIQ3BRNXhlZFIzX3BIM2s5QTd3bzFCdFJYaXliWHktcHpRdVlsaGRFQVR4NzZjeU40RTFEZDhVaTVxWG43d25wRmh0SUpwekk4YVBCamRqSl95Tkdxb0pVZ1UxVGdzY2M2MDRFSFo2TTZkZzVjbjU4?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
    "titulo": "El PP gana las elecciones y suma con Vox una holgada mayoría absoluta de 186 escaños",
    "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTDSAaMCQVVfeXFMTm42TFlXTGpGYk9WZzJjSWQxc0tzREZoaTJDdzJHb3FlWWs1czdMTzBMYTdwNS1LQmpVd2ZlQVZpTVZ5a0JGY3BwNTVzbGYxc3lpU3ZrR01nVUdraWhwc0tES0lvWkQ1aF9qelljVWZySHU4RzUyLV9YS3M1UjB0X0R6aU1rd0daZ1VlcUxJTGhlWFFJVm1ndWFGckR6VG5rek43RVQyaXZKdWtUYWttcC1faFd2ZUtUeGxxZl8zUHFCZUJDaTJ0RWlyXy1sNjJ6RmJIRE9QdmlTZEc4N2FGcU5BY3M4d3JKdGlHdDMxT2lEa05CanpNZUVSTW1SdmVCMkh0MEJUODJhel8xUWY3MHNPLTNMTkJlNFpDZlRyWUtnMnBB?oc=5",
    "fuente": "Antena 3 Noticias",
@@ -459,24 +477,6 @@
    "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
    "fuente": "RTVE.es",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Boadilla, municipio de más de mil electores con mayor participación en las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcnVMYTJsWE1rVnFkTGNxRVBKb01fNS1PVFZ4djIwblduMm9lYnhpMTlKTTlYVm8wVGJpYjh2dnlqV1VaUnNERTVmWEIzTjB0NDdWTGdHWi1vTWlQbXNJOVhWQjBaMTl1Vnh0R0I3MzdkWW5xUGE5VzVHQzhSUmZDQzh6ZXBkeXk1S1Y2VDdJOUR3QUlZdXFvSk9OZjJ6ZFpKSF96dk1TWVJLSnBGeGFLNFd4Q1cwYTJLampJLUZ6ekFjTHlCT1l4a3VENDdzUDBKOWJOcGVrVnMzWGc?oc=5",
-   "fuente": "Ayuntamiento de Boadilla del Monte",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
-   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones en España 2026: generales y por municipios, provincias y autonomías",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb3hWWHhVNFNldkVMc1pIcGhtcnFUa25ERGF4OHlCSHYzZ05OaHVnTUg1Z2J2emM3a2QxeVE1SEgzWVk4ejZ5RmVOQ3ZBa2tkVlRUWTBjUVlNdEtkU3k1RV9TR1I1bkNGc1RLVTJhWFF2TmdNQkduQ1lnWUJQWDNHc0JSZ1JoQUJEMHJKT1ZGZWQ5TEVfZ0VOMXBYTHRYaVAxaVVrdmZkYlVSZGk1UG1CdDBhOXZHWF8tVnF6NlkzVlRLVjF4dHNaZEowUVlrazjSAc8BQVVfeXFMT0hIMk1XeFltZHA5VnQ1SVlQNmJkN1RBQ1pJVDhuanVrUFJySTA5Y1k5bW1fZTdmc1dIMi1LRzBzdENLNXd3Q25nZThNMUhJUlFiMWRHQTRlenloeGpwWi1lSThXc2pfTk50UFFsSlUyWjh5YzhZcUJ3UmFsTWVaYjFQSjc0TjJlVHZ2VkxXUHZQWjRFd05TdjdQNDdHeDV6VmVwckQ3T1VvV1h6VEJfTUlIYkdvbE04cU81SkcyUFFGTWlVWkNNRGJJeHFjUHBz?oc=5",
-   "fuente": "El Periódico",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
