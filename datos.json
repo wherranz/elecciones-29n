@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:28:22.452Z",
+ "actualizado": "2026-12-20T22:42:59.232Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,22 +363,28 @@
  ],
  "noticias": [
   {
-   "titulo": "Vox acusa a Pedro Sánchez de \"burlarse de las instituciones\" con el traspaso de poderes: \"Es una tomadura de pelo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObS01Rkk1Q2FqNkFxMUJDRW12aWZFMWJoZ0ZOZEFPcEQtQWczS1o1RDFwQ2N2Ymd1NTdJN05wZkotckM1VGRtdzhNNktobWl1dU9xQUtSTHJGTHJCR1NRNWItM2hUZEFETmlVRVlfcHJRTWlmSjhNa09WWVMtcjUxYjBUcnZwVmFLZUhMQkZySGR1dU92T3M3eGNqc0tzUldRVVkxLWxUa3VpRWIteU9mVHV4NjZJVjNQVnVuZmkteGduWUhTekVVdHoxWEI3c1NiWnROdk9Zbjk5eUt1RW5NUjBodHJlTWFISng00gHrAUFVX3lxTE95aGhpTDRCSVhfM3JlNUcwT3hMc0s3V3lQT3Q2WUtrbmlMVDA0V2NJMGN1bE5zOWVqeXNSV1dRbzZyMXlzaUprNV9SQUQxVUd1akNQOVlPdUdlUUhac2NQUDBHWTA4WXc1a0o4RW50MmtMeHVFeHkzdjN5TE5kNzlYNnhmQU83WEMxanUtd0kzNE04YXF3dGdoQnNkemtxV0xJdGEwUkJndktQVDlZZVpOSHFCX3YxbGFFbmJoOF94eHZsX29DQXgzS28wQ25uQ1oyTWJmNm9DNzJ5c0hiVkRfNjdPNzBmdVk4WW8?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-20T18:49:05.000Z"
+   "titulo": "El PP ve \"vergonzosa\" la decisión de indultar a García Ortiz: \"La condescendencia de Sánchez con el delito es enfermiza\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-ve-vergonzosa-decision-indultar-garcia-ortiz-condescendencia-sanchez-delito-enfermiza-20261220232141.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-20T22:21:41.000Z"
   },
   {
    "titulo": "Última hora de las elecciones generales, en directo | El PP critica que el Gobierno no le comunique su decisión sobre indulto a García Ortiz",
    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYVE0Sm9RYy1BR0R3c0VlTm1UZGZrcnphQmI4M0VrSE41NFhlc1BuRTU0MlkwLXpieVhiNVpucDRFZUR4d3c2OUlwMk05VW5qLU1ZTW1tVWFReEVLN1FfLXJSTHBYSnNKYTVVa1E0US1yOU04YmNRSmZPQ2RWc3lGLVowZUh6aUdZVGlhaXZnTmhMTUdZMndKU3ZJVFA2ZV95RG1TUFdxRG10Ym900gGsAUFVX3lxTE5CRlRWRkZOUGdhd3dOakdJSGpNMW5XSXNpemNfVTNleUpCT0JrUEJxb1ZBUmw0UzdiLUZWT1Rtb0JlZ3J1ZllVQ0wycUNqQVRBblVqS2UzRnJjSFJLakRFUUJnMUlWbGI2MUVsX0g5ZEtiYUZxMXRKR0QyTzBWRGkxQTlVQVFWRml5cVROc056VEFYcVVhMDA0dWZnQUNGTVlER3dNNllpVjJmSHM?oc=5",
    "fuente": "El Periódico",
-   "fecha": "2026-12-20T18:11:08.000Z"
+   "fecha": "2026-12-20T21:26:21.000Z"
   },
   {
-   "titulo": "Así se repartirían los ministros de Feijóo según los votos aportados por cada comunidad autónoma",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS0p6TWFkMkY0bkIycExmakIxVE5OeEhrYVpScFZaTTJVaU9tTVdLRURFR2hHYWxDNVVQUFJodmdEM2RlTTBJN3J5aTlNSk9vTTluYXhfYzhEbFJnalZvMC1UZ3dCV0pzYjVlX08xaHRkQ0VOazhIZ2JuRGZ3OVYzOENZdmg0dUZJZVVSUWNleHJNMFBmR3o0U3NfM1Q1VFU1Z2t1Uk5jbHFCX3hfNmhuWjhOT1lnRW5hTW5GdTQ4SUxpdXN0LWl0MmVUaVY5aC1uZG5mMldfQUFMWElSenVieGFGb2xOc2ht0gHuAUFVX3lxTE5idnlpekFEcDlUR2NWYm51OElXSGl2c21pbzdTSkthZkdFdHBVV2NSV0k5aU5EckJYZ29aNnUzOXo5ZF85ZEd3bV9HNzhvNUQ1LVYxQ0didnZKNVlwRU1WNE5HeTJZZ2tVdTFFOGFuTWk5RDU1ZDBlRVF4ZGdoWlMwTzVyWGI3Nk5Nc2U2b2tBc29sa2hscEZHcjZWMjZTT2ZTU3FzX3YyLUhGVlpyaVNGRGJJMUR4UHFURkZFQUhBSHE1N3JIYWhqQXVKMXNyb3NTbHVWNDM5WkxtcjRUTkRIZkk5NGNRN282MGlQUlE?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-20T14:52:57.000Z"
+   "titulo": "La negociación de la Mesa del Congreso con el PSOE provoca el primer tira y afloja entre las izquierdas alternativas",
+   "enlace": "https://www.eldiario.es/politica/negociacion-mesa-congreso-psoe-provoca-primer-tira-afloja-izquierdas-alternativas_1_13746262.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-20T20:24:07.000Z"
+  },
+  {
+   "titulo": "Vox acusa a Pedro Sánchez de \"burlarse de las instituciones\" con el traspaso de poderes: \"Es una tomadura de pelo\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObS01Rkk1Q2FqNkFxMUJDRW12aWZFMWJoZ0ZOZEFPcEQtQWczS1o1RDFwQ2N2Ymd1NTdJN05wZkotckM1VGRtdzhNNktobWl1dU9xQUtSTHJGTHJCR1NRNWItM2hUZEFETmlVRVlfcHJRTWlmSjhNa09WWVMtcjUxYjBUcnZwVmFLZUhMQkZySGR1dU92T3M3eGNqc0tzUldRVVkxLWxUa3VpRWIteU9mVHV4NjZJVjNQVnVuZmkteGduWUhTekVVdHoxWEI3c1NiWnROdk9Zbjk5eUt1RW5NUjBodHJlTWFISng00gHrAUFVX3lxTE95aGhpTDRCSVhfM3JlNUcwT3hMc0s3V3lQT3Q2WUtrbmlMVDA0V2NJMGN1bE5zOWVqeXNSV1dRbzZyMXlzaUprNV9SQUQxVUd1akNQOVlPdUdlUUhac2NQUDBHWTA4WXc1a0o4RW50MmtMeHVFeHkzdjN5TE5kNzlYNnhmQU83WEMxanUtd0kzNE04YXF3dGdoQnNkemtxV0xJdGEwUkJndktQVDlZZVpOSHFCX3YxbGFFbmJoOF94eHZsX29DQXgzS28wQ25uQ1oyTWJmNm9DNzJ5c0hiVkRfNjdPNzBmdVk4WW8?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-20T18:49:05.000Z"
   },
   {
    "titulo": "Estos son los nuevos graneros de votos de Feijóo tras el 29N: una provincia rompe 37 años de historia del PP",
@@ -447,24 +453,6 @@
    "fecha": "2026-12-19T11:22:06.000Z"
   },
   {
-   "titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y PGE",
-   "enlace": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-19T10:16:51.000Z"
-  },
-  {
-   "titulo": "Sira Rego, sobre la situación interna de IU tras el 29N: \"En mi cultura política lo que se hace es dimitir\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-sira-rego-situacion-interna-iu-29n-cultura-politica-hace-dimitir-20261219105959.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-19T09:59:59.000Z"
-  },
-  {
-   "titulo": "La regeneración democrática que prometía Feijóo se estrella contra el muro de Rajoy",
-   "enlace": "https://www.eldiario.es/politica/regeneracion-democratica-prometia-feijoo-estrella-muro-rajoy_129_13744458.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-17T21:11:54.000Z"
-  },
-  {
    "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
    "fuente": "LaSexta",
@@ -513,21 +501,15 @@
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
-   "titulo": "El PP gana las elecciones y suma con Vox una holgada mayoría absoluta de 186 escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTDSAaMCQVVfeXFMTm42TFlXTGpGYk9WZzJjSWQxc0tzREZoaTJDdzJHb3FlWWs1czdMTzBMYTdwNS1LQmpVd2ZlQVZpTVZ5a0JGY3BwNTVzbGYxc3lpU3ZrR01nVUdraWhwc0tES0lvWkQ1aF9qelljVWZySHU4RzUyLV9YS3M1UjB0X0R6aU1rd0daZ1VlcUxJTGhlWFFJVm1ndWFGckR6VG5rek43RVQyaXZKdWtUYWttcC1faFd2ZUtUeGxxZl8zUHFCZUJDaTJ0RWlyXy1sNjJ6RmJIRE9QdmlTZEc4N2FGcU5BY3M4d3JKdGlHdDMxT2lEa05CanpNZUVSTW1SdmVCMkh0MEJUODJhel8xUWY3MHNPLTNMTkJlNFpDZlRyWUtnMnBB?oc=5",
-   "fuente": "Antena 3 Noticias",
+   "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
+   "fuente": "RTVE.es",
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
    "titulo": "El Partido Popular obtiene una gran victoria en Torrejón de Ardoz con 10 puntos de ventaja sobre el PSOE en las Elecciones Generales con una participación histórica del 81,95%",
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmVUNmNySTkwb2dXUjJ4Z2N2eWhDZHg2bkpLU1cyUkNjY1ByYmg2dWZfUHg2ejhPbmtSNEJyRVdIdVdiOFNKUmxfNkFUQVRNRUl5cFhyRjdoS0wtSk9fOW95WlF6ZHV3LXl2R0VfUHZxNEstVk5lVE5xVlpuRmZKY1VRLTdyRnpPTVh1dFJCMWUxWUxsMVM5NE50VzVqUGhCSndla3Y2N200ZV82dHR3R1R0NVctSEs0elREeG5lY0dhUQ?oc=5",
    "fuente": "Ayuntamiento de Torrejon",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
-   "fuente": "RTVE.es",
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
@@ -540,6 +522,24 @@
    "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
    "fuente": "RTVE.es",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones en España 2026: generales y por municipios, provincias y autonomías",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb3hWWHhVNFNldkVMc1pIcGhtcnFUa25ERGF4OHlCSHYzZ05OaHVnTUg1Z2J2emM3a2QxeVE1SEgzWVk4ejZ5RmVOQ3ZBa2tkVlRUWTBjUVlNdEtkU3k1RV9TR1I1bkNGc1RLVTJhWFF2TmdNQkduQ1lnWUJQWDNHc0JSZ1JoQUJEMHJKT1ZGZWQ5TEVfZ0VOMXBYTHRYaVAxaVVrdmZkYlVSZGk1UG1CdDBhOXZHWF8tVnF6NlkzVlRLVjF4dHNaZEowUVlrazjSAc8BQVVfeXFMT0hIMk1XeFltZHA5VnQ1SVlQNmJkN1RBQ1pJVDhuanVrUFJySTA5Y1k5bW1fZTdmc1dIMi1LRzBzdENLNXd3Q25nZThNMUhJUlFiMWRHQTRlenloeGpwWi1lSThXc2pfTk50UFFsSlUyWjh5YzhZcUJ3UmFsTWVaYjFQSjc0TjJlVHZ2VkxXUHZQWjRFd05TdjdQNDdHeDV6VmVwckQ3T1VvV1h6VEJfTUlIYkdvbE04cU81SkcyUFFGTWlVWkNNRGJJeHFjUHBz?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Mapa del voto en España: resultados de las elecciones generales del 29N por provincias",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbzVJeVkwNXF1UVVDQmhpZ29fSUs5V3NIOElOZUpCS3BrYWRXM1BTWUtxQTAwMjRNeDVzTXMzS203TXZtcXhxNERoTkFWUXZVTjUxWlJleGwtRjRxZlZFcGRIT1pDSG5hTTJjU1FfQ1AtTmNqa1hwYm1IMldSWk1XRDlTRXV0Nzk2VDNMU1BEcUVEVHFmUzRXWDVFeFNiS3VPRlZtSEU5M3NJekd5anZEREJRdE1CazR4QnBicdIBwgFBVV95cUxPdUR3WkFPemlTcWRwcUJqb1NqMUNybG5TRnh2UHVKRmRQNUV6OE9sOHNuS2ktSDJqQTRZSmhRRHZnbXFqS0xGcjBHOXJpdHk2WWZGYWMwZmFfQTc5YW95M0pNNEZKVjhTM1Jqd1FTTm9Ba3BWR3BkUmVnYTJoMnViLVdnRjNqNFJTaUx0YWlBOWM5clFYRTdpajdlNndfRm5xcF8tWEF3Q1BIekVTaUUwT2QtRzRTejU5NG54WkZmdEJkQQ?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Elecciones en España 2026: resultados del Congreso en directo y mapa de la votación en las provincias",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcEVPV2VNZXcwMUttb0x1UjdJVm9lT3ZIbWwzYzgzNmszak0zcTJtMVB3T1dkeXNKX1BGUGtJUXdpcU5pX1BNMWd4UnJzQjNBNVA4UkpzcHNUUWxJLU5yTFBEQjV6SllSdU9ubXVMNHVBcmRldEJNVEhOOVZza2RVbUN2elhsU05XS1hDVkdkbEhxdVE?oc=5",
+   "fuente": "CNN en Español",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
