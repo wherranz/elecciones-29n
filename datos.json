@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T23:18:08.156Z",
+ "actualizado": "2026-12-20T02:10:13.741Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -414,12 +414,6 @@
    "fecha": "2026-12-17T04:30:01.000Z"
   },
   {
-   "titulo": "Los alcaldes del PSOE en la FEMP piden que el congreso para escoger al sucesor de Sánchez sea después de las elecciones de mayo",
-   "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNazBVdnJoQ3VUSU1tRk9EeUc2am9iYmZjVTZ6eVA0QXhDV3Q0VHJWU0pyRFpUdTVidUE1ZGZKV2RpbmVZa2RnWVJPNVJFc1dNVThyRDFOZG5xUGo5clVUb1FWMk1Ray1Dd3MtdC04bl9DVUtKanFacDZ4WXFqemJqbXdqTkVyeTMwYVBSTFdZVVN2ZzlkbGNBMFZ4MlRibEFKOXFfUVVwVlBvSGxlZlVValpITXJsUUk4S21PY1ZPS3laZUh0VHFmRFBwbjVOaVBzZEtIUmZralo4dWozdFc0Z0dhTThSck9FcXNPYnBzY0JNbVNjMERqeUlyWHZJb29tb3BweUctZHBVM0dBWFV4TG1ZV0dxQk1QWlHSAa4CQVVfeXFMUGxPWkhqV3VqeTMwUklCcTFsV1pRdURGU25MY3BPdGNfLWs0NFZEelg5ZzBXcHZ2ZDVoT0doTGNhcHJXbFNzS1N3U3IyeGROY25WY2g3X3NseVd0bjJpQmk1V2UxclJfRzFkQVhmZGx1VTU3OGxNWXNmR0lVbHQwYWg0eU1GRWZXc0ZDeldoRFZxakV1bDVBeFpQWFZBdUlkbm1aSUJkREtXVDRIODFsOW90WmNoby1WQ1lLY0k3TDFOU29VM3EyTzB0R3lDRkJqdGo0TVhtT1c0dGpmejVERXo5WVBTdXpORE0tUW9CeUo2ZzFoekdHZjRnSlMyODk4bDAwUy1BXzlZQTZGYkc0SnUtSGdjYjFhUUswbG9xYnFPRWQxVUJ2NjJfelh1WkE?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-16T17:37:57.000Z"
-  },
-  {
    "titulo": "Negociaciones del pacto PP-Vox, en directo | Última hora de Feijóo y Abascal para formar Gobierno",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFVna2JsbXpZXzFnTm9MWEZiV0xSVzhTVTFFOXBlV0tSUDk1eGtrcVkxTHRUTTdESk9QSHMtOWZSdHBDWmZoQmZIWkJxZll0ZWZRbnZMVG8tLWkwUFo4SlVIeHlsbGZDYkgxb3FfR2p5RUI2Q0FfSWxsVldPQjRRRlhOYWxiQUFucnltVjdzclNvN2tqRmZDTEFWSlB0MlHSAZ8BQVVfeXFMTy1wVTZ0UURReGlJQUpETWNsZG9wSkI5SWZJTWk1QlM3U1hNOFRLT0U4Yi0tTExoVzhLR0dhaDZILWxwVGw2ZzdrR2JhQ0l1TTlOMk5iOENKeXNnM1VScUt4MGpyRkFVUE11WFRzY01yS1RucW9GYVVwRENFQmFEUkpjSGFnbURGWk5EQU9nUnNTOVd5MGtuX2dDVm9pT1Nj?oc=5",
    "fuente": "El Periódico",
@@ -477,6 +471,12 @@
    "titulo": "El PP gana las elecciones y suma con Vox una holgada mayoría absoluta de 186 escaños",
    "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTDSAaMCQVVfeXFMTm42TFlXTGpGYk9WZzJjSWQxc0tzREZoaTJDdzJHb3FlWWs1czdMTzBMYTdwNS1LQmpVd2ZlQVZpTVZ5a0JGY3BwNTVzbGYxc3lpU3ZrR01nVUdraWhwc0tES0lvWkQ1aF9qelljVWZySHU4RzUyLV9YS3M1UjB0X0R6aU1rd0daZ1VlcUxJTGhlWFFJVm1ndWFGckR6VG5rek43RVQyaXZKdWtUYWttcC1faFd2ZUtUeGxxZl8zUHFCZUJDaTJ0RWlyXy1sNjJ6RmJIRE9QdmlTZEc4N2FGcU5BY3M4d3JKdGlHdDMxT2lEa05CanpNZUVSTW1SdmVCMkh0MEJUODJhel8xUWY3MHNPLTNMTkJlNFpDZlRyWUtnMnBB?oc=5",
    "fuente": "Antena 3 Noticias",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "El Partido Popular obtiene una gran victoria en Torrejón de Ardoz con 10 puntos de ventaja sobre el PSOE en las Elecciones Generales con una participación histórica del 81,95%",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmVUNmNySTkwb2dXUjJ4Z2N2eWhDZHg2bkpLU1cyUkNjY1ByYmg2dWZfUHg2ejhPbmtSNEJyRVdIdVdiOFNKUmxfNkFUQVRNRUl5cFhyRjdoS0wtSk9fOW95WlF6ZHV3LXl2R0VfUHZxNEstVk5lVE5xVlpuRmZKY1VRLTdyRnpPTVh1dFJCMWUxWUxsMVM5NE50VzVqUGhCSndla3Y2N200ZV82dHR3R1R0NVctSEs0elREeG5lY0dhUQ?oc=5",
+   "fuente": "Ayuntamiento de Torrejon",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
