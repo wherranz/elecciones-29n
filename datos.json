@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T07:48:09.924Z",
+ "actualizado": "2026-12-22T15:37:09.911Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,16 +363,118 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-22T15:30:00.000Z"
+  },
+  {
    "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
    "fuente": "El Periódico",
-   "fecha": "2026-12-22T07:25:00.000Z"
+   "fecha": "2026-12-22T14:30:00.000Z"
   },
   {
-   "titulo": "El Congreso se prepara para votar la convalidación de cuatro decretos anteriores al 29N y el de subida de pensiones",
-   "enlace": "https://www.europapress.es/nacional/noticia-congreso-prepara-votar-convalidacion-cuatro-decretos-anteriores-29n-subida-pensiones-20261222080459.html",
+   "titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
+   "enlace": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T13:54:49.000Z"
+  },
+  {
+   "titulo": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+   "fuente": "El País",
+   "fecha": "2026-12-22T13:06:05.000Z"
+  },
+  {
+   "titulo": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUVqV3loblp6YWJRZnp2Z2twTDYyaGdTMlNfMkFYWnFrWkF3VXhoVEhzRW5Yeno5NHNHSnpOQkVpaGhHY0hTWTRKM2xRZUs5XzRLVUtick1adV9sZGp3ZTFVUUJSMmJ1RnpJVG1TOVhzVkUzUlVSLUdOeGM1WUEwQUVQN21RdExDaC1fUVZBRWxIOTJpTlRzaDI2REhYRUlLWUxvTnBTamRBbzJBX1UwaVktbHdMX2M5cjZFNndLc2VGNFNFSm1FTXZreWFmSldIRHJ5RldBSW9xTm9LMHBrSmM4dE1ZWm1VazRMVzkzZ9IBgwJBVV95cUxNYkk3VUx3ZHlRRUdTckF2UDdSQXpsN2JYdjZBcnRmZjJIYTRnNGtfOFlMaV9XcENKZ0VrTHFDcmtlSnRyaDhLajVPTTBmQlMzMmVIcXVMQ2c1dEI1Ni1WZUZFVXQtWFNTQzlnT3RyOEVNYVQ1dXlmX2pSUE9Zd2VYbHhTRDlRU2JscEpiMDBNY1IxaUw5NVFleERzUXhXNnZWdkhfY19nWDZBUjFhY3h1U1Z6NUFrdW5KRnJfRjlEMUxrbDB2OEJtWG1IYm1ObUU4b0RiS1Ntb3ZMbU05WWlqTGVVN1BtUk5EN2xvVncyU2cxcUpOMTRQX0NOOE40QnltbWJj?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-22T13:06:05.000Z"
+  },
+  {
+   "titulo": "La jueza que investiga la entrada en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de Gabinete de Sánchez",
+   "enlace": "https://www.eldiario.es/politica/jueza-investiga-entrada-ceuta-cita-testigos-directora-general-guardia-civil-jefe-gabinete-sanchez_1_13753668.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T13:02:24.000Z"
+  },
+  {
+   "titulo": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
+   "enlace": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
    "fuente": "Europa Press",
-   "fecha": "2026-12-22T07:04:59.000Z"
+   "fecha": "2026-12-22T12:54:47.000Z"
+  },
+  {
+   "titulo": "Abascal advierte de que PP y Vox pueden llegar a las consultas con el rey sin acuerdo para la investidura de Feijóo",
+   "enlace": "https://www.eldiario.es/politica/abascal-advierte-pp-vox-llegar-consultas-rey-acuerdo-investidura-feijoo_1_13753740.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T12:50:12.000Z"
+  },
+  {
+   "titulo": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
+   "enlace": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-12-22T12:32:27.000Z"
+  },
+  {
+   "titulo": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
+   "enlace": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T12:30:28.000Z"
+  },
+  {
+   "titulo": "El PNV y Coalición Canaria pactan para tener un grupo conjunto en el Congreso y no caer en el mixto",
+   "enlace": "https://www.eldiario.es/politica/pnv-coalicion-canaria-pactan-grupo-conjunto-congreso-no-caer-mixto_1_13753453.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T12:00:47.000Z"
+  },
+  {
+   "titulo": "Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T11:55:12.000Z"
+  },
+  {
+   "titulo": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
+   "enlace": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T11:52:29.000Z"
+  },
+  {
+   "titulo": "El nuevo Congreso tendrá diez grupos parlamentarios, uno más que la legislatura que acaba",
+   "enlace": "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T11:32:08.000Z"
+  },
+  {
+   "titulo": "El primer ministro británico reclama a Feijóo “respetar” el acuerdo sobre Gibraltar",
+   "enlace": "https://elpais.com/espana/2026-12-22/el-primer-ministro-britanico-reclama-a-feijoo-respetar-el-acuerdo-sobre-gibraltar.html",
+   "fuente": "El País",
+   "fecha": "2026-12-22T11:31:18.000Z"
+  },
+  {
+   "titulo": "\"El Kremlin engañó a la IA\": Las tácticas que empleó Rusia para influir en las elecciones en España",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcjVpTXBSSzRVb3paQ2tFMXNTRF9CVWl2QTRlOXVUeGp3ZkFtMEoycWw2SzhoZHdncEQtYTNhNUlvMEVPREVIZXo2Qlc2aXBISnhvcEUwRW5qVWEtcVFpdTBYVzRLNnNFalJIbHoySFI5RHlwXzZlM2JXWF9JUnBnUXFFVEZEdHV6TkprRnkzQ0o1emV2ZXNRS2xESkx5cmdQaHNzS0R0aGZWcWROX3VXb1JMajhNUHRDbjhocHdZMXJCdHM?oc=5",
+   "fuente": "Euronews.com",
+   "fecha": "2026-12-22T10:46:55.000Z"
+  },
+  {
+   "titulo": "Aina Vidal se despide del Congreso animando a \"incomodar a la izquierda\": \"Devuelvo el escaño, no las convicciones\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-aina-vidal-despide-congreso-animando-incomodar-izquierda-devuelvo-escano-no-convicciones-20261222113724.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T10:37:24.000Z"
+  },
+  {
+   "titulo": "BNG y Adelante Andalucía constituirán un grupo parlamentario en el Congreso para toda la legislatura",
+   "enlace": "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T09:00:23.000Z"
+  },
+  {
+   "titulo": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+   "enlace": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
+   "fuente": "El País",
+   "fecha": "2026-12-22T08:33:55.000Z"
   },
   {
    "titulo": "El primer 'pacto de sillones' permite al PP controlar el Congreso y el Senado con Vox antes de cerrar el programa del Gobierno",
@@ -387,12 +489,6 @@
    "fecha": "2026-12-21T20:27:55.000Z"
   },
   {
-   "titulo": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
-   "enlace": "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T19:42:12.000Z"
-  },
-  {
    "titulo": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEdVdjVuOF9Pd0Z4TXlpbGN3aGItN2hPeUZ5eUVfUDNIaDZvMHdMS2hjdE11aFBsblBRNVBZNzUyNGlTZENFVHRFUGllVm4yenJPSmhxcGYxakI3aWtRcW1WS0lHamwwelRiU2dLTDM0ZEZSUng0b3N6MlZQdjBnUUVhczg0UUYzcU1xVExfOWoxT2N5SkdlUm5CeU9QUkZwMXJRcjdZaW9CWXktc3BkcFFwUWl0TXRQZDk3YmFrV2pkdGFydE1OOUhIeFVpQ2tHVkluSHh1ZUFjTU5falNrWVBFSFRlUdIB-gFBVV95cUxOMmNHZ3BjMjZRQzZQLWZfUVJpUW9udU56X214VDhxODdCXy01YkI2Rmc5QmZ1S2o4M3RDTnl4am1ocFlWeGNNeEJwS0gtNWpLMkdTTlcwc1pFYmFvS3J5NkVDNGdfRXpRdDlaS1ZuVnZvVzNpRktnOHZUa1FoRW02SFpOSzFYVnctMEpoeTcxeEdMa0tkWW05UDJNTGFyZEwxVzRRX0p2OTZkZU1jZU5oS2NZT0QwVkw4OEEtMk1aWXgxNkhsZ3V2bmctRUxBMWJOc29SbHVzUlpVMG1RMjUxVVNFc0xVMXNvQlh3Z0hxVUdoSW9EbVctLTVn?oc=5",
    "fuente": "EL PAÍS",
@@ -405,28 +501,10 @@
    "fecha": "2026-12-21T19:02:57.000Z"
   },
   {
-   "titulo": "PP y Vox alejan un pacto programático antes del día 23 tras cerrar su primer acuerdo con las Mesas de Congreso y Senado",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T17:04:57.000Z"
-  },
-  {
-   "titulo": "El PP pide al Gobierno no usar el traspaso para \"vengarse\" de Feijóo y afea a Sánchez no tener \"altura institucional\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-pide-gobierno-no-usar-traspaso-vengarse-feijoo-afea-sanchez-no-tener-altura-institucional-20261221145939.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T13:59:39.000Z"
-  },
-  {
    "titulo": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
    "enlace": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
    "fuente": "El País",
    "fecha": "2026-12-21T13:28:58.000Z"
-  },
-  {
-   "titulo": "29N: cambio inédito de ciclo político en España",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaVplcDlVWUppOVN5ajBUam1XYU1PMTNXR0dtdWhuWks3RFd0Vzd0X1RkLVFGSmlQSFNJOHM1Q3FLUW9JN1NubjMzUlFlM3JKWDM0VlZ5emxuQXFWbTRqN2MtSkNPY1lhWmQxYTlhRlZmVUltU2Z6b3RDeGNEZnFVWG93VVdyLVhXenFoTDV2emtoVmfSAZgBQVVfeXFMUHl2RHB3Tm1MdzBIZk56UzVEQVlCMEtOZG9WdG5sREtpTUdHaGNTZFBQNkVIcTBLbHEwbURCN1BNNEFTNGx1OGhuTElQcUI4dlRyZjNOZ2UxcGxLVG9tVkd6QllqNTl4c0VudHFXaFhRWXE2Y3FsZ3R3SGxEdWQwY2NGRWZydXQwSkhxSmRsU3dwczk0WWpqaDc?oc=5",
-   "fuente": "Eldía",
-   "fecha": "2026-12-21T13:13:57.000Z"
   },
   {
    "titulo": "El PP presidirá el Congreso y el Senado tras llegar a su primer acuerdo con Vox",
@@ -435,64 +513,22 @@
    "fecha": "2026-12-21T12:51:00.000Z"
   },
   {
-   "titulo": "PP y Vox cierran un acuerdo para las Mesas de Congreso y Senado, con los 'populares' presidiendo las dos Cámaras",
-   "enlace": "https://www.europapress.es/nacional/noticia-pp-vox-cierran-acuerdo-mesas-congreso-senado-populares-presidiendo-dos-camaras-20261221134646.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T12:46:46.000Z"
-  },
-  {
    "titulo": "El PP dice que el indulto al ex fiscal general es un \"desprecio\" a la Justicia: \"Un Gobierno de Feijóo no indultará corruptos\"",
    "enlace": "https://www.eldiario.es/politica/pp-dice-indulto-ex-fiscal-general-desprecio-justicia-gobierno-feijoo-no-indultara-corruptos_1_13750990.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-21T12:42:38.000Z"
   },
   {
-   "titulo": "¿Puede Emiliano García-Page presentarse a las elecciones generales y ser presidente del Gobierno de España?",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEYzRGx3SFB2cEtpRGJsS2dCZWFVOTE0V3FDSWwzc041QlRmcWdWTmNiNXVHOFVNZVc1dUFUUDFha1RTRTRRWFJHNy1CY2dMdEowbjlJTnk1Y0xtWGE0cW12MEJOTVItYUR6Tm5JQ3ZwYjZvemp6d29uYTlpWlFMM1FfYmswaFI5Z3dQOGJIaE8tZDRhUENzRjZLekg1VjhjZ2J2eWR2cmJtSTlBZUZuOExYZFk0WnlpVkRSYUJlQjNBNHEzVEc4dklaNHl3SnUycTc1azg2SThtNUt3RW5BYmtR?oc=5",
-   "fuente": "El Pespunte",
-   "fecha": "2026-12-21T08:30:25.000Z"
+   "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
+   "fuente": "LaSexta",
+   "fecha": "2026-12-10T08:00:00.000Z"
   },
   {
-   "titulo": "Sánchez ultima la herencia a Feijóo",
-   "enlace": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html",
-   "fuente": "El País",
-   "fecha": "2026-12-21T04:30:01.000Z"
-  },
-  {
-   "titulo": "El PP acusa a Sánchez de \"condescendencia enfermiza con el delito\" por el indulto a García Ortiz",
-   "enlace": "https://www.eldiario.es/politica/pp-acusa-sanchez-condescendencia-delito-indulto-garcia-ortiz-enfermiza_1_13749969.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-20T22:43:32.000Z"
-  },
-  {
-   "titulo": "La negociación de la Mesa del Congreso con el PSOE provoca el primer tira y afloja entre las izquierdas alternativas",
-   "enlace": "https://www.eldiario.es/politica/negociacion-mesa-congreso-psoe-provoca-primer-tira-afloja-izquierdas-alternativas_1_13746262.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-20T20:24:07.000Z"
-  },
-  {
-   "titulo": "Vox acusa a Pedro Sánchez de \"burlarse de las instituciones\" con el traspaso de poderes: \"Es una tomadura de pelo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObS01Rkk1Q2FqNkFxMUJDRW12aWZFMWJoZ0ZOZEFPcEQtQWczS1o1RDFwQ2N2Ymd1NTdJN05wZkotckM1VGRtdzhNNktobWl1dU9xQUtSTHJGTHJCR1NRNWItM2hUZEFETmlVRVlfcHJRTWlmSjhNa09WWVMtcjUxYjBUcnZwVmFLZUhMQkZySGR1dU92T3M3eGNqc0tzUldRVVkxLWxUa3VpRWIteU9mVHV4NjZJVjNQVnVuZmkteGduWUhTekVVdHoxWEI3c1NiWnROdk9Zbjk5eUt1RW5NUjBodHJlTWFISng00gHrAUFVX3lxTE95aGhpTDRCSVhfM3JlNUcwT3hMc0s3V3lQT3Q2WUtrbmlMVDA0V2NJMGN1bE5zOWVqeXNSV1dRbzZyMXlzaUprNV9SQUQxVUd1akNQOVlPdUdlUUhac2NQUDBHWTA4WXc1a0o4RW50MmtMeHVFeHkzdjN5TE5kNzlYNnhmQU83WEMxanUtd0kzNE04YXF3dGdoQnNkemtxV0xJdGEwUkJndktQVDlZZVpOSHFCX3YxbGFFbmJoOF94eHZsX29DQXgzS28wQ25uQ1oyTWJmNm9DNzJ5c0hiVkRfNjdPNzBmdVk4WW8?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-20T18:49:05.000Z"
-  },
-  {
-   "titulo": "Todas las leyes que PP y Vox quieren derogar tras las elecciones generales del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVRkNWpXNzkwaUhkNXlVc29EQnRyQnRoTTg1NWRETlN6cG1PME5iU1o3SjItdnA4eUZ2NHNENWk5VjdMU0loZExqWGVRcm51b3NHX0EwWVdvYXRHcHM4WTdxdkpwYmd6NU5zaHNnTGs3RS1pTlRVX0VieGFORG8tSTR6WklqeS1XSHhqWWlva3JKV3FDYWpTOTZIREZMbjFGMG95VmVwTVZDMUoxOHRBRW5nSUFnZmktSGVfeWdac0phQm9ha3dB0gHbAUFVX3lxTE5WTmd3ZjhrTWlNcDBVSG1nbGxDcF8tLS1FMWJNMnVHbUpDUG91Zlc0VTlnMjVfeDhXZ2NManh3bnFhYldrcEVnbnU1X1Axc0hQLV9YQzN3dmdCS1NpQnNRNFd6YkNGY21xeXhYUVczZ2JLVDd5eUFwRjc5VDVxbEM4X0hOY2Roc01wR2NyOG54b2R0ZVZKclFpS0pzNDNQSE1yNm5XRnRlczhYbUJWSS1tRTh2b195aTA3b3NmN1R6WjAyUkdlUGIyNTZJbEQ5bHVjN0hHSVZfQ2RORQ?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-20T07:18:03.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España: traspaso de poderes entre Feijóo y Sánchez y última hora, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkFHOFM1Um1fai1pcnMxUVVfM240aldmV1dudWU0NUlZQUFEeFUwaExuSEhqNWZlbVVmX0FFeUhuTjc4Y21DcWxnUnJkMVNYQWhKa25qVkRfcU1sZU1kWGpNOVhpelZ3dUItRHd1cWtHUG1LTXdHbXQwVWNoNFl3YmZvSFZoaml2S0FtM1Y5dmVGWm1fejdtZ3hwU1UtTjg?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-15T22:02:48.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 29N, en directo: Feijóo prepara su presidencia y PP y Vox llegan a su primer acuerdo",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcUNLb2JpTHpjNEZzTld2b1czRkhfUGoybHpTYWd3YUdMSmRQMzA3WjZnbVl1NlhWN0o4SW5ERTRZenIxelF2MVNxRHdVZGVDWjlqYmxtSThyamVGUkR0NXd1RVZPSGcxNVNyMzN4aU1xeTlKRDZuMUdZSVBITkpJV0k1bWl0Y2NXaklQMFo1T1JDTWEzYV9uV1FIeTJEX3Nzc3R0WGFVNDk1MXB1VWFGQzFwV1hWcG8zazJwZkM5eUVUMGxsWTM3RFQwSjJXTDBsTjNfcTc4WEg3UElWT2dZQVRiSdIB9wFBVV95cUxPMFNDU1o5N05HMmhVeE9SazlKaHVWb0VXdGtCYnRhcUo1R2dxTEQyN0xFXzNTcFg1RHQ0eEdVNzdvZHJQaUE3ZFNsU1dFZjVGUmdWSVV5aGJ5YXJFZHZvVUlJY1hQbnZwZTFqWm53RER4cUc2cTlybE14UFltNmNnUV96S1FObVdVQXJwNFpsVnVLU0pVcDgxc2NRdk95OGNNRW5PbFlfRlFnbTJQYWllNnVnbTBvUnJIcExUeWZnNE1hTnIyTFJuRW1XaE5RaUc5NXJDZFFkMXFNU3dyQTVXa1JSZjZmLWtOT2FfRHNJVFpIMUdwSENB?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-08T08:00:00.000Z"
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
   },
   {
    "titulo": "Cacería contra Pedro Sánchez",
@@ -501,46 +537,10 @@
    "fecha": "2026-12-06T04:30:01.000Z"
   },
   {
-   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
    "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Feijóo no aclara si está dispuesto a incorporar al partido de Abascal a su Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZExuRnRONHpxTldUUHd2SXFlUWF3NEYzUzAxR1JMYlBsU0VULVFuNnRDZDdBOFBodGZIaFdtVGdZMnRsUzhPbE1ZOGJsVDI2RzJLdXZCOU1fWElGS1dQajF3bnJOdHBGT2JNSktyOFBzeGlnMTRuZlZBZ0pNSWdoYW1JekFDbTQzR2pyM1RwQXhIdkVndXpLaHQxT3F0SGpoUmRZZ08tbm1lTVVneDV5MDh5QlV4cUZxYUItdEdTV3lwTmhlMVV6c0thaDd4UdIBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026: los votos que gana y pierde cada partido respecto a las elecciones de 2023",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSkxXY2hiRVI5RHlHNm1fT3ZuTGJTcllXQmNZeWpaTXN6UG4td3N2Y2VOdVdtOXZkMjd5N19fc3FsYzBSVGNJTUxzdnczOXEzdlV1UkRUcG1vWU5FcWJ4R1cza3FPMl9pUlhZN3JUa2pub18ydlFLRDFhMjU5U0FkVGpJRW5lS0ZwT080bXpPMTJKcTdYRUlBN296R1NlMWNtTnc2bGg5cTNxdEdLT212aTlBQ1I3eFFBQ0RWNWxReXpMWVJWZnJWVEJWS2NxalpJSFAtZDZ6WVZpZmhUU2c?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez dimite tras el resultado de las elecciones generales, última hora y reacciones en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbng1MkN0SFc4QVpVc2FLWFNBbnBIUG4xdTlWRmJXbmRtYjFZR0tOdENvbnF5bTZIcjFzaWRKYm5YUzJOQ0NMQS1HRllBVDRIbkxGS3djZ1doZzA0U3BqZklTNUpvYXQySDV3Q0l6am5QYWZTNjNGUVE3emo0a1hIZkpYMkJqekNvMUY4TEJfcnJ6ZjdYaktpMnRPTExBVGV4aTR0Y1NoQkFyYmxTMkVXRVducjZIVVc4YWfSAb8BQVVfeXFMUEhfQWh0U3F0bTVpTjN6TE5RMDNLVHRiNUFKS1kwV2lJbkJSbkJwSm44c3g4NS1ITzZaeHg0dkZzaklqUlZ5Wll3QjE0dnl0SWxQdURNZHRIc0VQRnZ6V0pyU1V5TTFST09xYURTQjlrZ3d3UFRLbFJiU1BUSkJELUgyT3dkNlpDZjhFRTZ6c1BabzJrMEw5R1NqYVNqdksxQUd1Y3hzbHNIdVl2QXEtekVESnVxV0pPeFU3c2RXOEE?oc=5",
-   "fuente": "Canarias7",
-   "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
  "partidos": {
