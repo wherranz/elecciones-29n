@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T01:13:00.356Z",
+ "actualizado": "2026-12-22T07:48:09.924Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,16 +363,22 @@
  ],
  "noticias": [
   {
+   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-22T07:25:00.000Z"
+  },
+  {
+   "titulo": "El Congreso se prepara para votar la convalidación de cuatro decretos anteriores al 29N y el de subida de pensiones",
+   "enlace": "https://www.europapress.es/nacional/noticia-congreso-prepara-votar-convalidacion-cuatro-decretos-anteriores-29n-subida-pensiones-20261222080459.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T07:04:59.000Z"
+  },
+  {
    "titulo": "El primer 'pacto de sillones' permite al PP controlar el Congreso y el Senado con Vox antes de cerrar el programa del Gobierno",
    "enlace": "https://www.eldiario.es/politica/primer-pacto-sillones-permite-pp-controlar-congreso-senado-vox-cerrar-programa-gobierno_1_13751484.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-21T21:01:52.000Z"
-  },
-  {
-   "titulo": "Indulto al exfiscal general, Álvaro García Ortiz, en directo | Última hora de la decisión del Gobierno de Pedro Sánchez y reacciones del PP y Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTElWdTlNV29wNm9jYTExOGFmRUNKSEdhZjZYZUxEUDJ4ZHRCR2RqWHpoSC0xM3lUQmNQeU9xdmV3Zy1KWFM5aW41bzZaRWZJNjJlSVA2WDNPd1N1b3hQY01nT0hsODY1THhrb3lmU0xfd2RHQ3FYWDM0X0JQMTVSVUtBaVBNUlpGNGZQeE0wUkRJRXdqZUFENmphYkRJODjSAZ8BQVVfeXFMTWFDREZONkRwdDY1Z3pZWmV5NUp3TTVmNWowZlRabmFac1hzbXRmSS1KU1pqbjNSa0RTbUFHb1JWRE8tSHhwRUhyY09OZXUwQUtHVnFiUE5Tci11OUlFZGNTTVhIY1czSmNRS2NabW9LdV90bXExNnNWcG5hSnZvSUpVOU9vX2N2TF9lLUk3Z21RU1BmbUQzQ0FiT1Fla0Vj?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-21T20:40:34.000Z"
   },
   {
    "titulo": "Las izquierdas pactan para las mesas: el PSOE cede un puesto en el Congreso a ERC y otro en el Senado al Frente Amplio",
@@ -403,12 +409,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-pp-vox-alejan-pacto-programatico-antes-dia-23-cerrar-primer-acuerdo-mesas-congreso-senado-20261221180457.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-21T17:04:57.000Z"
-  },
-  {
-   "titulo": "El Tribunal Supremo da cuatro días a la Fiscalía para que resuelva si anula o no las elecciones generales en...",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1N6dXpaTWpSbE4wNnpRUy15TnBpWHNLMUhRbzVLdjJzSlBFRzk3UzlUZDlmbTA1V0p4aldpeldCUFhEalJLa3hyZ2JMRGJ2d0kzVUZvaUNvQlpjRTRzYmVYbXp1NTI3a3NNVzhPZEtncEc3VGJ3TE8ydC1SbExTWXpxSUdFZWV1R3ppMTVCbGZOanY5bmtLbU1RUUFwcmkybkJWX1k5REpNUURXcFVTMFVDRFZiZ0ltQlhRNXdXNndqNDJOQkQ1b1ZaOVZpLU1kTUtfVjN2ejZwbUJSZllIbFg5dnRkUU9HamFFYtIB8gFBVV95cUxOQU1ZUU5BVnNKSWpoWjdSakxzSmluZ1dEczlFVHRDTGVaRWF3cjVKQjlyTm04ZTNpOWJBeG05S0NmMjZfdE94SlBYNE82Y1R1RzhmRUZ3WXRMcjdLTDNja00zUHRYU1dIbUZmYzF4RGVyNV9XWFhSWVZ5dnc2b2VKcmFFWXI3ZWVJdEtXamZzRHVLbkFfMlpSclpwWktLNVJvRERLTEdwT1A4RDVMRGw5cURKSm9oQ2Y2S0wxSF9PdjRSNFZQR2htaDAxbUU0azVDV29jVmN4allVYzkzVTczNElzVG9VdWFzdVU1MVY5Z19Rdw?oc=5",
-   "fuente": "La Gaceta de la Iberosfera",
-   "fecha": "2026-12-21T16:43:27.000Z"
   },
   {
    "titulo": "El PP pide al Gobierno no usar el traspaso para \"vengarse\" de Feijóo y afea a Sánchez no tener \"altura institucional\"",
@@ -447,18 +447,6 @@
    "fecha": "2026-12-21T12:42:38.000Z"
   },
   {
-   "titulo": "El PP andaluz celebrará entre febrero y marzo los congresos provinciales, retrasados por las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3VCaGp2SkhaalZyVTE2MGQ5WUNxSHphUzh5ZlJzbC1nZHVHV3JTZ3h1YWZjNlNSN1AzTE9qSmZyekgxV1NwdXdaa0Z3d0o0WFNZVmVuME9XNzBTV0h1azBkYVRDVXNOaExzaTctQXJTOHFtZ3hRaGE3VWdOTlFPQ1A5TElIc1l5VHFib0ktbkRESnAxeWMzOVh4Z25EV3ZEWFNseWJsamlOR01YRTFIQWhNQ21MT1RU0gG-AUFVX3lxTE1INVRrTTZTUUtkd0lDYmttUDJDZWl0NlRkTlFJelFQNm9qMGZhaUY5VDJEZ01WaFhnZUxXSXRrQVJIOGthYmZGc2gzOWlZTURZOVMwdW9PV3dMSXRqdGVuWEJ3cEZheG1NTFpuWlpOQ3BTWmJiVk02QUxZTjFpLWdpd2xvZDRxZWhVRGxtWWtvSS1xd09aRzk5Sm8xLUlhQURxSTVaYWVsOW9IR0xsQVFuUTVHcUNmR2k2UHVQR0E?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-21T11:09:06.000Z"
-  },
-  {
-   "titulo": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-21T10:11:49.000Z"
-  },
-  {
    "titulo": "¿Puede Emiliano García-Page presentarse a las elecciones generales y ser presidente del Gobierno de España?",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEYzRGx3SFB2cEtpRGJsS2dCZWFVOTE0V3FDSWwzc041QlRmcWdWTmNiNXVHOFVNZVc1dUFUUDFha1RTRTRRWFJHNy1CY2dMdEowbjlJTnk1Y0xtWGE0cW12MEJOTVItYUR6Tm5JQ3ZwYjZvemp6d29uYTlpWlFMM1FfYmswaFI5Z3dQOGJIaE8tZDRhUENzRjZLekg1VjhjZ2J2eWR2cmJtSTlBZUZuOExYZFk0WnlpVkRSYUJlQjNBNHEzVEc4dklaNHl3SnUycTc1azg2SThtNUt3RW5BYmtR?oc=5",
    "fuente": "El Pespunte",
@@ -469,12 +457,6 @@
    "enlace": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html",
    "fuente": "El País",
    "fecha": "2026-12-21T04:30:01.000Z"
-  },
-  {
-   "titulo": "Así es el nuevo Congreso: los diputados de la XVI Legislatura",
-   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWpwLV8waXRremNKQTJ1VHhzR2ZjMnp2U19Ic0FXSTk0OThtcjFKX2VWa08teG9GRHJSa2tLX2NYd3dJa0hwTk1ZUy1nWWpHMkR5bXhYV3BXWXFabjBLX04xbFNvbWgzWXcyWlNNN3NlX2hzU0FxeXBwc0puSEtXa2ZpVlRLRTFKRWx4SFpB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-21T01:21:48.000Z"
   },
   {
    "titulo": "El PP acusa a Sánchez de \"condescendencia enfermiza con el delito\" por el indulto a García Ortiz",
@@ -507,10 +489,28 @@
    "fecha": "2026-12-15T22:02:48.000Z"
   },
   {
+   "titulo": "Elecciones Generales 29N, en directo: Feijóo prepara su presidencia y PP y Vox llegan a su primer acuerdo",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcUNLb2JpTHpjNEZzTld2b1czRkhfUGoybHpTYWd3YUdMSmRQMzA3WjZnbVl1NlhWN0o4SW5ERTRZenIxelF2MVNxRHdVZGVDWjlqYmxtSThyamVGUkR0NXd1RVZPSGcxNVNyMzN4aU1xeTlKRDZuMUdZSVBITkpJV0k1bWl0Y2NXaklQMFo1T1JDTWEzYV9uV1FIeTJEX3Nzc3R0WGFVNDk1MXB1VWFGQzFwV1hWcG8zazJwZkM5eUVUMGxsWTM3RFQwSjJXTDBsTjNfcTc4WEg3UElWT2dZQVRiSdIB9wFBVV95cUxPMFNDU1o5N05HMmhVeE9SazlKaHVWb0VXdGtCYnRhcUo1R2dxTEQyN0xFXzNTcFg1RHQ0eEdVNzdvZHJQaUE3ZFNsU1dFZjVGUmdWSVV5aGJ5YXJFZHZvVUlJY1hQbnZwZTFqWm53RER4cUc2cTlybE14UFltNmNnUV96S1FObVdVQXJwNFpsVnVLU0pVcDgxc2NRdk95OGNNRW5PbFlfRlFnbTJQYWllNnVnbTBvUnJIcExUeWZnNE1hTnIyTFJuRW1XaE5RaUc5NXJDZFFkMXFNU3dyQTVXa1JSZjZmLWtOT2FfRHNJVFpIMUdwSENB?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-08T08:00:00.000Z"
+  },
+  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-04T08:00:00.000Z"
+  },
+  {
+   "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-12-04T08:00:00.000Z"
   },
   {
    "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
@@ -519,9 +519,9 @@
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Pedro Sánchez dimite como secretario general del PSOE: última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamc1SlRYUVZzMFhud0R2anZyVEVrenBpTzZCeE9TcUd2bU8yUWdZNUp0QWxyelh4NDVyd1Bmc1owLVBQU1JQM1MyRGk4R28zbGotekEzZnNDbW14MTJGLXhZTWdFdlFhd1dsTzl4Z2VVRDZ4UnlJUEJ4M2dVaFRzRGZmWENNTHkzeFFvbzUyQTk1ZlJOS28wRE9MNjRoX0dTSDVfWklxMFpZMHZvQkdQRXRjQ0htZGZERFBleFZzNHNRaXZJWGhfckxfejBOcjdQd2tNUEtIQUl0NE51TklsQ9IB9AFBVV95cUxPYnFWaXVrZmRlZEVfYWJPRUJuRTl4QjlPbkdHN3RkcERpWnZiYVMzVk5TTG04U1p1cTFmWThTNkRFWG95VjFMdFZzOFJRZFpfSDRKR2h1OWhNci1IQUxWQmVpTkNYdmIydDk5RkRnbkpBUTZaTkZhMW1fMmZBY3E4YzRMY2lyakpiUFhqS0tLVnY4SVdZYmxxNlVaTV8wY19lTXFMcVNUQUNEdnc0U2NIVUZiN3ZBM0x0aDVXVGNGbkE3SXlibkp2aDlSaEtGMEZ3SE9RUUgzSWMwMW4xaEFtcmEwekhKTmp3T0lfdWZPMnl4bUli?oc=5",
-   "fuente": "Diario AS",
+   "titulo": "Feijóo no aclara si está dispuesto a incorporar al partido de Abascal a su Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZExuRnRONHpxTldUUHd2SXFlUWF3NEYzUzAxR1JMYlBsU0VULVFuNnRDZDdBOFBodGZIaFdtVGdZMnRsUzhPbE1ZOGJsVDI2RzJLdXZCOU1fWElGS1dQajF3bnJOdHBGT2JNSktyOFBzeGlnMTRuZlZBZ0pNSWdoYW1JekFDbTQzR2pyM1RwQXhIdkVndXpLaHQxT3F0SGpoUmRZZ08tbm1lTVVneDV5MDh5QlV4cUZxYUItdEdTV3lwTmhlMVV6c0thaDd4UdIBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
+   "fuente": "Antena 3 Noticias",
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
@@ -537,9 +537,9 @@
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
-   "titulo": "El PP gana las elecciones y suma con Vox una holgada mayoría absoluta de 186 escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOM294UTlCWTBWNjFzQ3RfX0ZEbGFZaUE5czdHM21iQW9zQWNJVmV4QzZhWmZRcnZiQjVZb1NLbW56TDNGb0dBQk5FdkFjVHhheTZjbFVCZ3V6N1AzcENMeTZZZ0RKLXU2QlFpUzZBUDBTR3FSbGJ6ZERib2dRaVRBbXFQem1EdEk0MlozblZGaUJJSnJ3bjBQRmxVckYtbjN1UnF6OG56OS1lQXpmU1U5UkJmSERGSjlRTFE3VW5lRzVPRHQ1QmU5bHdRMVRUWjNMbVFaUU9RNGZSWUp1Yk95N3RSZEdPd216YjVsdmh5RHJzYjl2WXhuNi1uMU5abUpxWVpYRFNjOXFBNzNwLUhoZmZGRFhPMFg4NHNyb25DaHM5TTDSAaMCQVVfeXFMTm42TFlXTGpGYk9WZzJjSWQxc0tzREZoaTJDdzJHb3FlWWs1czdMTzBMYTdwNS1LQmpVd2ZlQVZpTVZ5a0JGY3BwNTVzbGYxc3lpU3ZrR01nVUdraWhwc0tES0lvWkQ1aF9qelljVWZySHU4RzUyLV9YS3M1UjB0X0R6aU1rd0daZ1VlcUxJTGhlWFFJVm1ndWFGckR6VG5rek43RVQyaXZKdWtUYWttcC1faFd2ZUtUeGxxZl8zUHFCZUJDaTJ0RWlyXy1sNjJ6RmJIRE9QdmlTZEc4N2FGcU5BY3M4d3JKdGlHdDMxT2lEa05CanpNZUVSTW1SdmVCMkh0MEJUODJhel8xUWY3MHNPLTNMTkJlNFpDZlRyWUtnMnBB?oc=5",
-   "fuente": "Antena 3 Noticias",
+   "titulo": "Pedro Sánchez dimite tras el resultado de las elecciones generales, última hora y reacciones en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbng1MkN0SFc4QVpVc2FLWFNBbnBIUG4xdTlWRmJXbmRtYjFZR0tOdENvbnF5bTZIcjFzaWRKYm5YUzJOQ0NMQS1HRllBVDRIbkxGS3djZ1doZzA0U3BqZklTNUpvYXQySDV3Q0l6am5QYWZTNjNGUVE3emo0a1hIZkpYMkJqekNvMUY4TEJfcnJ6ZjdYaktpMnRPTExBVGV4aTR0Y1NoQkFyYmxTMkVXRVducjZIVVc4YWfSAb8BQVVfeXFMUEhfQWh0U3F0bTVpTjN6TE5RMDNLVHRiNUFKS1kwV2lJbkJSbkJwSm44c3g4NS1ITzZaeHg0dkZzaklqUlZ5Wll3QjE0dnl0SWxQdURNZHRIc0VQRnZ6V0pyU1V5TTFST09xYURTQjlrZ3d3UFRLbFJiU1BUSkJELUgyT3dkNlpDZjhFRTZ6c1BabzJrMEw5R1NqYVNqdksxQUd1Y3hzbHNIdVl2QXEtekVESnVxV0pPeFU3c2RXOEE?oc=5",
+   "fuente": "Canarias7",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
