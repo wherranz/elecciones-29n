@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:37:09.911Z",
+ "actualizado": "2026-12-22T21:15:15.266Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,16 +363,58 @@
  ],
  "noticias": [
   {
+   "titulo": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
+   "enlace": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T20:30:19.000Z"
+  },
+  {
    "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-22T15:30:00.000Z"
+   "fecha": "2026-12-22T20:13:00.000Z"
+  },
+  {
+   "titulo": "Izquierda Socialista ve imprescindible garantizar la participación y pluralismo de la militancia en el futuro del PSOE",
+   "enlace": "https://www.europapress.es/nacional/noticia-izquierda-socialista-ve-imprescindible-garantizar-participacion-pluralismo-militancia-futuro-psoe-20261222202044.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T19:20:44.000Z"
   },
   {
    "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
    "fuente": "El Periódico",
-   "fecha": "2026-12-22T14:30:00.000Z"
+   "fecha": "2026-12-22T19:04:58.000Z"
+  },
+  {
+   "titulo": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
+   "enlace": "https://www.eldiario.es/politica/armengol-tacha-radical-alvarez-toledo-anticipa-psoe-peleara-lenguas-cooficiales-congreso_1_13754734.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-22T18:37:17.000Z"
+  },
+  {
+   "titulo": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
+   "enlace": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T17:35:31.000Z"
+  },
+  {
+   "titulo": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
+   "enlace": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T17:28:44.000Z"
+  },
+  {
+   "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+   "enlace": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
+   "fuente": "El País",
+   "fecha": "2026-12-22T15:46:01.000Z"
+  },
+  {
+   "titulo": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-22T15:42:17.000Z"
   },
   {
    "titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
@@ -387,22 +429,10 @@
    "fecha": "2026-12-22T13:06:05.000Z"
   },
   {
-   "titulo": "Vox despeja la investidura de Feijóo, pero mantiene la incógnita sobre su entrada en el Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUVqV3loblp6YWJRZnp2Z2twTDYyaGdTMlNfMkFYWnFrWkF3VXhoVEhzRW5Yeno5NHNHSnpOQkVpaGhHY0hTWTRKM2xRZUs5XzRLVUtick1adV9sZGp3ZTFVUUJSMmJ1RnpJVG1TOVhzVkUzUlVSLUdOeGM1WUEwQUVQN21RdExDaC1fUVZBRWxIOTJpTlRzaDI2REhYRUlLWUxvTnBTamRBbzJBX1UwaVktbHdMX2M5cjZFNndLc2VGNFNFSm1FTXZreWFmSldIRHJ5RldBSW9xTm9LMHBrSmM4dE1ZWm1VazRMVzkzZ9IBgwJBVV95cUxNYkk3VUx3ZHlRRUdTckF2UDdSQXpsN2JYdjZBcnRmZjJIYTRnNGtfOFlMaV9XcENKZ0VrTHFDcmtlSnRyaDhLajVPTTBmQlMzMmVIcXVMQ2c1dEI1Ni1WZUZFVXQtWFNTQzlnT3RyOEVNYVQ1dXlmX2pSUE9Zd2VYbHhTRDlRU2JscEpiMDBNY1IxaUw5NVFleERzUXhXNnZWdkhfY19nWDZBUjFhY3h1U1Z6NUFrdW5KRnJfRjlEMUxrbDB2OEJtWG1IYm1ObUU4b0RiS1Ntb3ZMbU05WWlqTGVVN1BtUk5EN2xvVncyU2cxcUpOMTRQX0NOOE40QnltbWJj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-22T13:06:05.000Z"
-  },
-  {
    "titulo": "La jueza que investiga la entrada en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de Gabinete de Sánchez",
    "enlace": "https://www.eldiario.es/politica/jueza-investiga-entrada-ceuta-cita-testigos-directora-general-guardia-civil-jefe-gabinete-sanchez_1_13753668.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-22T13:02:24.000Z"
-  },
-  {
-   "titulo": "PNV y CC sellan su grupo parlamentario conjunto en el Congreso, con Maribel Vaquero como portavoz",
-   "enlace": "https://www.europapress.es/nacional/noticia-pnv-cc-sellan-grupo-parlamentario-conjunto-congreso-maribel-vaquero-portavoz-20261222135447.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T12:54:47.000Z"
   },
   {
    "titulo": "Abascal advierte de que PP y Vox pueden llegar a las consultas con el rey sin acuerdo para la investidura de Feijóo",
@@ -453,22 +483,10 @@
    "fecha": "2026-12-22T11:31:18.000Z"
   },
   {
-   "titulo": "\"El Kremlin engañó a la IA\": Las tácticas que empleó Rusia para influir en las elecciones en España",
+   "titulo": "Cómo Rusia usó la IA para influir en las elecciones del 29N",
    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcjVpTXBSSzRVb3paQ2tFMXNTRF9CVWl2QTRlOXVUeGp3ZkFtMEoycWw2SzhoZHdncEQtYTNhNUlvMEVPREVIZXo2Qlc2aXBISnhvcEUwRW5qVWEtcVFpdTBYVzRLNnNFalJIbHoySFI5RHlwXzZlM2JXWF9JUnBnUXFFVEZEdHV6TkprRnkzQ0o1emV2ZXNRS2xESkx5cmdQaHNzS0R0aGZWcWROX3VXb1JMajhNUHRDbjhocHdZMXJCdHM?oc=5",
    "fuente": "Euronews.com",
    "fecha": "2026-12-22T10:46:55.000Z"
-  },
-  {
-   "titulo": "Aina Vidal se despide del Congreso animando a \"incomodar a la izquierda\": \"Devuelvo el escaño, no las convicciones\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-aina-vidal-despide-congreso-animando-incomodar-izquierda-devuelvo-escano-no-convicciones-20261222113724.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T10:37:24.000Z"
-  },
-  {
-   "titulo": "BNG y Adelante Andalucía constituirán un grupo parlamentario en el Congreso para toda la legislatura",
-   "enlace": "https://www.europapress.es/nacional/noticia-bng-adelante-andalucia-constituiran-propio-grupo-congreso-toda-legislatura-20261222100023.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T09:00:23.000Z"
   },
   {
    "titulo": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
@@ -513,34 +531,16 @@
    "fecha": "2026-12-21T12:51:00.000Z"
   },
   {
-   "titulo": "El PP dice que el indulto al ex fiscal general es un \"desprecio\" a la Justicia: \"Un Gobierno de Feijóo no indultará corruptos\"",
-   "enlace": "https://www.eldiario.es/politica/pp-dice-indulto-ex-fiscal-general-desprecio-justicia-gobierno-feijoo-no-indultara-corruptos_1_13750990.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-21T12:42:38.000Z"
+   "titulo": "¿Puede Emiliano García-Page presentarse a las elecciones generales y ser presidente del Gobierno de España?",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEYzRGx3SFB2cEtpRGJsS2dCZWFVOTE0V3FDSWwzc041QlRmcWdWTmNiNXVHOFVNZVc1dUFUUDFha1RTRTRRWFJHNy1CY2dMdEowbjlJTnk1Y0xtWGE0cW12MEJOTVItYUR6Tm5JQ3ZwYjZvemp6d29uYTlpWlFMM1FfYmswaFI5Z3dQOGJIaE8tZDRhUENzRjZLekg1VjhjZ2J2eWR2cmJtSTlBZUZuOExYZFk0WnlpVkRSYUJlQjNBNHEzVEc4dklaNHl3SnUycTc1azg2SThtNUt3RW5BYmtR?oc=5",
+   "fuente": "El Pespunte",
+   "fecha": "2026-12-21T08:30:25.000Z"
   },
   {
    "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-12-10T08:00:00.000Z"
-  },
-  {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-12-07T08:00:00.000Z"
-  },
-  {
-   "titulo": "Cacería contra Pedro Sánchez",
-   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-04T08:00:00.000Z"
   }
  ],
  "partidos": {
