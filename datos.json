@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T15:56:23.281Z",
+ "actualizado": "2026-12-23T21:09:22.207Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -80,52 +80,52 @@
  },
  "media": {
   "hasta": "2026-12-18",
-  "encuestas": 1,
+  "encuestas": 2,
   "metodo": "Media ponderada (antigüedad y muestra) de la última encuesta de cada empresa en los 30 días previos. Excluye encuestas de partidos y las hechas durante la veda.",
   "partidos": [
    {
     "id": "PP",
-    "pct": 33.5,
+    "pct": 33.4,
     "escanos": 140
    },
    {
     "id": "PSOE",
-    "pct": 29.5,
-    "escanos": 120
+    "pct": 29.3,
+    "escanos": 119
    },
    {
     "id": "Vox",
-    "pct": 15.5,
+    "pct": 15.4,
     "escanos": 44
    },
    {
     "id": "ERC",
-    "pct": 3.2,
+    "pct": 3.1,
     "escanos": 11
    },
    {
     "id": "FA",
-    "pct": 4.1,
-    "escanos": 8
+    "pct": 4.7,
+    "escanos": 9
    },
    {
     "id": "EH Bildu",
-    "pct": 1.8,
-    "escanos": 7
-   },
-   {
-    "id": "Junts",
-    "pct": 1.5,
-    "escanos": 5
+    "pct": 1.9,
+    "escanos": 8
    },
    {
     "id": "AA",
-    "pct": 2.3,
+    "pct": 2.2,
     "escanos": 4
    },
    {
     "id": "FV",
     "pct": 1.5,
+    "escanos": 4
+   },
+   {
+    "id": "Junts",
+    "pct": 1.4,
     "escanos": 4
    },
    {
@@ -278,6 +278,69 @@
    }
   },
   {
+   "encuestadora": "CIS {{smaller|(Ateneo del Dato)}}",
+   "fecha": "2026-12-09",
+   "muestra": 5030,
+   "participacion": "79.9",
+   "enlace": "https://www.cis.es/documents/d/cis/es3594mar_a-pdf",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 33.3,
+     "escanos": 141
+    },
+    "PSOE": {
+     "pct": 29.1,
+     "escanos": 117
+    },
+    "Vox": {
+     "pct": 15.2,
+     "escanos": 44
+    },
+    "FA": {
+     "pct": 5.6,
+     "escanos": 11
+    },
+    "ERC": {
+     "pct": 2.9,
+     "escanos": 11
+    },
+    "AA": {
+     "pct": 2.1,
+     "escanos": 4
+    },
+    "EH Bildu": {
+     "pct": 2.1,
+     "escanos": 9
+    },
+    "SALF": {
+     "pct": 1.5,
+     "escanos": 0
+    },
+    "Junts": {
+     "pct": 1.2,
+     "escanos": 3
+    },
+    "FV": {
+     "pct": 1.5,
+     "escanos": 4
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "PNV": {
+     "pct": 0.8,
+     "escanos": 3
+    },
+    "CCa": {
+     "pct": 0.4,
+     "escanos": 1
+    }
+   }
+  },
+  {
    "encuestadora": "EM-Analytics/Electomanía",
    "fecha": "2026-12-04",
    "muestra": 1207,
@@ -347,13 +410,13 @@
    "valores": {
     "PP": 33.3,
     "PSOE": 29.2,
-    "Vox": 15.7,
-    "FA": 4.5,
-    "ERC": 3.2,
+    "Vox": 15.6,
+    "FA": 4.8,
+    "ERC": 3.1,
     "AA": 2.3,
-    "EH Bildu": 1.8,
+    "EH Bildu": 1.9,
     "SALF": 1.5,
-    "Junts": 1.5,
+    "Junts": 1.4,
     "FV": 1.5,
     "BNG": 1,
     "PNV": 0.9,
@@ -363,10 +426,58 @@
  ],
  "noticias": [
   {
+   "titulo": "Pedro Rollán, el hombre discreto al que Feijóo mantiene al frente del Senado",
+   "enlace": "https://www.eldiario.es/politica/pedro-rollan-hombre-discreto-feijoo-mantiene-frente-senado_1_13755659.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T20:38:38.000Z"
+  },
+  {
+   "titulo": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+   "enlace": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T20:38:37.000Z"
+  },
+  {
    "titulo": "Elecciones generales en España: constitución de las Cortes y elección de la Mesa del Congreso, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlFpdUlYbGRrNmJoanptOWNxU3hGWEhmRVlMSFJPbTZneEtnUHg5c0hoUW9jLXliVEFPTXVXVHJnZ2RzTXJnMlY3QTVsWWpwRWVxMnd6b0l5cllmLTZ1MVBzWlRRYk9FTmFkSmN6T3MzMTlvWEFTZE9waFlRODJvNDkzbEVvMTJoSjZSbVdTbTlUMWZTd3JneDVOYzhfUUE?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-23T15:46:00.000Z"
+   "fecha": "2026-12-23T20:09:00.000Z"
+  },
+  {
+   "titulo": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+   "enlace": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T19:21:33.000Z"
+  },
+  {
+   "titulo": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+   "enlace": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T19:20:00.000Z"
+  },
+  {
+   "titulo": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
+   "enlace": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T18:16:03.000Z"
+  },
+  {
+   "titulo": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
+   "enlace": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T16:56:12.000Z"
+  },
+  {
+   "titulo": "Álvarez de Toledo cesa al letrado mayor del Congreso y lo releva por la candidata del PP de Ayuso al Constitucional",
+   "enlace": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T15:59:42.000Z"
+  },
+  {
+   "titulo": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+   "enlace": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T14:58:43.000Z"
   },
   {
    "titulo": "Una estimación con los datos del CIS da al PP más escaños y a Vox menos que el 29N",
@@ -375,10 +486,10 @@
    "fecha": "2026-12-23T14:48:46.000Z"
   },
   {
-   "titulo": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T14:17:33.000Z"
+   "titulo": "Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
+   "enlace": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T14:00:21.000Z"
   },
   {
    "titulo": "Estos son los 350 diputados de la XVI legislatura en el Congreso",
@@ -405,16 +516,16 @@
    "fecha": "2026-12-23T12:45:24.000Z"
   },
   {
-   "titulo": "El PSOE y el BNG de Arteixo exigen la dimisión del teniente de alcalde por su actuación en las elecciones generales",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWF4ekpfMW1DT25qTUc2NG5jS2did1FxZGhUTFVtVXpFN3NQSjBMODRLOHM2ckJ5cThKTnZ3Z0pQc084S2VpaEJqQUNuWGlnZmcyeDVtOHFieXdMMmVYTC1HeXBMRl9DNTZBRGRlTHMwZmZLLUVrWjZCWUgtTGxnb3FfU2kxNXc4d0Vwd1MzOFNIZ0k1YkM4Z013RFZBMDE4amxHQmVPZzBncmljOElPMjFwazhZT3F5RUlRTndiU1JQNllwakhjV0tocGlDVGZK0gHWAUFVX3lxTE9RMjkxX2E4UWJiSzdQVU5JTndXSjRTZC1zOERBQjR5MmZWejgwMVpnY29XcEpDeXRzMDhEWGY2TlQ0eVVRUkZ3Y3pzeFRqUUphTlJaQ25xbWE5TDJ0enBmNU9BNWJoclV5M0gzTlZGemdzaDFTaDRNaXNYclVDSmY4T2ZUSUpJa2UxenJHdEdOV1Y1M0Izb3I0eldXQnVSUjNUWE92ZDRDbUJPcHhIa0Y3LW1fWUJCcHU0OVpWakJ3Y2p5OG9Melpqa05udXhmR1ZaWVdqelE?oc=5",
-   "fuente": "La Opinión A Coruña",
-   "fecha": "2026-12-23T12:45:07.000Z"
-  },
-  {
    "titulo": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
    "enlace": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
    "fuente": "El País",
    "fecha": "2026-12-23T12:34:03.000Z"
+  },
+  {
+   "titulo": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+   "enlace": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T12:22:18.000Z"
   },
   {
    "titulo": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
@@ -447,10 +558,10 @@
    "fecha": "2026-12-23T08:37:04.000Z"
   },
   {
-   "titulo": "Última hora de la elección de las mesas del Congreso y el Senado, en directo",
-   "enlace": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-23T07:21:09.000Z"
+   "titulo": "La constitución del Congreso y el Senado | Programa en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRjI0WERwVlZxMDhScW9LM2g4ZUhNdE1ZR3Rad19ETVM4NE05SU1YMWdjZll1NTJVTDNuUUFpUVc0eF9IcTRaUE1sMEpldkZueHJKNGZkc0NxeHFRaExmY1RwbkxVWHhfQmZLYnZ3aUNFd2hGYkRNZHptX0dKb1AzWVh3NlRyYW8tRjFDakNIVXA4cVFuMEJPVU9ZRmw4ajc5ZTk4bNIBuAFBVV95cUxOWFBOeG9PeTNvTGx3UjlHNWxNT28xMGM0YnNPaGg0d0FKYXVfZkRtNU03akpoSnlYaEJtbVZTdDF3dnNkMlY3bnQxd2hIS1BZWU5HOXlKYjlpWnVnTlNlOE4zU0ZhM2VLckVMMUNfZGJoa0ZMYVRjeHdqMW5KaF9WQTFIaTkwamttanRtSHVSVk5waWZYYklBb1BsbkVkZGloR3NMTVJoWk9BalY4MzZ2aExDRTFYWGhO?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-23T07:44:57.000Z"
   },
   {
    "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
@@ -465,21 +576,9 @@
    "fecha": "2026-12-23T04:30:01.000Z"
   },
   {
-   "titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
-   "enlace": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T04:30:01.000Z"
-  },
-  {
    "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
-   "enlace": "https://elpais.com/espana/2026-12-23/21-anos-un-escano-de-vox-por-granada-y-estudiante-de-doble-grado-asi-es-la-diputada-mas-joven-de-la-democracia.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T04:30:01.000Z"
-  },
-  {
-   "titulo": "Las ONG humanitarias piden a Sánchez que recurra el reglamento europeo de retorno que permite deportar a migrantes",
-   "enlace": "https://elpais.com/espana/2026-12-23/las-ong-humanitarias-piden-a-sanchez-que-recurra-el-reglamento-europeo-de-retorno-que-permite-deportar-a-migrantes.html",
-   "fuente": "El País",
+   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1NTV1N3SnkxS2JFUndiMTZHaDF2a05LdEs0eWtCTFFWc3NsWThubW5GbXRJV2xLQloxdkEzd01hU3RrVFRaNW9wbXZhcnNOSnV6UEJuSDZGZG1BRUtHQ2p5MVk2VTI4MVEwdEpoeERlTWxQLXBvSXNha0ZxdkxJcHl3aFpZSVpPVVpKNTh1b3U4a1Z6VzFtai13YUtnVmdtWkY5SEtnZ2VJZ1Y2bmZVTDU3NkJyOVpDNmt3RU9YQ3dPVVhmR05ra09NNUJQNzlKZjl2YWVJSGVNVndDYU5xUThKUVFHdlXSAfsBQVVfeXFMTm1XQ3ZjamQ3VUlFNWlrd1AwSWFFLWNhNjlVcDdCUHpTSGZ4UWtLUEV5ZG5PZzlzRFc3eExFYjFyNXRzNl8yQi1WUHpfUDVQbV9udE10WGV2OFhFRE9LMk8yN2dHN0J5ZWI2VDV4UnF5b3FLaTNRQTZUOGJ2UUNMcXdjYlM0RENTd0NJamhZbFlmT0ZLTElIV2EyVktCODNERG91YzJpeGVBNFJ4MGR1cHRseDVMRTdZOEhMYmttMFM3MWQxMFE4NmpnUmZ5c3JjNEpfeVh5VG82bWRaTlgwRl9LcU92blBFTGZxelFkUTd1aFo0Vmg0dXY0QU0?oc=5",
+   "fuente": "EL PAÍS",
    "fecha": "2026-12-23T04:30:01.000Z"
   },
   {
@@ -490,57 +589,21 @@
   },
   {
    "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWs?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
    "fuente": "El Periódico",
    "fecha": "2026-12-22T19:04:58.000Z"
   },
   {
-   "titulo": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
-   "enlace": "https://www.eldiario.es/politica/armengol-tacha-radical-alvarez-toledo-anticipa-psoe-peleara-lenguas-cooficiales-congreso_1_13754734.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T18:37:17.000Z"
-  },
-  {
-   "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-   "enlace": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
-   "fuente": "El País",
-   "fecha": "2026-12-22T15:46:01.000Z"
-  },
-  {
-   "titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
-   "enlace": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T13:54:49.000Z"
+   "titulo": "Encuesta elecciones generales: el PP sube a 141 escaños y Vox pierde ocho, según Ateneo del Dato",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnQ1X05QV0tGWU5LMXdrSlBtU0FtdWhya2ZTQ1FXUTkycHd4NjVncnlvdHNaYW9IYjUxRG53ZmY3Ymktc3FadWNJcXVVSmV4NXZfc1VKTzg2cjVGQjAwckwyVEVmUVFTTW4wN1BTM3pqeUtVenZkLVBXaWh1Y3NLVDRoanpITkJibW5VLWZkTThQYXZ6eGIxYkdJVdIBoAFBVV95cUxQNHgzUTgwYm9BN3R1M0Z5US1EdlF6aEdUWjN3WEU0dWZ3MnNwcks1UjlQUzhVTEkxOUdtYnVEbWRBdmRvWDBkdjFvNXhMTWI1dFk4UnJMOGlzT0xwRDYwR0laU1dieXpiUU9Ea3NOSk5FdFBHYU1UNHl6UEN2OHJXZVlObVAzQ2hBVDA3c2cyNG9pTzc4Qy1oMDJTMklyMWk1?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-22T17:14:24.000Z"
   },
   {
    "titulo": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-   "fuente": "El País",
-   "fecha": "2026-12-22T13:06:05.000Z"
-  },
-  {
-   "titulo": "La jueza que investiga la entrada en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de Gabinete de Sánchez",
-   "enlace": "https://www.eldiario.es/politica/jueza-investiga-entrada-ceuta-cita-testigos-directora-general-guardia-civil-jefe-gabinete-sanchez_1_13753668.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T13:02:24.000Z"
-  },
-  {
-   "titulo": "Abascal advierte de que PP y Vox pueden llegar a las consultas con el rey sin acuerdo para la investidura de Feijóo",
-   "enlace": "https://www.eldiario.es/politica/abascal-advierte-pp-vox-llegar-consultas-rey-acuerdo-investidura-feijoo_1_13753740.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T12:50:12.000Z"
-  },
-  {
-   "titulo": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
-   "enlace": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
-   "fuente": "El País",
-   "fecha": "2026-12-22T08:33:55.000Z"
-  },
-  {
-   "titulo": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEdVdjVuOF9Pd0Z4TXlpbGN3aGItN2hPeUZ5eUVfUDNIaDZvMHdMS2hjdE11aFBsblBRNVBZNzUyNGlTZENFVHRFUGllVm4yenJPSmhxcGYxakI3aWtRcW1WS0lHamwwelRiU2dLTDM0ZEZSUng0b3N6MlZQdjBnUUVhczg0UUYzcU1xVExfOWoxT2N5SkdlUm5CeU9QUkZwMXJRcjdZaW9CWXktc3BkcFFwUWl0TXRQZDk3YmFrV2pkdGFydE1OOUhIeFVpQ2tHVkluSHh1ZUFjTU5falNrWVBFSFRlUdIB-gFBVV95cUxOMmNHZ3BjMjZRQzZQLWZfUVJpUW9udU56X214VDhxODdCXy01YkI2Rmc5QmZ1S2o4M3RDTnl4am1ocFlWeGNNeEJwS0gtNWpLMkdTTlcwc1pFYmFvS3J5NkVDNGdfRXpRdDlaS1ZuVnZvVzNpRktnOHZUa1FoRW02SFpOSzFYVnctMEpoeTcxeEdMa0tkWW05UDJNTGFyZEwxVzRRX0p2OTZkZU1jZU5oS2NZT0QwVkw4OEEtMk1aWXgxNkhsZ3V2bmctRUxBMWJOc29SbHVzUlpVMG1RMjUxVVNFc0xVMXNvQlh3Z0hxVUdoSW9EbVctLTVn?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUVqV3loblp6YWJRZnp2Z2twTDYyaGdTMlNfMkFYWnFrWkF3VXhoVEhzRW5Yeno5NHNHSnpOQkVpaGhHY0hTWTRKM2xRZUs5XzRLVUtick1adV9sZGp3ZTFVUUJSMmJ1RnpJVG1TOVhzVkUzUlVSLUdOeGM1WUEwQUVQN21RdExDaC1fUVZBRWxIOTJpTlRzaDI2REhYRUlLWUxvTnBTamRBbzJBX1UwaVktbHdMX2M5cjZFNndLc2VGNFNFSm1FTXZreWFmSldIRHJ5RldBSW9xTm9LMHBrSmM4dE1ZWm1VazRMVzkzZ9IBgwJBVV95cUxNYkk3VUx3ZHlRRUdTckF2UDdSQXpsN2JYdjZBcnRmZjJIYTRnNGtfOFlMaV9XcENKZ0VrTHFDcmtlSnRyaDhLajVPTTBmQlMzMmVIcXVMQ2c1dEI1Ni1WZUZFVXQtWFNTQzlnT3RyOEVNYVQ1dXlmX2pSUE9Zd2VYbHhTRDlRU2JscEpiMDBNY1IxaUw5NVFleERzUXhXNnZWdkhfY19nWDZBUjFhY3h1U1Z6NUFrdW5KRnJfRjlEMUxrbDB2OEJtWG1IYm1ObUU4b0RiS1Ntb3ZMbU05WWlqTGVVN1BtUk5EN2xvVncyU2cxcUpOMTRQX0NOOE40QnltbWJj?oc=5",
    "fuente": "EL PAÍS",
-   "fecha": "2026-12-21T19:06:08.000Z"
+   "fecha": "2026-12-22T13:06:05.000Z"
   }
  ],
  "partidos": {
