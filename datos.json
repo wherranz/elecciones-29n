@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T08:26:09.141Z",
+ "actualizado": "2026-12-23T15:56:23.281Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,22 +363,94 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España: constitución de las Cortes y elección de la Mesa del Congreso, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlFpdUlYbGRrNmJoanptOWNxU3hGWEhmRVlMSFJPbTZneEtnUHg5c0hoUW9jLXliVEFPTXVXVHJnZ2RzTXJnMlY3QTVsWWpwRWVxMnd6b0l5cllmLTZ1MVBzWlRRYk9FTmFkSmN6T3MzMTlvWEFTZE9waFlRODJvNDkzbEVvMTJoSjZSbVdTbTlUMWZTd3JneDVOYzhfUUE?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-23T15:46:00.000Z"
+  },
+  {
+   "titulo": "Una estimación con los datos del CIS da al PP más escaños y a Vox menos que el 29N",
+   "enlace": "https://www.eldiario.es/politica/estimacion-datos-cis-da-pp-escanos-vox-29n_1_13756582.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T14:48:46.000Z"
+  },
+  {
+   "titulo": "Feijóo mantiene a Ester Muñoz como portavoz en el Congreso y habrá cambio en Senado al entrar Alicia García en la Mesa",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-mantiene-ester-munoz-portavoz-congreso-habra-cambio-senado-entrar-alicia-garcia-mesa-20261223151733.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T14:17:33.000Z"
+  },
+  {
+   "titulo": "Estos son los 350 diputados de la XVI legislatura en el Congreso",
+   "enlace": "https://www.eldiario.es/politica/son-350-diputados-xvi-legislatura-congreso_1_13754834.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T13:37:53.000Z"
+  },
+  {
+   "titulo": "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T13:13:31.000Z"
+  },
+  {
+   "titulo": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
+   "enlace": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T13:00:30.000Z"
+  },
+  {
+   "titulo": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T12:45:24.000Z"
+  },
+  {
+   "titulo": "El PSOE y el BNG de Arteixo exigen la dimisión del teniente de alcalde por su actuación en las elecciones generales",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWF4ekpfMW1DT25qTUc2NG5jS2did1FxZGhUTFVtVXpFN3NQSjBMODRLOHM2ckJ5cThKTnZ3Z0pQc084S2VpaEJqQUNuWGlnZmcyeDVtOHFieXdMMmVYTC1HeXBMRl9DNTZBRGRlTHMwZmZLLUVrWjZCWUgtTGxnb3FfU2kxNXc4d0Vwd1MzOFNIZ0k1YkM4Z013RFZBMDE4amxHQmVPZzBncmljOElPMjFwazhZT3F5RUlRTndiU1JQNllwakhjV0tocGlDVGZK0gHWAUFVX3lxTE9RMjkxX2E4UWJiSzdQVU5JTndXSjRTZC1zOERBQjR5MmZWejgwMVpnY29XcEpDeXRzMDhEWGY2TlQ0eVVRUkZ3Y3pzeFRqUUphTlJaQ25xbWE5TDJ0enBmNU9BNWJoclV5M0gzTlZGemdzaDFTaDRNaXNYclVDSmY4T2ZUSUpJa2UxenJHdEdOV1Y1M0Izb3I0eldXQnVSUjNUWE92ZDRDbUJPcHhIa0Y3LW1fWUJCcHU0OVpWakJ3Y2p5OG9Melpqa05udXhmR1ZaWVdqelE?oc=5",
+   "fuente": "La Opinión A Coruña",
+   "fecha": "2026-12-23T12:45:07.000Z"
+  },
+  {
+   "titulo": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+   "enlace": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T12:34:03.000Z"
+  },
+  {
+   "titulo": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
+   "enlace": "https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T11:33:50.000Z"
+  },
+  {
+   "titulo": "El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
+   "enlace": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T10:19:00.000Z"
+  },
+  {
+   "titulo": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T09:35:11.000Z"
+  },
+  {
+   "titulo": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
+   "enlace": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T09:30:43.000Z"
+  },
+  {
+   "titulo": "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos",
+   "enlace": "https://www.europapress.es/nacional/noticia-quienes-son-350-diputados-nuevo-congreso-consulta-buscador-provincias-partidos-20261223093704.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T08:37:04.000Z"
+  },
+  {
    "titulo": "Última hora de la elección de las mesas del Congreso y el Senado, en directo",
    "enlace": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-23T07:21:09.000Z"
-  },
-  {
-   "titulo": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-   "enlace": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T06:40:49.000Z"
-  },
-  {
-   "titulo": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
-   "enlace": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T06:33:37.000Z"
   },
   {
    "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
@@ -387,14 +459,14 @@
    "fecha": "2026-12-23T04:40:00.000Z"
   },
   {
-   "titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
-   "enlace": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
+   "titulo": "El Congreso mide el alcance del primer pacto de legislatura entre PP y Vox",
+   "enlace": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
    "fuente": "El País",
    "fecha": "2026-12-23T04:30:01.000Z"
   },
   {
-   "titulo": "El Congreso mide el alcance del primer pacto de legislatura entre PP y Vox",
-   "enlace": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
+   "titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
+   "enlace": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
    "fuente": "El País",
    "fecha": "2026-12-23T04:30:01.000Z"
   },
@@ -417,10 +489,10 @@
    "fecha": "2026-12-22T20:30:19.000Z"
   },
   {
-   "titulo": "Izquierda Socialista ve imprescindible garantizar la participación y pluralismo de la militancia en el futuro del PSOE",
-   "enlace": "https://www.europapress.es/nacional/noticia-izquierda-socialista-ve-imprescindible-garantizar-participacion-pluralismo-militancia-futuro-psoe-20261222202044.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T19:20:44.000Z"
+   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWs?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-22T19:04:58.000Z"
   },
   {
    "titulo": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
@@ -429,22 +501,10 @@
    "fecha": "2026-12-22T18:37:17.000Z"
   },
   {
-   "titulo": "La Gestora del PSOE acuerda celebrar las conferencias políticas municipal y autonómica ante las elecciones de mayo",
-   "enlace": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T17:35:31.000Z"
-  },
-  {
    "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
    "enlace": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
    "fuente": "El País",
    "fecha": "2026-12-22T15:46:01.000Z"
-  },
-  {
-   "titulo": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T15:42:17.000Z"
   },
   {
    "titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
@@ -471,58 +531,16 @@
    "fecha": "2026-12-22T12:50:12.000Z"
   },
   {
-   "titulo": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
-   "enlace": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-22T12:32:27.000Z"
-  },
-  {
-   "titulo": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
-   "enlace": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T12:30:28.000Z"
-  },
-  {
-   "titulo": "El PNV y Coalición Canaria pactan para tener un grupo conjunto en el Congreso y no caer en el mixto",
-   "enlace": "https://www.eldiario.es/politica/pnv-coalicion-canaria-pactan-grupo-conjunto-congreso-no-caer-mixto_1_13753453.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T12:00:47.000Z"
-  },
-  {
-   "titulo": "Feijóo apuesta por Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repetirá en el Senado",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T11:55:12.000Z"
-  },
-  {
-   "titulo": "Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
-   "enlace": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T11:52:29.000Z"
-  },
-  {
    "titulo": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
    "enlace": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
    "fuente": "El País",
    "fecha": "2026-12-22T08:33:55.000Z"
   },
   {
-   "titulo": "El primer 'pacto de sillones' permite al PP controlar el Congreso y el Senado con Vox antes de cerrar el programa del Gobierno",
-   "enlace": "https://www.eldiario.es/politica/primer-pacto-sillones-permite-pp-controlar-congreso-senado-vox-cerrar-programa-gobierno_1_13751484.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-21T21:01:52.000Z"
-  },
-  {
-   "titulo": "Las izquierdas pactan para las mesas: el PSOE cede un puesto en el Congreso a ERC y otro en el Senado al Frente Amplio",
-   "enlace": "https://www.eldiario.es/politica/izquierdas-pactan-mesas-psoe-cede-puesto-congreso-erc-senado-frente-amplio_1_13752304.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-21T20:27:55.000Z"
-  },
-  {
-   "titulo": "Cacería contra Pedro Sánchez",
-   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
+   "titulo": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEdVdjVuOF9Pd0Z4TXlpbGN3aGItN2hPeUZ5eUVfUDNIaDZvMHdMS2hjdE11aFBsblBRNVBZNzUyNGlTZENFVHRFUGllVm4yenJPSmhxcGYxakI3aWtRcW1WS0lHamwwelRiU2dLTDM0ZEZSUng0b3N6MlZQdjBnUUVhczg0UUYzcU1xVExfOWoxT2N5SkdlUm5CeU9QUkZwMXJRcjdZaW9CWXktc3BkcFFwUWl0TXRQZDk3YmFrV2pkdGFydE1OOUhIeFVpQ2tHVkluSHh1ZUFjTU5falNrWVBFSFRlUdIB-gFBVV95cUxOMmNHZ3BjMjZRQzZQLWZfUVJpUW9udU56X214VDhxODdCXy01YkI2Rmc5QmZ1S2o4M3RDTnl4am1ocFlWeGNNeEJwS0gtNWpLMkdTTlcwc1pFYmFvS3J5NkVDNGdfRXpRdDlaS1ZuVnZvVzNpRktnOHZUa1FoRW02SFpOSzFYVnctMEpoeTcxeEdMa0tkWW05UDJNTGFyZEwxVzRRX0p2OTZkZU1jZU5oS2NZT0QwVkw4OEEtMk1aWXgxNkhsZ3V2bmctRUxBMWJOc29SbHVzUlpVMG1RMjUxVVNFc0xVMXNvQlh3Z0hxVUdoSW9EbVctLTVn?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-21T19:06:08.000Z"
   }
  ],
  "partidos": {
