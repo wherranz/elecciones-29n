@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:15:15.266Z",
+ "actualizado": "2026-12-23T01:35:13.121Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,16 +363,16 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-22T22:40:00.000Z"
+  },
+  {
    "titulo": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
    "enlace": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-22T20:30:19.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-22T20:13:00.000Z"
   },
   {
    "titulo": "Izquierda Socialista ve imprescindible garantizar la participación y pluralismo de la militancia en el futuro del PSOE",
@@ -483,12 +483,6 @@
    "fecha": "2026-12-22T11:31:18.000Z"
   },
   {
-   "titulo": "Cómo Rusia usó la IA para influir en las elecciones del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcjVpTXBSSzRVb3paQ2tFMXNTRF9CVWl2QTRlOXVUeGp3ZkFtMEoycWw2SzhoZHdncEQtYTNhNUlvMEVPREVIZXo2Qlc2aXBISnhvcEUwRW5qVWEtcVFpdTBYVzRLNnNFalJIbHoySFI5RHlwXzZlM2JXWF9JUnBnUXFFVEZEdHV6TkprRnkzQ0o1emV2ZXNRS2xESkx5cmdQaHNzS0R0aGZWcWROX3VXb1JMajhNUHRDbjhocHdZMXJCdHM?oc=5",
-   "fuente": "Euronews.com",
-   "fecha": "2026-12-22T10:46:55.000Z"
-  },
-  {
    "titulo": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
    "enlace": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
    "fuente": "El País",
@@ -531,16 +525,22 @@
    "fecha": "2026-12-21T12:51:00.000Z"
   },
   {
-   "titulo": "¿Puede Emiliano García-Page presentarse a las elecciones generales y ser presidente del Gobierno de España?",
-   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdEYzRGx3SFB2cEtpRGJsS2dCZWFVOTE0V3FDSWwzc041QlRmcWdWTmNiNXVHOFVNZVc1dUFUUDFha1RTRTRRWFJHNy1CY2dMdEowbjlJTnk1Y0xtWGE0cW12MEJOTVItYUR6Tm5JQ3ZwYjZvemp6d29uYTlpWlFMM1FfYmswaFI5Z3dQOGJIaE8tZDRhUENzRjZLekg1VjhjZ2J2eWR2cmJtSTlBZUZuOExYZFk0WnlpVkRSYUJlQjNBNHEzVEc4dklaNHl3SnUycTc1azg2SThtNUt3RW5BYmtR?oc=5",
-   "fuente": "El Pespunte",
-   "fecha": "2026-12-21T08:30:25.000Z"
+   "titulo": "Todas las leyes que PP y Vox quieren derogar tras las elecciones generales del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVRkNWpXNzkwaUhkNXlVc29EQnRyQnRoTTg1NWRETlN6cG1PME5iU1o3SjItdnA4eUZ2NHNENWk5VjdMU0loZExqWGVRcm51b3NHX0EwWVdvYXRHcHM4WTdxdkpwYmd6NU5zaHNnTGs3RS1pTlRVX0VieGFORG8tSTR6WklqeS1XSHhqWWlva3JKV3FDYWpTOTZIREZMbjFGMG95VmVwTVZDMUoxOHRBRW5nSUFnZmktSGVfeWdac0phQm9ha3dB0gHbAUFVX3lxTE5WTmd3ZjhrTWlNcDBVSG1nbGxDcF8tLS1FMWJNMnVHbUpDUG91Zlc0VTlnMjVfeDhXZ2NManh3bnFhYldrcEVnbnU1X1Axc0hQLV9YQzN3dmdCS1NpQnNRNFd6YkNGY21xeXhYUVczZ2JLVDd5eUFwRjc5VDVxbEM4X0hOY2Roc01wR2NyOG54b2R0ZVZKclFpS0pzNDNQSE1yNm5XRnRlczhYbUJWSS1tRTh2b195aTA3b3NmN1R6WjAyUkdlUGIyNTZJbEQ5bHVjN0hHSVZfQ2RORQ?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-20T07:18:03.000Z"
   },
   {
    "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
    "fuente": "LaSexta",
    "fecha": "2026-12-10T08:00:00.000Z"
+  },
+  {
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
   }
  ],
  "partidos": {
