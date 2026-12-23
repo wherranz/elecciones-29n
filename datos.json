@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T01:35:13.121Z",
+ "actualizado": "2026-12-23T08:26:09.141Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -363,10 +363,52 @@
  ],
  "noticias": [
   {
-   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-22T22:40:00.000Z"
+   "titulo": "Última hora de la elección de las mesas del Congreso y el Senado, en directo",
+   "enlace": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-23T07:21:09.000Z"
+  },
+  {
+   "titulo": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
+   "enlace": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T06:40:49.000Z"
+  },
+  {
+   "titulo": "Un militar de Vox y dos jóvenes de Vox y ERC dirigirán la sesión constitutiva del nuevo Congreso",
+   "enlace": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-vox-erc-dirigiran-sesion-constitutiva-nuevo-congreso-20261223073337.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T06:33:37.000Z"
+  },
+  {
+   "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
+   "enlace": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T04:40:00.000Z"
+  },
+  {
+   "titulo": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero",
+   "enlace": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T04:30:01.000Z"
+  },
+  {
+   "titulo": "El Congreso mide el alcance del primer pacto de legislatura entre PP y Vox",
+   "enlace": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T04:30:01.000Z"
+  },
+  {
+   "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
+   "enlace": "https://elpais.com/espana/2026-12-23/21-anos-un-escano-de-vox-por-granada-y-estudiante-de-doble-grado-asi-es-la-diputada-mas-joven-de-la-democracia.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T04:30:01.000Z"
+  },
+  {
+   "titulo": "Las ONG humanitarias piden a Sánchez que recurra el reglamento europeo de retorno que permite deportar a migrantes",
+   "enlace": "https://elpais.com/espana/2026-12-23/las-ong-humanitarias-piden-a-sanchez-que-recurra-el-reglamento-europeo-de-retorno-que-permite-deportar-a-migrantes.html",
+   "fuente": "El País",
+   "fecha": "2026-12-23T04:30:01.000Z"
   },
   {
    "titulo": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
@@ -381,12 +423,6 @@
    "fecha": "2026-12-22T19:20:44.000Z"
   },
   {
-   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-22T19:04:58.000Z"
-  },
-  {
    "titulo": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
    "enlace": "https://www.eldiario.es/politica/armengol-tacha-radical-alvarez-toledo-anticipa-psoe-peleara-lenguas-cooficiales-congreso_1_13754734.html",
    "fuente": "elDiario.es",
@@ -397,12 +433,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-gestora-psoe-acuerda-celebrar-conferencias-politicas-municipal-autonomica-elecciones-mayo-20261222183531.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-22T17:35:31.000Z"
-  },
-  {
-   "titulo": "El Congreso concluye la acreditación de diputados electos, con Feijóo, Abascal, Colau y Rufián entre los últimos",
-   "enlace": "https://www.europapress.es/nacional/noticia-congreso-concluye-acreditacion-diputados-electos-feijoo-abascal-colau-rufian-ultimos-20261222182844.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T17:28:44.000Z"
   },
   {
    "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
@@ -471,18 +501,6 @@
    "fecha": "2026-12-22T11:52:29.000Z"
   },
   {
-   "titulo": "El nuevo Congreso tendrá diez grupos parlamentarios, uno más que la legislatura que acaba",
-   "enlace": "https://www.europapress.es/nacional/noticia-nuevo-congreso-tendra-diez-grupos-parlamentarios-mas-legislatura-acaba-20261222123208.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-22T11:32:08.000Z"
-  },
-  {
-   "titulo": "El primer ministro británico reclama a Feijóo “respetar” el acuerdo sobre Gibraltar",
-   "enlace": "https://elpais.com/espana/2026-12-22/el-primer-ministro-britanico-reclama-a-feijoo-respetar-el-acuerdo-sobre-gibraltar.html",
-   "fuente": "El País",
-   "fecha": "2026-12-22T11:31:18.000Z"
-  },
-  {
    "titulo": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
    "enlace": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
    "fuente": "El País",
@@ -501,46 +519,10 @@
    "fecha": "2026-12-21T20:27:55.000Z"
   },
   {
-   "titulo": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEdVdjVuOF9Pd0Z4TXlpbGN3aGItN2hPeUZ5eUVfUDNIaDZvMHdMS2hjdE11aFBsblBRNVBZNzUyNGlTZENFVHRFUGllVm4yenJPSmhxcGYxakI3aWtRcW1WS0lHamwwelRiU2dLTDM0ZEZSUng0b3N6MlZQdjBnUUVhczg0UUYzcU1xVExfOWoxT2N5SkdlUm5CeU9QUkZwMXJRcjdZaW9CWXktc3BkcFFwUWl0TXRQZDk3YmFrV2pkdGFydE1OOUhIeFVpQ2tHVkluSHh1ZUFjTU5falNrWVBFSFRlUdIB-gFBVV95cUxOMmNHZ3BjMjZRQzZQLWZfUVJpUW9udU56X214VDhxODdCXy01YkI2Rmc5QmZ1S2o4M3RDTnl4am1ocFlWeGNNeEJwS0gtNWpLMkdTTlcwc1pFYmFvS3J5NkVDNGdfRXpRdDlaS1ZuVnZvVzNpRktnOHZUa1FoRW02SFpOSzFYVnctMEpoeTcxeEdMa0tkWW05UDJNTGFyZEwxVzRRX0p2OTZkZU1jZU5oS2NZT0QwVkw4OEEtMk1aWXgxNkhsZ3V2bmctRUxBMWJOc29SbHVzUlpVMG1RMjUxVVNFc0xVMXNvQlh3Z0hxVUdoSW9EbVctLTVn?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-21T19:06:08.000Z"
-  },
-  {
-   "titulo": "Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en el Congreso y el Senado",
-   "enlace": "https://www.eldiario.es/politica/armengol-decide-mantener-patxi-lopez-juan-espadas-portavoces-psoe-congreso-senado_1_13751680.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-21T19:02:57.000Z"
-  },
-  {
-   "titulo": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
-   "enlace": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
+   "titulo": "Cacería contra Pedro Sánchez",
+   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
-   "fecha": "2026-12-21T13:28:58.000Z"
-  },
-  {
-   "titulo": "El PP presidirá el Congreso y el Senado tras llegar a su primer acuerdo con Vox",
-   "enlace": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-21T12:51:00.000Z"
-  },
-  {
-   "titulo": "Todas las leyes que PP y Vox quieren derogar tras las elecciones generales del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVRkNWpXNzkwaUhkNXlVc29EQnRyQnRoTTg1NWRETlN6cG1PME5iU1o3SjItdnA4eUZ2NHNENWk5VjdMU0loZExqWGVRcm51b3NHX0EwWVdvYXRHcHM4WTdxdkpwYmd6NU5zaHNnTGs3RS1pTlRVX0VieGFORG8tSTR6WklqeS1XSHhqWWlva3JKV3FDYWpTOTZIREZMbjFGMG95VmVwTVZDMUoxOHRBRW5nSUFnZmktSGVfeWdac0phQm9ha3dB0gHbAUFVX3lxTE5WTmd3ZjhrTWlNcDBVSG1nbGxDcF8tLS1FMWJNMnVHbUpDUG91Zlc0VTlnMjVfeDhXZ2NManh3bnFhYldrcEVnbnU1X1Axc0hQLV9YQzN3dmdCS1NpQnNRNFd6YkNGY21xeXhYUVczZ2JLVDd5eUFwRjc5VDVxbEM4X0hOY2Roc01wR2NyOG54b2R0ZVZKclFpS0pzNDNQSE1yNm5XRnRlczhYbUJWSS1tRTh2b195aTA3b3NmN1R6WjAyUkdlUGIyNTZJbEQ5bHVjN0hHSVZfQ2RORQ?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-20T07:18:03.000Z"
-  },
-  {
-   "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNGo5bmg3dlNrNWVPYUk1RjIyOWx6eUtDNjNQeWd3VVR4OEFqYnVoRFp5LTFnTFpoTWs5OTlZbmxrcGRLbEVPVHI4WGp3M3l5T3VsNkY2NnQ4TjZva2pKZklSRXpISm5BcURHdHRPcHV0NFZxMWdWSkl1dm9GNC1OZ1hOeHp1X0xETTV5ZE1udzdHZUpIX2N6aU8wLUQya211anZRUWZZNWpOaUZRZ3hpS29ESnd4LS0za3dmZkMyNXhHM296TjhnSGswbnJ3VklKdEJWNEVlb3cxS19mV1Zua2lKUGFsRFJaMzJ2aGIxQ3VkQXVrRmtDWmpzb3VibzJKejNGcm9jNkRId9IBigJBVV95cUxOMVJZeHN1VktUY2Y0MUFLVHhzS0twSUFzbG1fZERNcjRtRmpleWpxVGo0endBSEJpYkNZWHpxbkNJa1VQWkQ0b1lLMnpmR1VoREJKZHhfWjd6aHZvSTJIbVdLYkpWenpVNkFicTlWS0Q3Nkx2R2QyQWdKNUNBSkdBVk45amllT1BkX1ZiSE1Jd2RHWEI5eDBTU25rSWxrSlNfVUFoeVJQMEltalhrYU8zRmZkX2tHZGdlOUxDNlN1UFZvMkpsTEdwUk8zOHdsaUt6Ulh4V2xnNGY1MTY4a1ltUm9ZMGM3amJpbks3WVhkTktSNEYyU3hnUWREYmdBa00yNGt5c2ZnLWNUUQ?oc=5",
-   "fuente": "LaSexta",
-   "fecha": "2026-12-10T08:00:00.000Z"
-  },
-  {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-12-07T08:00:00.000Z"
+   "fecha": "2026-12-06T04:30:01.000Z"
   }
  ],
  "partidos": {
