@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:24:47.705Z",
+ "actualizado": "2026-12-24T15:51:33.230Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -426,6 +426,42 @@
  ],
  "noticias": [
   {
+   "titulo": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-24T12:21:45.000Z"
+  },
+  {
+   "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+   "enlace": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+   "fuente": "El País",
+   "fecha": "2026-12-24T11:46:06.000Z"
+  },
+  {
+   "titulo": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
+   "enlace": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-24T11:44:47.000Z"
+  },
+  {
+   "titulo": "El perfil de los 350 diputados: 50 años de media y 177 caras nuevas en el Congreso más paritario",
+   "enlace": "https://www.eldiario.es/politica/perfil-350-diputados-50-anos-media-177-caras-nuevas-congreso-paritario_1_13756822.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-24T11:22:22.000Z"
+  },
+  {
+   "titulo": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
+   "enlace": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+   "fuente": "El País",
+   "fecha": "2026-12-24T10:01:22.000Z"
+  },
+  {
+   "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-24T08:14:07.000Z"
+  },
+  {
    "titulo": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
    "enlace": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
    "fuente": "El País",
@@ -460,12 +496,6 @@
    "enlace": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-23T19:20:00.000Z"
-  },
-  {
-   "titulo": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-   "enlace": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T18:16:03.000Z"
   },
   {
    "titulo": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
@@ -510,34 +540,10 @@
    "fecha": "2026-12-23T13:13:31.000Z"
   },
   {
-   "titulo": "Lista de los 350 diputados al Congreso tras las elecciones del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEV1QXdkTkZZNHgtdzRBMkp4QjJlSmZXRWdBSHVDYnBEMjc5MXp5ckp6NGdCQmJYWFpRb0E3VWdoTXFlaXJKZlNPUXRsdFFLUV8xS0hyR2VjN1FiSURCbjNjN3YwUW4zenBXcmM1aThDRU5lbjIyM0RLTlJPSEVzendRZURFV0c4NkJwcE44aWhyV1Nid0VKaXNsZzlJTm_SAZ8BQVVfeXFMTlFLQmFJaGZEbG5Iams0cDZKaUM0WnFVWTF5YTVjT24tMm42RHU4RXp1Mm8wcXhoS2dnMEpOdHFLWkpzOGU1SXdLaGRKZzFQYXpsSTNWdnpoM3hUbjQ5b3JIYXQzZFlCNmZDUjVWYkNNbDRuYWVoRVlPZ0g5R1Zaa04wb3FjREx5akJJamF4d2hjTlpwbjNBN3FYUEo2UVJ3?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-23T13:07:00.000Z"
-  },
-  {
    "titulo": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
    "enlace": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-23T13:00:30.000Z"
-  },
-  {
-   "titulo": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T12:45:24.000Z"
-  },
-  {
-   "titulo": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
-   "enlace": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T12:34:03.000Z"
-  },
-  {
-   "titulo": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
-   "enlace": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T12:22:18.000Z"
   },
   {
    "titulo": "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
@@ -552,28 +558,10 @@
    "fecha": "2026-12-23T10:19:00.000Z"
   },
   {
-   "titulo": "El general de Vox abre la sesión constitutiva del Congreso defendiendo la pluralidad y cierra con un \"¡Viva España!\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-general-vox-abre-sesion-constitutiva-congreso-defendiendo-pluralidad-cierra-viva-espana-20261223103511.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T09:35:11.000Z"
-  },
-  {
-   "titulo": "Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo",
-   "enlace": "https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T09:30:43.000Z"
-  },
-  {
    "titulo": "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos",
    "enlace": "https://www.europapress.es/nacional/noticia-quienes-son-350-diputados-nuevo-congreso-consulta-buscador-provincias-partidos-20261223093704.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-23T08:37:04.000Z"
-  },
-  {
-   "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
-   "enlace": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T04:40:00.000Z"
   },
   {
    "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
@@ -582,10 +570,16 @@
    "fecha": "2026-12-23T04:30:01.000Z"
   },
   {
-   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-22T19:04:58.000Z"
+   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-22T22:40:00.000Z"
+  },
+  {
+   "titulo": "El PSOE habría conseguido 167 escaños con el voto CERA: por qué dos simulaciones dan resultados tan distintos",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFV5cm92QXB4aFI1NjRNamNJbGJsdUU0c2pJX0pDanVRLTV5Z3Fhcmg2c1VrS0pWZENFdEtoa2ZjRzYzN2l6dklwenF3cUFueW5Ma18yVGdYYmluQ1cxU1psMW5obi0tSFRqNDhPZWdNeE1vVXhhTW5ZSU9nSWpSZndHLUhtcWx6V2RwWUZ4b09sZUVnRUo1Ujh6Y1jSAaIBQVVfeXFMTllIcDZPdVZDaWExNmx3QUpiVUZFbW9MSXhMWFBtOGdDbDdKekxKRGlUSlhNcFhKSWJ2dy0xQ1oxUk5TNVdWNVBZRUN3X0xfS0Y3NHZ3d1hhV0pHS3RDNWF5cjlaY1NFRHRkVDhTd2tIWmVXU19ySUdoN2RZOWd5Q1ZJclhQMW56QWNkSndLWVdva3p2VWRRRURNc3Uza1ppMFBB?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-22T17:14:24.000Z"
   },
   {
    "titulo": "Encuesta elecciones generales: el PP sube a 141 escaños y Vox pierde ocho, según Ateneo del Dato",
@@ -604,6 +598,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcEdVdjVuOF9Pd0Z4TXlpbGN3aGItN2hPeUZ5eUVfUDNIaDZvMHdMS2hjdE11aFBsblBRNVBZNzUyNGlTZENFVHRFUGllVm4yenJPSmhxcGYxakI3aWtRcW1WS0lHamwwelRiU2dLTDM0ZEZSUng0b3N6MlZQdjBnUUVhczg0UUYzcU1xVExfOWoxT2N5SkdlUm5CeU9QUkZwMXJRcjdZaW9CWXktc3BkcFFwUWl0TXRQZDk3YmFrV2pkdGFydE1OOUhIeFVpQ2tHVkluSHh1ZUFjTU5falNrWVBFSFRlUdIB-gFBVV95cUxOMmNHZ3BjMjZRQzZQLWZfUVJpUW9udU56X214VDhxODdCXy01YkI2Rmc5QmZ1S2o4M3RDTnl4am1ocFlWeGNNeEJwS0gtNWpLMkdTTlcwc1pFYmFvS3J5NkVDNGdfRXpRdDlaS1ZuVnZvVzNpRktnOHZUa1FoRW02SFpOSzFYVnctMEpoeTcxeEdMa0tkWW05UDJNTGFyZEwxVzRRX0p2OTZkZU1jZU5oS2NZT0QwVkw4OEEtMk1aWXgxNkhsZ3V2bmctRUxBMWJOc29SbHVzUlpVMG1RMjUxVVNFc0xVMXNvQlh3Z0hxVUdoSW9EbVctLTVn?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-21T19:06:08.000Z"
+  },
+  {
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
   }
  ],
  "partidos": {
