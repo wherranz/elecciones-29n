@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T01:42:25.071Z",
+ "actualizado": "2026-12-24T08:24:47.705Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -426,6 +426,18 @@
  ],
  "noticias": [
   {
+   "titulo": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+   "enlace": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
+   "fuente": "El País",
+   "fecha": "2026-12-24T04:30:01.000Z"
+  },
+  {
+   "titulo": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
+   "enlace": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
+   "fuente": "El País",
+   "fecha": "2026-12-24T04:30:01.000Z"
+  },
+  {
    "titulo": "Pedro Rollán, el hombre discreto al que Feijóo mantiene al frente del Senado",
    "enlace": "https://www.eldiario.es/politica/pedro-rollan-hombre-discreto-feijoo-mantiene-frente-senado_1_13755659.html",
    "fuente": "elDiario.es",
@@ -498,6 +510,12 @@
    "fecha": "2026-12-23T13:13:31.000Z"
   },
   {
+   "titulo": "Lista de los 350 diputados al Congreso tras las elecciones del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSEV1QXdkTkZZNHgtdzRBMkp4QjJlSmZXRWdBSHVDYnBEMjc5MXp5ckp6NGdCQmJYWFpRb0E3VWdoTXFlaXJKZlNPUXRsdFFLUV8xS0hyR2VjN1FiSURCbjNjN3YwUW4zenBXcmM1aThDRU5lbjIyM0RLTlJPSEVzendRZURFV0c4NkJwcE44aWhyV1Nid0VKaXNsZzlJTm_SAZ8BQVVfeXFMTlFLQmFJaGZEbG5Iams0cDZKaUM0WnFVWTF5YTVjT24tMm42RHU4RXp1Mm8wcXhoS2dnMEpOdHFLWkpzOGU1SXdLaGRKZzFQYXpsSTNWdnpoM3hUbjQ5b3JIYXQzZFlCNmZDUjVWYkNNbDRuYWVoRVlPZ0g5R1Zaa04wb3FjREx5akJJamF4d2hjTlpwbjNBN3FYUEo2UVJ3?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-23T13:07:00.000Z"
+  },
+  {
    "titulo": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
    "enlace": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
    "fuente": "elDiario.es",
@@ -558,28 +576,10 @@
    "fecha": "2026-12-23T04:40:00.000Z"
   },
   {
-   "titulo": "El Congreso mide el alcance del primer pacto de legislatura entre PP y Vox",
-   "enlace": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T04:30:01.000Z"
-  },
-  {
    "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1NTV1N3SnkxS2JFUndiMTZHaDF2a05LdEs0eWtCTFFWc3NsWThubW5GbXRJV2xLQloxdkEzd01hU3RrVFRaNW9wbXZhcnNOSnV6UEJuSDZGZG1BRUtHQ2p5MVk2VTI4MVEwdEpoeERlTWxQLXBvSXNha0ZxdkxJcHl3aFpZSVpPVVpKNTh1b3U4a1Z6VzFtai13YUtnVmdtWkY5SEtnZ2VJZ1Y2bmZVTDU3NkJyOVpDNmt3RU9YQ3dPVVhmR05ra09NNUJQNzlKZjl2YWVJSGVNVndDYU5xUThKUVFHdlXSAfsBQVVfeXFMTm1XQ3ZjamQ3VUlFNWlrd1AwSWFFLWNhNjlVcDdCUHpTSGZ4UWtLUEV5ZG5PZzlzRFc3eExFYjFyNXRzNl8yQi1WUHpfUDVQbV9udE10WGV2OFhFRE9LMk8yN2dHN0J5ZWI2VDV4UnF5b3FLaTNRQTZUOGJ2UUNMcXdjYlM0RENTd0NJamhZbFlmT0ZLTElIV2EyVktCODNERG91YzJpeGVBNFJ4MGR1cHRseDVMRTdZOEhMYmttMFM3MWQxMFE4NmpnUmZ5c3JjNEpfeVh5VG82bWRaTlgwRl9LcU92blBFTGZxelFkUTd1aFo0Vmg0dXY0QU0?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-23T04:30:01.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-22T22:40:00.000Z"
-  },
-  {
-   "titulo": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
-   "enlace": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-22T20:30:19.000Z"
   },
   {
    "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
