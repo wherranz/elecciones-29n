@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:34:44.240Z",
+ "actualizado": "2026-12-25T08:40:46.185Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -453,16 +453,34 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España, en directo: Reacciones al discurso del Rey y última hora de la investidura de Feijóo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc014RlZwMnk3RXJUQTdJSlpWOFh1YVNKclZHc3ZKa1lYdWM2c2hIdWcyeGx4ZDZNdVc4M1BxV3VqM0Q1OFdDVWxGa1M0aDlJblFLc0FJeW84SzAyQVNQS1VDdm9SdzlOLTJ4RGJLNV9WUEY0S21QVXpoQjFwcEZXZ1hvVXhjc0txbDNLVmQwQ044ZnBLT3h0SFVMaURxSTA?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-25T08:30:00.000Z"
+  },
+  {
+   "titulo": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
+   "enlace": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
+   "fuente": "El País",
+   "fecha": "2026-12-25T04:30:01.000Z"
+  },
+  {
+   "titulo": "Los socialistas ven “una despedida en diferido” de Montero su elección como vicepresidenta del Senado",
+   "enlace": "https://elpais.com/espana/2026-12-25/los-socialistas-ven-una-despedida-en-diferido-de-montero-su-eleccion-como-vicepresidenta-del-senado.html",
+   "fuente": "El País",
+   "fecha": "2026-12-25T04:30:01.000Z"
+  },
+  {
+   "titulo": "El PSC aspira a que la futura ejecutiva del PSOE preserve las políticas de Pedro Sánchez",
+   "enlace": "https://elpais.com/espana/catalunya/2026-12-25/el-psc-aspira-a-que-la-futura-ejecutiva-del-psoe-preserve-las-politicas-de-pedro-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-12-25T04:30:01.000Z"
+  },
+  {
    "titulo": "El PSOE cuestiona la neutralidad de la nueva letrada del Congreso y recuerda que el PP la propuso para el TC",
    "enlace": "https://www.europapress.es/nacional/noticia-psoe-cuestiona-neutralidad-nueva-letrada-congreso-recuerda-pp-propuso-tc-20261224132145.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-24T12:21:45.000Z"
-  },
-  {
-   "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-   "enlace": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
-   "fuente": "El País",
-   "fecha": "2026-12-24T11:46:06.000Z"
   },
   {
    "titulo": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
@@ -475,12 +493,6 @@
    "enlace": "https://www.eldiario.es/politica/perfil-350-diputados-50-anos-media-177-caras-nuevas-congreso-paritario_1_13756822.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-24T11:22:22.000Z"
-  },
-  {
-   "titulo": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
-   "enlace": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
-   "fuente": "El País",
-   "fecha": "2026-12-24T10:01:22.000Z"
   },
   {
    "titulo": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
@@ -525,22 +537,10 @@
    "fecha": "2026-12-23T19:20:00.000Z"
   },
   {
-   "titulo": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-   "enlace": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T16:56:12.000Z"
-  },
-  {
    "titulo": "Álvarez de Toledo cesa al letrado mayor del Congreso y lo releva por la candidata del PP de Ayuso al Constitucional",
    "enlace": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-23T15:59:42.000Z"
-  },
-  {
-   "titulo": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-   "enlace": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
-   "fuente": "El País",
-   "fecha": "2026-12-23T14:58:43.000Z"
   },
   {
    "titulo": "Una estimación con los datos del CIS da al PP más escaños y a Vox menos que el 29N",
@@ -609,28 +609,28 @@
    "fecha": "2026-12-22T17:14:24.000Z"
   },
   {
-   "titulo": "Encuesta elecciones generales: el PP sube a 141 escaños y Vox pierde ocho, según Ateneo del Dato",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnQ1X05QV0tGWU5LMXdrSlBtU0FtdWhya2ZTQ1FXUTkycHd4NjVncnlvdHNaYW9IYjUxRG53ZmY3Ymktc3FadWNJcXVVSmV4NXZfc1VKTzg2cjVGQjAwckwyVEVmUVFTTW4wN1BTM3pqeUtVenZkLVBXaWh1Y3NLVDRoanpITkJibW5VLWZkTThQYXZ6eGIxYkdJVdIBoAFBVV95cUxQNHgzUTgwYm9BN3R1M0Z5US1EdlF6aEdUWjN3WEU0dWZ3MnNwcks1UjlQUzhVTEkxOUdtYnVEbWRBdmRvWDBkdjFvNXhMTWI1dFk4UnJMOGlzT0xwRDYwR0laU1dieXpiUU9Ea3NOSk5FdFBHYU1UNHl6UEN2OHJXZVlObVAzQ2hBVDA3c2cyNG9pTzc4Qy1oMDJTMklyMWk1?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-22T17:14:24.000Z"
-  },
-  {
    "titulo": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUVqV3loblp6YWJRZnp2Z2twTDYyaGdTMlNfMkFYWnFrWkF3VXhoVEhzRW5Yeno5NHNHSnpOQkVpaGhHY0hTWTRKM2xRZUs5XzRLVUtick1adV9sZGp3ZTFVUUJSMmJ1RnpJVG1TOVhzVkUzUlVSLUdOeGM1WUEwQUVQN21RdExDaC1fUVZBRWxIOTJpTlRzaDI2REhYRUlLWUxvTnBTamRBbzJBX1UwaVktbHdMX2M5cjZFNndLc2VGNFNFSm1FTXZreWFmSldIRHJ5RldBSW9xTm9LMHBrSmM4dE1ZWm1VazRMVzkzZ9IBgwJBVV95cUxNYkk3VUx3ZHlRRUdTckF2UDdSQXpsN2JYdjZBcnRmZjJIYTRnNGtfOFlMaV9XcENKZ0VrTHFDcmtlSnRyaDhLajVPTTBmQlMzMmVIcXVMQ2c1dEI1Ni1WZUZFVXQtWFNTQzlnT3RyOEVNYVQ1dXlmX2pSUE9Zd2VYbHhTRDlRU2JscEpiMDBNY1IxaUw5NVFleERzUXhXNnZWdkhfY19nWDZBUjFhY3h1U1Z6NUFrdW5KRnJfRjlEMUxrbDB2OEJtWG1IYm1ObUU4b0RiS1Ntb3ZMbU05WWlqTGVVN1BtUk5EN2xvVncyU2cxcUpOMTRQX0NOOE40QnltbWJj?oc=5",
    "fuente": "EL PAÍS",
    "fecha": "2026-12-22T13:06:05.000Z"
   },
   {
+   "titulo": "Pedro Sánchez y Feijóo se reunirán el próximo lunes para abordar el traspaso de poderes",
+   "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSlRzQnloYzRtT1BPd0plTEVveE9xa2c2WmhRXzFYWTVqS3ZPVm02Nkh5cG1oYVhUckxLOUZES3V3LTFwVXFiU2xLY3Y5amdJR3FDOVdLMzdzSEZZMXNja1ZzUl82Q2V5X1JRa0FFS2RTVmdZS3NHWHZZMjRBdVFPOEZVTmVFcjlIV0VKdXFleElUZVF6QW1Fa0V6c3lLUlhzb290UEZlRE9PYnBsTGt0MWF3SEg1RkRHV2dOWWFMWGlIcnFCRVBQV1NoQWoxdUY4c0JiUS04Wld5RVFBUjA1d1NCeHFUOXFNXzU0U0N5TXJfWHFJSzd4NnpMU3R2N3RfOGExcWNEWlpFdUhXM1JDVXNHZVdtMEhhWlRzOWRiMFk1RHRQdEJxLUZvSUbSAawCQVVfeXFMT1huMnFLQ2pqU1BDdEpic2M1WUpVQV9IcXlMUFg5LW4zaXh0UWJCN3lNWEZFbG9HTjRlV2d1X0o2ZGJuVkRNYlBMMHdvcFNjWWc2QjMxVkdlbU1PUWdNWi12N0s0TkFhVlZreHJINVYzbzl6ZDZCZGJqeVlHa2d6MFUwM1YydzVrVjFaR2J2MVpPRzdCMG9TQV9UWTRWbkx3ZW1FRS1WV1VnY2FGLWFoNkJYMWlBclNMeUZxbkVoTTQxN1hsQnQweTI3QVNZZ3FQeHJ5VFA5QXl0Vk1pdk9tQjR0MnZpQjZWVElCanFHTTA0eGhURzFURDF6YVVMWVJoS1JncFpCWV9IOFRRTF8zWDF0UjFNekRIWlJiYkVvX2lGVDI2OFV2cEZ5S3p0?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-09T08:00:00.000Z"
+  },
+  {
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
+  },
+  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-04T08:00:00.000Z"
   }
  ],
  "partidos": {
