@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:34:24.665Z",
+ "actualizado": "2026-12-26T23:26:21.759Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -453,6 +453,18 @@
  ],
  "noticias": [
   {
+   "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
+   "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-26T20:29:37.000Z"
+  },
+  {
+   "titulo": "Mordaza, secretos oficiales, nacionalidad para los saharauis o tabaco: las reformas que decaen con el nuevo Congreso",
+   "enlace": "https://www.eldiario.es/politica/mordaza-secretos-oficiales-nacionalidad-saharauis-tabaco-reformas-decaen-nuevo-congreso_1_13757923.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-26T20:29:36.000Z"
+  },
+  {
    "titulo": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
    "enlace": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
    "fuente": "El País",
@@ -517,24 +529,6 @@
    "enlace": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-23T15:59:42.000Z"
-  },
-  {
-   "titulo": "Una estimación con los datos del CIS da al PP más escaños y a Vox menos que el 29N",
-   "enlace": "https://www.eldiario.es/politica/estimacion-datos-cis-da-pp-escanos-vox-29n_1_13756582.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-23T14:48:46.000Z"
-  },
-  {
-   "titulo": "Estos son los 350 diputados de la XVI legislatura en el Congreso",
-   "enlace": "https://www.eldiario.es/politica/son-350-diputados-xvi-legislatura-congreso_1_13754834.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-23T13:37:53.000Z"
-  },
-  {
-   "titulo": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
-   "enlace": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-23T13:00:30.000Z"
   },
   {
    "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
@@ -603,12 +597,6 @@
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
-   "titulo": "Feijóo no aclara si está dispuesto a incorporar al partido de Abascal a su Gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZExuRnRONHpxTldUUHd2SXFlUWF3NEYzUzAxR1JMYlBsU0VULVFuNnRDZDdBOFBodGZIaFdtVGdZMnRsUzhPbE1ZOGJsVDI2RzJLdXZCOU1fWElGS1dQajF3bnJOdHBGT2JNSktyOFBzeGlnMTRuZlZBZ0pNSWdoYW1JekFDbTQzR2pyM1RwQXhIdkVndXpLaHQxT3F0SGpoUmRZZ08tbm1lTVVneDV5MDh5QlV4cUZxYUItdEdTV3lwTmhlMVV6c0thaDd4UdIBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
    "titulo": "Resultados de las elecciones generales 2026 por comunidades autónomas: mapa electoral del 29N",
    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdTAxQUk4N1pOY2dadHYyazlxTFpxTzJVVXBZUFNKaUdIcG5SclJOaFVJY01oakVGNUQtdlM1NW1YcHFpREhwaG9DcW4yOEhqTGU2T3BaV3czV1dOQVVLWlNCc3JsVGxTRDd6VENSOUpOYlItVWNhQ0h6SnZURnUtZzV3ZVl6V0hyeGl5emdNV0VucTRoTUtsTnd0aG1fcVRBaVVJZ1JRRWttcnd1VWlFdjRDbkJ4Vi15eFV4YUdXYjFXTEJoSmJmLWxTeXc2eTNCSHYzbVFIdGg?oc=5",
    "fuente": "Europa Press",
@@ -630,6 +618,18 @@
    "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
    "fuente": "La Vanguardia",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Elecciones generales 29N, en directo: el PP gana y logra una mayoría absoluta holgada con Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnRxMldaVDlFdUZwcklBR29MX0FORXpMQUVQdENXWmFkelBtY0pGOU03WEF3MWVDVHlyaW1Xd1FqRnJVSXZWUXhrR3hfS1oyeFFEX0NscVFEZXlaQjhJSnlGcFhjRExmMnBDX0NuZ3NYZjVQc0JHYldzZHVmUVduaTdSS1NydE5SYm5BX2ZVR3dHQllhZllDTDJCellYLXZpTG13dGM0S0N4MUNDcHZjck9FNnlTMXFNdThMemdxc01QRU9ib1h3SThB?oc=5",
+   "fuente": "La Voz de Galicia",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
+   "fuente": "RTVE.es",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
