@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:32:37.145Z",
+ "actualizado": "2026-12-26T08:16:43.470Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -453,10 +453,10 @@
  ],
  "noticias": [
   {
-   "titulo": "Elecciones generales en España, en directo: Reacciones al discurso del Rey y última hora de la investidura de Feijóo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc014RlZwMnk3RXJUQTdJSlpWOFh1YVNKclZHc3ZKa1lYdWM2c2hIdWcyeGx4ZDZNdVc4M1BxV3VqM0Q1OFdDVWxGa1M0aDlJblFLc0FJeW84SzAyQVNQS1VDdm9SdzlOLTJ4RGJLNV9WUEY0S21QVXpoQjFwcEZXZ1hvVXhjc0txbDNLVmQwQ044ZnBLT3h0SFVMaURxSTA?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-25T20:15:26.000Z"
+   "titulo": "Adelante Andalucía se estrena en el Congreso: recoger actas, pillar sitio, dejar huella",
+   "enlace": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
+   "fuente": "El País",
+   "fecha": "2026-12-26T04:30:01.000Z"
   },
   {
    "titulo": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
@@ -537,22 +537,10 @@
    "fecha": "2026-12-23T13:00:30.000Z"
   },
   {
-   "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
-   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1NTV1N3SnkxS2JFUndiMTZHaDF2a05LdEs0eWtCTFFWc3NsWThubW5GbXRJV2xLQloxdkEzd01hU3RrVFRaNW9wbXZhcnNOSnV6UEJuSDZGZG1BRUtHQ2p5MVk2VTI4MVEwdEpoeERlTWxQLXBvSXNha0ZxdkxJcHl3aFpZSVpPVVpKNTh1b3U4a1Z6VzFtai13YUtnVmdtWkY5SEtnZ2VJZ1Y2bmZVTDU3NkJyOVpDNmt3RU9YQ3dPVVhmR05ra09NNUJQNzlKZjl2YWVJSGVNVndDYU5xUThKUVFHdlXSAfsBQVVfeXFMTm1XQ3ZjamQ3VUlFNWlrd1AwSWFFLWNhNjlVcDdCUHpTSGZ4UWtLUEV5ZG5PZzlzRFc3eExFYjFyNXRzNl8yQi1WUHpfUDVQbV9udE10WGV2OFhFRE9LMk8yN2dHN0J5ZWI2VDV4UnF5b3FLaTNRQTZUOGJ2UUNMcXdjYlM0RENTd0NJamhZbFlmT0ZLTElIV2EyVktCODNERG91YzJpeGVBNFJ4MGR1cHRseDVMRTdZOEhMYmttMFM3MWQxMFE4NmpnUmZ5c3JjNEpfeVh5VG82bWRaTlgwRl9LcU92blBFTGZxelFkUTd1aFo0Vmg0dXY0QU0?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-23T04:30:01.000Z"
-  },
-  {
    "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
    "fuente": "El Periódico",
    "fecha": "2026-12-22T19:04:58.000Z"
-  },
-  {
-   "titulo": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTUVqV3loblp6YWJRZnp2Z2twTDYyaGdTMlNfMkFYWnFrWkF3VXhoVEhzRW5Yeno5NHNHSnpOQkVpaGhHY0hTWTRKM2xRZUs5XzRLVUtick1adV9sZGp3ZTFVUUJSMmJ1RnpJVG1TOVhzVkUzUlVSLUdOeGM1WUEwQUVQN21RdExDaC1fUVZBRWxIOTJpTlRzaDI2REhYRUlLWUxvTnBTamRBbzJBX1UwaVktbHdMX2M5cjZFNndLc2VGNFNFSm1FTXZreWFmSldIRHJ5RldBSW9xTm9LMHBrSmM4dE1ZWm1VazRMVzkzZ9IBgwJBVV95cUxNYkk3VUx3ZHlRRUdTckF2UDdSQXpsN2JYdjZBcnRmZjJIYTRnNGtfOFlMaV9XcENKZ0VrTHFDcmtlSnRyaDhLajVPTTBmQlMzMmVIcXVMQ2c1dEI1Ni1WZUZFVXQtWFNTQzlnT3RyOEVNYVQ1dXlmX2pSUE9Zd2VYbHhTRDlRU2JscEpiMDBNY1IxaUw5NVFleERzUXhXNnZWdkhfY19nWDZBUjFhY3h1U1Z6NUFrdW5KRnJfRjlEMUxrbDB2OEJtWG1IYm1ObUU4b0RiS1Ntb3ZMbU05WWlqTGVVN1BtUk5EN2xvVncyU2cxcUpOMTRQX0NOOE40QnltbWJj?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-22T13:06:05.000Z"
   },
   {
    "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
@@ -567,6 +555,12 @@
    "fecha": "2026-12-09T08:00:00.000Z"
   },
   {
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
+  },
+  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
@@ -579,15 +573,21 @@
    "fecha": "2026-12-04T08:00:00.000Z"
   },
   {
+   "titulo": "Elecciones generales en España: última hora de Feijóo (PP), Abascal (Vox) y resultados, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-03T08:00:00.000Z"
+  },
+  {
    "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
    "fuente": "El Mundo",
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
-   "titulo": "Elecciones Generales 29N, en directo | Pedro Sánchez dimite como secretario general del PSOE: última hora",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamc1SlRYUVZzMFhud0R2anZyVEVrenBpTzZCeE9TcUd2bU8yUWdZNUp0QWxyelh4NDVyd1Bmc1owLVBQU1JQM1MyRGk4R28zbGotekEzZnNDbW14MTJGLXhZTWdFdlFhd1dsTzl4Z2VVRDZ4UnlJUEJ4M2dVaFRzRGZmWENNTHkzeFFvbzUyQTk1ZlJOS28wRE9MNjRoX0dTSDVfWklxMFpZMHZvQkdQRXRjQ0htZGZERFBleFZzNHNRaXZJWGhfckxfejBOcjdQd2tNUEtIQUl0NE51TklsQ9IB9AFBVV95cUxPYnFWaXVrZmRlZEVfYWJPRUJuRTl4QjlPbkdHN3RkcERpWnZiYVMzVk5TTG04U1p1cTFmWThTNkRFWG95VjFMdFZzOFJRZFpfSDRKR2h1OWhNci1IQUxWQmVpTkNYdmIydDk5RkRnbkpBUTZaTkZhMW1fMmZBY3E4YzRMY2lyakpiUFhqS0tLVnY4SVdZYmxxNlVaTV8wY19lTXFMcVNUQUNEdnc0U2NIVUZiN3ZBM0x0aDVXVGNGbkE3SXlibkp2aDlSaEtGMEZ3SE9RUUgzSWMwMW4xaEFtcmEwekhKTmp3T0lfdWZPMnl4bUli?oc=5",
-   "fuente": "Diario AS",
+   "titulo": "Feijóo no aclara si está dispuesto a incorporar al partido de Abascal a su Gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZExuRnRONHpxTldUUHd2SXFlUWF3NEYzUzAxR1JMYlBsU0VULVFuNnRDZDdBOFBodGZIaFdtVGdZMnRsUzhPbE1ZOGJsVDI2RzJLdXZCOU1fWElGS1dQajF3bnJOdHBGT2JNSktyOFBzeGlnMTRuZlZBZ0pNSWdoYW1JekFDbTQzR2pyM1RwQXhIdkVndXpLaHQxT3F0SGpoUmRZZ08tbm1lTVVneDV5MDh5QlV4cUZxYUItdEdTV3lwTmhlMVV6c0thaDd4UdIBzgFBVV95cUxOTjBncFZFRnJBWExrcDJGUTBWSWFMby1UQzM3NXdmYkM5d2c5a3pkd1BRSG9hTUtWRXI1elQ0ejZ6VVdxRjhUaEZmRXZ5Nno2T2VmWEMydkNzcEpyWGlpV2Mxc1g0Z0lfMnZBc3luS2lwWUQtbkptNmRNQkh6bEtDbGpKSHBqZ25GaDVJY2xUMWJ1cjRpSDF5ZHdHaEwzdHRWdW5waHBkbWE4NUI1N2ZDdHZtT29sZmV4S2hQNmZiajA3eFA0SGhBQ1VJQXJrZw?oc=5",
+   "fuente": "Antena 3 Noticias",
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
@@ -603,10 +603,10 @@
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
-   "titulo": "Los datos y gráficos de las elecciones: PP y Vox alcanzan la mayoría absoluta y podrán formar gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21LMDJGZEtvTmRaUzZYM01PVENrMHNnOFJWeU1EUGpvOUNkZ1NEMlhaUGNRYXFhVTlSOVduT1BaZk50dDZxOS1LZ25BazdFZHFCSmk0Sm1JUGJVY3ZGYktNZ2FOSjVoMFc0OEJ3dDNpM21XcWNBMFVYMkRjWkJkVWR6TldwM0o5?oc=5",
-   "fuente": "Agenda Pública",
-   "fecha": "2026-11-30T18:31:17.000Z"
+   "titulo": "Reacciones tras las elecciones generales 29N | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQjBNUFh1M2JVMmQyTldDWlAxU3AxM2hrQ2Z5enA3bUk3N0RoeWh5WEczbFdwRkdhRHZ5V0xPeW5qWTBnTUlJVjFLd192X1JNdkNabHBielNIeGxBdUpqa2hrR1BLNlcyZVA0ZjNYdXRaNXMzMFpoOFZucjE5THQwdDdsdVlPSXJDRzItN0REMlVVRmhldmIya2FOZmEwYkk2U2ZuN3Y1N3hwYVh1U2tENHlGbmo5elVuUm1YQWw5YklFYkIzNS05a3p0QdIB3wFBVV95cUxNNkllM0ZJam1JMEtnemdMQW9vQWFaYklCSFNvZnJHTFY2Q0d4NkdEeDRSYlQ0R1VaWmFpSklLeHY1Sm1JZDRWRlZ0T1BWNm1Kc3gzakNVanJnaXB0ZlZGaVNfeDU2Qk03M0VGS0w5aWdVc2N5M2k1VExHdldHZGVkbEl3S2ZIckVGVVd1ZjdTNjZpOUE3MGlNdGZ5ZTFoczkxbGRHRjFxTmE4b1VsbHVmY0ZlWm42ak81VnJsbTc0SGwzaVlxTmh0UERGQXJvUWRIN2NfSnVCRl9MR2JPeXdj?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
    "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
@@ -615,21 +615,21 @@
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
-   "titulo": "Elecciones generales 2026: todas las noticias del 29N sobre resultados, escrutinio y participación",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdFFQazBRMUZielVTNUdUUUc4dzR3RzNOSHF5MWVsRDdnS0xiTkdxTFpoM213eGxERTRpMVh5bGI2TmFNbGdMWk1wdDJVRVRvZGVyNlhIOWdvZElLLXRFSmZ0MXhlSDVSYVZxRWM1WC1yZHNGWklDekdtSElZT0ZOSmozbWNtRmc2QVdjR2w1cGd1VGpQZFFLa2pldHVzNHBxM0VHeUdJemFyNnp3dVpFN3p2WnRuRFJaaW1HSC0zNUpydFpaN0x5T1l0X3FldEl1SjhPekhKUQ?oc=5",
-   "fuente": "Europa Press",
+   "titulo": "Elecciones generales 29N, en directo: el PP gana y logra una mayoría absoluta holgada con Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYnRxMldaVDlFdUZwcklBR29MX0FORXpMQUVQdENXWmFkelBtY0pGOU03WEF3MWVDVHlyaW1Xd1FqRnJVSXZWUXhrR3hfS1oyeFFEX0NscVFEZXlaQjhJSnlGcFhjRExmMnBDX0NuZ3NYZjVQc0JHYldzZHVmUVduaTdSS1NydE5SYm5BX2ZVR3dHQllhZllDTDJCellYLXZpTG13dGM0S0N4MUNDcHZjck9FNnlTMXFNdThMemdxc01QRU9ib1h3SThB?oc=5",
+   "fuente": "La Voz de Galicia",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez dimite tras el resultado de las elecciones generales, última hora y reacciones en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbng1MkN0SFc4QVpVc2FLWFNBbnBIUG4xdTlWRmJXbmRtYjFZR0tOdENvbnF5bTZIcjFzaWRKYm5YUzJOQ0NMQS1HRllBVDRIbkxGS3djZ1doZzA0U3BqZklTNUpvYXQySDV3Q0l6am5QYWZTNjNGUVE3emo0a1hIZkpYMkJqekNvMUY4TEJfcnJ6ZjdYaktpMnRPTExBVGV4aTR0Y1NoQkFyYmxTMkVXRVducjZIVVc4YWfSAb8BQVVfeXFMUEhfQWh0U3F0bTVpTjN6TE5RMDNLVHRiNUFKS1kwV2lJbkJSbkJwSm44c3g4NS1ITzZaeHg0dkZzaklqUlZ5Wll3QjE0dnl0SWxQdURNZHRIc0VQRnZ6V0pyU1V5TTFST09xYURTQjlrZ3d3UFRLbFJiU1BUSkJELUgyT3dkNlpDZjhFRTZ6c1BabzJrMEw5R1NqYVNqdksxQUd1Y3hzbHNIdVl2QXEtekVESnVxV0pPeFU3c2RXOEE?oc=5",
+   "fuente": "Canarias7",
    "fecha": "2026-11-30T08:00:00.000Z"
   },
   {
    "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
    "fuente": "RTVE.es",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Quién ganó las elecciones generales 2026 en España: mapa con los resultados",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTUlFeS1QVjBsdkdLMkFLeWY4OFlfcF9qMXdlZmlBZy1sYVdUeWtpbVU0UURVMVo4bUoxdlZKVHpNU2JYUmU1TjV5dzB2NUlQcnRFMS10dDU1T0huZm9SQTJ6ZFhyM05saE52Wm1MZTFtNVZTdnJldGtUZlJjNV9WQ3BpeDZINl9wSjBrNlBvM0VCNXNTVHlid2lDS2dheWRwVnJPcEI1bmtpdzJlT3lnWjhTVHo4RDVYbjc4UGFUN0htcnVrVUZNZk13Z9IB0AFBVV95cUxQNm93d0JWNTV6c3dPWWtuWW5ST2pYendTVzRQTnpzcDIwbllHMEY2LV9xdkNIMC1uTzU3bnFzeXp1SFR5c2p5NFlPQ3ZYWlJfYXFJbzAwZ0xrSFNYNjhXQ25MOVNaa1lGanZsbTF6ZkNMOWpDWWM2VHRKbkh0VEVTMlluaURWVVdjWEJKbG1iT1lXck5veGpuZlo2b0UtaGZyMWpVMm9Hel9sQXlCckdCd0ZRemZyVGNqZDV1RmFJN1lXbFVQR2ZfcmJjbkY1bXla?oc=5",
-   "fuente": "Heraldo de Aragón",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
