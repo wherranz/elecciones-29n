@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T09:54:00.935Z",
+ "actualizado": "2026-12-27T16:50:22.216Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -79,54 +79,54 @@
   ]
  },
  "media": {
-  "hasta": "2026-12-18",
+  "hasta": "2026-12-25",
   "encuestas": 3,
   "metodo": "Media ponderada (antigüedad y muestra) de la última encuesta de cada empresa en los 30 días previos. Excluye encuestas de partidos y las hechas durante la veda.",
   "partidos": [
    {
     "id": "PP",
-    "pct": 33.3,
-    "escanos": 139
+    "pct": 33.4,
+    "escanos": 140
    },
    {
     "id": "PSOE",
-    "pct": 29.4,
-    "escanos": 118
+    "pct": 29.3,
+    "escanos": 119
    },
    {
     "id": "Vox",
-    "pct": 15.5,
-    "escanos": 45
+    "pct": 15.4,
+    "escanos": 44
    },
    {
     "id": "ERC",
-    "pct": 3.1,
+    "pct": 3,
     "escanos": 11
    },
    {
     "id": "FA",
-    "pct": 5.3,
+    "pct": 4.9,
     "escanos": 10
    },
    {
     "id": "EH Bildu",
     "pct": 1.9,
-    "escanos": 8
+    "escanos": 7
    },
    {
     "id": "AA",
-    "pct": 2.2,
-    "escanos": 4
-   },
-   {
-    "id": "FV",
-    "pct": 1.5,
-    "escanos": 4
+    "pct": 2.3,
+    "escanos": 5
    },
    {
     "id": "Junts",
     "pct": 1.4,
     "escanos": 4
+   },
+   {
+    "id": "FV",
+    "pct": 1.4,
+    "escanos": 3
    },
    {
     "id": "PNV",
@@ -145,12 +145,75 @@
    },
    {
     "id": "SALF",
-    "pct": 1.6,
+    "pct": 1.7,
     "escanos": 0
    }
   ]
  },
  "sondeos": [
+  {
+   "encuestadora": "EM-Analytics/Electomanía",
+   "fecha": "2026-12-25",
+   "muestra": 1975,
+   "participacion": "?",
+   "enlace": "https://electomania.es/electopanel-27-dic-el-pp-sigue-en-cabeza-erc-pierde-fuelle/",
+   "veda": false,
+   "eleccion": false,
+   "valores": {
+    "PP": {
+     "pct": 33.6,
+     "escanos": 140
+    },
+    "PSOE": {
+     "pct": 29.4,
+     "escanos": 121
+    },
+    "Vox": {
+     "pct": 15.4,
+     "escanos": 43
+    },
+    "FA": {
+     "pct": 4.2,
+     "escanos": 8
+    },
+    "FV": {
+     "pct": 1.4,
+     "escanos": 3
+    },
+    "ERC": {
+     "pct": 3,
+     "escanos": 11
+    },
+    "AA": {
+     "pct": 2.4,
+     "escanos": 5
+    },
+    "EH Bildu": {
+     "pct": 1.8,
+     "escanos": 7
+    },
+    "SALF": {
+     "pct": 1.7,
+     "escanos": 0
+    },
+    "Junts": {
+     "pct": 1.5,
+     "escanos": 5
+    },
+    "BNG": {
+     "pct": 1,
+     "escanos": 2
+    },
+    "PNV": {
+     "pct": 0.9,
+     "escanos": 3
+    },
+    "CCa": {
+     "pct": 0.5,
+     "escanos": 2
+    }
+   }
+  },
   {
    "encuestadora": "Target Point/El Debate",
    "fecha": "2026-12-18",
@@ -435,10 +498,10 @@
   {
    "mes": "2026-12",
    "valores": {
-    "PP": 33.2,
-    "PSOE": 29.2,
+    "PP": 33.3,
+    "PSOE": 29.3,
     "Vox": 15.6,
-    "FA": 5.1,
+    "FA": 5,
     "FV": 1.5,
     "ERC": 3.1,
     "AA": 2.3,
@@ -453,6 +516,36 @@
  ],
  "noticias": [
   {
+   "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
+   "enlace": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-27T12:21:56.000Z"
+  },
+  {
+   "titulo": "El PSOE replica a Feijóo que \"sonroja\" que pida educación tras años de \"insulto y bulo\" y abrir el Gobierno a Vox",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T11:49:45.000Z"
+  },
+  {
+   "titulo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb2lHUVVSb0NGbDl1MS00U3B2U241MnJfcklhMFdudXVCNXZVN3dJSnJ6RVhXUGprVGh4SG9XSHFaQjBMbXBpbHJxT1d0Z24tN2s3UFVrZXV6T3I0V2UxQzhyTTVHVUxpaTF6Q2dqbUN5NVZSNGtvN0FlT3NqMmdERVhXYVg5d0Q1dDdrV0p3TlE4MVNYMVJYYjhITUhtTmdsOUp2RHR4MW5ZVTV3MVdQQzV6NldTZHFTS3I4YkpSaURpZVdqTWpaWmNTMVJEVDlBbm43TnBsdUF6dmlHR2lLN2hXSkbSAfgBQVVfeXFMUDNfUVRtLVdwOWJIMEU1V21OdFNLM3d3dkloWC1JN1VJS1Z4alFFdi1zeGxnU0E1M0JCUXNHaVpDcVlBN3FIbmtQbmwxcV85UVozRkhLRnRfdzIxR0wtMUNnc2lpaHVJNnN6Vkx1aDhWX1FyTS1XNmpFaHFoV3M1LWtwOW1BbjQ2dE1ZT20zN1dzbXJhd1gxSzlLbjE0Q3FycDVxV3BXTzJTWjROWjNuelhJdXRTdUtyMWdfLVlJUnlsM1ozUEVTM3J1MlBXR1FtM0ZzX3dwSlg5NG9YR1NBSXpGcnJkQzdKaDMzMFJLZmpXQS1IbGF1VTQ?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-27T11:41:58.000Z"
+  },
+  {
+   "titulo": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T10:44:57.000Z"
+  },
+  {
+   "titulo": "Feijóo pide a las formaciones que no irán a la ronda del Rey que reconsideren: \"No hay épica en la desconsideración\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-pide-formaciones-no-iran-ronda-rey-reconsideren-no-hay-epica-desconsideracion-20261227111158.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-27T10:11:58.000Z"
+  },
+  {
    "titulo": "De Gaza a China, pasando por Marruecos: Feijóo se enfrenta a una cascada de frentes internacionales",
    "enlace": "https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html",
    "fuente": "El País",
@@ -463,6 +556,12 @@
    "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-27/el-psoe-enfria-en-navidad-el-debate-sobre-la-fecha-de-la-sucesion-de-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-27T04:30:01.000Z"
+  },
+  {
+   "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWlTRDNTallvb2FyUVNYczBFVERtc0VPbkdpSmR4b0tHaFBCQ01CNnJYTWhCZmI5b3FKbmlQMWRMOWJoV1k5b2xyU2hVWko2ZkRvLVc1dkJqWEFYQWhaWWFMUG1jNk5KS0x5aFJpLV9Cdno0eGNGRENaeTZHVVBhMVRJZEdtZHNtWGdmQk82R0R0QmYtMnVHOG1jSzl2UktkZkEzZGtSZTZld2hVMlhZSFVNTkV1OGvSAbwBQVVfeXFMT3lIcmlRcGtfNkJFSmdvX3VUbFJEMVFUU2VlSF9kZGU2bEZzTUhfeVVDLTFnblJIMWd1REtzbFlxYmJUMWlHcjh3TmxyN240cjJMVlYtNWZXeDlPdUx3dTBuYk1zeHZLb24xSjRPLVlSTWVYNnZTWlNoSkt6UWlmLVNVTW54TDdjNDM3Z2JnX3Y5RHhaYkVOaVhJM2pHTF9PTlNuRDlQX1lJeENYQUVtbDU3b2d0UXlLb3NDUDc?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-27T00:56:58.000Z"
   },
   {
    "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
@@ -507,12 +606,6 @@
    "fecha": "2026-12-23T20:38:37.000Z"
   },
   {
-   "titulo": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
-   "enlace": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-23T19:20:00.000Z"
-  },
-  {
    "titulo": "Elecciones generales en España: traspaso de poderes entre Feijóo y Sánchez y última hora, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkFHOFM1Um1fai1pcnMxUVVfM240aldmV1dudWU0NUlZQUFEeFUwaExuSEhqNWZlbVVmX0FFeUhuTjc4Y21DcWxnUnJkMVNYQWhKa25qVkRfcU1sZU1kWGpNOVhpelZ3dUItRHd1cWtHUG1LTXdHbXQwVWNoNFl3YmZvSFZoaml2S0FtM1Y5dmVGWm1fejdtZ3hwU1UtTjg?oc=5",
    "fuente": "El Confidencial",
@@ -535,6 +628,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEZ5SVhXWW1xT1Q0UmJlSTBXVFFTMHpvUWZoeUhPcnB1MC1PbXhGTTVHN0FLQXAxV0xzUGdxdVJ5MnE2N25QVkpJaHlMTjV1X1diVXRaRjZHZV9UNndtR3ltSWRXWEdCOURrWUlDTTRMa1Y0bHZYVHRPNkJSeXJ3WlM2dW1hclNDaURpYkJ5ZUs5WWdjdHVyZC05dXFJeE95RUxTeWtTR2w?oc=5",
    "fuente": "ELLE",
    "fecha": "2026-12-08T08:00:00.000Z"
+  },
+  {
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
   },
   {
    "titulo": "Cacería contra Pedro Sánchez",
@@ -594,42 +693,6 @@
    "titulo": "Pedro Sánchez dimite tras el resultado de las elecciones generales, última hora y reacciones en directo",
    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbng1MkN0SFc4QVpVc2FLWFNBbnBIUG4xdTlWRmJXbmRtYjFZR0tOdENvbnF5bTZIcjFzaWRKYm5YUzJOQ0NMQS1HRllBVDRIbkxGS3djZ1doZzA0U3BqZklTNUpvYXQySDV3Q0l6am5QYWZTNjNGUVE3emo0a1hIZkpYMkJqekNvMUY4TEJfcnJ6ZjdYaktpMnRPTExBVGV4aTR0Y1NoQkFyYmxTMkVXRVducjZIVVc4YWfSAb8BQVVfeXFMUEhfQWh0U3F0bTVpTjN6TE5RMDNLVHRiNUFKS1kwV2lJbkJSbkJwSm44c3g4NS1ITzZaeHg0dkZzaklqUlZ5Wll3QjE0dnl0SWxQdURNZHRIc0VQRnZ6V0pyU1V5TTFST09xYURTQjlrZ3d3UFRLbFJiU1BUSkJELUgyT3dkNlpDZjhFRTZ6c1BabzJrMEw5R1NqYVNqdksxQUd1Y3hzbHNIdVl2QXEtekVESnVxV0pPeFU3c2RXOEE?oc=5",
    "fuente": "Canarias7",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
-   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Quién ganó las elecciones generales 2026 en España: mapa con los resultados",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTUlFeS1QVjBsdkdLMkFLeWY4OFlfcF9qMXdlZmlBZy1sYVdUeWtpbVU0UURVMVo4bUoxdlZKVHpNU2JYUmU1TjV5dzB2NUlQcnRFMS10dDU1T0huZm9SQTJ6ZFhyM05saE52Wm1MZTFtNVZTdnJldGtUZlJjNV9WQ3BpeDZINl9wSjBrNlBvM0VCNXNTVHlid2lDS2dheWRwVnJPcEI1bmtpdzJlT3lnWjhTVHo4RDVYbjc4UGFUN0htcnVrVUZNZk13Z9IB0AFBVV95cUxQNm93d0JWNTV6c3dPWWtuWW5ST2pYendTVzRQTnpzcDIwbllHMEY2LV9xdkNIMC1uTzU3bnFzeXp1SFR5c2p5NFlPQ3ZYWlJfYXFJbzAwZ0xrSFNYNjhXQ25MOVNaa1lGanZsbTF6ZkNMOWpDWWM2VHRKbkh0VEVTMlluaURWVVdjWEJKbG1iT1lXck5veGpuZlo2b0UtaGZyMWpVMm9Hel9sQXlCckdCd0ZRemZyVGNqZDV1RmFJN1lXbFVQR2ZfcmJjbkY1bXla?oc=5",
-   "fuente": "Heraldo de Aragón",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones en España 2026: generales y por municipios, provincias y autonomías",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb3hWWHhVNFNldkVMc1pIcGhtcnFUa25ERGF4OHlCSHYzZ05OaHVnTUg1Z2J2emM3a2QxeVE1SEgzWVk4ejZ5RmVOQ3ZBa2tkVlRUWTBjUVlNdEtkU3k1RV9TR1I1bkNGc1RLVTJhWFF2TmdNQkduQ1lnWUJQWDNHc0JSZ1JoQUJEMHJKT1ZGZWQ5TEVfZ0VOMXBYTHRYaVAxaVVrdmZkYlVSZGk1UG1CdDBhOXZHWF8tVnF6NlkzVlRLVjF4dHNaZEowUVlrazjSAc8BQVVfeXFMT0hIMk1XeFltZHA5VnQ1SVlQNmJkN1RBQ1pJVDhuanVrUFJySTA5Y1k5bW1fZTdmc1dIMi1LRzBzdENLNXd3Q25nZThNMUhJUlFiMWRHQTRlenloeGpwWi1lSThXc2pfTk50UFFsSlUyWjh5YzhZcUJ3UmFsTWVaYjFQSjc0TjJlVHZ2VkxXUHZQWjRFd05TdjdQNDdHeDV6VmVwckQ3T1VvV1h6VEJfTUlIYkdvbE04cU81SkcyUFFGTWlVWkNNRGJJeHFjUHBz?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Mapa del voto en España: resultados de las elecciones generales del 29N por provincias",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbzVJeVkwNXF1UVVDQmhpZ29fSUs5V3NIOElOZUpCS3BrYWRXM1BTWUtxQTAwMjRNeDVzTXMzS203TXZtcXhxNERoTkFWUXZVTjUxWlJleGwtRjRxZlZFcGRIT1pDSG5hTTJjU1FfQ1AtTmNqa1hwYm1IMldSWk1XRDlTRXV0Nzk2VDNMU1BEcUVEVHFmUzRXWDVFeFNiS3VPRlZtSEU5M3NJekd5anZEREJRdE1CazR4QnBicdIBwgFBVV95cUxPdUR3WkFPemlTcWRwcUJqb1NqMUNybG5TRnh2UHVKRmRQNUV6OE9sOHNuS2ktSDJqQTRZSmhRRHZnbXFqS0xGcjBHOXJpdHk2WWZGYWMwZmFfQTc5YW95M0pNNEZKVjhTM1Jqd1FTTm9Ba3BWR3BkUmVnYTJoMnViLVdnRjNqNFJTaUx0YWlBOWM5clFYRTdpajdlNndfRm5xcF8tWEF3Q1BIekVTaUUwT2QtRzRTejU5NG54WkZmdEJkQQ?oc=5",
-   "fuente": "20 Minutos",
-   "fecha": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "titulo": "Los resultados de las elecciones generales del 29-N, calle a calle",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeWN0NW0wOHpSQ0x2UEY1dlZxbjZsNkx1T3ZUNVhqcERhNXlESFROR1RjeFVVWFNUczBlMFozNFRVcjF2UmxnM1pfdUFLTEcwX3JQSkVmbWEzZUVJSWp3SlA1cVpjbzRMc2hrdkdPZV9yUVFRSElSNDJibjRlV3RaRVpJNHMtVXVOUmZLdGFnNU5DSi1xanIxME8zcFNidzBKbFM5bDZYcUdxNUhKQ2pFS0hOV0dyWElRN1pNYUJVOGhpWExvbGFF?oc=5",
-   "fuente": "EL PAÍS",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
