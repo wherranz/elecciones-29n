@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T02:44:31.268Z",
+ "actualizado": "2026-12-27T09:54:00.935Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -453,6 +453,18 @@
  ],
  "noticias": [
   {
+   "titulo": "De Gaza a China, pasando por Marruecos: Feijóo se enfrenta a una cascada de frentes internacionales",
+   "enlace": "https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html",
+   "fuente": "El País",
+   "fecha": "2026-12-27T04:30:01.000Z"
+  },
+  {
+   "titulo": "El PSOE aparca en Navidad el debate sobre la fecha de la sucesión de Sánchez",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-27/el-psoe-enfria-en-navidad-el-debate-sobre-la-fecha-de-la-sucesion-de-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-12-27T04:30:01.000Z"
+  },
+  {
    "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
    "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
    "fuente": "elDiario.es",
@@ -477,34 +489,10 @@
    "fecha": "2026-12-25T04:30:01.000Z"
   },
   {
-   "titulo": "Los socialistas creen que la elección de Montero como vicepresidenta del Senado es “una despedida en diferido”",
-   "enlace": "https://elpais.com/espana/2026-12-25/los-socialistas-ven-una-despedida-en-diferido-de-montero-su-eleccion-como-vicepresidenta-del-senado.html",
-   "fuente": "El País",
-   "fecha": "2026-12-25T04:30:01.000Z"
-  },
-  {
-   "titulo": "El PSC aspira a que la futura ejecutiva del PSOE preserve las políticas de Pedro Sánchez",
-   "enlace": "https://elpais.com/espana/catalunya/2026-12-25/el-psc-aspira-a-que-la-futura-ejecutiva-del-psoe-preserve-las-politicas-de-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-25T04:30:01.000Z"
-  },
-  {
    "titulo": "El perfil de los 350 diputados: 50 años de media y 177 caras nuevas en el Congreso más paritario",
    "enlace": "https://www.eldiario.es/politica/perfil-350-diputados-50-anos-media-177-caras-nuevas-congreso-paritario_1_13756822.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-24T11:22:22.000Z"
-  },
-  {
-   "titulo": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
-   "enlace": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
-   "fuente": "El País",
-   "fecha": "2026-12-24T04:30:01.000Z"
-  },
-  {
-   "titulo": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
-   "enlace": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
-   "fuente": "El País",
-   "fecha": "2026-12-24T04:30:01.000Z"
   },
   {
    "titulo": "Pedro Rollán, el hombre discreto al que Feijóo mantiene al frente del Senado",
@@ -525,16 +513,10 @@
    "fecha": "2026-12-23T19:20:00.000Z"
   },
   {
-   "titulo": "Álvarez de Toledo cesa al letrado mayor del Congreso y lo releva por la candidata del PP de Ayuso al Constitucional",
-   "enlace": "https://www.eldiario.es/politica/alvarez-toledo-cesa-letrado-mayor-congreso-releva-candidata-pp-ayuso-constitucional_1_13756922.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-23T15:59:42.000Z"
-  },
-  {
-   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-22T19:04:58.000Z"
+   "titulo": "Elecciones generales en España: traspaso de poderes entre Feijóo y Sánchez y última hora, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkFHOFM1Um1fai1pcnMxUVVfM240aldmV1dudWU0NUlZQUFEeFUwaExuSEhqNWZlbVVmX0FFeUhuTjc4Y21DcWxnUnJkMVNYQWhKa25qVkRfcU1sZU1kWGpNOVhpelZ3dUItRHd1cWtHUG1LTXdHbXQwVWNoNFl3YmZvSFZoaml2S0FtM1Y5dmVGWm1fejdtZ3hwU1UtTjg?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-15T08:00:00.000Z"
   },
   {
    "titulo": "El Congreso retomará este jueves la recepción de diputados electos tras tumbar algunas juntas provinciales los recursos de Vox",
@@ -555,12 +537,6 @@
    "fecha": "2026-12-08T08:00:00.000Z"
   },
   {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-12-07T08:00:00.000Z"
-  },
-  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
@@ -577,18 +553,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
    "fuente": "RTVE.es",
    "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España: última hora de Feijóo (PP), Abascal (Vox) y resultados, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLU41Z2R2N04zN0RiMWoxVXp4YVplNkM3UzItUm4xZzg3RUNqaEFnRml3cWI1VXJ4cW9hcEszWEZIZk5Iajk4akxUeFVPNmNVbFMzdENTQjJzUVpsRHNiejRqZGdZSWE2b3ZFQ1hWNTBoZUFXaEhNV0taSVE2MjNmVG43YmQ0aEdjdHpNVlo3blozeXFoZmRZQXFBZUpUM3hhQ3NHVVJ5empmWHdxSWtF?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-03T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones Generales 29N, en directo | Ayuso desvela si será ministra con Feijóo",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWUZHN3U3MFp4ZVloY19wV1dROG9RYldOMTRpWG9HOWtCVDVDd29lSVE3UGxhZ3VsckxUV05QN0xJb0J6LXFBME1qdzBNNnZza3Z2YWpwV2VUQUc0bEZrSXUyOFBaQXFOeGR3QjMzUXpWcjJuYWpmdFRibXQ1WVpYMm91cFlIZi1QMmptSkFtZDZLN29XM0pQalpRTWQ4QjlQUEs3V3VoYVVnRl8yMjZZcnRuYnJvR0hONmxvY281dnU1M1ZSY2hjdi1ORDlsQy1EUzVPZtIB6AFBVV95cUxPY2V3WU9kY2xvLXU5VGxjRC1KRTl1SkRYT0taMkxaMjhHMHQwWHBJc19na0V3Y2ZtWmMzd1hmSHE1S1lvRFhrSm5LNEhNWXBhWjd3OFNyTFlfTkYwVTVISGV5Q2Zxd2JSWEhDcmFfSkVpcENUZjFaclZYNjVTc211NHJTQnlIRUpMcmNDTVdCUmlHYkhyUDVCRDBOeEtiZ3JyczFZcjA2aXA3U0hFOVI0OF8tNmIzRW9GMGZCdkFMVG52djR1d2NreEFnZEpZNEJLaDJhb2lsenRBNVo0ZkVXMi1oTThiV3hM?oc=5",
-   "fuente": "Diario AS",
-   "fecha": "2026-12-02T08:00:00.000Z"
   },
   {
    "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
@@ -615,6 +579,12 @@
    "fecha": "2026-12-01T08:00:00.000Z"
   },
   {
+   "titulo": "Los datos y gráficos de las elecciones: PP y Vox alcanzan la mayoría absoluta y podrán formar gobierno",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21LMDJGZEtvTmRaUzZYM01PVENrMHNnOFJWeU1EUGpvOUNkZ1NEMlhaUGNRYXFhVTlSOVduT1BaZk50dDZxOS1LZ25BazdFZHFCSmk0Sm1JUGJVY3ZGYktNZ2FOSjVoMFc0OEJ3dDNpM21XcWNBMFVYMkRjWkJkVWR6TldwM0o5?oc=5",
+   "fuente": "Agenda Pública",
+   "fecha": "2026-12-01T00:31:26.000Z"
+  },
+  {
    "titulo": "Última hora de la dimisión de Pedro Sánchez, en directo | Reacciones a los resultados de las elecciones generales 2026",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVExsdV9ESnVrX3VXTkJXMllWd0kzMk9qQTJfeEFmZzRpSU5QR0IyLW1xQ2p2MV9QSXF5Y3RIVnlLcUtzU2xMVE53RHJvTGZXOGgxMGNKM2NjTmdaR2d2MS1TVE9FbE9pM1RrWGoyTlhNcmplTkJQaXotUTZ2cUJlN3gxLWxBejdYTk05elgwS2w4eWFEakNLRHVObVhnblE2Tk5TVGFnd09XMnllOWk3MEtuQnZ5UWJCNDBNLWswQVpvd01Ga0xyZWRlSDl6U0lqclUwcGtHS08td09TZ3dPcG12LUHSAeoBQVVfeXFMT0NpNHg5UmxtTzJDbFNYeGcxaUxFQU1SbF9hN1kyNkc4VXhoajJLNzl2NjM2UEUtVWJrVzJuNl8yeGlvc1BFVUZvY2FLV3l2OEFZcHhULTNnS04yLUdXTDAwVV90Q2lLdkJXdjF0S251ZkVuTjRtX1UxLTlFV1A3WW5iV0I5c3EtWjBkRlFGMEJrMnVaZzdlVWJSSmd4c085WmpEamxDa2xENHBOTGJWcjhHWnR1YWxFU2pKVlJBVXFLdlZ0cXEtclU2TXlyVGtpU3RYQ0o2XzR6RjV5Ykp3cU5OdjdiajBiTjRn?oc=5",
    "fuente": "La Vanguardia",
@@ -630,6 +600,36 @@
    "titulo": "La participación alcanza la cifra más alta desde 1982: llega al 79,5%, nueve puntos más que hace tres años",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1ZycXJkcW5CTTFpOHdpS08yUkg1NllITjVCSW01ZXMzOVJyYnRhbmNNMTE0UFBicU5uVnV6V0RPMlZPUm9sUnViMTY5UzVMNzc1bXBYMEU5X3NUXzBiY193SnVZOXVOQjI1d3VxOUlMNWM5SHQ0N1JpbEtFdHJobHBJd3FVaG14VTF5Y2t0WnY2dw?oc=5",
    "fuente": "RTVE.es",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Quién ganó las elecciones generales 2026 en España: mapa con los resultados",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTUlFeS1QVjBsdkdLMkFLeWY4OFlfcF9qMXdlZmlBZy1sYVdUeWtpbVU0UURVMVo4bUoxdlZKVHpNU2JYUmU1TjV5dzB2NUlQcnRFMS10dDU1T0huZm9SQTJ6ZFhyM05saE52Wm1MZTFtNVZTdnJldGtUZlJjNV9WQ3BpeDZINl9wSjBrNlBvM0VCNXNTVHlid2lDS2dheWRwVnJPcEI1bmtpdzJlT3lnWjhTVHo4RDVYbjc4UGFUN0htcnVrVUZNZk13Z9IB0AFBVV95cUxQNm93d0JWNTV6c3dPWWtuWW5ST2pYendTVzRQTnpzcDIwbllHMEY2LV9xdkNIMC1uTzU3bnFzeXp1SFR5c2p5NFlPQ3ZYWlJfYXFJbzAwZ0xrSFNYNjhXQ25MOVNaa1lGanZsbTF6ZkNMOWpDWWM2VHRKbkh0VEVTMlluaURWVVdjWEJKbG1iT1lXck5veGpuZlo2b0UtaGZyMWpVMm9Hel9sQXlCckdCd0ZRemZyVGNqZDV1RmFJN1lXbFVQR2ZfcmJjbkY1bXla?oc=5",
+   "fuente": "Heraldo de Aragón",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Mapa de los resultados en las elecciones generales 2026 calle a calle: ¿qué ha votado tu vecino?",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHphc3BGTnc4N2plVjA4a2pSWVFOMHBsdkc1Vi1mNlNmdXdrS2tCWk9UdU1ORmZPSkNPVmlWLUx5bFRrZFRWM2JtOWhsQUJLM293bWhHUTFibmNNMnl1cHBEZGpueVpZMjgzc1hUZlBZa1JuU3dMbjhSdmFDd1Nab29wcHVRa1lITFN3NmJpa3ZwemR6?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Resultados de las elecciones en España 2026: generales y por municipios, provincias y autonomías",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb3hWWHhVNFNldkVMc1pIcGhtcnFUa25ERGF4OHlCSHYzZ05OaHVnTUg1Z2J2emM3a2QxeVE1SEgzWVk4ejZ5RmVOQ3ZBa2tkVlRUWTBjUVlNdEtkU3k1RV9TR1I1bkNGc1RLVTJhWFF2TmdNQkduQ1lnWUJQWDNHc0JSZ1JoQUJEMHJKT1ZGZWQ5TEVfZ0VOMXBYTHRYaVAxaVVrdmZkYlVSZGk1UG1CdDBhOXZHWF8tVnF6NlkzVlRLVjF4dHNaZEowUVlrazjSAc8BQVVfeXFMT0hIMk1XeFltZHA5VnQ1SVlQNmJkN1RBQ1pJVDhuanVrUFJySTA5Y1k5bW1fZTdmc1dIMi1LRzBzdENLNXd3Q25nZThNMUhJUlFiMWRHQTRlenloeGpwWi1lSThXc2pfTk50UFFsSlUyWjh5YzhZcUJ3UmFsTWVaYjFQSjc0TjJlVHZ2VkxXUHZQWjRFd05TdjdQNDdHeDV6VmVwckQ3T1VvV1h6VEJfTUlIYkdvbE04cU81SkcyUFFGTWlVWkNNRGJJeHFjUHBz?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Mapa del voto en España: resultados de las elecciones generales del 29N por provincias",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbzVJeVkwNXF1UVVDQmhpZ29fSUs5V3NIOElOZUpCS3BrYWRXM1BTWUtxQTAwMjRNeDVzTXMzS203TXZtcXhxNERoTkFWUXZVTjUxWlJleGwtRjRxZlZFcGRIT1pDSG5hTTJjU1FfQ1AtTmNqa1hwYm1IMldSWk1XRDlTRXV0Nzk2VDNMU1BEcUVEVHFmUzRXWDVFeFNiS3VPRlZtSEU5M3NJekd5anZEREJRdE1CazR4QnBicdIBwgFBVV95cUxPdUR3WkFPemlTcWRwcUJqb1NqMUNybG5TRnh2UHVKRmRQNUV6OE9sOHNuS2ktSDJqQTRZSmhRRHZnbXFqS0xGcjBHOXJpdHk2WWZGYWMwZmFfQTc5YW95M0pNNEZKVjhTM1Jqd1FTTm9Ba3BWR3BkUmVnYTJoMnViLVdnRjNqNFJTaUx0YWlBOWM5clFYRTdpajdlNndfRm5xcF8tWEF3Q1BIekVTaUUwT2QtRzRTejU5NG54WkZmdEJkQQ?oc=5",
+   "fuente": "20 Minutos",
+   "fecha": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "titulo": "Los resultados de las elecciones generales del 29-N, calle a calle",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeWN0NW0wOHpSQ0x2UEY1dlZxbjZsNkx1T3ZUNVhqcERhNXlESFROR1RjeFVVWFNUczBlMFozNFRVcjF2UmxnM1pfdUFLTEcwX3JQSkVmbWEzZUVJSWp3SlA1cVpjbzRMc2hrdkdPZV9yUVFRSElSNDJibjRlV3RaRVpJNHMtVXVOUmZLdGFnNU5DSi1xanIxME8zcFNidzBKbFM5bDZYcUdxNUhKQ2pFS0hOV0dyWElRN1pNYUJVOGhpWExvbGFF?oc=5",
+   "fuente": "EL PAÍS",
    "fecha": "2026-11-30T08:00:00.000Z"
   }
  ],
