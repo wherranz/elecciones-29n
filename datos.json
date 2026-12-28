@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:29:42.458Z",
+ "actualizado": "2026-12-28T08:47:11.126Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -516,16 +516,16 @@
  ],
  "noticias": [
   {
+   "titulo": "El Rey abre la ronda de consultas con los partidos para la investidura de Feijóo, en plenas negociaciones con Vox",
+   "enlace": "https://www.europapress.es/nacional/noticia-rey-abre-ronda-consultas-partidos-investidura-feijoo-plenas-negociaciones-vox-20261228074540.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-28T06:45:40.000Z"
+  },
+  {
    "titulo": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
    "enlace": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-27T20:56:47.000Z"
-  },
-  {
-   "titulo": "La ronda de consultas de Felipe VI que puede poner fin a 15 años sin una investidura a la primera del ganador de las elecciones",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb3pKLVFycHNOSFZlYWM2QTVkMFE3RnFNN21zMGMtVkNOV01uSTRVd2R2eHNHbHY5V1htczE0ZENSblFoM2xzWHkwREtQRk9PbHEwZmtYTnlMcGVPdURkMFlUZDgtY0FsOUFHaHoxUnJqWkVCdnRsTTI1VWlnb01XaF9wQWlzNmYxZkxmeDBaSmV4NkotS1hEOXFTcDBpZ1VqZnRRMXhZQVJJNVJvZnhubzlVWWJqRGRkUXRGZEJPUVFtVXlTand2Y3ZfX2hVaXB1c0dsejE0Z3hoeW1ycFZhdFFlYmQxSWJGakFhNtIB8gFBVV95cUxNUy1xSGYwTDQ1UFIxdENzLWotb1RFU2pjclp1Zk1yMG5MTm9pSWJwSXBXdGNiZ1loMzEwaWZTVGxOUU1nS2V6VkpmN2ktVm5XNzNSYXdGQ2hIblBDRlVxYjU5eHc2WkJldzRmOXg5RTNOaEg4TDhBOXFieHdEaWZTR2ZybEJvWnZ1SkQ2aUtmVTZKZ09oUHFweDRLM1FkSFFyeXNUaFZWYWVnNmpQNmQ0SkhsLWJZQjdmWnRLc2RweVBva3BueGFlYWtrTzJXUFdkUnAtQ0hoVTNsRy01VEptWUM1NGhpNEVZOTVjNUpMLW1IUQ?oc=5",
-   "fuente": "Estrella Digital",
-   "fecha": "2026-12-27T19:46:51.000Z"
   },
   {
    "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
@@ -538,12 +538,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-27T11:49:45.000Z"
-  },
-  {
-   "titulo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb2lHUVVSb0NGbDl1MS00U3B2U241MnJfcklhMFdudXVCNXZVN3dJSnJ6RVhXUGprVGh4SG9XSHFaQjBMbXBpbHJxT1d0Z24tN2s3UFVrZXV6T3I0V2UxQzhyTTVHVUxpaTF6Q2dqbUN5NVZSNGtvN0FlT3NqMmdERVhXYVg5d0Q1dDdrV0p3TlE4MVNYMVJYYjhITUhtTmdsOUp2RHR4MW5ZVTV3MVdQQzV6NldTZHFTS3I4YkpSaURpZVdqTWpaWmNTMVJEVDlBbm43TnBsdUF6dmlHR2lLN2hXSkbSAfgBQVVfeXFMUDNfUVRtLVdwOWJIMEU1V21OdFNLM3d3dkloWC1JN1VJS1Z4alFFdi1zeGxnU0E1M0JCUXNHaVpDcVlBN3FIbmtQbmwxcV85UVozRkhLRnRfdzIxR0wtMUNnc2lpaHVJNnN6Vkx1aDhWX1FyTS1XNmpFaHFoV3M1LWtwOW1BbjQ2dE1ZT20zN1dzbXJhd1gxSzlLbjE0Q3FycDVxV3BXTzJTWjROWjNuelhJdXRTdUtyMWdfLVlJUnlsM1ozUEVTM3J1MlBXR1FtM0ZzX3dwSlg5NG9YR1NBSXpGcnJkQzdKaDMzMFJLZmpXQS1IbGF1VTQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-27T11:41:58.000Z"
   },
   {
    "titulo": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
@@ -570,12 +564,6 @@
    "fecha": "2026-12-27T04:30:01.000Z"
   },
   {
-   "titulo": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWlTRDNTallvb2FyUVNYczBFVERtc0VPbkdpSmR4b0tHaFBCQ01CNnJYTWhCZmI5b3FKbmlQMWRMOWJoV1k5b2xyU2hVWko2ZkRvLVc1dkJqWEFYQWhaWWFMUG1jNk5KS0x5aFJpLV9Cdno0eGNGRENaeTZHVVBhMVRJZEdtZHNtWGdmQk82R0R0QmYtMnVHOG1jSzl2UktkZkEzZGtSZTZld2hVMlhZSFVNTkV1OGvSAbwBQVVfeXFMT3lIcmlRcGtfNkJFSmdvX3VUbFJEMVFUU2VlSF9kZGU2bEZzTUhfeVVDLTFnblJIMWd1REtzbFlxYmJUMWlHcjh3TmxyN240cjJMVlYtNWZXeDlPdUx3dTBuYk1zeHZLb24xSjRPLVlSTWVYNnZTWlNoSkt6UWlmLVNVTW54TDdjNDM3Z2JnX3Y5RHhaYkVOaVhJM2pHTF9PTlNuRDlQX1lJeENYQUVtbDU3b2d0UXlLb3NDUDc?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-27T00:56:58.000Z"
-  },
-  {
    "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
    "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
    "fuente": "elDiario.es",
@@ -600,100 +588,16 @@
    "fecha": "2026-12-25T04:30:01.000Z"
   },
   {
-   "titulo": "Resultados Elecciones Generales 2023 al Congreso en Turrillas",
-   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aR1pxMS1FX2RSa010d2ZNSlNoSDV6Y2JwVFNETXljQ3lib0I5eHhteGh4WUJZMWFFTXV5TTlfWTRjQi1WTkUwYUdOYVp0UG9yNUNYMk9lSmZ1M2xQZlkwcmF4OUV6RHFLNlhIVjBzTmJ3cTZoWEgzQjlR?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-24T21:15:59.000Z"
-  },
-  {
-   "titulo": "Resultados Elecciones Generales 2023 al Congreso en Huécija",
-   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKZG1ETTUwal9nR1pROVRTaTVNOXJYTm1XRjdaR2VpX1dWRlhnZ0hoWXJqNU11NHFoa0Zkd0hHdFRVa1cxS09yRlNZOTBHeEFwNzFRbUw4QzJnMDhYdmhwaWJzVzFiaVlvVlVQV0daVzRULU4xOU83LVFR?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-24T21:15:59.000Z"
-  },
-  {
    "titulo": "El perfil de los 350 diputados: 50 años de media y 177 caras nuevas en el Congreso más paritario",
    "enlace": "https://www.eldiario.es/politica/perfil-350-diputados-50-anos-media-177-caras-nuevas-congreso-paritario_1_13756822.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-24T11:22:22.000Z"
   },
   {
-   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-22T19:04:58.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez y Feijóo se reunirán el próximo lunes para abordar el traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSlRzQnloYzRtT1BPd0plTEVveE9xa2c2WmhRXzFYWTVqS3ZPVm02Nkh5cG1oYVhUckxLOUZES3V3LTFwVXFiU2xLY3Y5amdJR3FDOVdLMzdzSEZZMXNja1ZzUl82Q2V5X1JRa0FFS2RTVmdZS3NHWHZZMjRBdVFPOEZVTmVFcjlIV0VKdXFleElUZVF6QW1Fa0V6c3lLUlhzb290UEZlRE9PYnBsTGt0MWF3SEg1RkRHV2dOWWFMWGlIcnFCRVBQV1NoQWoxdUY4c0JiUS04Wld5RVFBUjA1d1NCeHFUOXFNXzU0U0N5TXJfWHFJSzd4NnpMU3R2N3RfOGExcWNEWlpFdUhXM1JDVXNHZVdtMEhhWlRzOWRiMFk1RHRQdEJxLUZvSUbSAawCQVVfeXFMT1huMnFLQ2pqU1BDdEpic2M1WUpVQV9IcXlMUFg5LW4zaXh0UWJCN3lNWEZFbG9HTjRlV2d1X0o2ZGJuVkRNYlBMMHdvcFNjWWc2QjMxVkdlbU1PUWdNWi12N0s0TkFhVlZreHJINVYzbzl6ZDZCZGJqeVlHa2d6MFUwM1YydzVrVjFaR2J2MVpPRzdCMG9TQV9UWTRWbkx3ZW1FRS1WV1VnY2FGLWFoNkJYMWlBclNMeUZxbkVoTTQxN1hsQnQweTI3QVNZZ3FQeHJ5VFA5QXl0Vk1pdk9tQjR0MnZpQjZWVElCanFHTTA0eGhURzFURDF6YVVMWVJoS1JncFpCWV9IOFRRTF8zWDF0UjFNekRIWlJiYkVvX2lGVDI2OFV2cEZ5S3p0?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-09T08:00:00.000Z"
-  },
-  {
-   "titulo": "Pedro Pascal habla del resultado de las elecciones generales en España: \"Me duele\"",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEZ5SVhXWW1xT1Q0UmJlSTBXVFFTMHpvUWZoeUhPcnB1MC1PbXhGTTVHN0FLQXAxV0xzUGdxdVJ5MnE2N25QVkpJaHlMTjV1X1diVXRaRjZHZV9UNndtR3ltSWRXWEdCOURrWUlDTTRMa1Y0bHZYVHRPNkJSeXJ3WlM2dW1hclNDaURpYkJ5ZUs5WWdjdHVyZC05dXFJeE95RUxTeWtTR2w?oc=5",
-   "fuente": "ELLE",
-   "fecha": "2026-12-08T08:00:00.000Z"
-  },
-  {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-12-07T08:00:00.000Z"
-  },
-  {
    "titulo": "Cacería contra Pedro Sánchez",
    "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
    "fuente": "El País",
    "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España 2026: última hora de Feijóo (PP), Abascal (Vox) y resultados, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGVJbjg1MEZHSVBnemRIR1REallLaktpNW1aRnJOa2JHNVFyM1dnb1RkY3Vtc0JxTzU3N2JCSVBpUm1ZWVc0N1FVdHhXWlZqZnVDT3hlQ0MzckpBYTBKOTVHRjhoNHJ0Uy1XYkFsSGdvTl92UzZBZVAxQmNJbmk2bGs2aVc4NjVBQ0VLLWIwVFJOUWktaGROMFRINk1KSTA?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Dimisión de Pedro Sánchez y última hora de los resultados las elecciones generales 2026, en directo | Frente Amplio asegura que ha detectado \"anomalías\" que podrían darle un escaño en Asturias",
-   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHZjZ3lQUVpxSTNaX1F1amJ5TWk2aUF0dmZCVEZ2YlNrYi0xWXc3U2hFQzh1d1R2a1RNbHpRa2NkcUVfcElzSkJFd0xHSWo0X3k4VXFLYlN6Qy1lTUR5Nmw5WDczelRoZHdZcVlmTTlUdkRDenlnVmNxQzZzbmk4bDYzeXZjQWhWLW01VUJHZTQ0czRJLS1MaHQxMWlIazZXazQ1Tmpn0gGmAUFVX3lxTE5kSFBPYWFfZmJvNndEdTdzeXM3d3dGRHFYd3JGUjNBdVRnWDZkMUdudUhmQlkwNkNhZzZnVXZWRjlvRHdMdUR0elVNODRib3YwOUtiRmNSeEpfNnZab0cyVWNPTnRUdXVFZk5NUVhya2djUE9BaEd3LUlkdjY1OV9QOVZsWERIdDRITlRmUkt0SVE1SlRXRWNiaWhvOTlxZkNiS1ZEOXc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 por comunidades autónomas: mapa electoral del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdTAxQUk4N1pOY2dadHYyazlxTFpxTzJVVXBZUFNKaUdIcG5SclJOaFVJY01oakVGNUQtdlM1NW1YcHFpREhwaG9DcW4yOEhqTGU2T3BaV3czV1dOQVVLWlNCc3JsVGxTRDd6VENSOUpOYlItVWNhQ0h6SnZURnUtZzV3ZVl6V0hyeGl5emdNV0VucTRoTUtsTnd0aG1fcVRBaVVJZ1JRRWttcnd1VWlFdjRDbkJ4Vi15eFV4YUdXYjFXTEJoSmJmLWxTeXc2eTNCSHYzbVFIdGg?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales 2026: los votos que gana y pierde cada partido respecto a las elecciones de 2023",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSkxXY2hiRVI5RHlHNm1fT3ZuTGJTcllXQmNZeWpaTXN6UG4td3N2Y2VOdVdtOXZkMjd5N19fc3FsYzBSVGNJTUxzdnczOXEzdlV1UkRUcG1vWU5FcWJ4R1cza3FPMl9pUlhZN3JUa2pub18ydlFLRDFhMjU5U0FkVGpJRW5lS0ZwT080bXpPMTJKcTdYRUlBN296R1NlMWNtTnc2bGg5cTNxdEdLT212aTlBQ1I3eFFBQ0RWNWxReXpMWVJWZnJWVEJWS2NxalpJSFAtZDZ6WVZpZmhUU2c?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales 2026 por municipios: consulta el mapa y quién gana en cada localidad",
-   "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXUzMUdseExwQ3VEamtta3pma1hSSWNremtGbUg0Y1hXYmhPbjZNWHR0dXoyYVB5dnVuSGNWaURNZVU3ZHRMY3VQR01EM2pMQnRsdjRXV3lsR3QyYkVDTFYxbkhaclRaOHlZSjc0QkxBLVF1MW80RlYyWGVDRWFPTWVwQTFnenBsOWp3d3lHd0pqRWVSWFU1STA0Q1phcE5RLUFMWjVxdUtiTmM0MGJCcV81UGI0UkowNU5tQndIbF9HcF9lOGxyZ3pRWkU4YWNsd3VybG1YX3N0MklfWjlrSnpfU215UQ?oc=5",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-01T08:00:00.000Z"
-  },
-  {
-   "titulo": "Los datos y gráficos de las elecciones: PP y Vox alcanzan la mayoría absoluta y podrán formar gobierno",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM21LMDJGZEtvTmRaUzZYM01PVENrMHNnOFJWeU1EUGpvOUNkZ1NEMlhaUGNRYXFhVTlSOVduT1BaZk50dDZxOS1LZ25BazdFZHFCSmk0Sm1JUGJVY3ZGYktNZ2FOSjVoMFc0OEJ3dDNpM21XcWNBMFVYMkRjWkJkVWR6TldwM0o5?oc=5",
-   "fuente": "Agenda Pública",
-   "fecha": "2026-11-30T21:23:22.000Z"
   }
  ],
  "partidos": {
