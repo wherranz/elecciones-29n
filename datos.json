@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T02:48:31.777Z",
+ "actualizado": "2026-12-29T10:31:34.026Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -516,10 +516,64 @@
  ],
  "noticias": [
   {
+   "titulo": "El Tribunal Supremo rechaza repetir las elecciones en Melilla",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWJkZFdMcTFicWV6bTVRSDRaTVNlU1g0cVltUDRoWkJ1X1AtUFI3Nl81dUJvZXlWdU8zajVka3NxU2JUeGZDWUFSMkowYkQxeEFWTjM5WWZ2MkV4YjJhTjJNM1BCT0JTbzNWc05FTzF6VlZxUkxxU25IR2F6TG5YbnNxaGs0OFRocVRVSTVYZmlPMzhaMUllVXYxb0x6TV9qZWlQX0xnQnNXeGtTMGc?oc=5",
+   "fuente": "Euronews.com",
+   "fecha": "2026-12-29T10:23:52.000Z"
+  },
+  {
+   "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BYkVCdmxVWi1GRnBpU2hQbDN5N3NCeWFVbzJncTdFRl9jUFJBbjh1enBwdUF5N21mT1dHWFYxMGxUc2NGNkRrYVl5M0pfd1I1NkQ4U0RLOEM1VHdIMTNJRXIxcXJOc3Q3SjRmX3FucjFuZk1qczVFQ0d30gF6QVVfeXFMT0VhblNYTTc1a0pCNEpQdmRadGdZaV9KdWNnQmM1QnhscnpYaGljTGNTeG1qQmpLMmVKSHY0SkZZUTlFLUhVM1BmWk5wM0UzM1U3VHlSMFpDOFBIYzJXSFRVam1kZjl0Q244ejdfMUtTV3JhdVlWeVN3SHc?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-29T10:22:26.000Z"
+  },
+  {
+   "titulo": "El Supremo avala las elecciones generales en Melilla y rechaza repetirlas",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1FkblBaSE9FNUZ2RU0yZm55cFM4LVY4UnpQQjhvLWx6dFM4bVAxajZjM0hUbTRtV01zeTB1U1FDLUtSNG1uZTJrWWhkRFI5aDN4ME9sNHF1ZzBtV05MX3JXRm9DMzB5ZEpKQl85a21BZ255MFViYUZ2MUgxM092MmNDTmlRSHd4MWl3U1ZhdDNKRTM4X0FRZ2JEemZOUEpLWkRJVnhzNFpHaWpFTTRsdzgycDjSAboBQVVfeXFMT0xqWTk3ZlQzQWpQTnZnOFpyR3Z2bGpqdHp3eEpnU0JRUEg0dmNKTk9oNEJTMWlONm1yOGp2OG1qb3BmcW55eUlPS2tJYVZPck1KYXFfTlVxOWJ3RkJRV3JtQUozeEpsR242dDFsT1QzTVJpWkJCOFdNZ212ODg0R0w3Ty10TXpvaXVxS2RxUXZOY2Y0d1I4b2t0SW5DSnl2akxmT0lONkdTTWlvX3g1dzdSQ3B4Mmx4RVZB?oc=5",
+   "fuente": "El Debate",
+   "fecha": "2026-12-29T10:11:53.000Z"
+  },
+  {
+   "titulo": "El Supremo rechaza el recurso de Vox contra los resultados del 29N en Melilla y los declara válidos",
+   "enlace": "https://www.europapress.es/nacional/noticia-supremo-rechaza-recurso-vox-contra-resultados-29n-melilla-declara-validos-20261229110944.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T10:09:44.000Z"
+  },
+  {
+   "titulo": "El Supremo rechaza el recurso de Vox por el resultado en Melilla del 29-N",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaUMxZnhxVXJPRlU2SjMwMUhmUEVBNHFvRkZ0LU5DejA1U3dXT0lRcGR1eENqX1JRRmFxcXNMd0xLNXdJb0d6ZXkyVVF2S0lXUWMxNEs0SjdpbVdIUUwzUUxpZnY2SXVXTndmV0Ewemk0Rm85TmNBVXBrVUxPZTNrTGlyY1VOdWJSck02dUZ2NWZybXkwajJ6WVhEeFMyekM0TzlCWUE1NXNXalVVckEyV1d4dlFsOU1pQkpuSnFUNEs4SDd0ME9mVHI0bm9yOHUza1HSAeYBQVVfeXFMUEpXZWx0WV8zSGV3TjQyQXZPZzBNakpqejExMzFsTzdndFo4TnZZUG9jV2ZxaVktTUlwc3NjNzVtT25pM1JOSkdOTm1vdFFPeUNTbWszY1dJVE9Ib2tKQ0JheGhaTHVMdlZrVmFXSHVSMjlfeGJKMWd1SFk4aVJyX3NWTHMtSE5RRVozTVotcHJPU0J1WURySFlIMlZaUXE1bU5LaUx1NFkyQzZuSjZibWxlZjM1RWU5MThxT3FtWUFMektVbFQ3Z3ExYWJRTmRiaHM3M3NJSHB2eXRMb21kYU45ck5LT1E?oc=5",
+   "fuente": "EL PAÍS",
+   "fecha": "2026-12-29T10:09:10.000Z"
+  },
+  {
+   "titulo": "Colau ve difícil que Feijóo gobierne con estabilidad porque Vox \"marca el tono\" y le tiene \"atrapado\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-colau-ve-dificil-feijoo-gobierne-estabilidad-porque-vox-marca-tono-le-tiene-atrapado-20261229093823.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T08:38:23.000Z"
+  },
+  {
    "titulo": "Elecciones generales en España, en directo: última hora de la ronda de consultas del Rey y la investidura de Feijóo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzZvcjVqTWJXaHlqQVdaQ2JTYlNDZ09wc3daLUsxUjMzcnctRFZWT3prLW5mWloyaUJSLUZ2ckt5alMzS3c0c0twSG1ucmpUbTZwUkxjVHdudGNHQmNtaFZKYjRuM2U4SXU1QnlZRUptdkdzLVJTN3ZYckRDdy1uM0dvejNmdHpTdjJsa180WE5sYV94aHVKdkUxR05LOHc?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-28T22:49:00.000Z"
+   "fecha": "2026-12-29T07:38:00.000Z"
+  },
+  {
+   "titulo": "La cuenta atrás para formar el nuevo Gobierno en España: el Rey termina la primera ronda de las consultas para la investidura de Feijóo",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMnVqeU9FLXBIU3NWSUE3dmpzR2xUUzJSMzJlbTNocl9SeHA2c2pOdGc3czN5U0lVeDhOZjVmeFRFSVRDUE80NURhVDZ1c1h6RlY3SnE2TlB5dHFzZXBCOF9zYjdrRFlZSGVVYkhjQzJrcU1IYkJwcmZxbWtoNkwxaU9La3FCUVVOeXpfZ0RVQmZTdFZwd1RJYjhXdkMwaVRNcURqcWRwVTdQc3JzNy1odWV5alBTWkZ6QVk3SGdXd3MwX3M4SEpVeHNheldpblXSAdQBQVVfeXFMUDJpekhlbDRrMDg2MWYwSUFjRlY4X3l0T25uV2xEOTE1Y3E1a1dhcE00aThqUFlWaXJkcVBNVDZWQVJSdXpaQkRVUUhkcGRPVl9jUUJobmJmakl6ajI5SzJmTHc2T3dRbnVQOUpadXpEckl3anUtb0UtSGNHS1c4YlBrdFhFYmlBUVprcWViNjFEM0tsVmQtVmdQX0tVdXBJcHRuNzNUTlpRN3VvRWNwdEpJSWJjT2t2U1ZCdmFaeU9XSW5aYlRGV0duSV9rYkltOXhfbnQ?oc=5",
+   "fuente": "Business Insider España",
+   "fecha": "2026-12-29T07:36:48.000Z"
+  },
+  {
+   "titulo": "El apoyo sin fisuras al ataque a Cuba distancia a Abascal de sus socios de la ultraderecha europea",
+   "enlace": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html",
+   "fuente": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z"
+  },
+  {
+   "titulo": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
+   "enlace": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
+   "fuente": "El País",
+   "fecha": "2026-12-29T04:30:01.000Z"
   },
   {
    "titulo": "El rey cierra la ronda de consultas con Feijóo, Abascal y Armengol con la incógnita de la fecha de la investidura",
@@ -546,30 +600,6 @@
    "fecha": "2026-12-28T18:40:31.000Z"
   },
   {
-   "titulo": "Compromís desvela que el Rey entiende su petición de que no se revierta el uso de lenguas cooficiales en el Congreso",
-   "enlace": "https://www.europapress.es/nacional/noticia-compromis-desvela-rey-entiende-peticion-no-revierta-uso-lenguas-cooficiales-congreso-20261228184744.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T17:47:44.000Z"
-  },
-  {
-   "titulo": "Partidos minoritarios se quejan al Rey del recorte en la asignación a los grupos del Congreso que planean PP y Vox",
-   "enlace": "https://www.europapress.es/nacional/noticia-partidos-minoritarios-denuncian-rey-recorte-asignacion-grupos-congreso-planean-pp-vox-20261228182029.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T17:20:29.000Z"
-  },
-  {
-   "titulo": "Feijóo pide contención y respeto al derecho internacional en Cuba y espera \"máxima información\" del Gobierno de Sánchez",
-   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-pide-contencion-respeto-derecho-internacional-cuba-espera-maxima-informacion-gobierno-sanchez-20261228143838.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T13:38:38.000Z"
-  },
-  {
-   "titulo": "CC y Primero Canarias, abiertos a hablar con Feijóo, pero le exigen \"responsabilidad\" con la inmigración",
-   "enlace": "https://www.europapress.es/nacional/noticia-cc-municipalistas-abiertos-hablar-feijoo-le-exigen-responsabilidad-inmigracion-20261228142906.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T13:29:06.000Z"
-  },
-  {
    "titulo": "UPN traslada al Rey su apoyo a investir a Feijóo pero avisa que no es un \"cheque en blanco\" y pedirá cumplir lo pactado",
    "enlace": "https://www.europapress.es/nacional/noticia-upn-traslada-rey-apoyo-investir-feijoo-avisa-no-cheque-blanco-pedira-cumplir-pactado-20261228124020.html",
    "fuente": "Europa Press",
@@ -592,12 +622,6 @@
    "enlace": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-27T20:56:47.000Z"
-  },
-  {
-   "titulo": "La ronda de consultas de Felipe VI que puede poner fin a 15 años sin una investidura a la primera del ganador de las elecciones",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb3pKLVFycHNOSFZlYWM2QTVkMFE3RnFNN21zMGMtVkNOV01uSTRVd2R2eHNHbHY5V1htczE0ZENSblFoM2xzWHkwREtQRk9PbHEwZmtYTnlMcGVPdURkMFlUZDgtY0FsOUFHaHoxUnJqWkVCdnRsTTI1VWlnb01XaF9wQWlzNmYxZkxmeDBaSmV4NkotS1hEOXFTcDBpZ1VqZnRRMXhZQVJJNVJvZnhubzlVWWJqRGRkUXRGZEJPUVFtVXlTand2Y3ZfX2hVaXB1c0dsejE0Z3hoeW1ycFZhdFFlYmQxSWJGakFhNtIB8gFBVV95cUxNUy1xSGYwTDQ1UFIxdENzLWotb1RFU2pjclp1Zk1yMG5MTm9pSWJwSXBXdGNiZ1loMzEwaWZTVGxOUU1nS2V6VkpmN2ktVm5XNzNSYXdGQ2hIblBDRlVxYjU5eHc2WkJldzRmOXg5RTNOaEg4TDhBOXFieHdEaWZTR2ZybEJvWnZ1SkQ2aUtmVTZKZ09oUHFweDRLM1FkSFFyeXNUaFZWYWVnNmpQNmQ0SkhsLWJZQjdmWnRLc2RweVBva3BueGFlYWtrTzJXUFdkUnAtQ0hoVTNsRy01VEptWUM1NGhpNEVZOTVjNUpMLW1IUQ?oc=5",
-   "fuente": "Estrella Digital",
-   "fecha": "2026-12-27T19:46:51.000Z"
   },
   {
    "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
@@ -636,10 +660,10 @@
    "fecha": "2026-12-26T20:29:36.000Z"
   },
   {
-   "titulo": "El PSOE habría conseguido 167 escaños con el voto CERA: por qué dos simulaciones dan resultados tan distintos",
-   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFV5cm92QXB4aFI1NjRNamNJbGJsdUU0c2pJX0pDanVRLTV5Z3Fhcmg2c1VrS0pWZENFdEtoa2ZjRzYzN2l6dklwenF3cUFueW5Ma18yVGdYYmluQ1cxU1psMW5obi0tSFRqNDhPZWdNeE1vVXhhTW5ZSU9nSWpSZndHLUhtcWx6V2RwWUZ4b09sZUVnRUo1Ujh6Y1jSAaIBQVVfeXFMTllIcDZPdVZDaWExNmx3QUpiVUZFbW9MSXhMWFBtOGdDbDdKekxKRGlUSlhNcFhKSWJ2dy0xQ1oxUk5TNVdWNVBZRUN3X0xfS0Y3NHZ3d1hhV0pHS3RDNWF5cjlaY1NFRHRkVDhTd2tIWmVXU19ySUdoN2RZOWd5Q1ZJclhQMW56QWNkSndLWVdva3p2VWRRRURNc3Uza1ppMFBB?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-12T08:00:00.000Z"
+   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
+   "fuente": "El Periódico",
+   "fecha": "2026-12-22T19:04:58.000Z"
   },
   {
    "titulo": "Lolita Flores dice lo que muchos españoles piensan sobre la victoria de Feijóo en las elecciones: «España ha elegido y ha votado por el Partido Popular, que me parece muy bien»",
@@ -670,30 +694,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
    "fuente": "EpData",
    "fecha": "2026-12-07T08:00:00.000Z"
-  },
-  {
-   "titulo": "Cacería contra Pedro Sánchez",
-   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
-  },
-  {
-   "titulo": "Resultados de las elecciones generales en España, en directo: pactos, negociaciones del PP y Vox hoy y últi...",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHNuQjZqTG9KdGxQbmlJdlFCN3dOUWhiZWxWbkVyazlYSF92Vl9TSzB5QTFTMEhZWFVHWHZjN2tNWlNqLTMzU1Z4U2JERXd1MXFqNmlLeEJzTmg2S0NnR2V6dkctS19jcWhrVmQ0cTlkazVJZnpTeEM1QVVLRFdjV3dCek8yRTQxaFEweEVCQXRBUEtCN3pMV24wdnlsT0huLVNicEFFTFDSAa4BQVVfeXFMUDhzUUt2WkhDem5nVHlsNUtCX3NWdUkyWEJmYmJpblh0Z0NrZ1RnSkEtcU1HdzVVdDM0S1dKVXp0bzEwREgxeHNyc0ZuU0pVaEJicjB0aC16c3FONGk3MHJCQlc0X2JFSHpReU9jZ1NQa3VxMDZtb1ZvcmZXWi1haUFWbldSNjZNQWppRi1mX2k0UkN4cDIyb0QzaU14RmlzUm1HbHhGY2x0NU1zbkJB?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Comienza el recuento del voto CERA: en qué provincias pueden cambiar los escaños",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ00weVF1OXlUS2RYVEVkUnlfVkFnbHkzUWVWaUpya2N1a1BzLWxsczZ1WWxxcFJpMndjcVNaSkVFZGRkbWZvaDdrM1ByY01xMERIYkkxWnhQamFFVTlpaEp6QTVZTmpDaUJpbTNGQzJjRmYzVXpxMUdnT0VoVUZZNEw1dzBDMkFUTXNKalBtc1VoVFB6bnI1ZC1WdmNEVXZHX21GV2tWbk5vZw?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-04T08:00:00.000Z"
-  },
-  {
-   "titulo": "Arranca el recuento de los votos CERA: estas son las provincias en las que puede cambiar el último escaño",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQWNrNk9taWpzTG4tT1dsRzEwYXdaS3NnaTdEXy1WMmJnV2pRd3NSLVE3RTM4MGFLMlh1S05hVlVsV0hCM1RqeWREbE5JbUVYN2JLVldUYWhuOFdNeUQyVS1iQ28wdEg0ZUNDWnA0aVJreWlOdldaQmlUeWVqZ25naGVBb2xpQzB6aUxjYWRvNHlhbDNWTWhma2FVTG5nTS1ERmVEUjJXeXVTMmRaYkNSM3YtMVRLUzQ5UlYxM25mVHdnZnlLSlI5WXdNUWpJTW1iNHB6a21zaHFCcjYyMHdjQmZMaEFqcHllaFhaTE9NNnhtbHg1QmJLaUpZNUZTQdIB_gFBVV95cUxPY2M1Mzc1OF9oNUJxc0JxcUxYT2tTWjRVU014V050dktEN2EwTWprNzFLN1FoZDhPYXlFZDJvVmN5Y2l6RFR6RVg3T2lpYWJGeEM3aVd1OEtuUzdVRkcwZHBHdWhMbVJWRDRDaUNleWhWd2NHTTd5T3p5dHpvSDNDcGlRbG50cHBmSjM5b1BydkRYSWNtNW81c254a2VObVVzeVB3Tzg5MzlZUDNPU0dxN1dNV05SaWRyWEh1VTA0aTVvM1lySU4xd1pnVlNDQTlmd3F3enJfTFFOaEwxd3RuVUU1M0p4cEIwQkJia0ZydmtPUzhldTY0QVZSR056dw?oc=5",
-   "fuente": "Onda Cero",
-   "fecha": "2026-12-04T08:00:00.000Z"
   }
  ],
  "partidos": {
