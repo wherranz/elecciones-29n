@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:31:34.026Z",
+ "actualizado": "2026-12-29T18:34:57.424Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -516,46 +516,136 @@
  ],
  "noticias": [
   {
+   "titulo": "Elecciones generales en España, en directo: última hora de la ronda de consultas del Rey y la investidura de Feijóo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzZvcjVqTWJXaHlqQVdaQ2JTYlNDZ09wc3daLUsxUjMzcnctRFZWT3prLW5mWloyaUJSLUZ2ckt5alMzS3c0c0twSG1ucmpUbTZwUkxjVHdudGNHQmNtaFZKYjRuM2U4SXU1QnlZRUptdkdzLVJTN3ZYckRDdy1uM0dvejNmdHpTdjJsa180WE5sYV94aHVKdkUxR05LOHc?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-29T18:02:50.000Z"
+  },
+  {
+   "titulo": "El PSOE prevé que sea Patxi López quien interrogue a Feijóo en las sesiones de control del Congreso",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-preve-sea-patxi-lopez-quien-interrogue-feijoo-sesiones-control-congreso-20261229185422.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T17:54:22.000Z"
+  },
+  {
+   "titulo": "Álvarez de Toledo convoca el debate de investidura de Feijóo para el 12 y 13 de enero",
+   "enlace": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T16:04:31.000Z"
+  },
+  {
+   "titulo": "PP y Vox chocan respecto a la relación con EEUU tras el ataque a Cuba, que pone a prueba la política exterior de Feijóo",
+   "enlace": "https://www.europapress.es/nacional/noticia-pp-vox-chocan-respecto-relacion-eeuu-ataque-cuba-pone-prueba-politica-exterior-feijoo-20261229162947.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T15:29:47.000Z"
+  },
+  {
+   "titulo": "Feijóo trabaja para \"tener un Gobierno de coalición\" y dice que la negociación con Vox \"progresa adecuadamente\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-feijoo-dice-trabaja-tener-gobierno-coalicion-negociacion-vox-progresa-adecuadamente-20261229152657.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T14:26:57.000Z"
+  },
+  {
+   "titulo": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
+   "enlace": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-29T14:19:25.000Z"
+  },
+  {
+   "titulo": "El Rey designa a Feijóo como candidato a la investidura",
+   "enlace": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+   "fuente": "El País",
+   "fecha": "2026-12-29T13:44:01.000Z"
+  },
+  {
+   "titulo": "El Rey propone a Feijóo que se someta al debate de investidura para ser designado presidente del Gobierno",
+   "enlace": "https://www.europapress.es/nacional/noticia-rey-propone-feijoo-candidato-investidura-ser-designado-presidente-gobierno-20261229143515.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T13:35:15.000Z"
+  },
+  {
+   "titulo": "El PSOE confía en poder \"negociar\" con el PP para frenar el recorte de la asignación a los grupos pequeños del Congreso",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-confia-poder-negociar-pp-frenar-recorte-asignacion-grupos-pequenos-congreso-20261229142806.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T13:28:06.000Z"
+  },
+  {
+   "titulo": "El Supremo avala las elecciones generales en Melilla y rechaza repetirlas como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnR1MnJfTG1RaW14cGZnVjBMaERPTGFrdzY3NUlXRHZvcUpJRmdHZXJIcjEwVi1wSDBIbFVmM1F0R214V21LWWVFeFZwNVVmWHdJSThhMjRWZ1hxUWdQbV9jUGdYTG9hMG9iVGROcERvTEl3allQWl9jTXR1bUd0WkhxUVNTRW5FYzAzX2p4eTVfX0ZMZVVCcnUzQjM5REJoYTd4aVJ4Y2s2TTFfckRObF85ZC1Vd29aSU1HSk11czI?oc=5",
+   "fuente": "ORAIN",
+   "fecha": "2026-12-29T13:22:03.000Z"
+  },
+  {
+   "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BYkVCdmxVWi1GRnBpU2hQbDN5N3NCeWFVbzJncTdFRl9jUFJBbjh1enBwdUF5N21mT1dHWFYxMGxUc2NGNkRrYVl5M0pfd1I1NkQ4U0RLOEM1VHdIMTNJRXIxcXJOc3Q3SjRmX3FucjFuZk1qczVFQ0d30gF6QVVfeXFMT0VhblNYTTc1a0pCNEpQdmRadGdZaV9KdWNnQmM1QnhscnpYaGljTGNTeG1qQmpLMmVKSHY0SkZZUTlFLUhVM1BmWk5wM0UzM1U3VHlSMFpDOFBIYzJXSFRVam1kZjl0Q244ejdfMUtTV3JhdVlWeVN3SHc?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-29T13:14:33.000Z"
+  },
+  {
+   "titulo": "El Supremo rechaza el recurso de Vox contra los resultados del 29N en Melilla y los declara válidos",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVWRxdTlPZjVTWEJERjhEdVpkTlRPSk9kTFdadXRHMm1ZQVVhdTRneDd0NXk0cjNwUDFVTk9rVk9sT3VZR3JNUWJpbzRSUkplRm9qWC1sek1hRmlWUGZkWERzYzhTcndCYWU5NzVRMUY2QWdwV0tSbV8zdkk3ckdHeEpJbjdweFFNeWZ5YUgyaTRGNzBqM1h0ODBXWkNPQWpHYk1XdUJPeUVfcU8tSGJxT2I2eDRObUczUUtlNlBZa2c2d0xlWWRuckRZOGtLd0hyVXhmZDYxek1XX0Vv0gHcAUFVX3lxTFBIVmhad3U0bVozWk55RmZtSjBydHhnUzJxLVBqYUZxN0tTS0dBNXUzMDI0MXM3azRvSWJSU2FPR2ZmWE5jcC1Wa1FxSXNicEdWRkpmUDBBWHR6N0VSekZsVEk4ckZqWUJWTlNuWGJYZ3BaR2FxLTJYN0t6ZkxWVHNiMHFxREhCQTdQMEE3NmlQOE1wa09fd2ZDeWNZVHZvdmtYa2JrdW1XOEZpSHIzWUhqTVJfZDRTMmk4ZTdxMWc3aGdsQkRNN3h1YlhvVUNXWjNCT3l5SHp6YkJteU4?oc=5",
+   "fuente": "Onda Cero",
+   "fecha": "2026-12-29T11:45:00.000Z"
+  },
+  {
+   "titulo": "El Tribunal Supremo avala las elecciones generales en Melilla y rechaza repetirlas como pedía Vox - EFE",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaUgyWURnX05RQ2RTeUJvV3FjNkZDUTNXRGcwU0pGYTJHT1JIYVNDczBTa3cyVlVfeEdpaUV4eGN1ZDY0Z0V1Rm1CN09ObUdueDNvLUNHdWZiTnBfcUZJMUdRcFBjb25IUlJDWmFFWGVxSkdRTEQ2TFJHbkpoS0NKZFFobXFVdDRkZHMwYmR3bw?oc=5",
+   "fuente": "Agencia de noticias",
+   "fecha": "2026-12-29T11:41:04.000Z"
+  },
+  {
+   "titulo": "Abascal confirma al Rey su apoyo a Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+   "enlace": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-29T11:25:25.000Z"
+  },
+  {
+   "titulo": "Abascal confirma que apoyará a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza en la investidura\"",
+   "enlace": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-29T11:13:30.000Z"
+  },
+  {
+   "titulo": "El Supremo rechaza repetir las elecciones en Melilla, como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaWlaQm9mSERGcjdUT0M1eEVnQ2pycXR4TmNQeHQ1bV9QOEVwckFvRGtZZzVWbzA2REFxaG5QRHVPUEJ3YjY2SmpUbm1qWUduc0Q5alRIZ2VibklSSVZtWHN3NnJHbFNtSEszWVUwTk9LSEpVa2JTbko1c21xa2xHMXp1bTN2bzVSeURJMWZBZEdsd1FqdG5WcHZHT0RxRHp5V1NkUE9WbzFvSjJsQ2l6eUtyVDNNZVNXVTZTRHA2RFQ4NlJhbXNtcnRzODdhYWN60gHQAUFVX3lxTE5GanJLc3ZrZ1VUSndVazk5NjBYQUhUX2hWZXJsOENidlFWMUczYlhVSjg0SllEaXZCbExHaVRqSUlhel9YTHY3QV90QnlLQnBNTWFIaU5TWHk5R0pJdThfZDRZSldUQjZXSzY2eTVYMURSVDdDdmJRLWxkTS1VaXVGcUE1Zzl6NFdWTGFoYUczLXlwT2s0Q2s3S0RQTTBSR3JMaTVfQmlHTy1aTUNaejlhZ195cTZ6Y1BPSFlZLVBXLThqS2JjWmZONDBvV2RnOWE?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-29T10:40:02.000Z"
+  },
+  {
+   "titulo": "El Supremo tumba el recurso de Vox para repetir las elecciones en Melilla y declara válidos los resultados ...",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHNSWFVFZU9RY3lXYTFZMHY5RUVLaVA2VDVldkU1MlJ2QWdNaURhanEzWmZkVF9DTUhEclprSHJfOHJhS05oemJUQ003VTc1TW55OGVCcFRLd19DTFZvQnc0NkRQWXhyc19aRi0zYjViTkJJV0hpanZxbEpTb1NQT0J5dlZ1UDFGcU9wM3ZILS1Sdm0wSGZDWkRWVUg3MXN6NEhrQXZtMnoybXhSY08xMlZwZ3pVeGx6MTFINWhXVWpvdDTSAcgBQVVfeXFMUFZmeHAtWFY3d2s4bmRsLUx5dkpOTVM4NkdNd2tFTjBEdjh6cVhsaGpFRGZ4YmxDczNVeEZzMklYZk9LSTZqXzBHVlBrejZpd1BpR0l0UHh4bGNRTmJxWnhIZjhDTXNIdUZNSXg3eUJHZm5aazdsLXViT0lTRVFJZTRSQmtKU1VGekxhU1ZWYlJPZklUcENHOEtSa0MxUDJrc1RGNXZRaEhRajZKdnBiNVR3aTh6Q0E4UFlsb1p3WkpDQkUyYW5aQXA?oc=5",
+   "fuente": "OkDiario",
+   "fecha": "2026-12-29T10:37:46.000Z"
+  },
+  {
+   "titulo": "🗳️ Aragón estrenó el calendario electoral en 2026 con la convocatoria de elecciones autonómicas. Así ha quedado el mapa político tras los comicios autonómicos y nacionales en España 📊 #Política #Elecciones #Aragón",
+   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93cVJWNzhyLVZqTmJNRUludFRnNFN4MWFXYUZqN3ZYMnJ0anZ1T2RPb0hfRjFaZi1zU3ZnaUhUNGxHRWMyTGdhOWVmeVFwWXFjcUpuMV9n?oc=5",
+   "fuente": "Instagram",
+   "fecha": "2026-12-29T10:33:52.000Z"
+  },
+  {
+   "titulo": "El Supremo avala la votación de las elecciones generales en Melilla tras rechazar el recurso de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbnNRWTVTU2s2MXlKSloyWXc0N2J6cTZzUkFBeEpYTHM3VDRlVGRwN0pNTC03U0U2dzA4LU14WXNMUGZYU2FsX3NrczJZTWt5TkxUSFVIN1RlVmRhYkhnOHJ1ZE5JSGJkWkFfcWZCVlBGZzByV2xnYXBYVlZVQmpqNzFqaldma0szVW5BckN0SUNMcHpwT0docTJUbGxrSDlDUWdyYnlwTUFBVmFkQTlkX3dWQ3FhN2M5YVQxdWZOSmJ0WU1tVmpQSTZfM193bFBPX1l0RThhUnfSAd4BQVVfeXFMUDJGSUFKcmxuU1pwX2l6QXlhNnc3NzZFdlFBemtHc0UzM3dxb3VreXVWU2pjV05pSGhfekJ6U0I1ZDVOeU01MzFPV2tTczgzWkVwZi1GQkVzRUtuQ1pzbkotUlRjQmZJV1F3eTN5TUpwVDdWSVpNZldVeC1rNGVSWWxYUGdNbmZDemdMQ2hCc3JyNkJEcDNjMGR5RW5uRmVBYW5MUUw1YXlYTnVKdEJrV3RIbEhvWjRTbE9SS2FScFVSZUp1NE5EaUNEVFJYWDFWb0gwaUt3TWtlMTVMcG13?oc=5",
+   "fuente": "Vozpopuli",
+   "fecha": "2026-12-29T10:28:40.000Z"
+  },
+  {
+   "titulo": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-12-29T10:25:29.000Z"
+  },
+  {
    "titulo": "El Tribunal Supremo rechaza repetir las elecciones en Melilla",
    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWJkZFdMcTFicWV6bTVRSDRaTVNlU1g0cVltUDRoWkJ1X1AtUFI3Nl81dUJvZXlWdU8zajVka3NxU2JUeGZDWUFSMkowYkQxeEFWTjM5WWZ2MkV4YjJhTjJNM1BCT0JTbzNWc05FTzF6VlZxUkxxU25IR2F6TG5YbnNxaGs0OFRocVRVSTVYZmlPMzhaMUllVXYxb0x6TV9qZWlQX0xnQnNXeGtTMGc?oc=5",
    "fuente": "Euronews.com",
    "fecha": "2026-12-29T10:23:52.000Z"
   },
   {
-   "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BYkVCdmxVWi1GRnBpU2hQbDN5N3NCeWFVbzJncTdFRl9jUFJBbjh1enBwdUF5N21mT1dHWFYxMGxUc2NGNkRrYVl5M0pfd1I1NkQ4U0RLOEM1VHdIMTNJRXIxcXJOc3Q3SjRmX3FucjFuZk1qczVFQ0d30gF6QVVfeXFMT0VhblNYTTc1a0pCNEpQdmRadGdZaV9KdWNnQmM1QnhscnpYaGljTGNTeG1qQmpLMmVKSHY0SkZZUTlFLUhVM1BmWk5wM0UzM1U3VHlSMFpDOFBIYzJXSFRVam1kZjl0Q244ejdfMUtTV3JhdVlWeVN3SHc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-29T10:22:26.000Z"
-  },
-  {
-   "titulo": "El Supremo avala las elecciones generales en Melilla y rechaza repetirlas",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1FkblBaSE9FNUZ2RU0yZm55cFM4LVY4UnpQQjhvLWx6dFM4bVAxajZjM0hUbTRtV01zeTB1U1FDLUtSNG1uZTJrWWhkRFI5aDN4ME9sNHF1ZzBtV05MX3JXRm9DMzB5ZEpKQl85a21BZ255MFViYUZ2MUgxM092MmNDTmlRSHd4MWl3U1ZhdDNKRTM4X0FRZ2JEemZOUEpLWkRJVnhzNFpHaWpFTTRsdzgycDjSAboBQVVfeXFMT0xqWTk3ZlQzQWpQTnZnOFpyR3Z2bGpqdHp3eEpnU0JRUEg0dmNKTk9oNEJTMWlONm1yOGp2OG1qb3BmcW55eUlPS2tJYVZPck1KYXFfTlVxOWJ3RkJRV3JtQUozeEpsR242dDFsT1QzTVJpWkJCOFdNZ212ODg0R0w3Ty10TXpvaXVxS2RxUXZOY2Y0d1I4b2t0SW5DSnl2akxmT0lONkdTTWlvX3g1dzdSQ3B4Mmx4RVZB?oc=5",
-   "fuente": "El Debate",
-   "fecha": "2026-12-29T10:11:53.000Z"
-  },
-  {
-   "titulo": "El Supremo rechaza el recurso de Vox contra los resultados del 29N en Melilla y los declara válidos",
-   "enlace": "https://www.europapress.es/nacional/noticia-supremo-rechaza-recurso-vox-contra-resultados-29n-melilla-declara-validos-20261229110944.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T10:09:44.000Z"
-  },
-  {
-   "titulo": "El Supremo rechaza el recurso de Vox por el resultado en Melilla del 29-N",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaUMxZnhxVXJPRlU2SjMwMUhmUEVBNHFvRkZ0LU5DejA1U3dXT0lRcGR1eENqX1JRRmFxcXNMd0xLNXdJb0d6ZXkyVVF2S0lXUWMxNEs0SjdpbVdIUUwzUUxpZnY2SXVXTndmV0Ewemk0Rm85TmNBVXBrVUxPZTNrTGlyY1VOdWJSck02dUZ2NWZybXkwajJ6WVhEeFMyekM0TzlCWUE1NXNXalVVckEyV1d4dlFsOU1pQkpuSnFUNEs4SDd0ME9mVHI0bm9yOHUza1HSAeYBQVVfeXFMUEpXZWx0WV8zSGV3TjQyQXZPZzBNakpqejExMzFsTzdndFo4TnZZUG9jV2ZxaVktTUlwc3NjNzVtT25pM1JOSkdOTm1vdFFPeUNTbWszY1dJVE9Ib2tKQ0JheGhaTHVMdlZrVmFXSHVSMjlfeGJKMWd1SFk4aVJyX3NWTHMtSE5RRVozTVotcHJPU0J1WURySFlIMlZaUXE1bU5LaUx1NFkyQzZuSjZibWxlZjM1RWU5MThxT3FtWUFMektVbFQ3Z3ExYWJRTmRiaHM3M3NJSHB2eXRMb21kYU45ck5LT1E?oc=5",
-   "fuente": "EL PAÍS",
+   "titulo": "El Supremo rechaza el recurso de Vox y valida la victoria del PSOE en Melilla el 29-N",
+   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-29/el-supremo-rechaza-el-recurso-de-vox-por-el-resultado-en-melilla-del-29-n.html",
+   "fuente": "El País",
    "fecha": "2026-12-29T10:09:10.000Z"
-  },
-  {
-   "titulo": "Colau ve difícil que Feijóo gobierne con estabilidad porque Vox \"marca el tono\" y le tiene \"atrapado\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-colau-ve-dificil-feijoo-gobierne-estabilidad-porque-vox-marca-tono-le-tiene-atrapado-20261229093823.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-29T08:38:23.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España, en directo: última hora de la ronda de consultas del Rey y la investidura de Feijóo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzZvcjVqTWJXaHlqQVdaQ2JTYlNDZ09wc3daLUsxUjMzcnctRFZWT3prLW5mWloyaUJSLUZ2ckt5alMzS3c0c0twSG1ucmpUbTZwUkxjVHdudGNHQmNtaFZKYjRuM2U4SXU1QnlZRUptdkdzLVJTN3ZYckRDdy1uM0dvejNmdHpTdjJsa180WE5sYV94aHVKdkUxR05LOHc?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-29T07:38:00.000Z"
   },
   {
    "titulo": "La cuenta atrás para formar el nuevo Gobierno en España: el Rey termina la primera ronda de las consultas para la investidura de Feijóo",
@@ -570,12 +660,6 @@
    "fecha": "2026-12-29T04:30:01.000Z"
   },
   {
-   "titulo": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
-   "enlace": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
-   "fuente": "El País",
-   "fecha": "2026-12-29T04:30:01.000Z"
-  },
-  {
    "titulo": "El rey cierra la ronda de consultas con Feijóo, Abascal y Armengol con la incógnita de la fecha de la investidura",
    "enlace": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
    "fuente": "elDiario.es",
@@ -586,24 +670,6 @@
    "enlace": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-28T21:02:05.000Z"
-  },
-  {
-   "titulo": "El Rey cierra este martes las consultas para la investidura con Feijóo, al que se prevé que designe como candidato",
-   "enlace": "https://www.europapress.es/nacional/noticia-rey-cierra-martes-consultas-investidura-feijoo-preve-designe-candidato-20261228204204.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T19:42:04.000Z"
-  },
-  {
-   "titulo": "Un mes de las elecciones generales y pocas respuestas sobre si el PP de La Rioja estaría dispuesto a pactar con Vox. La Rioja en un minuto.",
-   "enlace": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yaTRFRVdQdUlxZUEyeW9OVk4xVzlScXp5RlB2OVp4c0pMYWY1NXFSQ2t3cHFkb0VZczRpd0pBVG92MzJxNXFVVVR0TmYtVXQwcTJEcg?oc=5",
-   "fuente": "Cadena SER",
-   "fecha": "2026-12-28T18:40:31.000Z"
-  },
-  {
-   "titulo": "UPN traslada al Rey su apoyo a investir a Feijóo pero avisa que no es un \"cheque en blanco\" y pedirá cumplir lo pactado",
-   "enlace": "https://www.europapress.es/nacional/noticia-upn-traslada-rey-apoyo-investir-feijoo-avisa-no-cheque-blanco-pedira-cumplir-pactado-20261228124020.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T11:40:20.000Z"
   },
   {
    "titulo": "En qué consiste el plan de PP y Vox para recortar subvenciones y ahogar a los grupos pequeños en el Congreso",
@@ -628,72 +694,6 @@
    "enlace": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-27T12:21:56.000Z"
-  },
-  {
-   "titulo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
-   "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb2lHUVVSb0NGbDl1MS00U3B2U241MnJfcklhMFdudXVCNXZVN3dJSnJ6RVhXUGprVGh4SG9XSHFaQjBMbXBpbHJxT1d0Z24tN2s3UFVrZXV6T3I0V2UxQzhyTTVHVUxpaTF6Q2dqbUN5NVZSNGtvN0FlT3NqMmdERVhXYVg5d0Q1dDdrV0p3TlE4MVNYMVJYYjhITUhtTmdsOUp2RHR4MW5ZVTV3MVdQQzV6NldTZHFTS3I4YkpSaURpZVdqTWpaWmNTMVJEVDlBbm43TnBsdUF6dmlHR2lLN2hXSkbSAfgBQVVfeXFMUDNfUVRtLVdwOWJIMEU1V21OdFNLM3d3dkloWC1JN1VJS1Z4alFFdi1zeGxnU0E1M0JCUXNHaVpDcVlBN3FIbmtQbmwxcV85UVozRkhLRnRfdzIxR0wtMUNnc2lpaHVJNnN6Vkx1aDhWX1FyTS1XNmpFaHFoV3M1LWtwOW1BbjQ2dE1ZT20zN1dzbXJhd1gxSzlLbjE0Q3FycDVxV3BXTzJTWjROWjNuelhJdXRTdUtyMWdfLVlJUnlsM1ozUEVTM3J1MlBXR1FtM0ZzX3dwSlg5NG9YR1NBSXpGcnJkQzdKaDMzMFJLZmpXQS1IbGF1VTQ?oc=5",
-   "fuente": "EL PAÍS",
-   "fecha": "2026-12-27T11:41:58.000Z"
-  },
-  {
-   "titulo": "De Gaza a China, pasando por Marruecos: Feijóo se enfrenta a una cascada de frentes internacionales",
-   "enlace": "https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html",
-   "fuente": "El País",
-   "fecha": "2026-12-27T04:30:01.000Z"
-  },
-  {
-   "titulo": "El PSOE aparca en Navidad el debate sobre la fecha de la sucesión de Sánchez",
-   "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-27/el-psoe-enfria-en-navidad-el-debate-sobre-la-fecha-de-la-sucesion-de-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-27T04:30:01.000Z"
-  },
-  {
-   "titulo": "Los movimientos de las izquierdas en Catalunya: del frente imposible a la necesidad de acuerdos ante Feijóo",
-   "enlace": "https://www.eldiario.es/catalunya/movimientos-izquierdas-catalunya-frente-imposible-necesidad-acuerdos-feijoo_1_13757608.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-26T20:29:37.000Z"
-  },
-  {
-   "titulo": "Mordaza, secretos oficiales, nacionalidad para los saharauis o tabaco: las reformas que decaen con el nuevo Congreso",
-   "enlace": "https://www.eldiario.es/politica/mordaza-secretos-oficiales-nacionalidad-saharauis-tabaco-reformas-decaen-nuevo-congreso_1_13757923.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-26T20:29:36.000Z"
-  },
-  {
-   "titulo": "Última hora del pacto PP-Vox y la constitución de las Cortes, en directo: negociaciones entre Feijóo y Abascal y la diputación permanente",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2pNQWo3empSbnNjVjk1WUEyalRzZnhLV21JYS1kOUxmN1dRMEYteEhOV0VPZW5XN29uVVhzRGV2bkdEOHBEYkV3NmNfaGFmNmpQdWY3RS1ySlBqZTNNXzBLamhuX2JoWjg3R29LX3prTXdLc3hrTVNVSXRVXzZmTFN1aXFxU1k5aTBQMjkwZDFHMlVNUU81SFJBZXpwQWvSAZ8BQVVfeXFMTmZtSTV2UHBrV3YtQ0Y1ZlZRUklaZlhRTlRZekN0R1NRNUFoUGxRNVgzWVdDejlYUWRXZW1ZRWJRdGpPS1Nvem4xTGN0N2VvcnJLR19IZUF6a0xnWEljaHZnUGRpZ0llYXhqN2Q5eUdoZ0JDZm9OOXQ5Z2NxRmlKaUVXR1duRmFPME10UWlLdnB4SERyZThiSy1HR21WUmNz?oc=5",
-   "fuente": "El Periódico",
-   "fecha": "2026-12-22T19:04:58.000Z"
-  },
-  {
-   "titulo": "Lolita Flores dice lo que muchos españoles piensan sobre la victoria de Feijóo en las elecciones: «España ha elegido y ha votado por el Partido Popular, que me parece muy bien»",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGJjdzBPS3RTb2dhRXVyTThTNnE4MklieUFmd0N3TjhnQWZUMk1ramxib28xaXBIMHNvSENhc2FYekdDVzZfSmdOLVRlYmtfX1dEN1F6SzE3THFqMDdQSXN6VXZtUGRmd0g4OFRBeThjRXFyaVp4MVlyS21TdzdtTFJXNnMxblNMYnlXTW1iSmJYTENZbVM2czRkVDh4WDJNSkZOUUhSUTZaWVVuaHFrT3E3bEQ0eTNvRGfSAb8BQVVfeXFMTzh2N2J1SEk5ZGJVRmE1QlI4cERybHZvZlBaOERqLXZFVDhMWHNzVXQzVGNQNDFCeC1qb0Z2SHlYREFyMEw5TlNabHVmd3l2dUdiVEh4SnNEdkZuaGVWZmowdUxfRTlvU0pRb1RwTWp4REgtZkR0VW05SEdHTjFiUHQtaklhWkNNY21LZ2FyOEM1ODdhZE5ZYmVyeWRzdEl0bzBGQXUzQ3lxb05vNDR1SHhVM2JSeVpUUW16elBRR1U?oc=5",
-   "fuente": "ABC",
-   "fecha": "2026-12-11T08:00:00.000Z"
-  },
-  {
-   "titulo": "Pedro Sánchez y Feijóo se reunirán el próximo lunes para abordar el traspaso de poderes",
-   "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSlRzQnloYzRtT1BPd0plTEVveE9xa2c2WmhRXzFYWTVqS3ZPVm02Nkh5cG1oYVhUckxLOUZES3V3LTFwVXFiU2xLY3Y5amdJR3FDOVdLMzdzSEZZMXNja1ZzUl82Q2V5X1JRa0FFS2RTVmdZS3NHWHZZMjRBdVFPOEZVTmVFcjlIV0VKdXFleElUZVF6QW1Fa0V6c3lLUlhzb290UEZlRE9PYnBsTGt0MWF3SEg1RkRHV2dOWWFMWGlIcnFCRVBQV1NoQWoxdUY4c0JiUS04Wld5RVFBUjA1d1NCeHFUOXFNXzU0U0N5TXJfWHFJSzd4NnpMU3R2N3RfOGExcWNEWlpFdUhXM1JDVXNHZVdtMEhhWlRzOWRiMFk1RHRQdEJxLUZvSUbSAawCQVVfeXFMT1huMnFLQ2pqU1BDdEpic2M1WUpVQV9IcXlMUFg5LW4zaXh0UWJCN3lNWEZFbG9HTjRlV2d1X0o2ZGJuVkRNYlBMMHdvcFNjWWc2QjMxVkdlbU1PUWdNWi12N0s0TkFhVlZreHJINVYzbzl6ZDZCZGJqeVlHa2d6MFUwM1YydzVrVjFaR2J2MVpPRzdCMG9TQV9UWTRWbkx3ZW1FRS1WV1VnY2FGLWFoNkJYMWlBclNMeUZxbkVoTTQxN1hsQnQweTI3QVNZZ3FQeHJ5VFA5QXl0Vk1pdk9tQjR0MnZpQjZWVElCanFHTTA0eGhURzFURDF6YVVMWVJoS1JncFpCWV9IOFRRTF8zWDF0UjFNekRIWlJiYkVvX2lGVDI2OFV2cEZ5S3p0?oc=5",
-   "fuente": "Antena 3 Noticias",
-   "fecha": "2026-12-09T08:00:00.000Z"
-  },
-  {
-   "titulo": "Pedro Pascal habla del resultado de las elecciones generales en España: \"Me duele\"",
-   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEZ5SVhXWW1xT1Q0UmJlSTBXVFFTMHpvUWZoeUhPcnB1MC1PbXhGTTVHN0FLQXAxV0xzUGdxdVJ5MnE2N25QVkpJaHlMTjV1X1diVXRaRjZHZV9UNndtR3ltSWRXWEdCOURrWUlDTTRMa1Y0bHZYVHRPNkJSeXJ3WlM2dW1hclNDaURpYkJ5ZUs5WWdjdHVyZC05dXFJeE95RUxTeWtTR2w?oc=5",
-   "fuente": "ELLE",
-   "fecha": "2026-12-08T08:00:00.000Z"
-  },
-  {
-   "titulo": "España con y sin voto CERA: el radar DEMÓCRATA de las elecciones generales del 29N",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2FTMTVuZTkyS3hMbm05UFRSaldmcTZQakNwUXZwZ1UtNk5HanFqQVRvNk1jbDJSUUNrbjh2SWtwb1NaamVKSXBuWDVWNWp1VHlmV2VBV1VQVjNNX2N5dzhUTkpLSkQzaW12dWdwWk5Zbzc3bFJlVzRTTkl4LUFwdE9FZ3NFeERuTTNwSk00aGlHUFA4cXY2VUNNTlU1UdIBowFBVV95cUxNMTYtakRSZ2NNNUZTTXNXdkhRbzdTWTdNTUUyQm51bWFQdWFLaG01WUc3ZGJpT3BzOGpOOGlkOFI5RTAydUk2Qnl4clU1QmE3T01wNEk2bkdBY2twWFlxQjItUHVwckpwNDYtQ2NrZWNkTlpLN2RiQnhMSmdnSlBBYl9ON01BcUFsZmpQMm9qWFprc082Y3YyZkxYOTNaeFBXZERj?oc=5",
-   "fuente": "Demócrata",
-   "fecha": "2026-12-08T08:00:00.000Z"
-  },
-  {
-   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
-   "fuente": "EpData",
-   "fecha": "2026-12-07T08:00:00.000Z"
   }
  ],
  "partidos": {
