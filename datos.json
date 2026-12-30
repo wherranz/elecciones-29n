@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T15:27:15.827Z",
+ "actualizado": "2026-12-30T21:36:41.020Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -516,6 +516,30 @@
  ],
  "noticias": [
   {
+   "titulo": "Armengol citará a los líderes territoriales del PSOE para cerrar el calendario orgánico en cuanto Feijóo sea presidente",
+   "enlace": "https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-30T20:53:18.000Z"
+  },
+  {
+   "titulo": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más",
+   "enlace": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-30T20:53:17.000Z"
+  },
+  {
+   "titulo": "De la investidura de Feijóo a las elecciones de mayo: las fechas que marcarán la agenda política de España en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSV8yWUE4eTZJSEhiSjd0UHJJdzdiYm9EOGNqenJfOXR1UTkyaHNqSTVqU1NvSEtES21ncHFLNG1Od0duNzAxdHlkNVhYRVc5N0dWZ3BuOERQaWRUdlpNV2pDYWVDVU9pdjlxREhHQ2RBVHo4eTZEdWZFSG50NXRmUnRMY1dBbFlqTEhHZDJjaXl4UVQ1d0RTOC1RLUxzdU10V3ZYT0VYYTRqTE5LN1lnSUZFQ01ieGYtS05Nc0dHclNaendjRmNuZGFpamNmOVZvQUtMUGRRYlc3TGxfOS02OTVOWkJPSTZHREdBRmh1Z9IBigJBVV95cUxOeDNUcGZpMEJzb0VkRmpHYmF1Z3J6Tm5KVU5EcEVyc1FFd1hxd2pPOW5xTkhqYU1DcHF4Ni11TW1ndFp3QjloZkVYZU9ZUDJ1XzQweU1pUThhTF9XcXJvUnBMZ2RsOExUMk9yckVSM1VrZUFBU2ZSUzAycUdNaXloLXhhNmZSX0NmWnpiTmk5anFmVGNmR2MyLU1hOEhLNHNxQmRqdVk0WXNBSVQ2YzBXQVJGdVhsY1I4RHF0eVU5X1VlbGJ4ZXhFZWdxQnlQU2pSQ1czejRINTRKa3c1U0lfUnBOblpqYmwyOC1uMnhPY3BON3U1WUdTanBoT0hRMUd2M1VIcEZ1NnVOQQ?oc=5",
+   "fuente": "El Cronista",
+   "fecha": "2026-12-30T18:00:07.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España | El Gobierno acusa a Feijóo de \"desviar la atención\" con el traspaso de poderes para no hablar de Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkdOcGJaaUhJWHh6RzhEUlY4TWZJWEhFTi1FOXB6cXNxX3kySXR3Y0lzSzZqZjFHRmJhSElHSktkN1RGSEZEYXJVREZlMWZuRHYtUThtc0VlcTFoNHRGZlo0SUpNVXJxX0hTNmVPdnJYNXhaY3A3SzZiVW4yUF9Oa0NWbFpySWU3OFRYWDJWeXJWZEFoeExDbE91S0E4Smc?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-30T16:29:45.000Z"
+  },
+  {
    "titulo": "La Justicia confirma 65 días de suspensión para Samuel Vázquez, el policía portavoz de Vox que rozó un escaño el 29N",
    "enlace": "https://www.eldiario.es/politica/justicia-confirma-65-dias-suspension-samuel-vazquez-policia-portavoz-vox-rozo-escano-29n_1_13765582.html",
    "fuente": "elDiario.es",
@@ -538,12 +562,6 @@
    "enlace": "https://www.eldiario.es/politica/supremo-tumba-ultimo-manos-limpias-imputar-sanchez-amnistia-no-bastan-conjeturas_1_13766117.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-30T11:26:00.000Z"
-  },
-  {
-   "titulo": "Elecciones generales en España | El Gobierno acusa a Feijóo de \"desviar la atención\" con el traspaso de poderes para no hablar de Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkdOcGJaaUhJWHh6RzhEUlY4TWZJWEhFTi1FOXB6cXNxX3kySXR3Y0lzSzZqZjFHRmJhSElHSktkN1RGSEZEYXJVREZlMWZuRHYtUThtc0VlcTFoNHRGZlo0SUpNVXJxX0hTNmVPdnJYNXhaY3A3SzZiVW4yUF9Oa0NWbFpySWU3OFRYWDJWeXJWZEFoeExDbE91S0E4Smc?oc=5",
-   "fuente": "El Confidencial",
-   "fecha": "2026-12-30T11:22:29.000Z"
   },
   {
    "titulo": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
@@ -574,6 +592,12 @@
    "enlace": "https://www.europapress.es/nacional/noticia-elma-saiz-afirma-divergencias-pp-vox-ataque-cuba-revelan-falta-liderazgo-feijoo-20261230100359.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-30T09:03:59.000Z"
+  },
+  {
+   "titulo": "Investiduras, pactos y elecciones: todo lo que espera a la política española en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS3VwQlVBeS10M1NhUWpIX216cGVHMGdzUmRwbVdVZEp5N1N3Ym9FM0poTVVvWG96VXI3ckNRWC1IZkhzZGJYdFNXLWJWQVZzanIwNlRKTzk1a2ExYy1HcC1iOWFVaWJXdzBac3JjSTQ1ckVYMzdDOEN4RUR3cjNudnI0UjNVU1ByYUhUOHYwUnA0dVQxcnVaV2NZQTVZQdIBowFBVV95cUxNdldYeXUzTHBDYWJQMTRQSFJoRXV2RzQ2aU83RTlZMlctTGJmZndibzAxNF9nY3VDakFUdFpGeDhLZ3JzNEFXYXlrcklBX29IQ3pqOTA4MlVWVUpiMlAtdDc2dXd4YV80UDdVR01mUU5mUWpSU2xFdS1pRTlIYlBsMjUtdTE5cU1zYm85cGxzNi13WHZZd21MVTg2MHU5SUxtZHJj?oc=5",
+   "fuente": "Diario Público",
+   "fecha": "2026-12-30T09:02:22.000Z"
   },
   {
    "titulo": "El Tribunal Supremo rechaza el recurso de Vox para repetir las elecciones generales en Melilla",
@@ -636,22 +660,10 @@
    "fecha": "2026-12-29T10:40:02.000Z"
   },
   {
-   "titulo": "El Supremo tumba el recurso de Vox para repetir las elecciones en Melilla y declara válidos los resultados ...",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMHNSWFVFZU9RY3lXYTFZMHY5RUVLaVA2VDVldkU1MlJ2QWdNaURhanEzWmZkVF9DTUhEclprSHJfOHJhS05oemJUQ003VTc1TW55OGVCcFRLd19DTFZvQnc0NkRQWXhyc19aRi0zYjViTkJJV0hpanZxbEpTb1NQT0J5dlZ1UDFGcU9wM3ZILS1Sdm0wSGZDWkRWVUg3MXN6NEhrQXZtMnoybXhSY08xMlZwZ3pVeGx6MTFINWhXVWpvdDTSAcgBQVVfeXFMUFZmeHAtWFY3d2s4bmRsLUx5dkpOTVM4NkdNd2tFTjBEdjh6cVhsaGpFRGZ4YmxDczNVeEZzMklYZk9LSTZqXzBHVlBrejZpd1BpR0l0UHh4bGNRTmJxWnhIZjhDTXNIdUZNSXg3eUJHZm5aazdsLXViT0lTRVFJZTRSQmtKU1VGekxhU1ZWYlJPZklUcENHOEtSa0MxUDJrc1RGNXZRaEhRajZKdnBiNVR3aTh6Q0E4UFlsb1p3WkpDQkUyYW5aQXA?oc=5",
-   "fuente": "OkDiario",
-   "fecha": "2026-12-29T10:37:46.000Z"
-  },
-  {
    "titulo": "🗳️ Aragón estrenó el calendario electoral en 2026 con la convocatoria de elecciones autonómicas. Así ha quedado el mapa político tras los comicios autonómicos y nacionales en España 📊 #Política #Elecciones #Aragón",
    "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93cVJWNzhyLVZqTmJNRUludFRnNFN4MWFXYUZqN3ZYMnJ0anZ1T2RPb0hfRjFaZi1zU3ZnaUhUNGxHRWMyTGdhOWVmeVFwWXFjcUpuMV9n?oc=5",
    "fuente": "Instagram",
    "fecha": "2026-12-29T10:33:52.000Z"
-  },
-  {
-   "titulo": "El Supremo avala la votación de las elecciones generales en Melilla tras rechazar el recurso de Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbnNRWTVTU2s2MXlKSloyWXc0N2J6cTZzUkFBeEpYTHM3VDRlVGRwN0pNTC03U0U2dzA4LU14WXNMUGZYU2FsX3NrczJZTWt5TkxUSFVIN1RlVmRhYkhnOHJ1ZE5JSGJkWkFfcWZCVlBGZzByV2xnYXBYVlZVQmpqNzFqaldma0szVW5BckN0SUNMcHpwT0docTJUbGxrSDlDUWdyYnlwTUFBVmFkQTlkX3dWQ3FhN2M5YVQxdWZOSmJ0WU1tVmpQSTZfM193bFBPX1l0RThhUnfSAd4BQVVfeXFMUDJGSUFKcmxuU1pwX2l6QXlhNnc3NzZFdlFBemtHc0UzM3dxb3VreXVWU2pjV05pSGhfekJ6U0I1ZDVOeU01MzFPV2tTczgzWkVwZi1GQkVzRUtuQ1pzbkotUlRjQmZJV1F3eTN5TUpwVDdWSVpNZldVeC1rNGVSWWxYUGdNbmZDemdMQ2hCc3JyNkJEcDNjMGR5RW5uRmVBYW5MUUw1YXlYTnVKdEJrV3RIbEhvWjRTbE9SS2FScFVSZUp1NE5EaUNEVFJYWDFWb0gwaUt3TWtlMTVMcG13?oc=5",
-   "fuente": "Vozpopuli",
-   "fecha": "2026-12-29T10:28:40.000Z"
   },
   {
    "titulo": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox",
@@ -682,18 +694,6 @@
    "enlace": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-28T21:02:07.000Z"
-  },
-  {
-   "titulo": "El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
-   "enlace": "https://www.eldiario.es/politica/ataque-eeuu-cuba-evidencia-contradicciones-feijoo-abascal-politica-exterior_1_13762487.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-28T21:02:05.000Z"
-  },
-  {
-   "titulo": "En qué consiste el plan de PP y Vox para recortar subvenciones y ahogar a los grupos pequeños en el Congreso",
-   "enlace": "https://www.eldiario.es/politica/consiste-plan-pp-vox-recortar-subvenciones-ahogar-grupos-pequenos-congreso_1_13761271.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-28T11:28:20.000Z"
   }
  ],
  "partidos": {
