@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:43:40.480Z",
+ "actualizado": "2026-12-31T23:14:17.046Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -517,9 +517,21 @@
  "noticias": [
   {
    "titulo": "Elecciones generales en España: investidura de Feijóo, negociación PP - Vox y última hora, hoy en directo",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkdOcGJaaUhJWHh6RzhEUlY4TWZJWEhFTi1FOXB6cXNxX3kySXR3Y0lzSzZqZjFHRmJhSElHSktkN1RGSEZEYXJVREZlMWZuRHYtUThtc0VlcTFoNHRGZlo0SUpNVXJxX0hTNmVPdnJYNXhaY3A3SzZiVW4yUF9Oa0NWbFpySWU3OFRYWDJWeXJWZEFoeExDbE91S0E4Smc?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmt0NWs5U2lvSldDV0NZV0NzVVFtQ2hPcWYwc2Fsd0RVTzY1T2Voa0NHYlR6d0ZHLUU0TzR1UzZCY3RxTlRCUWVOa0JJY05FTmZqRFFoZW5yVHNlTGUtX3lfOTFZTmRKNGs3RWZKaTNqWEJwZ3BBb2JQSUptTGk1MEU2T3ZqUkxSSVNjWmlXR1B0QW9OMU1vMF8zVXp1aHM?oc=5",
    "fuente": "El Confidencial",
-   "fecha": "2026-12-31T17:20:00.000Z"
+   "fecha": "2026-12-31T19:48:00.000Z"
+  },
+  {
+   "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+   "enlace": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T17:07:16.000Z"
+  },
+  {
+   "titulo": "Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
+   "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-decidira-proxima-mesa-partidos-si-acude-ronda-contactos-feijoo-20261231162026.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T15:20:26.000Z"
   },
   {
    "titulo": "Compromís tampoco acudirá a la ronda de Feijóo y le acusa de querer ocultar que \"lo tiene todo arreglado\" con Vox",
@@ -556,12 +568,6 @@
    "enlace": "https://www.europapress.es/nacional/noticia-frente-amplio-llama-cobarde-feijoo-ataque-trump-cuba-no-sido-capaz-hacer-hizo-le-pen-20261231112652.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-31T10:26:52.000Z"
-  },
-  {
-   "titulo": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T09:48:37.000Z"
   },
   {
    "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
@@ -688,12 +694,6 @@
    "enlace": "https://elpais.com/espana/2026-12-29/el-apoyo-sin-fisuras-al-ataque-a-cuba-distancia-a-abascal-de-sus-socios-de-la-ultraderecha-europea.html",
    "fuente": "El País",
    "fecha": "2026-12-29T04:30:01.000Z"
-  },
-  {
-   "titulo": "Convulso 2026 en España, con cambio político tras la victoria de PP y Vox el 29N que precipita la marcha de Sánchez",
-   "enlace": "https://www.europapress.es/nacional/noticia-convulso-2026-espana-cambio-politico-victoria-pp-vox-29n-precipita-marcha-sanchez-20261228104929.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-28T09:49:29.000Z"
   }
  ],
  "partidos": {
