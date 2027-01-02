@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T01:27:12.961Z",
+ "actualizado": "2027-01-02T08:18:38.726Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -516,6 +516,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Cómo han ido cambiando las reglas de juego del Congreso",
+   "enlace": "https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html",
+   "fuente": "El País",
+   "fecha": "2027-01-02T04:30:01.000Z"
+  },
+  {
    "titulo": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo",
    "enlace": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
    "fuente": "elDiario.es",
@@ -642,18 +648,6 @@
    "fecha": "2026-12-29T13:44:01.000Z"
   },
   {
-   "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BYkVCdmxVWi1GRnBpU2hQbDN5N3NCeWFVbzJncTdFRl9jUFJBbjh1enBwdUF5N21mT1dHWFYxMGxUc2NGNkRrYVl5M0pfd1I1NkQ4U0RLOEM1VHdIMTNJRXIxcXJOc3Q3SjRmX3FucjFuZk1qczVFQ0d30gF6QVVfeXFMT0VhblNYTTc1a0pCNEpQdmRadGdZaV9KdWNnQmM1QnhscnpYaGljTGNTeG1qQmpLMmVKSHY0SkZZUTlFLUhVM1BmWk5wM0UzM1U3VHlSMFpDOFBIYzJXSFRVam1kZjl0Q244ejdfMUtTV3JhdVlWeVN3SHc?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-29T13:14:33.000Z"
-  },
-  {
-   "titulo": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
-   "fuente": "RTVE.es",
-   "fecha": "2026-12-29T10:25:29.000Z"
-  },
-  {
    "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
    "fuente": "El Confidencial",
@@ -694,6 +688,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1BMOVVLUXRTaDFGT25BN1VPZ3JucXNQY1R6ekl0MTFaVTExQWtjY3RSNnNOMzFkUXN2WUxvbm1JOTJ2Tzcya0dfSFpqaDZJSm12OXdLMEhSTHZ2cnpFZ09JU2FYTEphRkV0SFZ3dkxDMm1qQjdELVh0YzBRSE1XSW1pcmxCR3JWRkZGNEU5QWFpak5WaFlGN0dBUzNoZ25RTlNyN0xXTDNtYXJPNGU2U0Q4MndSY2gtRkRTbWpBdUZkc0VmMS0yc2JDdVdZQmV2SHJPVlp2allteFh00gHwAUFVX3lxTE9xTGJmUGwtOTlocVhfTXpLbHNpQXcyazZPQ052dXR6ODdJNXhyV0tXdjFIcl9qUDRQZHkxZXBwMnN2aFdXMzhDWnhBbDhGN2pkc09DTFNzc3VlM2FkblNma2ZMcGpPbW9ERHNxcmhCVkFROGVVNkJheWlWZnRtdWRrU0xFY2p0S2dTMFoxTTJ6NGxsMzVOVjRXaUF2bHN1UjQtam1XQi0yLXI0UkNJejdjcV9XSGlWaUlFSmg5cUxGeGJ2dVdRZU5wY292RTI1Y09lRHhXUGR6OGFZdFJoWFozUkh2Y1l0bldaT29LNDJ0LQ?oc=5",
    "fuente": "Diario AS",
    "fecha": "2026-12-06T08:00:00.000Z"
+  },
+  {
+   "titulo": "Cacería contra Pedro Sánchez",
+   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
+   "fuente": "El País",
+   "fecha": "2026-12-06T04:30:01.000Z"
   }
  ],
  "partidos": {
