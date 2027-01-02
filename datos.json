@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:16:37.747Z",
+ "actualizado": "2027-01-02T01:27:12.961Z",
  "eleccion": {
   "nombre": "Elecciones generales 29N",
   "fecha": "2026-11-29",
@@ -516,6 +516,24 @@
  ],
  "noticias": [
   {
+   "titulo": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo",
+   "enlace": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
+   "fuente": "elDiario.es",
+   "fecha": "2027-01-01T20:54:33.000Z"
+  },
+  {
+   "titulo": "MILENIO. . #LoMásVisto2026 | “¡Misión cumplida. Se va Pedro Sánchez!”, celebró Santiago Abascal, líder del partido ultraderechista Vox, ante sus simpatizantes tras los resultados de las elecciones generales de España, en las que su fuerza política registró el mayor crecimiento de votos.",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUk1cjhOckdLSVR6VTdaSDJWdGxMRWo4T0tiaktzbXNTTXZiMEoxanBVdm1QOUxiSnIyYWd2ZFI3b0VQdWlyVjNBc0M2d29ON2hZby1JWWVkTGlzSnJKcFRPdFBGSklYV0VvYmJ6bGp1SW9qNGdnSlZpdlRHTjBhUlNqdlNzekhRbkFkS1JLTnpqdTJncHBPZFNPREpMNFV0MEJZOFgzeExNNGFEYzRWeHJVeXVTaURManJ2d0FMelUyekNwN3FvaVNZWm9uRWZfeEZVLWVxQW1DNTVHM2hRcUhuUjA4YlBRN3ZBUXlWbXVTNFlQbGNjLU1ZcjY4UQ?oc=5",
+   "fuente": "Facebook",
+   "fecha": "2027-01-01T20:46:49.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España: investidura de Feijóo, negociación PP - Vox y última hora, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYm1FRWQtX1lXUkZqZUJZYW5Bd09iTkVSVkthTFE1N0JnZlJ6M0tGWWMwa0x5NFVNNHhNYnE1dDRvTXNlVGVqdEpuZTIySk11bk5sTGN3dFE4Y3ZlN25qdlpBNkdncHEzX2stcGc3LUFaMVNkN0tvQjNlSVhrVUh6MkN6SXIxVnRST2hSSzZZRkRsZ1ZwX0F2cFRQODJRek0?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2027-01-01T17:51:40.000Z"
+  },
+  {
    "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
    "enlace": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html",
    "fuente": "Europa Press",
@@ -526,6 +544,12 @@
    "enlace": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
    "fuente": "Europa Press",
    "fecha": "2027-01-01T11:29:50.000Z"
+  },
+  {
+   "titulo": "Pável Gurov, investigador de Dosimeter, denuncia la estrategia de Rusia para manipular las elecciones en España: \"El Kremlin engañó a la IA\"",
+   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ2wxMlZkalRSbS1lRmI0TVdRSE1uZTR2UmdVZng0SlhreVdycnp2bFY5Ynk2bmllb2ZpODQwRnFhOXRPVEtzNWxkODhoYW1VS3cxTnVEbnc2TDZZWnpMZjViTUhaTjNOT2FMSmFRa09EOEFWcWdSb3Y1OEtSelNOOURpbG1wMWhSQ2Q2TGVtZlgyWUtCTWwwZWdJUTlwalNLdFRmOVNxZkZUX295MnpPbGYzY0NLUE9WdUtqNDA5VGpuZkFUY3d5VVlPaURQZ0twazl6djVPNlNySTF4QXBrMnNYRHlMNDNYMFJPZHR5WExsWjZFR21qWFh5YS1xUQ?oc=5",
+   "fuente": "Computer Hoy",
+   "fecha": "2027-01-01T11:00:00.000Z"
   },
   {
    "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
@@ -588,6 +612,18 @@
    "fecha": "2026-12-30T09:52:58.000Z"
   },
   {
+   "titulo": "Investiduras, pactos y elecciones: todo lo que espera a la política española en 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS3VwQlVBeS10M1NhUWpIX216cGVHMGdzUmRwbVdVZEp5N1N3Ym9FM0poTVVvWG96VXI3ckNRWC1IZkhzZGJYdFNXLWJWQVZzanIwNlRKTzk1a2ExYy1HcC1iOWFVaWJXdzBac3JjSTQ1ckVYMzdDOEN4RUR3cjNudnI0UjNVU1ByYUhUOHYwUnA0dVQxcnVaV2NZQTVZQdIBowFBVV95cUxNdldYeXUzTHBDYWJQMTRQSFJoRXV2RzQ2aU83RTlZMlctTGJmZndibzAxNF9nY3VDakFUdFpGeDhLZ3JzNEFXYXlrcklBX29IQ3pqOTA4MlVWVUpiMlAtdDc2dXd4YV80UDdVR01mUU5mUWpSU2xFdS1pRTlIYlBsMjUtdTE5cU1zYm85cGxzNi13WHZZd21MVTg2MHU5SUxtZHJj?oc=5",
+   "fuente": "Diario Público",
+   "fecha": "2026-12-30T09:02:22.000Z"
+  },
+  {
+   "titulo": "El Supremo avala las elecciones generales en Melilla y rechaza repetirlas como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWJQWDd6NklJMWhRcVduemR6QlotYk9vRWxodVJfUEZaeEVTRnQxTnd2dHZ2VGZWbE82Z0xTN0dxeXM5V1JNOGxQZEU3UjlON0l5YWZmU3E2RmZlRlZSUFJTb1ZGRXE3U2dfY3pEUG1wdEhuMTlCeUVJNjU0ckc4aWhmLU5GeU9rYS0xeDY5a2tCVjBpTTRZWlFBZ3ZYYnIwcGc?oc=5",
+   "fuente": "El Faro de Ceuta",
+   "fecha": "2026-12-30T07:47:26.000Z"
+  },
+  {
    "titulo": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
    "enlace": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
    "fuente": "elDiario.es",
@@ -600,28 +636,64 @@
    "fecha": "2026-12-29T18:35:34.000Z"
   },
   {
-   "titulo": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
-   "enlace": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-29T14:19:25.000Z"
-  },
-  {
    "titulo": "El Rey designa a Feijóo como candidato a la investidura",
    "enlace": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
    "fuente": "El País",
    "fecha": "2026-12-29T13:44:01.000Z"
   },
   {
-   "titulo": "Abascal confirma que apoyará a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza en la investidura\"",
-   "enlace": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-29T11:13:30.000Z"
+   "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BYkVCdmxVWi1GRnBpU2hQbDN5N3NCeWFVbzJncTdFRl9jUFJBbjh1enBwdUF5N21mT1dHWFYxMGxUc2NGNkRrYVl5M0pfd1I1NkQ4U0RLOEM1VHdIMTNJRXIxcXJOc3Q3SjRmX3FucjFuZk1qczVFQ0d30gF6QVVfeXFMT0VhblNYTTc1a0pCNEpQdmRadGdZaV9KdWNnQmM1QnhscnpYaGljTGNTeG1qQmpLMmVKSHY0SkZZUTlFLUhVM1BmWk5wM0UzM1U3VHlSMFpDOFBIYzJXSFRVam1kZjl0Q244ejdfMUtTV3JhdVlWeVN3SHc?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-29T13:14:33.000Z"
   },
   {
-   "titulo": "Cacería contra Pedro Sánchez",
-   "enlace": "https://elpais.com/opinion/2026-12-06/caceria-contra-pedro-sanchez.html",
-   "fuente": "El País",
-   "fecha": "2026-12-06T04:30:01.000Z"
+   "titulo": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5",
+   "fuente": "RTVE.es",
+   "fecha": "2026-12-29T10:25:29.000Z"
+  },
+  {
+   "titulo": "Elecciones generales en España: última hora de la negociación entre el PP y Vox para la investidura de Feijóo, hoy en directo",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FjWF90eUZqTjIxMy1vdDZ4RE8tMTh6d3JGZFNJcng0MFpyeGhsRVkzVk9BLUYwc3Jacl9tUEZtMGlfcTh4OWdFSk9jbGdDZTNiSzdpQkl0QzdDcWRESVpDTHVzeHYwNk1aQnRfdXF1STFOTHRJMGdINVJieTB4dzZLa0FLb29SMFF5U1pmMjV5RUFUTUxLYjJ2blhuZ28?oc=5",
+   "fuente": "El Confidencial",
+   "fecha": "2026-12-22T08:00:00.000Z"
+  },
+  {
+   "titulo": "Lolita Flores dice lo que muchos españoles piensan sobre la victoria de Feijóo en las elecciones: «España ha elegido y ha votado por el Partido Popular, que me parece muy bien»",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGJjdzBPS3RTb2dhRXVyTThTNnE4MklieUFmd0N3TjhnQWZUMk1ramxib28xaXBIMHNvSENhc2FYekdDVzZfSmdOLVRlYmtfX1dEN1F6SzE3THFqMDdQSXN6VXZtUGRmd0g4OFRBeThjRXFyaVp4MVlyS21TdzdtTFJXNnMxblNMYnlXTW1iSmJYTENZbVM2czRkVDh4WDJNSkZOUUhSUTZaWVVuaHFrT3E3bEQ0eTNvRGfSAb8BQVVfeXFMTzh2N2J1SEk5ZGJVRmE1QlI4cERybHZvZlBaOERqLXZFVDhMWHNzVXQzVGNQNDFCeC1qb0Z2SHlYREFyMEw5TlNabHVmd3l2dUdiVEh4SnNEdkZuaGVWZmowdUxfRTlvU0pRb1RwTWp4REgtZkR0VW05SEdHTjFiUHQtaklhWkNNY21LZ2FyOEM1ODdhZE5ZYmVyeWRzdEl0bzBGQXUzQ3lxb05vNDR1SHhVM2JSeVpUUW16elBRR1U?oc=5",
+   "fuente": "ABC",
+   "fecha": "2026-12-11T08:00:00.000Z"
+  },
+  {
+   "titulo": "Pedro Sánchez y Feijóo se reunirán el próximo lunes para abordar el traspaso de poderes",
+   "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSlRzQnloYzRtT1BPd0plTEVveE9xa2c2WmhRXzFYWTVqS3ZPVm02Nkh5cG1oYVhUckxLOUZES3V3LTFwVXFiU2xLY3Y5amdJR3FDOVdLMzdzSEZZMXNja1ZzUl82Q2V5X1JRa0FFS2RTVmdZS3NHWHZZMjRBdVFPOEZVTmVFcjlIV0VKdXFleElUZVF6QW1Fa0V6c3lLUlhzb290UEZlRE9PYnBsTGt0MWF3SEg1RkRHV2dOWWFMWGlIcnFCRVBQV1NoQWoxdUY4c0JiUS04Wld5RVFBUjA1d1NCeHFUOXFNXzU0U0N5TXJfWHFJSzd4NnpMU3R2N3RfOGExcWNEWlpFdUhXM1JDVXNHZVdtMEhhWlRzOWRiMFk1RHRQdEJxLUZvSUbSAawCQVVfeXFMT1huMnFLQ2pqU1BDdEpic2M1WUpVQV9IcXlMUFg5LW4zaXh0UWJCN3lNWEZFbG9HTjRlV2d1X0o2ZGJuVkRNYlBMMHdvcFNjWWc2QjMxVkdlbU1PUWdNWi12N0s0TkFhVlZreHJINVYzbzl6ZDZCZGJqeVlHa2d6MFUwM1YydzVrVjFaR2J2MVpPRzdCMG9TQV9UWTRWbkx3ZW1FRS1WV1VnY2FGLWFoNkJYMWlBclNMeUZxbkVoTTQxN1hsQnQweTI3QVNZZ3FQeHJ5VFA5QXl0Vk1pdk9tQjR0MnZpQjZWVElCanFHTTA0eGhURzFURDF6YVVMWVJoS1JncFpCWV9IOFRRTF8zWDF0UjFNekRIWlJiYkVvX2lGVDI2OFV2cEZ5S3p0?oc=5",
+   "fuente": "Antena 3 Noticias",
+   "fecha": "2026-12-09T08:00:00.000Z"
+  },
+  {
+   "titulo": "Pedro Pascal habla del resultado de las elecciones generales en España: \"Me duele\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEZ5SVhXWW1xT1Q0UmJlSTBXVFFTMHpvUWZoeUhPcnB1MC1PbXhGTTVHN0FLQXAxV0xzUGdxdVJ5MnE2N25QVkpJaHlMTjV1X1diVXRaRjZHZV9UNndtR3ltSWRXWEdCOURrWUlDTTRMa1Y0bHZYVHRPNkJSeXJ3WlM2dW1hclNDaURpYkJ5ZUs5WWdjdHVyZC05dXFJeE95RUxTeWtTR2w?oc=5",
+   "fuente": "ELLE",
+   "fecha": "2026-12-08T08:00:00.000Z"
+  },
+  {
+   "titulo": "España con y sin voto CERA: el radar DEMÓCRATA de las elecciones generales del 29N",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2FTMTVuZTkyS3hMbm05UFRSaldmcTZQakNwUXZwZ1UtNk5HanFqQVRvNk1jbDJSUUNrbjh2SWtwb1NaamVKSXBuWDVWNWp1VHlmV2VBV1VQVjNNX2N5dzhUTkpLSkQzaW12dWdwWk5Zbzc3bFJlVzRTTkl4LUFwdE9FZ3NFeERuTTNwSk00aGlHUFA4cXY2VUNNTlU1UdIBowFBVV95cUxNMTYtakRSZ2NNNUZTTXNXdkhRbzdTWTdNTUUyQm51bWFQdWFLaG01WUc3ZGJpT3BzOGpOOGlkOFI5RTAydUk2Qnl4clU1QmE3T01wNEk2bkdBY2twWFlxQjItUHVwckpwNDYtQ2NrZWNkTlpLN2RiQnhMSmdnSlBBYl9ON01BcUFsZmpQMm9qWFprc082Y3YyZkxYOTNaeFBXZERj?oc=5",
+   "fuente": "Demócrata",
+   "fecha": "2026-12-08T08:00:00.000Z"
+  },
+  {
+   "titulo": "29N | Resultados Elecciones Generales 2026 al Congreso y Senado de España, en gráficos",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3NjMldXVzFvTzRCdWFVRExGSGxaYUhueGp2TkdPQjlfOU9Jc0pZVXRKZFN2VW15d1Q4Snh3ZTFfSUFibzU1YV9LQWNKbE10VUVsTHFVdmxJbDNObU9KVUM1a0FzZkx5WmlJcWZPQmJfWU00SmljU29xalJURS13cXQwUnQtT3VMVjlmY0h2SUZmVjBYbmY3SlBzYUEzamRtQjh0VDZzYw?oc=5",
+   "fuente": "EpData",
+   "fecha": "2026-12-07T08:00:00.000Z"
+  },
+  {
+   "titulo": "Elecciones Generales 29N, en directo | Última hora de los actos por el aniversario de la Constitución",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ1BMOVVLUXRTaDFGT25BN1VPZ3JucXNQY1R6ekl0MTFaVTExQWtjY3RSNnNOMzFkUXN2WUxvbm1JOTJ2Tzcya0dfSFpqaDZJSm12OXdLMEhSTHZ2cnpFZ09JU2FYTEphRkV0SFZ3dkxDMm1qQjdELVh0YzBRSE1XSW1pcmxCR3JWRkZGNEU5QWFpak5WaFlGN0dBUzNoZ25RTlNyN0xXTDNtYXJPNGU2U0Q4MndSY2gtRkRTbWpBdUZkc0VmMS0yc2JDdVdZQmV2SHJPVlp2allteFh00gHwAUFVX3lxTE9xTGJmUGwtOTlocVhfTXpLbHNpQXcyazZPQ052dXR6ODdJNXhyV0tXdjFIcl9qUDRQZHkxZXBwMnN2aFdXMzhDWnhBbDhGN2pkc09DTFNzc3VlM2FkblNma2ZMcGpPbW9ERHNxcmhCVkFROGVVNkJheWlWZnRtdWRrU0xFY2p0S2dTMFoxTTJ6NGxsMzVOVjRXaUF2bHN1UjQtam1XQi0yLXI0UkNJejdjcV9XSGlWaUlFSmg5cUxGeGJ2dVdRZU5wY292RTI1Y09lRHhXUGR6OGFZdFJoWFozUkh2Y1l0bldaT29LNDJ0LQ?oc=5",
+   "fuente": "Diario AS",
+   "fecha": "2026-12-06T08:00:00.000Z"
   }
  ],
  "partidos": {
